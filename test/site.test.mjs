@@ -41,6 +41,27 @@ test('all local links and fragments resolve',async()=>{
   }
  }
 });
+test('ban pages are built in every language, in its own words, and stay unlisted',async()=>{
+ const sitemap=await readFile(new URL('../dist/sitemap.xml',import.meta.url),'utf8');
+ assert.doesNotMatch(sitemap,/\/bans\/|\/404\//);
+ const english=JSON.parse(await readFile(new URL('../src/lang/en.json',import.meta.url),'utf8'));
+ const texts=(tree,out=[])=>{for(const value of Object.values(tree)) typeof value==='string'?out.push(value):texts(value,out);return out;};
+ for(const [folder,code] of languages){
+  const own=JSON.parse(await readFile(new URL(`../src/lang/${code}.json`,import.meta.url),'utf8'));
+  if(code!=='en') for(const [part,theirs] of [[english.bans,own.bans],[english.client.bans,own.client.bans]]){
+   assert.ok(theirs&&texts(theirs).filter(text=>texts(part).includes(text)).length<8,code);
+  }
+  for(const page of ['bans/','bans/mine/','bans/appeal/','privacy/bans/']){
+   const html=await readFile(new URL('../dist/'+folder+page+'index.html',import.meta.url),'utf8');
+   assert.match(html,/<meta name="robots" content="noindex,follow">/,folder+page);
+   assert.equal((html.match(/<h1[ >]/g)||[]).length,1,folder+page);
+   assert.equal(/<script src="\/bans\.[a-f0-9]{16}\.js" defer>/.test(html),page.length>5&&page.startsWith('bans/'),folder+page);
+  }
+  const home=await readFile(new URL('../dist/'+folder+'index.html',import.meta.url),'utf8');
+  assert.doesNotMatch(home,/href="[^"]*\/bans\//,folder);
+  if(code!=='en') assert.ok((await readFile(new URL('../dist/'+folder+'privacy/bans/index.html',import.meta.url),'utf8')).includes(translator(code).t('legal.translationNote')),code);
+ }
+});
 test('no fake downloads, external scripts, or trackers',async()=>{
  const index=JSON.parse(await readFile(new URL('../data/releases.json',import.meta.url),'utf8'));
  for(const page of pages){

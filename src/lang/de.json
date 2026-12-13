@@ -928,13 +928,113 @@
       }
     }
   },
+  "bans": {
+    "page": {
+      "title": "Fair Play auf Modstoke",
+      "lede": "Wie Modstoke-Server mit Cheaten umgehen, wer dich sperren kann und was du dagegen tun kannst.",
+      "checks": {
+        "title": "Was geprüft wird",
+        "where": "Die Prüfungen laufen auf dem Server, auf dem du spielst. Außer den Mods selbst wird nichts auf deinem PC installiert: kein Treiber, kein Scanner, nichts, das deine anderen Programme oder Dateien liest.",
+        "how": "Der Server schaut sich an, was dein Spiel von ihm verlangt, und lehnt ab, was die Spielregeln nicht erlauben:",
+        "movement": {
+          "title": "Bewegung:",
+          "text": "Geschwindigkeit, Fliegen und Teleportieren."
+        },
+        "damage": {
+          "title": "Schaden:",
+          "text": "wie schnell, aus welcher Entfernung und ob du das Ziel sehen konntest."
+        },
+        "items": {
+          "title": "Gegenstände:",
+          "text": "Inventar, Herstellen und Bauen, das das Spiel nicht zulassen würde."
+        },
+        "limits": "Wir veröffentlichen, was geprüft wird. Die genauen Grenzwerte veröffentlichen wir nicht, denn das würde Cheat-Entwicklern zeigen, wie sie darunter bleiben."
+      },
+      "steps": {
+        "title": "Was passiert, wenn eine Prüfung fehlschlägt",
+        "blocked": {
+          "title": "Die Aktion wird blockiert.",
+          "text": "Du siehst eine Warnung, die sagt, was blockiert wurde und wie viele Versuche dir bleiben."
+        },
+        "jailed": "{jailed} – auf diesem Server und für eine Weile. Das geschieht automatisch und endet von selbst.",
+        "jailedLead": "Nach 5 blockierten Aktionen in 30 Minuten wirst du eingesperrt",
+        "never": {
+          "title": "Nichts sperrt dich automatisch.",
+          "text": "Hinweise, bei denen der Server nicht sicher ist, zählen nie gegen dich."
+        }
+      },
+      "kinds": {
+        "title": "Zwei Arten von Sperren",
+        "server": "{ban} ist die Entscheidung des Serverbesitzers und gilt nur für diesen Server. Besitzer betreiben ihre Server selbst, also wende dich an sie. Modstoke überprüft keine Serversperren.",
+        "serverBan": "Eine Serversperre",
+        "network": "{ban} gilt auf jedem Server, der sich entschieden hat, der Liste von Modstoke zu folgen. Nur ein Modstoke-Moderator kann sie verhängen, und erst, nachdem er sich die Belege angesehen hat, die ein Server geschickt hat. Eine erste Netzwerksperre dauert bis zu 30 Tage, eine zweite bis zu 180 Tage, und eine dritte kann dauerhaft sein.",
+        "networkBan": "Eine Netzwerksperre",
+        "owners": "Serverbesitzer entscheiden, ob ihr Server der Liste folgt. Das ist aus, solange sie es nicht einschalten, und ein Besitzer kann einen bestimmten Spieler trotzdem hereinlassen."
+      },
+      "banned": {
+        "title": "Wenn du gesperrt bist",
+        "told": "Das Spiel sagt es dir. Du siehst den Grund, das Enddatum und einen Link zu deiner Einspruchsseite. Du wirst nie ohne Erklärung getrennt.",
+        "see": "Auf modstoke.com kannst du {signIn} und siehst dann:",
+        "signIn": "dich mit Steam anmelden",
+        "what": "wofür die Sperre ist und wann sie endet;",
+        "evidence": "eine Zusammenfassung dessen, was der Server aufgezeichnet hat;",
+        "state": "den Stand deines Einspruchs, falls du einen eingelegt hast."
+      },
+      "appeal": {
+        "title": "Einspruch einlegen",
+        "open": "Lege auf der Seite deiner Sperre Einspruch ein und erzähl uns in deinen eigenen Worten, was passiert ist.",
+        "person": "{decides}, und nie der Moderator, der die Sperre verhängt hat.",
+        "decides": "Ein Mensch entscheidet",
+        "time": "Wir wollen innerhalb von 7 Tagen antworten. Die Antwort kommt mit einer schriftlichen Begründung.",
+        "meanwhile": "Solange dein Einspruch offen ist, zählt nichts Neues automatisch gegen dich. Die Sperre selbst bleibt normalerweise bis zur Entscheidung bestehen, der Moderator kann sie aber aussetzen, während er prüft.",
+        "lifted": "Wird die Sperre aufgehoben, verschwindet sie innerhalb einer Stunde von der Liste.",
+        "again": "Nach einer Entscheidung kannst du gegen dieselbe Sperre nach 30 Tagen erneut Einspruch einlegen, wenn du etwas Neues beizutragen hast."
+      },
+      "data": {
+        "title": "Was wir speichern",
+        "text": "Deine SteamID, den Grund, die Zusammenfassung der Belege, die Entscheidung und deinen Einspruch. Keine Hardware-IDs, keine Fingerprints, keine IP-Adressen im Sperreintrag. Die vollständige Liste, mit der Speicherdauer für jeden Punkt, steht im {notice}.",
+        "notice": "Datenschutzhinweis zu Sperren und Einsprüchen"
+      },
+      "contact": {
+        "title": "Fragen",
+        "text": "Frag auf {discord} oder schreib an {email}. Bitte poste keine SteamIDs oder Details zu Sperren in öffentlichen Kanälen.",
+        "discord": "unserem Discord"
+      }
+    },
+    "mine": {
+      "title": "Deine Sperren",
+      "description": "Deine Netzwerksperren auf Modstoke-Servern: wofür jede ist, wann sie endet, und deine Einsprüche."
+    },
+    "appeal": {
+      "title": "Einspruch gegen eine Sperre",
+      "description": "Die Sperre, die dir das Spiel gemeldet hat, und wo du Einspruch einlegst."
+    },
+    "app": {
+      "noscript": "Diese Seite braucht JavaScript, um deine Sperren anzuzeigen.",
+      "signInMine": "Melde dich mit Steam an, um deine Sperren zu sehen. Steam bestätigt, wer du bist, und wir sehen dein Passwort nie.",
+      "signInAppeal": "Melde dich mit Steam an, um diese Sperre zu sehen und Einspruch einzulegen. Steam bestätigt, wer du bist, und wir sehen dein Passwort nie.",
+      "signIn": "Mit Steam anmelden",
+      "account": "Deine Daten",
+      "privacy": "Was wir speichern und wie lange, steht im {notice}.",
+      "privacyLink": "Datenschutzhinweis zu Sperren und Einsprüchen",
+      "export": "Meine Daten herunterladen",
+      "erase": "Löschung anfragen",
+      "eraseAsk": "Das löscht, was wir über dich gespeichert haben und jetzt gelöscht werden kann. Eine aktive Sperre, ein offener Einspruch und eine Meldung, die noch geprüft wird, bleiben erhalten, und wir sagen dir, was bleibt und warum. Das lässt sich nicht rückgängig machen.",
+      "eraseYes": "Meine Daten löschen",
+      "eraseNo": "Abbrechen",
+      "signOut": "Abmelden",
+      "allBans": "Alle deine Sperren ansehen",
+      "about": "So funktionieren Sperren und Einsprüche"
+    }
+  },
   "legal": {
     "breadcrumb": "Brotkrumennavigation",
     "home": "Startseite",
     "effective": "Gültig ab {date}",
     "onThisPage": "Auf dieser Seite",
     "translationNote": "Dies ist eine Übersetzung zu deiner Information. Maßgeblich ist die englische Fassung dieses Dokuments.",
-    "untranslated": "Dieses Dokument wurde noch nicht übersetzt und wird deshalb auf Englisch angezeigt."
+    "untranslated": "Dieses Dokument wurde noch nicht übersetzt und wird deshalb auf Englisch angezeigt.",
+    "draft": "Entwurf. Noch nicht in Kraft."
   },
   "client": {
     "app": {
@@ -1039,6 +1139,87 @@
       "unsupportedReport": "Das Verzeichnis hat eine nicht unterstützte Meldung zurückgegeben. Bitte versuche es später noch einmal.",
       "invalidTitle": "Ungültiger Serverlink.",
       "invalidMessage": "Dieser Link enthält keine gültige Server-ID. Schließe dieses Fenster, um das Verzeichnis zu durchsuchen."
+    },
+    "bans": {
+      "loading": "Wird geladen …",
+      "failed": "Wir konnten deine Sperren nicht laden. Prüf deine Verbindung und versuch es noch einmal.",
+      "retry": "Noch einmal versuchen",
+      "count": {
+        "one": "{count} Sperre auf diesem Konto.",
+        "other": "{count} Sperren auf diesem Konto."
+      },
+      "none": "Auf diesem Konto gibt es keine Sperren.",
+      "notFound": "Für dieses Konto wurde keine Sperre gefunden.",
+      "badLink": "Dieser Link sagt nicht, um welche Sperre es geht. Öffne den Link aus dem Spiel noch einmal oder sieh dir alle deine Sperren an.",
+      "heading": "Sperre: {category}",
+      "category": {
+        "movement": "Bewegung",
+        "damage": "Schaden",
+        "items": "Gegenstände",
+        "building": "Bauen",
+        "evasion": "Umgehen einer Sperre",
+        "other": "Sonstiges"
+      },
+      "state": "Status",
+      "status": {
+        "active": "Aktiv",
+        "under_appeal": "Einspruch läuft",
+        "lifted": "Aufgehoben",
+        "expired": "Abgelaufen"
+      },
+      "suspended": "Wird nicht durchgesetzt, solange sie geprüft wird.",
+      "reason": "Was der Moderator geschrieben hat",
+      "from": "Von",
+      "until": "Bis",
+      "permanent": "Dauerhaft",
+      "appealFrom": "Gegen diese Sperre kannst du ab {date} wieder Einspruch einlegen.",
+      "appeal": {
+        "title": "Einspruch eingelegt am {date}",
+        "state": {
+          "open": "Wartet auf eine Entscheidung",
+          "upheld": "Entschieden: Die Sperre bleibt, wie sie war",
+          "shortened": "Entschieden: Die Sperre wurde verkürzt",
+          "lifted": "Entschieden: Die Sperre wurde aufgehoben"
+        },
+        "decided": "Entschieden am {date}",
+        "explanation": "Begründung des Moderators",
+        "you": "Du",
+        "moderator": "Moderator"
+      },
+      "form": {
+        "appealTitle": "Einspruch gegen diese Sperre",
+        "appealLabel": "Erzähl uns in deinen eigenen Worten, was passiert ist",
+        "appealHint": "Bis zu {max} Zeichen. Ein Mensch liest es, und nie der Moderator, der die Sperre verhängt hat.",
+        "send": "Einspruch senden",
+        "sent": "Dein Einspruch wurde gesendet. Wir wollen innerhalb von 7 Tagen antworten.",
+        "messageLabel": "Eine Nachricht zu diesem Einspruch hinzufügen",
+        "sendMessage": "Nachricht senden",
+        "messageSent": "Deine Nachricht wurde gesendet.",
+        "sending": "Wird gesendet …",
+        "empty": "Schreib zuerst etwas."
+      },
+      "error": {
+        "cantAppeal": "Gegen diese Sperre kann gerade kein Einspruch eingelegt werden.",
+        "refused": "Das wurde nicht angenommen. Lade die Seite neu und versuch es noch einmal.",
+        "invalid": "Dieser Text kann nicht gesendet werden. Vielleicht ist er leer oder zu lang.",
+        "full": "Dieser Einspruch hat so viele Nachrichten, wie er aufnehmen kann. Bitte warte auf die Antwort.",
+        "other": "Etwas ist schiefgegangen, und nichts wurde gesendet. Versuch es gleich noch einmal.",
+        "signedOut": "Deine Anmeldung ist abgelaufen. Melde dich wieder an, um weiterzumachen."
+      },
+      "exported": "Deine Daten wurden heruntergeladen.",
+      "exportFailed": "Wir konnten deine Daten nicht abrufen. Versuch es gleich noch einmal.",
+      "removed": {
+        "one": "{count} Eintrag wurde gelöscht.",
+        "other": "{count} Einträge wurden gelöscht."
+      },
+      "keptTitle": "Bleibt vorerst erhalten:",
+      "keptActive": "Eine Sperre ({category}) bleibt erhalten, weil sie noch aktiv ist.",
+      "keptAppeal": "Eine Sperre ({category}) bleibt erhalten, weil ihr Einspruch offen ist.",
+      "keptReview": "Eine Meldung bleibt erhalten, weil sie noch geprüft wird.",
+      "keptOther": "Ein Eintrag bleibt vorerst erhalten.",
+      "goes": "Am {date} wird sie von selbst gelöscht.",
+      "eraseFailed": "Wir konnten deine Daten nicht löschen, und nichts wurde geändert. Versuch es gleich noch einmal.",
+      "signedOutNow": "Du bist abgemeldet."
     }
   },
   "catalog": {

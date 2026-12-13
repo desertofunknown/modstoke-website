@@ -928,13 +928,113 @@
       }
     }
   },
+  "bans": {
+    "page": {
+      "title": "Juego limpio en Modstoke",
+      "lede": "Cómo tratan las trampas los servidores de Modstoke, quién puede banearte y qué puedes hacer al respecto.",
+      "checks": {
+        "title": "Qué se comprueba",
+        "where": "Las comprobaciones se hacen en el servidor en el que juegas. En tu PC no se instala nada aparte de los propios mods: ni controlador, ni escáner, ni nada que lea tus otros programas o archivos.",
+        "how": "El servidor mira lo que tu juego le pide hacer y rechaza lo que las reglas del juego no permiten:",
+        "movement": {
+          "title": "Movimiento:",
+          "text": "velocidad, vuelo y teletransporte."
+        },
+        "damage": {
+          "title": "Daño:",
+          "text": "con qué rapidez, desde qué distancia y si podías ver al objetivo."
+        },
+        "items": {
+          "title": "Objetos:",
+          "text": "inventario, fabricación y construcción que el juego no permitiría."
+        },
+        "limits": "Publicamos qué se comprueba. No publicamos los límites exactos, porque eso les diría a quienes hacen trampas cómo quedarse por debajo."
+      },
+      "steps": {
+        "title": "Qué pasa cuando falla una comprobación",
+        "blocked": {
+          "title": "La acción se bloquea.",
+          "text": "Ves un aviso que dice qué se bloqueó y cuántos intentos te quedan."
+        },
+        "jailed": "{jailed} en ese servidor durante un rato. Es automático y termina solo.",
+        "jailedLead": "Tras 5 acciones bloqueadas en 30 minutos quedas encarcelado",
+        "never": {
+          "title": "Nada te banea automáticamente.",
+          "text": "Las pruebas de las que el servidor no está seguro nunca cuentan en tu contra."
+        }
+      },
+      "kinds": {
+        "title": "Dos tipos de baneo",
+        "server": "{ban} es decisión del dueño del servidor y se aplica solo a ese servidor. Los dueños gestionan sus propios servidores, así que pregúntales a ellos. Modstoke no revisa los baneos de servidor.",
+        "serverBan": "Un baneo de servidor",
+        "network": "{ban} se aplica en todos los servidores que han decidido seguir la lista de Modstoke. Solo puede imponerlo un moderador de Modstoke, y solo después de ver las pruebas que envió un servidor. Un primer baneo de red dura hasta 30 días, el segundo hasta 180 días, y el tercero puede ser permanente.",
+        "networkBan": "Un baneo de red",
+        "owners": "Los dueños deciden si su servidor sigue la lista. Está desactivado mientras no lo activen, y un dueño puede dejar entrar igualmente a un jugador concreto."
+      },
+      "banned": {
+        "title": "Si te banean",
+        "told": "El juego te lo dice. Ves el motivo, la fecha de fin y un enlace a tu página de apelación. Nunca se te expulsa sin una explicación.",
+        "see": "En modstoke.com, {signIn} para ver:",
+        "signIn": "inicia sesión con Steam",
+        "what": "por qué es el baneo y cuándo termina;",
+        "evidence": "un resumen de lo que registró el servidor;",
+        "state": "el estado de tu apelación, si has presentado una."
+      },
+      "appeal": {
+        "title": "Apelar",
+        "open": "Abre una apelación desde la página de tu baneo y cuéntanos qué pasó con tus propias palabras.",
+        "person": "{decides}, y nunca el moderador que impuso el baneo.",
+        "decides": "Decide una persona",
+        "time": "Intentamos responder en 7 días. La respuesta llega con una explicación por escrito.",
+        "meanwhile": "Mientras tu apelación esté abierta, nada nuevo cuenta automáticamente en tu contra. El baneo en sí normalmente sigue en vigor hasta la decisión, aunque el moderador puede suspenderlo mientras lo revisa.",
+        "lifted": "Si se levanta el baneo, sale de la lista en menos de una hora.",
+        "again": "Después de una decisión puedes volver a apelar el mismo baneo pasados 30 días si tienes algo nuevo que añadir."
+      },
+      "data": {
+        "title": "Qué guardamos",
+        "text": "Tu SteamID, el motivo, el resumen de las pruebas, la decisión y tu apelación. Ni identificadores de hardware, ni huellas digitales, ni direcciones IP en el registro del baneo. La lista completa, con el tiempo que se guarda cada cosa, está en el {notice}.",
+        "notice": "aviso de privacidad sobre baneos y apelaciones"
+      },
+      "contact": {
+        "title": "Preguntas",
+        "text": "Pregunta en {discord} o escribe a {email}. Por favor, no publiques SteamID ni detalles de baneos en canales públicos.",
+        "discord": "nuestro Discord"
+      }
+    },
+    "mine": {
+      "title": "Tus baneos",
+      "description": "Tus baneos de red en los servidores de Modstoke: por qué es cada uno, cuándo termina, y tus apelaciones."
+    },
+    "appeal": {
+      "title": "Apelar un baneo",
+      "description": "El baneo del que te avisó el juego, y dónde apelarlo."
+    },
+    "app": {
+      "noscript": "Esta página necesita JavaScript para mostrar tus baneos.",
+      "signInMine": "Inicia sesión con Steam para ver tus baneos. Steam confirma quién eres, y nunca vemos tu contraseña.",
+      "signInAppeal": "Inicia sesión con Steam para ver este baneo y apelarlo. Steam confirma quién eres, y nunca vemos tu contraseña.",
+      "signIn": "Iniciar sesión con Steam",
+      "account": "Tus datos",
+      "privacy": "Qué guardamos y durante cuánto tiempo está en el {notice}.",
+      "privacyLink": "aviso de privacidad sobre baneos y apelaciones",
+      "export": "Descargar mis datos",
+      "erase": "Pedir la eliminación",
+      "eraseAsk": "Esto elimina lo que tenemos sobre ti y que puede borrarse ahora. Un baneo activo, una apelación abierta y un reporte que aún se está revisando se conservan, y te decimos qué se queda y por qué. No se puede deshacer.",
+      "eraseYes": "Eliminar mis datos",
+      "eraseNo": "Cancelar",
+      "signOut": "Cerrar sesión",
+      "allBans": "Ver todos tus baneos",
+      "about": "Cómo funcionan los baneos y las apelaciones"
+    }
+  },
   "legal": {
     "breadcrumb": "Ruta de navegación",
     "home": "Inicio",
     "effective": "En vigor desde el {date}",
     "onThisPage": "En esta página",
     "translationNote": "Esta es una traducción para tu comodidad. Se aplica la versión en inglés de este documento.",
-    "untranslated": "Este documento aún no se ha traducido, así que se muestra en inglés."
+    "untranslated": "Este documento aún no se ha traducido, así que se muestra en inglés.",
+    "draft": "Borrador. Aún no está en vigor."
   },
   "client": {
     "app": {
@@ -1039,6 +1139,87 @@
       "unsupportedReport": "El directorio devolvió un informe no admitido. Inténtalo de nuevo más tarde.",
       "invalidTitle": "Enlace de servidor no válido.",
       "invalidMessage": "Este enlace no contiene un ID de servidor válido. Cierra este panel para explorar el directorio."
+    },
+    "bans": {
+      "loading": "Cargando…",
+      "failed": "No pudimos cargar tus baneos. Comprueba tu conexión e inténtalo de nuevo.",
+      "retry": "Intentar de nuevo",
+      "count": {
+        "one": "{count} baneo en esta cuenta.",
+        "other": "{count} baneos en esta cuenta."
+      },
+      "none": "No hay baneos en esta cuenta.",
+      "notFound": "No se encontró ningún baneo para esta cuenta.",
+      "badLink": "Este enlace no dice de qué baneo se trata. Abre de nuevo el enlace desde el juego, o consulta todos tus baneos.",
+      "heading": "Baneo: {category}",
+      "category": {
+        "movement": "Movimiento",
+        "damage": "Daño",
+        "items": "Objetos",
+        "building": "Construcción",
+        "evasion": "Evasión de baneo",
+        "other": "Otro"
+      },
+      "state": "Estado",
+      "status": {
+        "active": "Activo",
+        "under_appeal": "En apelación",
+        "lifted": "Levantado",
+        "expired": "Caducado"
+      },
+      "suspended": "No se aplica mientras se revisa.",
+      "reason": "Lo que escribió el moderador",
+      "from": "Desde",
+      "until": "Hasta",
+      "permanent": "Permanente",
+      "appealFrom": "Podrás volver a apelar este baneo a partir del {date}.",
+      "appeal": {
+        "title": "Apelación abierta el {date}",
+        "state": {
+          "open": "A la espera de una decisión",
+          "upheld": "Decidido: el baneo se queda como estaba",
+          "shortened": "Decidido: el baneo se acortó",
+          "lifted": "Decidido: el baneo se levantó"
+        },
+        "decided": "Decidido el {date}",
+        "explanation": "La explicación del moderador",
+        "you": "Tú",
+        "moderator": "Moderador"
+      },
+      "form": {
+        "appealTitle": "Apelar este baneo",
+        "appealLabel": "Cuéntanos qué pasó, con tus propias palabras",
+        "appealHint": "Hasta {max} caracteres. Lo lee una persona, y nunca el moderador que impuso el baneo.",
+        "send": "Enviar apelación",
+        "sent": "Tu apelación se envió. Intentamos responder en 7 días.",
+        "messageLabel": "Añadir un mensaje a esta apelación",
+        "sendMessage": "Enviar mensaje",
+        "messageSent": "Tu mensaje se envió.",
+        "sending": "Enviando…",
+        "empty": "Escribe algo primero."
+      },
+      "error": {
+        "cantAppeal": "Este baneo no se puede apelar ahora mismo.",
+        "refused": "Eso no se aceptó. Recarga la página e inténtalo de nuevo.",
+        "invalid": "Ese texto no se puede enviar. Puede que esté vacío o sea demasiado largo.",
+        "full": "Esta apelación ya tiene todos los mensajes que admite. Espera la respuesta, por favor.",
+        "other": "Algo salió mal y no se envió nada. Inténtalo de nuevo en un momento.",
+        "signedOut": "Tu sesión ha terminado. Vuelve a iniciar sesión para continuar."
+      },
+      "exported": "Tus datos se descargaron.",
+      "exportFailed": "No pudimos obtener tus datos. Inténtalo de nuevo en un momento.",
+      "removed": {
+        "one": "Se eliminó {count} registro.",
+        "other": "Se eliminaron {count} registros."
+      },
+      "keptTitle": "Se conserva por ahora:",
+      "keptActive": "Un baneo ({category}) se conserva porque sigue activo.",
+      "keptAppeal": "Un baneo ({category}) se conserva porque su apelación está abierta.",
+      "keptReview": "Un reporte se conserva porque aún se está revisando.",
+      "keptOther": "Un registro se conserva por ahora.",
+      "goes": "Se eliminará solo el {date}.",
+      "eraseFailed": "No pudimos eliminar tus datos y no se cambió nada. Inténtalo de nuevo en un momento.",
+      "signedOutNow": "Has cerrado sesión."
     }
   },
   "catalog": {

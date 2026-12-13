@@ -930,13 +930,113 @@
       }
     }
   },
+  "bans": {
+    "page": {
+      "title": "Uczciwa gra w Modstoke",
+      "lede": "Jak serwery Modstoke radzą sobie z oszukiwaniem, kto może cię zbanować i co możesz z tym zrobić.",
+      "checks": {
+        "title": "Co jest sprawdzane",
+        "where": "Sprawdzanie odbywa się na serwerze, na którym grasz. Na twoim komputerze nie jest instalowane nic poza samymi modami: żaden sterownik, żaden skaner, nic, co czytałoby twoje inne programy lub pliki.",
+        "how": "Serwer patrzy, o co prosi go twoja gra, i odrzuca to, na co zasady gry nie pozwalają:",
+        "movement": {
+          "title": "Ruch:",
+          "text": "prędkość, latanie i teleportacja."
+        },
+        "damage": {
+          "title": "Obrażenia:",
+          "text": "jak szybko, z jakiej odległości i czy cel był dla ciebie widoczny."
+        },
+        "items": {
+          "title": "Przedmioty:",
+          "text": "ekwipunek, wytwarzanie i budowanie, na które gra by nie pozwoliła."
+        },
+        "limits": "Publikujemy, co jest sprawdzane. Nie publikujemy dokładnych limitów, bo to podpowiedziałoby twórcom cheatów, jak się pod nimi zmieścić."
+      },
+      "steps": {
+        "title": "Co się dzieje, gdy sprawdzenie wypada źle",
+        "blocked": {
+          "title": "Akcja zostaje zablokowana.",
+          "text": "Widzisz ostrzeżenie, które mówi, co zostało zablokowane i ile prób ci zostało."
+        },
+        "jailed": "{jailed} na tym serwerze na jakiś czas. Dzieje się to automatycznie i samo się kończy.",
+        "jailedLead": "Po 5 zablokowanych akcjach w ciągu 30 minut trafiasz do więzienia",
+        "never": {
+          "title": "Nic nie banuje cię automatycznie.",
+          "text": "Dowody, których serwer nie jest pewien, nigdy nie liczą się przeciwko tobie."
+        }
+      },
+      "kinds": {
+        "title": "Dwa rodzaje banów",
+        "server": "{ban} to decyzja właściciela serwera i dotyczy tylko tego serwera. Właściciele sami prowadzą swoje serwery, więc pytaj ich. Modstoke nie rozpatruje banów serwerowych.",
+        "serverBan": "Ban serwerowy",
+        "network": "{ban} obowiązuje na każdym serwerze, który zdecydował się korzystać z listy Modstoke. Może go nałożyć tylko moderator Modstoke i dopiero po obejrzeniu dowodów przysłanych przez serwer. Pierwszy ban sieciowy trwa do 30 dni, drugi do 180 dni, a trzeci może być stały.",
+        "networkBan": "Ban sieciowy",
+        "owners": "Właściciele decydują, czy ich serwer korzysta z listy. Jest to wyłączone, dopóki sami tego nie włączą, a właściciel i tak może wpuścić konkretnego gracza."
+      },
+      "banned": {
+        "title": "Jeśli dostaniesz bana",
+        "told": "Gra ci o tym powie. Widzisz powód, datę końca i link do swojej strony odwołania. Nigdy nie zostaniesz rozłączony bez wyjaśnienia.",
+        "see": "Na modstoke.com {signIn}, żeby zobaczyć:",
+        "signIn": "zaloguj się przez Steam",
+        "what": "za co jest ban i kiedy się kończy;",
+        "evidence": "podsumowanie tego, co zapisał serwer;",
+        "state": "stan twojego odwołania, jeśli je złożyłeś."
+      },
+      "appeal": {
+        "title": "Odwołanie",
+        "open": "Złóż odwołanie na stronie swojego bana i opisz własnymi słowami, co się stało.",
+        "person": "{decides}, i nigdy nie jest to moderator, który nałożył bana.",
+        "decides": "Decyduje człowiek",
+        "time": "Staramy się odpowiedzieć w ciągu 7 dni. Odpowiedź przychodzi z pisemnym uzasadnieniem.",
+        "meanwhile": "Dopóki twoje odwołanie jest otwarte, nic nowego nie liczy się automatycznie przeciwko tobie. Sam ban zwykle obowiązuje do czasu decyzji, choć moderator może go zawiesić na czas sprawdzania.",
+        "lifted": "Jeśli ban zostanie zdjęty, zniknie z listy w ciągu godziny.",
+        "again": "Po decyzji możesz ponownie odwołać się od tego samego bana po 30 dniach, jeśli masz coś nowego do dodania."
+      },
+      "data": {
+        "title": "Co przechowujemy",
+        "text": "Twój SteamID, powód, podsumowanie dowodów, decyzję i twoje odwołanie. W zapisie bana nie ma identyfikatorów sprzętu, odcisków urządzenia ani adresów IP. Pełna lista, razem z czasem przechowywania każdej rzeczy, jest w dokumencie: {notice}.",
+        "notice": "informacja o prywatności dotycząca banów i odwołań"
+      },
+      "contact": {
+        "title": "Pytania",
+        "text": "Zapytaj na {discord} albo napisz na {email}. Prosimy, nie publikuj SteamID ani szczegółów banów na kanałach publicznych.",
+        "discord": "naszym Discordzie"
+      }
+    },
+    "mine": {
+      "title": "Twoje bany",
+      "description": "Twoje bany sieciowe na serwerach Modstoke: za co jest każdy z nich, kiedy się kończy, i twoje odwołania."
+    },
+    "appeal": {
+      "title": "Odwołanie od bana",
+      "description": "Ban, o którym powiedziała ci gra, i miejsce, w którym się od niego odwołasz."
+    },
+    "app": {
+      "noscript": "Ta strona potrzebuje JavaScriptu, żeby pokazać twoje bany.",
+      "signInMine": "Zaloguj się przez Steam, żeby zobaczyć swoje bany. Steam potwierdza, kim jesteś, a my nigdy nie widzimy twojego hasła.",
+      "signInAppeal": "Zaloguj się przez Steam, żeby zobaczyć tego bana i się od niego odwołać. Steam potwierdza, kim jesteś, a my nigdy nie widzimy twojego hasła.",
+      "signIn": "Zaloguj się przez Steam",
+      "account": "Twoje dane",
+      "privacy": "Co przechowujemy i jak długo, opisuje {notice}.",
+      "privacyLink": "informacja o prywatności dotycząca banów i odwołań",
+      "export": "Pobierz moje dane",
+      "erase": "Poproś o usunięcie",
+      "eraseAsk": "To usuwa te dane o tobie, które można usunąć teraz. Aktywny ban, otwarte odwołanie i zgłoszenie, które jest jeszcze sprawdzane, zostają, a my powiemy ci, co zostaje i dlaczego. Tego nie da się cofnąć.",
+      "eraseYes": "Usuń moje dane",
+      "eraseNo": "Anuluj",
+      "signOut": "Wyloguj się",
+      "allBans": "Zobacz wszystkie swoje bany",
+      "about": "Jak działają bany i odwołania"
+    }
+  },
   "legal": {
     "breadcrumb": "Ścieżka nawigacji",
     "home": "Strona główna",
     "effective": "Obowiązuje od {date}",
     "onThisPage": "Na tej stronie",
     "translationNote": "To tłumaczenie dla wygody. Obowiązuje angielska wersja tego dokumentu.",
-    "untranslated": "Ten dokument nie został jeszcze przetłumaczony, więc jest pokazany po angielsku."
+    "untranslated": "Ten dokument nie został jeszcze przetłumaczony, więc jest pokazany po angielsku.",
+    "draft": "Projekt. Jeszcze nie obowiązuje."
   },
   "client": {
     "app": {
@@ -1049,6 +1149,91 @@
       "unsupportedReport": "Katalog zwrócił nieobsługiwany raport. Spróbuj ponownie później.",
       "invalidTitle": "Nieprawidłowy link do serwera.",
       "invalidMessage": "Ten link nie zawiera prawidłowego identyfikatora serwera. Zamknij ten panel, żeby przeglądać katalog."
+    },
+    "bans": {
+      "loading": "Wczytywanie…",
+      "failed": "Nie udało się wczytać twoich banów. Sprawdź połączenie i spróbuj ponownie.",
+      "retry": "Spróbuj ponownie",
+      "count": {
+        "one": "{count} ban na tym koncie.",
+        "few": "{count} bany na tym koncie.",
+        "many": "{count} banów na tym koncie.",
+        "other": "{count} bana na tym koncie."
+      },
+      "none": "Na tym koncie nie ma żadnych banów.",
+      "notFound": "Nie znaleziono bana dla tego konta.",
+      "badLink": "Ten link nie mówi, o który ban chodzi. Otwórz link z gry jeszcze raz albo zobacz wszystkie swoje bany.",
+      "heading": "Ban: {category}",
+      "category": {
+        "movement": "Ruch",
+        "damage": "Obrażenia",
+        "items": "Przedmioty",
+        "building": "Budowanie",
+        "evasion": "Obchodzenie bana",
+        "other": "Inne"
+      },
+      "state": "Stan",
+      "status": {
+        "active": "Aktywny",
+        "under_appeal": "W trakcie odwołania",
+        "lifted": "Zdjęty",
+        "expired": "Wygasł"
+      },
+      "suspended": "Nie jest egzekwowany, dopóki trwa jego sprawdzanie.",
+      "reason": "Co napisał moderator",
+      "from": "Od",
+      "until": "Do",
+      "permanent": "Stały",
+      "appealFrom": "Od tego bana możesz odwołać się ponownie od: {date}.",
+      "appeal": {
+        "title": "Odwołanie złożone: {date}",
+        "state": {
+          "open": "Czeka na decyzję",
+          "upheld": "Decyzja: ban zostaje bez zmian",
+          "shortened": "Decyzja: ban został skrócony",
+          "lifted": "Decyzja: ban został zdjęty"
+        },
+        "decided": "Decyzja zapadła: {date}",
+        "explanation": "Uzasadnienie moderatora",
+        "you": "Ty",
+        "moderator": "Moderator"
+      },
+      "form": {
+        "appealTitle": "Odwołaj się od tego bana",
+        "appealLabel": "Opisz własnymi słowami, co się stało",
+        "appealHint": "Do {max} znaków. Czyta to człowiek i nigdy nie jest to moderator, który nałożył bana.",
+        "send": "Wyślij odwołanie",
+        "sent": "Twoje odwołanie zostało wysłane. Staramy się odpowiedzieć w ciągu 7 dni.",
+        "messageLabel": "Dodaj wiadomość do tego odwołania",
+        "sendMessage": "Wyślij wiadomość",
+        "messageSent": "Twoja wiadomość została wysłana.",
+        "sending": "Wysyłanie…",
+        "empty": "Najpierw coś napisz."
+      },
+      "error": {
+        "cantAppeal": "Od tego bana nie można się teraz odwołać.",
+        "refused": "To nie zostało przyjęte. Odśwież stronę i spróbuj ponownie.",
+        "invalid": "Tego tekstu nie można wysłać. Może być pusty albo za długi.",
+        "full": "To odwołanie ma już tyle wiadomości, ile może przyjąć. Poczekaj na odpowiedź.",
+        "other": "Coś poszło nie tak i nic nie zostało wysłane. Spróbuj ponownie za chwilę.",
+        "signedOut": "Twoja sesja wygasła. Zaloguj się ponownie, żeby kontynuować."
+      },
+      "exported": "Twoje dane zostały pobrane.",
+      "exportFailed": "Nie udało się pobrać twoich danych. Spróbuj ponownie za chwilę.",
+      "removed": {
+        "one": "Usunięto {count} wpis.",
+        "few": "Usunięto {count} wpisy.",
+        "many": "Usunięto {count} wpisów.",
+        "other": "Usunięto {count} wpisu."
+      },
+      "keptTitle": "Na razie zostaje:",
+      "keptActive": "Ban ({category}) zostaje, bo jest nadal aktywny.",
+      "keptAppeal": "Ban ({category}) zostaje, bo odwołanie od niego jest otwarte.",
+      "keptReview": "Zgłoszenie zostaje, bo jest jeszcze sprawdzane.",
+      "keptOther": "Jeden wpis na razie zostaje.",
+      "goes": "Zostanie usunięty samoczynnie: {date}.",
+      "eraseFailed": "Nie udało się usunąć twoich danych i nic nie zostało zmienione. Spróbuj ponownie za chwilę.",
+      "signedOutNow": "Wylogowano cię."
     }
   },
   "catalog": {

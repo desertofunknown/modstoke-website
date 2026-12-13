@@ -928,13 +928,113 @@
       }
     }
   },
+  "bans": {
+    "page": {
+      "title": "Jogo limpo no Modstoke",
+      "lede": "Como os servidores Modstoke lidam com trapaça, quem pode banir você e o que você pode fazer a respeito.",
+      "checks": {
+        "title": "O que é verificado",
+        "where": "As verificações rodam no servidor em que você joga. Nada é instalado no seu PC além dos próprios mods: nenhum driver, nenhum scanner, nada que leia seus outros programas ou arquivos.",
+        "how": "O servidor olha o que o seu jogo pede para ele fazer e recusa o que as regras do jogo não permitem:",
+        "movement": {
+          "title": "Movimento:",
+          "text": "velocidade, voo e teletransporte."
+        },
+        "damage": {
+          "title": "Dano:",
+          "text": "com que rapidez, de que distância e se você conseguia ver o alvo."
+        },
+        "items": {
+          "title": "Itens:",
+          "text": "inventário, criação e construção que o jogo não permitiria."
+        },
+        "limits": "Publicamos o que é verificado. Não publicamos os limites exatos, porque isso mostraria a quem faz cheats como ficar abaixo deles."
+      },
+      "steps": {
+        "title": "O que acontece quando uma verificação falha",
+        "blocked": {
+          "title": "A ação é bloqueada.",
+          "text": "Você vê um aviso que diz o que foi bloqueado e quantas tentativas restam."
+        },
+        "jailed": "{jailed} naquele servidor por um tempo. Isso é automático e termina sozinho.",
+        "jailedLead": "Depois de 5 ações bloqueadas em 30 minutos, você é preso",
+        "never": {
+          "title": "Nada bane você automaticamente.",
+          "text": "Indícios de que o servidor não tem certeza nunca contam contra você."
+        }
+      },
+      "kinds": {
+        "title": "Dois tipos de banimento",
+        "server": "{ban} é uma decisão do dono do servidor e vale só para aquele servidor. Os donos cuidam dos próprios servidores, então fale com eles. O Modstoke não revisa banimentos de servidor.",
+        "serverBan": "Um banimento de servidor",
+        "network": "{ban} vale em todos os servidores que escolheram seguir a lista do Modstoke. Só um moderador do Modstoke pode aplicá-lo, e só depois de analisar as evidências que um servidor enviou. Um primeiro banimento de rede dura até 30 dias, um segundo até 180 dias, e um terceiro pode ser permanente.",
+        "networkBan": "Um banimento de rede",
+        "owners": "Os donos decidem se o servidor deles segue a lista. Isso fica desligado até que eles liguem, e um dono ainda pode deixar um jogador específico entrar."
+      },
+      "banned": {
+        "title": "Se você for banido",
+        "told": "O jogo avisa. Você vê o motivo, a data de término e um link para a sua página de recurso. Você nunca é desconectado sem explicação.",
+        "see": "Em modstoke.com, {signIn} para ver:",
+        "signIn": "entre com a Steam",
+        "what": "o motivo do banimento e quando ele termina;",
+        "evidence": "um resumo do que o servidor registrou;",
+        "state": "a situação do seu recurso, se você fez um."
+      },
+      "appeal": {
+        "title": "Como recorrer",
+        "open": "Abra um recurso na página do seu banimento e conte o que aconteceu com suas próprias palavras.",
+        "person": "{decides}, e nunca o moderador que aplicou o banimento.",
+        "decides": "Quem decide é uma pessoa",
+        "time": "Nosso objetivo é responder em até 7 dias. A resposta vem com uma explicação por escrito.",
+        "meanwhile": "Enquanto o seu recurso estiver aberto, nada novo conta automaticamente contra você. O banimento em si normalmente continua valendo até a decisão, mas o moderador pode suspendê-lo enquanto analisa.",
+        "lifted": "Se o banimento for removido, ele sai da lista em até uma hora.",
+        "again": "Depois de uma decisão, você pode recorrer do mesmo banimento de novo após 30 dias, se tiver algo novo a acrescentar."
+      },
+      "data": {
+        "title": "O que guardamos",
+        "text": "Seu SteamID, o motivo, o resumo das evidências, a decisão e o seu recurso. Nenhum ID de hardware, nenhuma impressão digital de dispositivo, nenhum endereço IP no registro do banimento. A lista completa, com o tempo que cada item é guardado, está no {notice}.",
+        "notice": "aviso de privacidade sobre banimentos e recursos"
+      },
+      "contact": {
+        "title": "Dúvidas",
+        "text": "Pergunte no {discord} ou escreva para {email}. Por favor, não publique SteamIDs nem detalhes de banimentos em canais públicos.",
+        "discord": "nosso Discord"
+      }
+    },
+    "mine": {
+      "title": "Seus banimentos",
+      "description": "Seus banimentos de rede nos servidores Modstoke: o motivo de cada um, quando termina, e os seus recursos."
+    },
+    "appeal": {
+      "title": "Recorrer de um banimento",
+      "description": "O banimento que o jogo avisou a você, e onde recorrer dele."
+    },
+    "app": {
+      "noscript": "Esta página precisa de JavaScript para mostrar seus banimentos.",
+      "signInMine": "Entre com a Steam para ver seus banimentos. A Steam confirma quem você é, e nós nunca vemos a sua senha.",
+      "signInAppeal": "Entre com a Steam para ver este banimento e recorrer dele. A Steam confirma quem você é, e nós nunca vemos a sua senha.",
+      "signIn": "Entrar com a Steam",
+      "account": "Seus dados",
+      "privacy": "O que guardamos e por quanto tempo está no {notice}.",
+      "privacyLink": "aviso de privacidade sobre banimentos e recursos",
+      "export": "Baixar meus dados",
+      "erase": "Pedir exclusão",
+      "eraseAsk": "Isso exclui o que temos sobre você e que pode ser apagado agora. Um banimento ativo, um recurso aberto e uma denúncia ainda em análise são mantidos, e dizemos o que fica e por quê. Não dá para desfazer.",
+      "eraseYes": "Excluir meus dados",
+      "eraseNo": "Cancelar",
+      "signOut": "Sair",
+      "allBans": "Ver todos os seus banimentos",
+      "about": "Como funcionam os banimentos e os recursos"
+    }
+  },
   "legal": {
     "breadcrumb": "Trilha de navegação",
     "home": "Início",
     "effective": "Em vigor desde {date}",
     "onThisPage": "Nesta página",
     "translationNote": "Esta é uma tradução para sua conveniência. Vale a versão em inglês deste documento.",
-    "untranslated": "Este documento ainda não foi traduzido, por isso aparece em inglês."
+    "untranslated": "Este documento ainda não foi traduzido, por isso aparece em inglês.",
+    "draft": "Rascunho. Ainda não está em vigor."
   },
   "client": {
     "app": {
@@ -1039,6 +1139,87 @@
       "unsupportedReport": "O diretório retornou um relatório não compatível. Tente de novo mais tarde.",
       "invalidTitle": "Link de servidor inválido.",
       "invalidMessage": "Este link não contém um ID de servidor válido. Feche este painel para navegar pelo diretório."
+    },
+    "bans": {
+      "loading": "Carregando…",
+      "failed": "Não conseguimos carregar seus banimentos. Verifique sua conexão e tente de novo.",
+      "retry": "Tentar de novo",
+      "count": {
+        "one": "{count} banimento nesta conta.",
+        "other": "{count} banimentos nesta conta."
+      },
+      "none": "Não há banimentos nesta conta.",
+      "notFound": "Nenhum banimento encontrado para esta conta.",
+      "badLink": "Este link não diz de qual banimento se trata. Abra o link pelo jogo de novo, ou veja todos os seus banimentos.",
+      "heading": "Banimento: {category}",
+      "category": {
+        "movement": "Movimento",
+        "damage": "Dano",
+        "items": "Itens",
+        "building": "Construção",
+        "evasion": "Evasão de banimento",
+        "other": "Outro"
+      },
+      "state": "Situação",
+      "status": {
+        "active": "Ativo",
+        "under_appeal": "Em recurso",
+        "lifted": "Removido",
+        "expired": "Expirado"
+      },
+      "suspended": "Não é aplicado enquanto está sendo analisado.",
+      "reason": "O que o moderador escreveu",
+      "from": "De",
+      "until": "Até",
+      "permanent": "Permanente",
+      "appealFrom": "Você poderá recorrer deste banimento de novo a partir de {date}.",
+      "appeal": {
+        "title": "Recurso aberto em {date}",
+        "state": {
+          "open": "Aguardando uma decisão",
+          "upheld": "Decidido: o banimento continua como estava",
+          "shortened": "Decidido: o banimento foi encurtado",
+          "lifted": "Decidido: o banimento foi removido"
+        },
+        "decided": "Decidido em {date}",
+        "explanation": "A explicação do moderador",
+        "you": "Você",
+        "moderator": "Moderador"
+      },
+      "form": {
+        "appealTitle": "Recorrer deste banimento",
+        "appealLabel": "Conte o que aconteceu, com suas próprias palavras",
+        "appealHint": "Até {max} caracteres. Uma pessoa lê, e nunca o moderador que aplicou o banimento.",
+        "send": "Enviar recurso",
+        "sent": "Seu recurso foi enviado. Nosso objetivo é responder em até 7 dias.",
+        "messageLabel": "Adicionar uma mensagem a este recurso",
+        "sendMessage": "Enviar mensagem",
+        "messageSent": "Sua mensagem foi enviada.",
+        "sending": "Enviando…",
+        "empty": "Escreva algo primeiro."
+      },
+      "error": {
+        "cantAppeal": "Não é possível recorrer deste banimento agora.",
+        "refused": "Isso não foi aceito. Recarregue a página e tente de novo.",
+        "invalid": "Esse texto não pode ser enviado. Talvez esteja vazio ou longo demais.",
+        "full": "Este recurso já tem todas as mensagens que comporta. Aguarde a resposta, por favor.",
+        "other": "Algo deu errado e nada foi enviado. Tente de novo daqui a pouco.",
+        "signedOut": "Sua sessão terminou. Entre de novo para continuar."
+      },
+      "exported": "Seus dados foram baixados.",
+      "exportFailed": "Não conseguimos obter seus dados. Tente de novo daqui a pouco.",
+      "removed": {
+        "one": "{count} registro foi excluído.",
+        "other": "{count} registros foram excluídos."
+      },
+      "keptTitle": "Mantido por enquanto:",
+      "keptActive": "Um banimento ({category}) é mantido porque ainda está ativo.",
+      "keptAppeal": "Um banimento ({category}) é mantido porque o recurso dele está aberto.",
+      "keptReview": "Uma denúncia é mantida porque ainda está em análise.",
+      "keptOther": "Um registro é mantido por enquanto.",
+      "goes": "Ele será excluído automaticamente em {date}.",
+      "eraseFailed": "Não conseguimos excluir seus dados e nada foi alterado. Tente de novo daqui a pouco.",
+      "signedOutNow": "Você saiu."
     }
   },
   "catalog": {

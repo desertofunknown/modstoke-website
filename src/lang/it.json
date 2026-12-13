@@ -928,13 +928,113 @@
       }
     }
   },
+  "bans": {
+    "page": {
+      "title": "Fair play su Modstoke",
+      "lede": "Come i server Modstoke gestiscono i cheat, chi può bannarti e cosa puoi fare.",
+      "checks": {
+        "title": "Cosa viene controllato",
+        "where": "I controlli avvengono sul server su cui giochi. Sul tuo PC non viene installato nulla oltre alle mod stesse: nessun driver, nessuno scanner, niente che legga i tuoi altri programmi o file.",
+        "how": "Il server guarda cosa il tuo gioco gli chiede di fare e rifiuta ciò che le regole del gioco non consentono:",
+        "movement": {
+          "title": "Movimento:",
+          "text": "velocità, volo e teletrasporto."
+        },
+        "damage": {
+          "title": "Danni:",
+          "text": "con che rapidità, da che distanza e se potevi vedere il bersaglio."
+        },
+        "items": {
+          "title": "Oggetti:",
+          "text": "inventario, creazione e costruzione che il gioco non permetterebbe."
+        },
+        "limits": "Pubblichiamo cosa viene controllato. Non pubblichiamo i limiti esatti, perché direbbero a chi crea cheat come restarne al di sotto."
+      },
+      "steps": {
+        "title": "Cosa succede quando un controllo fallisce",
+        "blocked": {
+          "title": "L'azione viene bloccata.",
+          "text": "Vedi un avviso che dice cosa è stato bloccato e quanti tentativi restano."
+        },
+        "jailed": "{jailed} su quel server per un po'. È automatico e finisce da solo.",
+        "jailedLead": "Dopo 5 azioni bloccate in 30 minuti vieni messo in prigione",
+        "never": {
+          "title": "Niente ti banna automaticamente.",
+          "text": "Gli indizi di cui il server non è sicuro non contano mai contro di te."
+        }
+      },
+      "kinds": {
+        "title": "Due tipi di ban",
+        "server": "{ban} è una decisione del proprietario del server e vale solo per quel server. I proprietari gestiscono i propri server, quindi rivolgiti a loro. Modstoke non riesamina i ban dei server.",
+        "serverBan": "Un ban del server",
+        "network": "{ban} vale su ogni server che ha scelto di seguire la lista di Modstoke. Può emetterlo solo un moderatore di Modstoke, e solo dopo aver esaminato le prove inviate da un server. Un primo ban di rete dura fino a 30 giorni, un secondo fino a 180 giorni, e un terzo può essere permanente.",
+        "networkBan": "Un ban di rete",
+        "owners": "I proprietari decidono se il loro server segue la lista. È disattivato finché non lo attivano, e un proprietario può comunque far entrare un giocatore in particolare."
+      },
+      "banned": {
+        "title": "Se vieni bannato",
+        "told": "Te lo dice il gioco. Vedi il motivo, la data di fine e un link alla tua pagina di ricorso. Non vieni mai disconnesso senza una spiegazione.",
+        "see": "Su modstoke.com, {signIn} per vedere:",
+        "signIn": "accedi con Steam",
+        "what": "il motivo del ban e quando finisce;",
+        "evidence": "un riepilogo di ciò che il server ha registrato;",
+        "state": "lo stato del tuo ricorso, se ne hai presentato uno."
+      },
+      "appeal": {
+        "title": "Fare ricorso",
+        "open": "Apri un ricorso dalla pagina del tuo ban e raccontaci cos'è successo con parole tue.",
+        "person": "{decides}, e mai il moderatore che ha emesso il ban.",
+        "decides": "Decide una persona",
+        "time": "Puntiamo a rispondere entro 7 giorni. La risposta arriva con una spiegazione scritta.",
+        "meanwhile": "Finché il tuo ricorso è aperto, niente di nuovo conta automaticamente contro di te. Il ban in sé di norma resta in vigore fino alla decisione, ma il moderatore può sospenderlo mentre lo esamina.",
+        "lifted": "Se il ban viene revocato, esce dalla lista entro un'ora.",
+        "again": "Dopo una decisione puoi fare di nuovo ricorso contro lo stesso ban dopo 30 giorni, se hai qualcosa di nuovo da aggiungere."
+      },
+      "data": {
+        "title": "Cosa conserviamo",
+        "text": "Il tuo SteamID, il motivo, il riepilogo delle prove, la decisione e il tuo ricorso. Nessun ID hardware, nessuna impronta digitale del dispositivo, nessun indirizzo IP nel registro del ban. L'elenco completo, con la durata di conservazione di ogni voce, è nell'{notice}.",
+        "notice": "informativa sulla privacy per ban e ricorsi"
+      },
+      "contact": {
+        "title": "Domande",
+        "text": "Chiedi sul {discord} o scrivi a {email}. Per favore non pubblicare SteamID o dettagli dei ban nei canali pubblici.",
+        "discord": "nostro Discord"
+      }
+    },
+    "mine": {
+      "title": "I tuoi ban",
+      "description": "I tuoi ban di rete sui server Modstoke: il motivo di ciascuno, quando finisce, e i tuoi ricorsi."
+    },
+    "appeal": {
+      "title": "Ricorso contro un ban",
+      "description": "Il ban che il gioco ti ha segnalato, e dove fare ricorso."
+    },
+    "app": {
+      "noscript": "Questa pagina ha bisogno di JavaScript per mostrare i tuoi ban.",
+      "signInMine": "Accedi con Steam per vedere i tuoi ban. Steam conferma chi sei, e noi non vediamo mai la tua password.",
+      "signInAppeal": "Accedi con Steam per vedere questo ban e fare ricorso. Steam conferma chi sei, e noi non vediamo mai la tua password.",
+      "signIn": "Accedi con Steam",
+      "account": "I tuoi dati",
+      "privacy": "Cosa conserviamo e per quanto tempo è scritto nell'{notice}.",
+      "privacyLink": "informativa sulla privacy per ban e ricorsi",
+      "export": "Scarica i miei dati",
+      "erase": "Chiedi la cancellazione",
+      "eraseAsk": "Questo cancella ciò che abbiamo su di te e che può essere eliminato ora. Un ban attivo, un ricorso aperto e una segnalazione ancora in esame vengono conservati, e ti diciamo cosa resta e perché. Non si può annullare.",
+      "eraseYes": "Cancella i miei dati",
+      "eraseNo": "Annulla",
+      "signOut": "Esci",
+      "allBans": "Vedi tutti i tuoi ban",
+      "about": "Come funzionano ban e ricorsi"
+    }
+  },
   "legal": {
     "breadcrumb": "Percorso di navigazione",
     "home": "Home",
     "effective": "In vigore dal {date}",
     "onThisPage": "In questa pagina",
     "translationNote": "Questa è una traduzione fornita per comodità. Vale la versione inglese di questo documento.",
-    "untranslated": "Questo documento non è ancora stato tradotto, quindi viene mostrato in inglese."
+    "untranslated": "Questo documento non è ancora stato tradotto, quindi viene mostrato in inglese.",
+    "draft": "Bozza. Non ancora in vigore."
   },
   "client": {
     "app": {
@@ -1039,6 +1139,87 @@
       "unsupportedReport": "L'elenco ha restituito un rapporto non supportato. Riprova più tardi.",
       "invalidTitle": "Link del server non valido.",
       "invalidMessage": "Questo link non contiene un ID server valido. Chiudi questo pannello per sfogliare l'elenco."
+    },
+    "bans": {
+      "loading": "Caricamento…",
+      "failed": "Non siamo riusciti a caricare i tuoi ban. Controlla la connessione e riprova.",
+      "retry": "Riprova",
+      "count": {
+        "one": "{count} ban su questo account.",
+        "other": "{count} ban su questo account."
+      },
+      "none": "Non ci sono ban su questo account.",
+      "notFound": "Nessun ban trovato per questo account.",
+      "badLink": "Questo link non dice a quale ban si riferisce. Apri di nuovo il link dal gioco, oppure guarda tutti i tuoi ban.",
+      "heading": "Ban: {category}",
+      "category": {
+        "movement": "Movimento",
+        "damage": "Danni",
+        "items": "Oggetti",
+        "building": "Costruzione",
+        "evasion": "Elusione di un ban",
+        "other": "Altro"
+      },
+      "state": "Stato",
+      "status": {
+        "active": "Attivo",
+        "under_appeal": "Ricorso in corso",
+        "lifted": "Revocato",
+        "expired": "Scaduto"
+      },
+      "suspended": "Non applicato mentre viene riesaminato.",
+      "reason": "Cosa ha scritto il moderatore",
+      "from": "Dal",
+      "until": "Fino al",
+      "permanent": "Permanente",
+      "appealFrom": "Potrai fare di nuovo ricorso contro questo ban dal {date}.",
+      "appeal": {
+        "title": "Ricorso aperto il {date}",
+        "state": {
+          "open": "In attesa di una decisione",
+          "upheld": "Deciso: il ban resta com'era",
+          "shortened": "Deciso: il ban è stato accorciato",
+          "lifted": "Deciso: il ban è stato revocato"
+        },
+        "decided": "Deciso il {date}",
+        "explanation": "La spiegazione del moderatore",
+        "you": "Tu",
+        "moderator": "Moderatore"
+      },
+      "form": {
+        "appealTitle": "Fai ricorso contro questo ban",
+        "appealLabel": "Raccontaci cos'è successo, con parole tue",
+        "appealHint": "Fino a {max} caratteri. Lo legge una persona, e mai il moderatore che ha emesso il ban.",
+        "send": "Invia il ricorso",
+        "sent": "Il tuo ricorso è stato inviato. Puntiamo a rispondere entro 7 giorni.",
+        "messageLabel": "Aggiungi un messaggio a questo ricorso",
+        "sendMessage": "Invia il messaggio",
+        "messageSent": "Il tuo messaggio è stato inviato.",
+        "sending": "Invio…",
+        "empty": "Prima scrivi qualcosa."
+      },
+      "error": {
+        "cantAppeal": "Al momento non si può fare ricorso contro questo ban.",
+        "refused": "Non è stato accettato. Ricarica la pagina e riprova.",
+        "invalid": "Questo testo non può essere inviato. Forse è vuoto o troppo lungo.",
+        "full": "Questo ricorso ha già tutti i messaggi che può contenere. Attendi la risposta.",
+        "other": "Qualcosa è andato storto e non è stato inviato nulla. Riprova tra un momento.",
+        "signedOut": "La tua sessione è terminata. Accedi di nuovo per continuare."
+      },
+      "exported": "I tuoi dati sono stati scaricati.",
+      "exportFailed": "Non siamo riusciti a recuperare i tuoi dati. Riprova tra un momento.",
+      "removed": {
+        "one": "È stato cancellato {count} elemento.",
+        "other": "Sono stati cancellati {count} elementi."
+      },
+      "keptTitle": "Conservato per ora:",
+      "keptActive": "Un ban ({category}) viene conservato perché è ancora attivo.",
+      "keptAppeal": "Un ban ({category}) viene conservato perché il suo ricorso è aperto.",
+      "keptReview": "Una segnalazione viene conservata perché è ancora in esame.",
+      "keptOther": "Un elemento viene conservato per ora.",
+      "goes": "Verrà cancellato automaticamente il {date}.",
+      "eraseFailed": "Non siamo riusciti a cancellare i tuoi dati e non è stato modificato nulla. Riprova tra un momento.",
+      "signedOutNow": "Sei uscito."
     }
   },
   "catalog": {

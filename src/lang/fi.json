@@ -928,13 +928,113 @@
       }
     }
   },
+  "bans": {
+    "page": {
+      "title": "Reilu peli Modstokessa",
+      "lede": "Miten Modstoke-palvelimet käsittelevät huijaamista, kuka voi antaa sinulle porttikiellon ja mitä voit tehdä asialle.",
+      "checks": {
+        "title": "Mitä tarkistetaan",
+        "where": "Tarkistukset tehdään palvelimella, jolla pelaat. Tietokoneellesi ei asenneta mitään itse modien lisäksi: ei ajuria, ei skanneria, ei mitään, mikä lukisi muita ohjelmiasi tai tiedostojasi.",
+        "how": "Palvelin katsoo, mitä pelisi pyytää sitä tekemään, ja hylkää sen, mitä pelin säännöt eivät salli:",
+        "movement": {
+          "title": "Liikkuminen:",
+          "text": "nopeus, lentäminen ja teleporttaaminen."
+        },
+        "damage": {
+          "title": "Vahinko:",
+          "text": "kuinka nopeasti, kuinka kaukaa ja pystyitkö näkemään kohteen."
+        },
+        "items": {
+          "title": "Esineet:",
+          "text": "tavaraluettelo, valmistaminen ja rakentaminen, jota peli ei sallisi."
+        },
+        "limits": "Julkaisemme sen, mitä tarkistetaan. Tarkkoja rajoja emme julkaise, koska ne kertoisivat huijausten tekijöille, miten pysyä niiden alla."
+      },
+      "steps": {
+        "title": "Mitä tapahtuu, kun tarkistus ei mene läpi",
+        "blocked": {
+          "title": "Toiminto estetään.",
+          "text": "Näet varoituksen, joka kertoo, mitä estettiin ja montako yritystä on jäljellä."
+        },
+        "jailed": "{jailed} sillä palvelimella joksikin aikaa. Tämä tapahtuu automaattisesti ja päättyy itsestään.",
+        "jailedLead": "Kun 30 minuutissa on estetty 5 toimintoa, joudut vankilaan",
+        "never": {
+          "title": "Mikään ei anna sinulle porttikieltoa automaattisesti.",
+          "text": "Todisteita, joista palvelin ei ole varma, ei koskaan lasketa sinua vastaan."
+        }
+      },
+      "kinds": {
+        "title": "Kahdenlaisia porttikieltoja",
+        "server": "{ban} on palvelimen omistajan päätös ja koskee vain sitä palvelinta. Omistajat ylläpitävät omia palvelimiaan, joten kysy heiltä. Modstoke ei käsittele palvelinkohtaisia porttikieltoja.",
+        "serverBan": "Palvelinkohtainen porttikielto",
+        "network": "{ban} on voimassa jokaisella palvelimella, joka on päättänyt noudattaa Modstoken listaa. Sen voi antaa vain Modstoken moderaattori, ja vasta katsottuaan palvelimen lähettämät todisteet. Ensimmäinen verkoston porttikielto kestää enintään 30 päivää, toinen enintään 180 päivää, ja kolmas voi olla pysyvä.",
+        "networkBan": "Verkoston porttikielto",
+        "owners": "Palvelinten omistajat päättävät, noudattaako heidän palvelimensa listaa. Se on pois päältä, kunnes he ottavat sen käyttöön, ja omistaja voi silti päästää tietyn pelaajan sisään."
+      },
+      "banned": {
+        "title": "Jos saat porttikiellon",
+        "told": "Peli kertoo sen sinulle. Näet syyn, päättymispäivän ja linkin valitussivullesi. Yhteyttäsi ei koskaan katkaista ilman selitystä.",
+        "see": "Kun osoitteessa modstoke.com {signIn}, näet:",
+        "signIn": "kirjaudut sisään Steamilla",
+        "what": "mistä porttikielto on annettu ja milloin se päättyy;",
+        "evidence": "yhteenvedon siitä, mitä palvelin tallensi;",
+        "state": "valituksesi tilan, jos olet tehnyt valituksen."
+      },
+      "appeal": {
+        "title": "Valittaminen",
+        "open": "Avaa valitus porttikieltosi sivulta ja kerro omin sanoin, mitä tapahtui.",
+        "person": "{decides}, eikä koskaan se moderaattori, joka antoi porttikiellon.",
+        "decides": "Päätöksen tekee ihminen",
+        "time": "Pyrimme vastaamaan 7 päivän kuluessa. Vastauksen mukana tulee kirjallinen perustelu.",
+        "meanwhile": "Kun valituksesi on auki, mitään uutta ei lasketa automaattisesti sinua vastaan. Itse porttikielto pysyy yleensä voimassa päätökseen asti, mutta moderaattori voi keskeyttää sen tarkastelun ajaksi.",
+        "lifted": "Jos porttikielto kumotaan, se poistuu listalta tunnin kuluessa.",
+        "again": "Päätöksen jälkeen voit valittaa samasta porttikiellosta uudelleen 30 päivän kuluttua, jos sinulla on jotain uutta lisättävää."
+      },
+      "data": {
+        "title": "Mitä säilytämme",
+        "text": "SteamID:si, syyn, todisteiden yhteenvedon, päätöksen ja valituksesi. Porttikiellon tiedoissa ei ole laitetunnisteita, sormenjälkiä eikä IP-osoitteita. Koko luettelo säilytysaikoineen on täällä: {notice}.",
+        "notice": "porttikieltojen ja valitusten tietosuojailmoitus"
+      },
+      "contact": {
+        "title": "Kysyttävää",
+        "text": "Kysy {discord} tai lähetä sähköpostia osoitteeseen {email}. Älä julkaise SteamID:itä tai porttikieltojen yksityiskohtia julkisilla kanavilla.",
+        "discord": "Discordissamme"
+      }
+    },
+    "mine": {
+      "title": "Porttikieltosi",
+      "description": "Verkoston porttikieltosi Modstoke-palvelimilla: mistä kukin on annettu, milloin se päättyy, ja valituksesi."
+    },
+    "appeal": {
+      "title": "Valita porttikiellosta",
+      "description": "Porttikielto, josta peli kertoi sinulle, ja paikka, jossa valitat siitä."
+    },
+    "app": {
+      "noscript": "Tämä sivu tarvitsee JavaScriptiä näyttääkseen porttikieltosi.",
+      "signInMine": "Kirjaudu sisään Steamilla nähdäksesi porttikieltosi. Steam vahvistaa, kuka olet, emmekä koskaan näe salasanaasi.",
+      "signInAppeal": "Kirjaudu sisään Steamilla nähdäksesi tämän porttikiellon ja valittaaksesi siitä. Steam vahvistaa, kuka olet, emmekä koskaan näe salasanaasi.",
+      "signIn": "Kirjaudu sisään Steamilla",
+      "account": "Tietosi",
+      "privacy": "Se, mitä säilytämme ja kuinka kauan, kerrotaan täällä: {notice}.",
+      "privacyLink": "porttikieltojen ja valitusten tietosuojailmoitus",
+      "export": "Lataa tietoni",
+      "erase": "Pyydä poistoa",
+      "eraseAsk": "Tämä poistaa ne sinua koskevat tiedot, jotka voidaan poistaa nyt. Voimassa oleva porttikielto, avoin valitus ja yhä tarkasteltavana oleva ilmoitus säilytetään, ja kerromme, mitä jää ja miksi. Tätä ei voi perua.",
+      "eraseYes": "Poista tietoni",
+      "eraseNo": "Peruuta",
+      "signOut": "Kirjaudu ulos",
+      "allBans": "Näytä kaikki porttikieltosi",
+      "about": "Näin porttikiellot ja valitukset toimivat"
+    }
+  },
   "legal": {
     "breadcrumb": "Polku",
     "home": "Etusivu",
     "effective": "Voimassa {date} alkaen",
     "onThisPage": "Tällä sivulla",
     "translationNote": "Tämä on käännös tiedoksesi. Sovellettava on tämän asiakirjan englanninkielinen versio.",
-    "untranslated": "Tätä asiakirjaa ei ole vielä käännetty, joten se näytetään englanniksi."
+    "untranslated": "Tätä asiakirjaa ei ole vielä käännetty, joten se näytetään englanniksi.",
+    "draft": "Luonnos. Ei vielä voimassa."
   },
   "client": {
     "app": {
@@ -1039,6 +1139,87 @@
       "unsupportedReport": "Hakemisto palautti raportin, jota ei tueta. Yritä myöhemmin uudelleen.",
       "invalidTitle": "Virheellinen palvelinlinkki.",
       "invalidMessage": "Tämä linkki ei sisällä kelvollista palvelimen tunnusta. Sulje tämä paneeli selataksesi hakemistoa."
+    },
+    "bans": {
+      "loading": "Ladataan…",
+      "failed": "Porttikieltojasi ei voitu ladata. Tarkista yhteytesi ja yritä uudelleen.",
+      "retry": "Yritä uudelleen",
+      "count": {
+        "one": "Tällä tilillä on {count} porttikielto.",
+        "other": "Tällä tilillä on {count} porttikieltoa."
+      },
+      "none": "Tällä tilillä ei ole porttikieltoja.",
+      "notFound": "Tälle tilille ei löytynyt porttikieltoa.",
+      "badLink": "Tämä linkki ei kerro, mitä porttikieltoa se koskee. Avaa linkki pelistä uudelleen tai katso kaikki porttikieltosi.",
+      "heading": "Porttikielto: {category}",
+      "category": {
+        "movement": "Liikkuminen",
+        "damage": "Vahinko",
+        "items": "Esineet",
+        "building": "Rakentaminen",
+        "evasion": "Porttikiellon kiertäminen",
+        "other": "Muu"
+      },
+      "state": "Tila",
+      "status": {
+        "active": "Voimassa",
+        "under_appeal": "Valitus käsittelyssä",
+        "lifted": "Kumottu",
+        "expired": "Päättynyt"
+      },
+      "suspended": "Ei panna täytäntöön tarkastelun aikana.",
+      "reason": "Mitä moderaattori kirjoitti",
+      "from": "Alkaen",
+      "until": "Päättyy",
+      "permanent": "Pysyvä",
+      "appealFrom": "Voit valittaa tästä porttikiellosta uudelleen tästä alkaen: {date}.",
+      "appeal": {
+        "title": "Valitus avattu {date}",
+        "state": {
+          "open": "Odottaa päätöstä",
+          "upheld": "Päätös: porttikielto pysyy ennallaan",
+          "shortened": "Päätös: porttikieltoa lyhennettiin",
+          "lifted": "Päätös: porttikielto kumottiin"
+        },
+        "decided": "Päätös tehty {date}",
+        "explanation": "Moderaattorin perustelu",
+        "you": "Sinä",
+        "moderator": "Moderaattori"
+      },
+      "form": {
+        "appealTitle": "Valita tästä porttikiellosta",
+        "appealLabel": "Kerro omin sanoin, mitä tapahtui",
+        "appealHint": "Enintään {max} merkkiä. Sen lukee ihminen, eikä koskaan se moderaattori, joka antoi porttikiellon.",
+        "send": "Lähetä valitus",
+        "sent": "Valituksesi on lähetetty. Pyrimme vastaamaan 7 päivän kuluessa.",
+        "messageLabel": "Lisää viesti tähän valitukseen",
+        "sendMessage": "Lähetä viesti",
+        "messageSent": "Viestisi on lähetetty.",
+        "sending": "Lähetetään…",
+        "empty": "Kirjoita ensin jotain."
+      },
+      "error": {
+        "cantAppeal": "Tästä porttikiellosta ei voi valittaa juuri nyt.",
+        "refused": "Sitä ei hyväksytty. Lataa sivu uudelleen ja yritä vielä kerran.",
+        "invalid": "Tätä tekstiä ei voi lähettää. Se voi olla tyhjä tai liian pitkä.",
+        "full": "Tässä valituksessa on jo niin monta viestiä kuin siihen mahtuu. Odota vastausta.",
+        "other": "Jokin meni vikaan, eikä mitään lähetetty. Yritä hetken kuluttua uudelleen.",
+        "signedOut": "Kirjautumisesi on päättynyt. Kirjaudu uudelleen jatkaaksesi."
+      },
+      "exported": "Tietosi on ladattu.",
+      "exportFailed": "Tietojasi ei voitu hakea. Yritä hetken kuluttua uudelleen.",
+      "removed": {
+        "one": "{count} tietue poistettiin.",
+        "other": "{count} tietuetta poistettiin."
+      },
+      "keptTitle": "Säilytetään toistaiseksi:",
+      "keptActive": "Porttikielto ({category}) säilytetään, koska se on yhä voimassa.",
+      "keptAppeal": "Porttikielto ({category}) säilytetään, koska sitä koskeva valitus on auki.",
+      "keptReview": "Ilmoitus säilytetään, koska sitä tarkastellaan yhä.",
+      "keptOther": "Yksi tietue säilytetään toistaiseksi.",
+      "goes": "Se poistuu itsestään {date}.",
+      "eraseFailed": "Tietojasi ei voitu poistaa, eikä mitään muutettu. Yritä hetken kuluttua uudelleen.",
+      "signedOutNow": "Olet kirjautunut ulos."
     }
   },
   "catalog": {

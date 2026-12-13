@@ -7,6 +7,7 @@ import { translator } from './i18n.mjs';
 // "### Heading {#id}" a part of one, and there are paragraphs, "- " lists, tables, links,
 // **bold** and `code`. A translation sits in src/legal/<language code>/ under the same file name,
 // with the same ids and the English "Effective" line; a language without one shows the English file.
+// A document that isn't in force yet says "Effective [date]", and its page says it is a draft.
 
 const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
@@ -51,23 +52,28 @@ function sections(lines, i) {
   return found;
 }
 
+function effectiveDate(line, i) {
+  const [, day, month, year] = line.match(/^Effective (\d+) (\w+) (\d+)$/);
+  const stamp = `${year}-${String(months.indexOf(month) + 1).padStart(2, '0')}-${day.padStart(2, '0')}`;
+  const date = i.code === 'en' ? `${day} ${month} ${year}` : new Intl.DateTimeFormat(i.code, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${stamp}T00:00:00Z`));
+  return `<time datetime="${stamp}">${e(date)}</time>`;
+}
+
 function legalPage(path, file, i) {
   const translated = i.code !== 'en' && existsSync(new URL(`./legal/${i.code}/${file}`, import.meta.url));
   const lines = readFileSync(new URL(`./legal/${translated ? `${i.code}/` : ''}${file}`, import.meta.url), 'utf8').split(/\r?\n/);
   const title = lines.shift().replace(/^# /, '');
   const start = lines.findIndex(line => line.startsWith('## '));
   const [description, effective] = lines.slice(0, start).filter(line => line.trim());
-  const [, day, month, year] = effective.match(/^Effective (\d+) (\w+) (\d+)$/);
-  const stamp = `${year}-${String(months.indexOf(month) + 1).padStart(2, '0')}-${day.padStart(2, '0')}`;
   const parts = sections(lines.slice(start), i);
-  const date = i.code === 'en' ? `${day} ${month} ${year}` : new Intl.DateTimeFormat(i.code, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${stamp}T00:00:00Z`));
+  const when = effective === 'Effective [date]' ? `<strong>${i.t('legal.draft')}</strong>` : i.t('legal.effective', { date: effectiveDate(effective, i) });
   const notice = i.code === 'en' ? '' : `<p class="aside-note">${i.t(translated ? 'legal.translationNote' : 'legal.untranslated')}</p>`;
   const body = `<nav class="guide-breadcrumbs" aria-label="${i.t('legal.breadcrumb')}"><ol><li><a href="${i.href('/')}">${i.t('legal.home')}</a></li><li aria-current="page">${e(title)}</li></ol></nav>
-    <header class="page-hero compact guide-hero"><p class="eyebrow">MODSTOKE</p><h1>${e(title)}</h1><p class="page-lede">${e(description)}</p><p>${i.t('legal.effective', { date: `<time datetime="${stamp}">${e(date)}</time>` })}</p></header>
+    <header class="page-hero compact guide-hero"><p class="eyebrow">MODSTOKE</p><h1>${e(title)}</h1><p class="page-lede">${e(description)}</p><p>${when}</p></header>
     <div class="guide-layout"><nav class="guide-contents" aria-label="${i.t('legal.onThisPage')}"><h2>${i.t('legal.onThisPage')}</h2><ol>${parts.map(({ id, text }) => `<li><a href="#${e(id)}">${e(text)}</a></li>`).join('')}</ol></nav><article class="guide-body">${notice}${parts.map(({ id, text, html }) => `<section id="${e(id)}"><h2>${e(text)}</h2>${html.join('')}</section>`).join('')}</article></div>`;
   return [path, title, description, body];
 }
 
 export function renderLegal(i = translator('en')) {
-  return [legalPage('/terms/', 'terms.md', i), legalPage('/privacy/', 'privacy.md', i)];
+  return [legalPage('/terms/', 'terms.md', i), legalPage('/privacy/', 'privacy.md', i), legalPage('/privacy/bans/', 'privacy-bans.md', i)];
 }

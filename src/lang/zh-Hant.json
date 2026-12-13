@@ -927,13 +927,113 @@
       }
     }
   },
+  "bans": {
+    "page": {
+      "title": "Modstoke 的公平遊戲",
+      "lede": "Modstoke 伺服器如何處理作弊、誰可以封鎖你，以及你可以怎麼做。",
+      "checks": {
+        "title": "檢查哪些內容",
+        "where": "檢查在你遊玩的伺服器上進行。除了模組本身，不會在你的電腦上安裝任何東西：沒有驅動程式、沒有掃描程式，也沒有任何會讀取你其他程式或檔案的東西。",
+        "how": "伺服器會查看你的遊戲要求它做什麼，並拒絕遊戲規則不允許的操作：",
+        "movement": {
+          "title": "移動：",
+          "text": "速度、飛行和傳送。"
+        },
+        "damage": {
+          "title": "傷害：",
+          "text": "速度有多快、距離有多遠，以及你能否看到目標。"
+        },
+        "items": {
+          "title": "物品：",
+          "text": "遊戲本來不允許的物品欄、製作和建造。"
+        },
+        "limits": "我們公布檢查哪些內容，但不公布確切的限值，因為那等於告訴作弊程式的作者如何躲在限值之下。"
+      },
+      "steps": {
+        "title": "檢查未通過時會怎樣",
+        "blocked": {
+          "title": "該操作會被攔截。",
+          "text": "你會看到一則警告，說明攔截了什麼，以及還剩幾次機會。"
+        },
+        "jailed": "{jailed}。這是自動進行的，時間到了會自行結束。",
+        "jailedLead": "30 分鐘內有 5 次操作被攔截後，你會在那台伺服器上被關進監獄一段時間",
+        "never": {
+          "title": "沒有任何東西會自動封鎖你。",
+          "text": "伺服器無法確定的證據，絕不會算在你頭上。"
+        }
+      },
+      "kinds": {
+        "title": "兩種封鎖",
+        "server": "{ban}由伺服器擁有者決定，只在那台伺服器上有效。伺服器由擁有者自行管理，所以請去問他們。Modstoke 不複審伺服器封鎖。",
+        "serverBan": "伺服器封鎖",
+        "network": "{ban}在所有選擇採用 Modstoke 名單的伺服器上都有效。只有 Modstoke 的版主可以作出，而且必須先查看伺服器送來的證據。第一次網路封鎖最長 30 天，第二次最長 180 天，第三次可以是永久封鎖。",
+        "networkBan": "網路封鎖",
+        "owners": "伺服器是否採用這份名單由擁有者決定。除非他們開啟，否則預設關閉，而且擁有者仍然可以放行特定玩家。"
+      },
+      "banned": {
+        "title": "如果你被封鎖",
+        "told": "遊戲會告訴你。你會看到原因、結束日期和通往申訴頁面的連結。你絕不會在沒有任何說明的情況下被中斷連線。",
+        "see": "在 modstoke.com 上{signIn}，即可查看：",
+        "signIn": "用 Steam 登入",
+        "what": "封鎖的原因和結束時間；",
+        "evidence": "伺服器所記錄內容的摘要；",
+        "state": "你的申訴狀態（如果你提出過申訴）。"
+      },
+      "appeal": {
+        "title": "申訴",
+        "open": "在你的封鎖頁面提出申訴，用自己的話告訴我們發生了什麼。",
+        "person": "{decides}，而且絕不會是作出該封鎖的那位版主。",
+        "decides": "由真人作出決定",
+        "time": "我們力求在 7 天內答覆。答覆會附上書面說明。",
+        "meanwhile": "在你的申訴處理期間，不會有新的情況自動算在你頭上。封鎖本身通常會持續到作出決定為止，不過版主可以在查核期間暫停它。",
+        "lifted": "如果封鎖被解除，它會在一小時內從名單中移除。",
+        "again": "作出決定後，如果你有新的內容要補充，可以在 30 天後對同一封鎖再次申訴。"
+      },
+      "data": {
+        "title": "我們保存什麼",
+        "text": "你的 SteamID、原因、證據摘要、決定和你的申訴。封鎖紀錄中沒有硬體 ID、沒有裝置指紋，也沒有 IP 位址。完整清單以及每一項的保存期限，請見{notice}。",
+        "notice": "封鎖與申訴隱私權聲明"
+      },
+      "contact": {
+        "title": "有疑問？",
+        "text": "可以在{discord}發問，或寄信到 {email}。請不要在公開頻道張貼 SteamID 或封鎖詳情。",
+        "discord": "我們的 Discord"
+      }
+    },
+    "mine": {
+      "title": "你的封鎖",
+      "description": "你在 Modstoke 伺服器上的網路封鎖：每一筆的原因、結束時間，以及你的申訴。"
+    },
+    "appeal": {
+      "title": "對封鎖提出申訴",
+      "description": "遊戲通知你的那筆封鎖，以及對它提出申訴的地方。"
+    },
+    "app": {
+      "noscript": "此頁面需要 JavaScript 才能顯示你的封鎖。",
+      "signInMine": "用 Steam 登入即可查看你的封鎖。Steam 會確認你的身分，我們永遠看不到你的密碼。",
+      "signInAppeal": "用 Steam 登入即可查看這筆封鎖並提出申訴。Steam 會確認你的身分，我們永遠看不到你的密碼。",
+      "signIn": "用 Steam 登入",
+      "account": "你的資料",
+      "privacy": "我們保存什麼、保存多久，請見{notice}。",
+      "privacyLink": "封鎖與申訴隱私權聲明",
+      "export": "下載我的資料",
+      "erase": "申請刪除",
+      "eraseAsk": "這會刪除我們所保存關於你的、現在可以刪除的內容。生效中的封鎖、處理中的申訴以及仍在審查的檢舉會保留，我們會告訴你保留了什麼以及原因。此操作無法復原。",
+      "eraseYes": "刪除我的資料",
+      "eraseNo": "取消",
+      "signOut": "登出",
+      "allBans": "查看你的全部封鎖",
+      "about": "封鎖與申訴如何運作"
+    }
+  },
   "legal": {
     "breadcrumb": "導覽路徑",
     "home": "首頁",
     "effective": "自 {date} 起生效",
     "onThisPage": "本頁內容",
     "translationNote": "此為方便閱讀而提供的譯文。以本文件的英文版本為準。",
-    "untranslated": "本文件尚未翻譯，因此以英文顯示。"
+    "untranslated": "本文件尚未翻譯，因此以英文顯示。",
+    "draft": "草案，尚未生效。"
   },
   "client": {
     "app": {
@@ -1034,6 +1134,85 @@
       "unsupportedReport": "目錄傳回了不受支援的回報。請稍後再試。",
       "invalidTitle": "伺服器連結無效。",
       "invalidMessage": "此連結不包含有效的伺服器 ID。請關閉此面板，去瀏覽目錄。"
+    },
+    "bans": {
+      "loading": "載入中…",
+      "failed": "無法載入你的封鎖。請檢查網路連線後再試一次。",
+      "retry": "再試一次",
+      "count": {
+        "other": "此帳號有 {count} 筆封鎖。"
+      },
+      "none": "此帳號沒有封鎖。",
+      "notFound": "找不到此帳號的封鎖。",
+      "badLink": "這個連結沒有說明是哪一筆封鎖。請從遊戲中重新開啟連結，或查看你的全部封鎖。",
+      "heading": "封鎖：{category}",
+      "category": {
+        "movement": "移動",
+        "damage": "傷害",
+        "items": "物品",
+        "building": "建造",
+        "evasion": "規避封鎖",
+        "other": "其他"
+      },
+      "state": "狀態",
+      "status": {
+        "active": "生效中",
+        "under_appeal": "申訴中",
+        "lifted": "已解除",
+        "expired": "已到期"
+      },
+      "suspended": "複審期間暫不執行。",
+      "reason": "版主寫的內容",
+      "from": "開始",
+      "until": "結束",
+      "permanent": "永久",
+      "appealFrom": "你可以從 {date} 起對這筆封鎖再次申訴。",
+      "appeal": {
+        "title": "申訴提出於 {date}",
+        "state": {
+          "open": "等待決定",
+          "upheld": "已決定：封鎖維持不變",
+          "shortened": "已決定：封鎖已縮短",
+          "lifted": "已決定：封鎖已解除"
+        },
+        "decided": "決定於 {date}",
+        "explanation": "版主的說明",
+        "you": "你",
+        "moderator": "版主"
+      },
+      "form": {
+        "appealTitle": "對這筆封鎖提出申訴",
+        "appealLabel": "用自己的話告訴我們發生了什麼",
+        "appealHint": "最多 {max} 個字元。由真人閱讀，而且絕不會是作出該封鎖的那位版主。",
+        "send": "送出申訴",
+        "sent": "你的申訴已送出。我們力求在 7 天內答覆。",
+        "messageLabel": "為這次申訴補充一則留言",
+        "sendMessage": "送出留言",
+        "messageSent": "你的留言已送出。",
+        "sending": "傳送中…",
+        "empty": "請先寫點內容。"
+      },
+      "error": {
+        "cantAppeal": "這筆封鎖目前無法申訴。",
+        "refused": "未被接受。請重新整理頁面後再試一次。",
+        "invalid": "這段文字無法送出，可能是空的或太長。",
+        "full": "這次申訴的留言數量已達上限。請等候答覆。",
+        "other": "發生問題，沒有送出任何內容。請稍後再試。",
+        "signedOut": "你的登入已失效。請重新登入後繼續。"
+      },
+      "exported": "你的資料已下載。",
+      "exportFailed": "無法取得你的資料。請稍後再試。",
+      "removed": {
+        "other": "已刪除 {count} 筆紀錄。"
+      },
+      "keptTitle": "暫時保留：",
+      "keptActive": "一筆封鎖（{category}）被保留，因為它仍在生效。",
+      "keptAppeal": "一筆封鎖（{category}）被保留，因為它的申訴仍在處理中。",
+      "keptReview": "一筆檢舉被保留，因為它仍在審查中。",
+      "keptOther": "有一筆紀錄暫時保留。",
+      "goes": "它將於 {date} 自動刪除。",
+      "eraseFailed": "無法刪除你的資料，沒有任何變更。請稍後再試。",
+      "signedOutNow": "你已登出。"
     }
   },
   "catalog": {

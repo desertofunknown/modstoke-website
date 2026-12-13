@@ -911,13 +911,113 @@
       "check": "Check Releases before downloading."
     }
   },
+  "bans": {
+    "page": {
+      "title": "Fair play on Modstoke",
+      "lede": "How Modstoke servers deal with cheating, who can ban you, and what you can do about it.",
+      "checks": {
+        "title": "What gets checked",
+        "where": "Checks run on the server you play on. Nothing is installed on your PC beyond the mods themselves: no driver, no scanner, nothing that reads your other programs or files.",
+        "how": "The server looks at what your game asks it to do and refuses what the game's rules don't allow:",
+        "movement": {
+          "title": "Movement:",
+          "text": "speed, flying and teleporting."
+        },
+        "damage": {
+          "title": "Damage:",
+          "text": "how fast, from how far, and whether you could see the target."
+        },
+        "items": {
+          "title": "Items:",
+          "text": "inventory, crafting and building that the game wouldn't permit."
+        },
+        "limits": "We publish what is checked. We don't publish the exact limits, because that would tell cheat makers how to stay under them."
+      },
+      "steps": {
+        "title": "What happens when a check fails",
+        "blocked": {
+          "title": "The action is blocked.",
+          "text": "You see a warning that says what was blocked and how many tries are left."
+        },
+        "jailed": "{jailed} on that server for a while. This is automatic and ends by itself.",
+        "jailedLead": "After 5 blocked actions in 30 minutes you are jailed",
+        "never": {
+          "title": "Nothing bans you automatically.",
+          "text": "Evidence the server isn't sure about never counts against you."
+        }
+      },
+      "kinds": {
+        "title": "Two kinds of ban",
+        "server": "{ban} is the server owner's decision and applies to that server only. Owners run their own servers, so ask them about it. Modstoke doesn't review server bans.",
+        "serverBan": "A server ban",
+        "network": "{ban} applies on every server that has chosen to follow Modstoke's list. Only a Modstoke moderator can issue one, and only after looking at the evidence a server sent. A first network ban lasts up to 30 days, a second up to 180 days, and a third can be permanent.",
+        "networkBan": "A network ban",
+        "owners": "Server owners decide whether their server follows the list. It is off unless they turn it on, and an owner can still let a particular player in."
+      },
+      "banned": {
+        "title": "If you are banned",
+        "told": "The game tells you. You see the reason, the end date and a link to your appeal page. You are never dropped without an explanation.",
+        "see": "On modstoke.com, {signIn} to see:",
+        "signIn": "sign in with Steam",
+        "what": "what the ban is for and when it ends;",
+        "evidence": "a summary of what the server recorded;",
+        "state": "the state of your appeal, if you made one."
+      },
+      "appeal": {
+        "title": "Appealing",
+        "open": "Open an appeal from your ban's page and tell us what happened in your own words.",
+        "person": "{decides}, and never the moderator who issued the ban.",
+        "decides": "A person decides",
+        "time": "We aim to answer within 7 days. The answer comes with a written explanation.",
+        "meanwhile": "While your appeal is open, nothing new counts against you automatically. The ban itself normally stays in place until the decision, though the moderator can suspend it while they look.",
+        "lifted": "If the ban is lifted, it comes off the list within the hour.",
+        "again": "After a decision you can appeal the same ban again after 30 days if you have something new to add."
+      },
+      "data": {
+        "title": "What we keep",
+        "text": "Your SteamID, the reason, the evidence summary, the decision and your appeal. No hardware IDs, no fingerprints, no IP addresses in the ban record. The full list, with how long each thing is kept, is in the {notice}.",
+        "notice": "privacy notice for bans and appeals"
+      },
+      "contact": {
+        "title": "Questions",
+        "text": "Ask in {discord} or email {email}. Please don't post SteamIDs or ban details in public channels.",
+        "discord": "our Discord"
+      }
+    },
+    "mine": {
+      "title": "Your bans",
+      "description": "Your network bans on Modstoke servers: what each one is for, when it ends, and your appeals."
+    },
+    "appeal": {
+      "title": "Appeal a ban",
+      "description": "The ban the game told you about, and where to appeal it."
+    },
+    "app": {
+      "noscript": "This page needs JavaScript to show your bans.",
+      "signInMine": "Sign in with Steam to see your bans. Steam confirms who you are, and we never see your password.",
+      "signInAppeal": "Sign in with Steam to see this ban and appeal it. Steam confirms who you are, and we never see your password.",
+      "signIn": "Sign in with Steam",
+      "account": "Your data",
+      "privacy": "What we keep and for how long is in the {notice}.",
+      "privacyLink": "privacy notice for bans and appeals",
+      "export": "Download my data",
+      "erase": "Ask for deletion",
+      "eraseAsk": "This deletes what we hold about you that can go now. An active ban, an open appeal and a report still being reviewed are kept, and we tell you what stays and why. It can't be undone.",
+      "eraseYes": "Delete my data",
+      "eraseNo": "Cancel",
+      "signOut": "Sign out",
+      "allBans": "See all your bans",
+      "about": "How bans and appeals work"
+    }
+  },
   "legal": {
     "breadcrumb": "Breadcrumb",
     "home": "Home",
     "effective": "Effective {date}",
     "onThisPage": "On this page",
     "translationNote": "This is a translation for your convenience. The English version of this document is the one that applies.",
-    "untranslated": "This document hasn't been translated yet, so it is shown in English."
+    "untranslated": "This document hasn't been translated yet, so it is shown in English.",
+    "draft": "Draft. Not in effect yet."
   },
   "client": {
     "app": {
@@ -1022,6 +1122,87 @@
       "unsupportedReport": "The directory returned an unsupported report. Please try again later.",
       "invalidTitle": "Invalid server link.",
       "invalidMessage": "This link does not contain a valid server ID. Close this panel to browse the directory."
+    },
+    "bans": {
+      "loading": "Loading…",
+      "failed": "We couldn't load your bans. Check your connection and try again.",
+      "retry": "Try again",
+      "count": {
+        "one": "{count} ban on this account.",
+        "other": "{count} bans on this account."
+      },
+      "none": "There are no bans on this account.",
+      "notFound": "No ban found for this account.",
+      "badLink": "This link doesn't say which ban it is for. Open the link from the game again, or see all your bans.",
+      "heading": "Ban: {category}",
+      "category": {
+        "movement": "Movement",
+        "damage": "Damage",
+        "items": "Items",
+        "building": "Building",
+        "evasion": "Ban evasion",
+        "other": "Other"
+      },
+      "state": "Status",
+      "status": {
+        "active": "Active",
+        "under_appeal": "Under appeal",
+        "lifted": "Lifted",
+        "expired": "Expired"
+      },
+      "suspended": "Not enforced while it is being reviewed.",
+      "reason": "What the moderator wrote",
+      "from": "From",
+      "until": "Until",
+      "permanent": "Permanent",
+      "appealFrom": "You can appeal this ban again from {date}.",
+      "appeal": {
+        "title": "Appeal opened {date}",
+        "state": {
+          "open": "Waiting for a decision",
+          "upheld": "Decided: the ban stays as it was",
+          "shortened": "Decided: the ban was shortened",
+          "lifted": "Decided: the ban was lifted"
+        },
+        "decided": "Decided {date}",
+        "explanation": "The moderator's explanation",
+        "you": "You",
+        "moderator": "Moderator"
+      },
+      "form": {
+        "appealTitle": "Appeal this ban",
+        "appealLabel": "Tell us what happened, in your own words",
+        "appealHint": "Up to {max} characters. A person reads it, and never the moderator who issued the ban.",
+        "send": "Send appeal",
+        "sent": "Your appeal was sent. We aim to answer within 7 days.",
+        "messageLabel": "Add a message to this appeal",
+        "sendMessage": "Send message",
+        "messageSent": "Your message was sent.",
+        "sending": "Sending…",
+        "empty": "Write something first."
+      },
+      "error": {
+        "cantAppeal": "This ban can't be appealed right now.",
+        "refused": "That wasn't accepted. Reload the page and try again.",
+        "invalid": "That text can't be sent. It may be empty or too long.",
+        "full": "This appeal has all the messages it can take. Please wait for the answer.",
+        "other": "Something went wrong and nothing was sent. Try again in a moment.",
+        "signedOut": "Your sign-in has ended. Sign in again to carry on."
+      },
+      "exported": "Your data was downloaded.",
+      "exportFailed": "We couldn't get your data. Try again in a moment.",
+      "removed": {
+        "one": "{count} record was deleted.",
+        "other": "{count} records were deleted."
+      },
+      "keptTitle": "Kept for now:",
+      "keptActive": "A ban ({category}) is kept because it is still active.",
+      "keptAppeal": "A ban ({category}) is kept because its appeal is open.",
+      "keptReview": "A report is kept because it is still being reviewed.",
+      "keptOther": "One record is kept for now.",
+      "goes": "It will be deleted by itself on {date}.",
+      "eraseFailed": "We couldn't delete your data and nothing was changed. Try again in a moment.",
+      "signedOutNow": "You are signed out."
     }
   }
 }

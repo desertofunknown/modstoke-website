@@ -78,9 +78,10 @@ export function createLayout({ assets, releaseIndex }) {
     const section = ['/guides/', '/mods/'].find(prefix => path.startsWith(prefix)) || path;
     const links = nav.map(([url, key]) => `<a href="${i.href(url)}"${section === url ? ' aria-current="page"' : ''}>${i.t(`nav.${key}`)}</a>`).join('');
     const languages = LANGUAGES.map(l => `<a href="${l.slug ? '/' + l.slug : ''}${path}" hreflang="${l.code}" lang="${l.code}" data-lang="${l.code}"${l.code === i.code ? ' aria-current="true"' : ''}>${e(l.name)}</a>`).join('');
+    const account = path === '/bans/mine/' || path === '/bans/appeal/';
     const extra = path === '/servers/'
       ? `<link rel="stylesheet" href="/${e(assets['servers.css'])}"><script src="/${e(assets['servers.js'])}" defer></script>`
-      : (path.startsWith('/guides/') || path.startsWith('/apps/') || path === '/terms/' || path === '/privacy/') ? `<link rel="stylesheet" href="/${e(assets['guides.css'])}">`
+      : (path.startsWith('/guides/') || path.startsWith('/apps/') || path === '/terms/' || path.startsWith('/privacy/') || path.startsWith('/bans/')) ? `<link rel="stylesheet" href="/${e(assets['guides.css'])}">${account ? `<link rel="stylesheet" href="/${e(assets['bans.css'])}"><script src="/${e(assets['bans.js'])}" defer></script>` : ''}`
       : path === '/support/' ? `<script src="/${e(assets['support.js'])}" defer></script>` : '';
     return `<!doctype html>
 <html lang="${i.code}">

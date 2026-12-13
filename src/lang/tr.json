@@ -928,13 +928,113 @@
       }
     }
   },
+  "bans": {
+    "page": {
+      "title": "Modstoke'ta adil oyun",
+      "lede": "Modstoke sunucuları hileyle nasıl başa çıkar, seni kim banlayabilir ve bu konuda ne yapabilirsin.",
+      "checks": {
+        "title": "Neler kontrol edilir",
+        "where": "Kontroller, oynadığın sunucuda çalışır. Bilgisayarına modların kendisi dışında hiçbir şey kurulmaz: sürücü yok, tarayıcı yok, diğer programlarını ya da dosyalarını okuyan hiçbir şey yok.",
+        "how": "Sunucu, oyununun ondan ne yapmasını istediğine bakar ve oyunun kurallarının izin vermediğini reddeder:",
+        "movement": {
+          "title": "Hareket:",
+          "text": "hız, uçma ve ışınlanma."
+        },
+        "damage": {
+          "title": "Hasar:",
+          "text": "ne kadar hızlı, ne kadar uzaktan ve hedefi görüp göremediğin."
+        },
+        "items": {
+          "title": "Eşyalar:",
+          "text": "oyunun izin vermeyeceği envanter, üretim ve inşa."
+        },
+        "limits": "Neyin kontrol edildiğini yayımlıyoruz. Kesin sınırları yayımlamıyoruz, çünkü bu, hile yapanlara sınırların altında nasıl kalacaklarını söylerdi."
+      },
+      "steps": {
+        "title": "Bir kontrol başarısız olunca ne olur",
+        "blocked": {
+          "title": "Eylem engellenir.",
+          "text": "Neyin engellendiğini ve kaç deneme hakkının kaldığını söyleyen bir uyarı görürsün."
+        },
+        "jailed": "{jailed}; bu o sunucuda bir süreliğine geçerlidir. Otomatiktir ve kendiliğinden biter.",
+        "jailedLead": "30 dakikada 5 engellenen eylemden sonra hapsedilirsin",
+        "never": {
+          "title": "Hiçbir şey seni otomatik olarak banlamaz.",
+          "text": "Sunucunun emin olmadığı kanıtlar asla aleyhine sayılmaz."
+        }
+      },
+      "kinds": {
+        "title": "İki tür ban",
+        "server": "{ban}, sunucu sahibinin kararıdır ve yalnızca o sunucuda geçerlidir. Sahipler kendi sunucularını yönetir, bu yüzden onlara sor. Modstoke sunucu banlarını incelemez.",
+        "serverBan": "Sunucu banı",
+        "network": "{ban}, Modstoke'un listesini izlemeyi seçen her sunucuda geçerlidir. Yalnızca bir Modstoke moderatörü verebilir, o da ancak bir sunucunun gönderdiği kanıtlara baktıktan sonra. İlk ağ banı en fazla 30 gün, ikincisi en fazla 180 gün sürer, üçüncüsü kalıcı olabilir.",
+        "networkBan": "Ağ banı",
+        "owners": "Sunucularının listeyi izleyip izlemeyeceğine sahipler karar verir. Onlar açmadıkça kapalıdır ve bir sahip belirli bir oyuncuyu yine de içeri alabilir."
+      },
+      "banned": {
+        "title": "Banlanırsan",
+        "told": "Oyun sana söyler. Nedeni, bitiş tarihini ve itiraz sayfanın bağlantısını görürsün. Hiçbir zaman açıklama yapılmadan bağlantın kesilmez.",
+        "see": "modstoke.com'da {signIn}; şunları görürsün:",
+        "signIn": "Steam ile giriş yap",
+        "what": "banın ne için olduğu ve ne zaman biteceği;",
+        "evidence": "sunucunun kaydettiklerinin bir özeti;",
+        "state": "itiraz ettiysen itirazının durumu."
+      },
+      "appeal": {
+        "title": "İtiraz etmek",
+        "open": "Banının sayfasından bir itiraz aç ve ne olduğunu kendi sözlerinle anlat.",
+        "person": "{decides}; bu kişi asla banı veren moderatör olmaz.",
+        "decides": "Kararı bir insan verir",
+        "time": "7 gün içinde yanıt vermeyi hedefliyoruz. Yanıt, yazılı bir açıklamayla gelir.",
+        "meanwhile": "İtirazın açıkken yeni hiçbir şey otomatik olarak aleyhine sayılmaz. Banın kendisi normalde karara kadar yürürlükte kalır, ama moderatör incelerken banı askıya alabilir.",
+        "lifted": "Ban kaldırılırsa bir saat içinde listeden çıkar.",
+        "again": "Bir karardan sonra, ekleyecek yeni bir şeyin varsa aynı bana 30 gün sonra yeniden itiraz edebilirsin."
+      },
+      "data": {
+        "title": "Neleri saklıyoruz",
+        "text": "SteamID'n, neden, kanıt özeti, karar ve itirazın. Ban kaydında donanım kimliği, parmak izi ya da IP adresi yok. Her şeyin ne kadar süre saklandığını da içeren tam liste şurada: {notice}.",
+        "notice": "banlar ve itirazlar için gizlilik bildirimi"
+      },
+      "contact": {
+        "title": "Sorular",
+        "text": "{discord} sor ya da {email} adresine yaz. Lütfen herkese açık kanallarda SteamID ya da ban ayrıntısı paylaşma.",
+        "discord": "Discord'umuzda"
+      }
+    },
+    "mine": {
+      "title": "Banların",
+      "description": "Modstoke sunucularındaki ağ banların: her birinin nedeni, ne zaman biteceği ve itirazların."
+    },
+    "appeal": {
+      "title": "Bir bana itiraz et",
+      "description": "Oyunun sana bildirdiği ban ve ona itiraz edeceğin yer."
+    },
+    "app": {
+      "noscript": "Bu sayfanın banlarını gösterebilmesi için JavaScript gerekir.",
+      "signInMine": "Banlarını görmek için Steam ile giriş yap. Steam kim olduğunu doğrular, şifreni ise hiçbir zaman görmeyiz.",
+      "signInAppeal": "Bu banı görmek ve ona itiraz etmek için Steam ile giriş yap. Steam kim olduğunu doğrular, şifreni ise hiçbir zaman görmeyiz.",
+      "signIn": "Steam ile giriş yap",
+      "account": "Verilerin",
+      "privacy": "Neleri ne kadar süre sakladığımız şurada yazıyor: {notice}.",
+      "privacyLink": "banlar ve itirazlar için gizlilik bildirimi",
+      "export": "Verilerimi indir",
+      "erase": "Silinmesini iste",
+      "eraseAsk": "Bu, hakkında tuttuklarımızdan şu anda silinebilenleri siler. Aktif bir ban, açık bir itiraz ve hâlâ incelenen bir bildirim saklanır; neyin kaldığını ve nedenini sana söyleriz. Bu geri alınamaz.",
+      "eraseYes": "Verilerimi sil",
+      "eraseNo": "Vazgeç",
+      "signOut": "Çıkış yap",
+      "allBans": "Tüm banlarını gör",
+      "about": "Banlar ve itirazlar nasıl işler"
+    }
+  },
   "legal": {
     "breadcrumb": "Gezinme yolu",
     "home": "Ana sayfa",
     "effective": "Yürürlük tarihi {date}",
     "onThisPage": "Bu sayfada",
     "translationNote": "Bu, kolaylık olsun diye yapılmış bir çeviridir. Bu belgenin geçerli olan sürümü İngilizcesidir.",
-    "untranslated": "Bu belge henüz çevrilmedi, bu yüzden İngilizce gösteriliyor."
+    "untranslated": "Bu belge henüz çevrilmedi, bu yüzden İngilizce gösteriliyor.",
+    "draft": "Taslak. Henüz yürürlükte değil."
   },
   "client": {
     "app": {
@@ -1039,6 +1139,87 @@
       "unsupportedReport": "Dizin desteklenmeyen bir rapor döndürdü. Lütfen daha sonra tekrar dene.",
       "invalidTitle": "Geçersiz sunucu bağlantısı.",
       "invalidMessage": "Bu bağlantı geçerli bir sunucu kimliği içermiyor. Dizine göz atmak için bu paneli kapat."
+    },
+    "bans": {
+      "loading": "Yükleniyor…",
+      "failed": "Banlarını yükleyemedik. Bağlantını kontrol edip yeniden dene.",
+      "retry": "Yeniden dene",
+      "count": {
+        "one": "Bu hesapta {count} ban var.",
+        "other": "Bu hesapta {count} ban var."
+      },
+      "none": "Bu hesapta hiç ban yok.",
+      "notFound": "Bu hesap için ban bulunamadı.",
+      "badLink": "Bu bağlantı hangi ban için olduğunu söylemiyor. Bağlantıyı oyundan yeniden aç ya da tüm banlarına bak.",
+      "heading": "Ban: {category}",
+      "category": {
+        "movement": "Hareket",
+        "damage": "Hasar",
+        "items": "Eşyalar",
+        "building": "İnşa",
+        "evasion": "Bandan kaçınma",
+        "other": "Diğer"
+      },
+      "state": "Durum",
+      "status": {
+        "active": "Aktif",
+        "under_appeal": "İtiraz sürüyor",
+        "lifted": "Kaldırıldı",
+        "expired": "Süresi doldu"
+      },
+      "suspended": "İncelenirken uygulanmıyor.",
+      "reason": "Moderatörün yazdığı",
+      "from": "Başlangıç",
+      "until": "Bitiş",
+      "permanent": "Kalıcı",
+      "appealFrom": "Bu bana yeniden itiraz edebileceğin tarih: {date}.",
+      "appeal": {
+        "title": "İtirazın açıldığı tarih: {date}",
+        "state": {
+          "open": "Karar bekleniyor",
+          "upheld": "Karar: ban olduğu gibi kalıyor",
+          "shortened": "Karar: ban kısaltıldı",
+          "lifted": "Karar: ban kaldırıldı"
+        },
+        "decided": "Karar tarihi: {date}",
+        "explanation": "Moderatörün açıklaması",
+        "you": "Sen",
+        "moderator": "Moderatör"
+      },
+      "form": {
+        "appealTitle": "Bu bana itiraz et",
+        "appealLabel": "Ne olduğunu kendi sözlerinle anlat",
+        "appealHint": "En fazla {max} karakter. Bunu bir insan okur; bu kişi asla banı veren moderatör olmaz.",
+        "send": "İtirazı gönder",
+        "sent": "İtirazın gönderildi. 7 gün içinde yanıt vermeyi hedefliyoruz.",
+        "messageLabel": "Bu itiraza bir mesaj ekle",
+        "sendMessage": "Mesajı gönder",
+        "messageSent": "Mesajın gönderildi.",
+        "sending": "Gönderiliyor…",
+        "empty": "Önce bir şeyler yaz."
+      },
+      "error": {
+        "cantAppeal": "Bu bana şu anda itiraz edilemiyor.",
+        "refused": "Bu kabul edilmedi. Sayfayı yenileyip yeniden dene.",
+        "invalid": "Bu metin gönderilemiyor. Boş ya da fazla uzun olabilir.",
+        "full": "Bu itiraz alabileceği kadar mesaj aldı. Lütfen yanıtı bekle.",
+        "other": "Bir şeyler ters gitti ve hiçbir şey gönderilmedi. Birazdan yeniden dene.",
+        "signedOut": "Oturumun sona erdi. Devam etmek için yeniden giriş yap."
+      },
+      "exported": "Verilerin indirildi.",
+      "exportFailed": "Verilerini alamadık. Birazdan yeniden dene.",
+      "removed": {
+        "one": "{count} kayıt silindi.",
+        "other": "{count} kayıt silindi."
+      },
+      "keptTitle": "Şimdilik saklananlar:",
+      "keptActive": "Bir ban ({category}) hâlâ aktif olduğu için saklanıyor.",
+      "keptAppeal": "Bir ban ({category}) itirazı açık olduğu için saklanıyor.",
+      "keptReview": "Bir bildirim hâlâ incelendiği için saklanıyor.",
+      "keptOther": "Bir kayıt şimdilik saklanıyor.",
+      "goes": "Kendiliğinden silineceği tarih: {date}.",
+      "eraseFailed": "Verilerini silemedik ve hiçbir şey değişmedi. Birazdan yeniden dene.",
+      "signedOutNow": "Çıkış yaptın."
     }
   },
   "catalog": {

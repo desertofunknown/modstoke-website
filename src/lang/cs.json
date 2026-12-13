@@ -930,13 +930,113 @@
       }
     }
   },
+  "bans": {
+    "page": {
+      "title": "Fair play na Modstoke",
+      "lede": "Jak servery Modstoke řeší podvádění, kdo ti může dát ban a co s tím můžeš dělat.",
+      "checks": {
+        "title": "Co se kontroluje",
+        "where": "Kontroly běží na serveru, na kterém hraješ. Na tvůj počítač se kromě samotných modů nic neinstaluje: žádný ovladač, žádný skener, nic, co by četlo tvoje ostatní programy nebo soubory.",
+        "how": "Server sleduje, co po něm tvoje hra chce, a odmítne to, co pravidla hry nedovolují:",
+        "movement": {
+          "title": "Pohyb:",
+          "text": "rychlost, létání a teleportování."
+        },
+        "damage": {
+          "title": "Poškození:",
+          "text": "jak rychle, z jaké dálky a jestli jsi na cíl viděl."
+        },
+        "items": {
+          "title": "Předměty:",
+          "text": "inventář, výroba a stavění, které by hra nedovolila."
+        },
+        "limits": "Zveřejňujeme, co se kontroluje. Přesné limity nezveřejňujeme, protože by tvůrcům cheatů prozradily, jak se pod ně vejít."
+      },
+      "steps": {
+        "title": "Co se stane, když kontrola neprojde",
+        "blocked": {
+          "title": "Akce je zablokována.",
+          "text": "Uvidíš varování, které říká, co bylo zablokováno a kolik pokusů ti zbývá."
+        },
+        "jailed": "{jailed} na tom serveru na nějakou dobu. Děje se to automaticky a samo to skončí.",
+        "jailedLead": "Po 5 zablokovaných akcích během 30 minut skončíš ve vězení",
+        "never": {
+          "title": "Nic ti nedá ban automaticky.",
+          "text": "Důkazy, kterými si server není jistý, se proti tobě nikdy nepočítají."
+        }
+      },
+      "kinds": {
+        "title": "Dva druhy banu",
+        "server": "{ban} je rozhodnutí majitele serveru a platí jen na tom serveru. Majitelé si své servery spravují sami, takže se obrať na ně. Modstoke serverové bany nepřezkoumává.",
+        "serverBan": "Serverový ban",
+        "network": "{ban} platí na každém serveru, který se rozhodl řídit seznamem Modstoke. Udělit ho může jen moderátor Modstoke, a až poté, co si prohlédne důkazy, které poslal server. První síťový ban trvá až 30 dní, druhý až 180 dní a třetí může být trvalý.",
+        "networkBan": "Síťový ban",
+        "owners": "Majitelé rozhodují, jestli se jejich server seznamem řídí. Je to vypnuté, dokud to sami nezapnou, a majitel může konkrétního hráče přesto pustit dovnitř."
+      },
+      "banned": {
+        "title": "Když dostaneš ban",
+        "told": "Hra ti to řekne. Uvidíš důvod, datum konce a odkaz na svou stránku pro odvolání. Nikdy tě neodpojíme bez vysvětlení.",
+        "see": "Na modstoke.com {signIn} a uvidíš:",
+        "signIn": "se přihlas přes Steam",
+        "what": "za co ban je a kdy končí;",
+        "evidence": "shrnutí toho, co server zaznamenal;",
+        "state": "stav tvého odvolání, pokud jsi ho podal."
+      },
+      "appeal": {
+        "title": "Odvolání",
+        "open": "Podej odvolání ze stránky svého banu a popiš nám vlastními slovy, co se stalo.",
+        "person": "{decides}, a nikdy to není moderátor, který ban udělil.",
+        "decides": "Rozhoduje člověk",
+        "time": "Snažíme se odpovědět do 7 dnů. Odpověď přijde s písemným zdůvodněním.",
+        "meanwhile": "Dokud je tvoje odvolání otevřené, nic nového se proti tobě automaticky nepočítá. Samotný ban obvykle platí až do rozhodnutí, moderátor ho ale může po dobu přezkumu pozastavit.",
+        "lifted": "Pokud je ban zrušen, zmizí ze seznamu do hodiny.",
+        "again": "Po rozhodnutí se můžeš proti stejnému banu odvolat znovu po 30 dnech, pokud máš co nového dodat."
+      },
+      "data": {
+        "title": "Co uchováváme",
+        "text": "Tvoje SteamID, důvod, shrnutí důkazů, rozhodnutí a tvoje odvolání. V záznamu o banu nejsou žádná ID hardwaru, žádné otisky zařízení ani IP adresy. Úplný seznam i s tím, jak dlouho se co uchovává, najdeš v dokumentu {notice}.",
+        "notice": "Informace o soukromí: bany a odvolání"
+      },
+      "contact": {
+        "title": "Dotazy",
+        "text": "Zeptej se na {discord} nebo napiš na {email}. Prosíme, nezveřejňuj SteamID ani podrobnosti o banech ve veřejných kanálech.",
+        "discord": "našem Discordu"
+      }
+    },
+    "mine": {
+      "title": "Tvoje bany",
+      "description": "Tvoje síťové bany na serverech Modstoke: za co každý je, kdy končí, a tvoje odvolání."
+    },
+    "appeal": {
+      "title": "Odvolání proti banu",
+      "description": "Ban, o kterém ti řekla hra, a kde se proti němu odvoláš."
+    },
+    "app": {
+      "noscript": "Tato stránka potřebuje JavaScript, aby mohla zobrazit tvoje bany.",
+      "signInMine": "Přihlas se přes Steam a uvidíš své bany. Steam potvrdí, kdo jsi, a tvoje heslo nikdy nevidíme.",
+      "signInAppeal": "Přihlas se přes Steam, abys viděl tento ban a mohl se proti němu odvolat. Steam potvrdí, kdo jsi, a tvoje heslo nikdy nevidíme.",
+      "signIn": "Přihlásit se přes Steam",
+      "account": "Tvoje údaje",
+      "privacy": "Co uchováváme a jak dlouho, najdeš v dokumentu {notice}.",
+      "privacyLink": "Informace o soukromí: bany a odvolání",
+      "export": "Stáhnout moje údaje",
+      "erase": "Požádat o smazání",
+      "eraseAsk": "Tímto se smaže to, co o tobě máme a co lze smazat už teď. Aktivní ban, otevřené odvolání a hlášení, které se ještě prověřuje, zůstávají, a řekneme ti, co zůstává a proč. Nejde to vrátit zpět.",
+      "eraseYes": "Smazat moje údaje",
+      "eraseNo": "Zrušit",
+      "signOut": "Odhlásit se",
+      "allBans": "Zobrazit všechny tvoje bany",
+      "about": "Jak fungují bany a odvolání"
+    }
+  },
   "legal": {
     "breadcrumb": "Drobečková navigace",
     "home": "Domů",
     "effective": "Platí od {date}",
     "onThisPage": "Na této stránce",
     "translationNote": "Toto je překlad pro tvoje pohodlí. Platí anglická verze tohoto dokumentu.",
-    "untranslated": "Tento dokument zatím nebyl přeložen, proto je zobrazen anglicky."
+    "untranslated": "Tento dokument zatím nebyl přeložen, proto je zobrazen anglicky.",
+    "draft": "Návrh. Zatím není účinný."
   },
   "client": {
     "app": {
@@ -1049,6 +1149,91 @@
       "unsupportedReport": "Adresář vrátil nepodporované hlášení. Zkus to prosím později.",
       "invalidTitle": "Neplatný odkaz na server.",
       "invalidMessage": "Tento odkaz neobsahuje platné ID serveru. Zavři tento panel a procházej adresář."
+    },
+    "bans": {
+      "loading": "Načítání…",
+      "failed": "Nepodařilo se načíst tvoje bany. Zkontroluj připojení a zkus to znovu.",
+      "retry": "Zkusit znovu",
+      "count": {
+        "one": "{count} ban na tomto účtu.",
+        "few": "{count} bany na tomto účtu.",
+        "many": "{count} banu na tomto účtu.",
+        "other": "{count} banů na tomto účtu."
+      },
+      "none": "Na tomto účtu nejsou žádné bany.",
+      "notFound": "Pro tento účet nebyl nalezen žádný ban.",
+      "badLink": "Tento odkaz neříká, o který ban jde. Otevři odkaz ze hry znovu, nebo se podívej na všechny své bany.",
+      "heading": "Ban: {category}",
+      "category": {
+        "movement": "Pohyb",
+        "damage": "Poškození",
+        "items": "Předměty",
+        "building": "Stavění",
+        "evasion": "Obcházení banu",
+        "other": "Jiné"
+      },
+      "state": "Stav",
+      "status": {
+        "active": "Aktivní",
+        "under_appeal": "Probíhá odvolání",
+        "lifted": "Zrušen",
+        "expired": "Vypršel"
+      },
+      "suspended": "Po dobu přezkumu se nevynucuje.",
+      "reason": "Co napsal moderátor",
+      "from": "Od",
+      "until": "Do",
+      "permanent": "Trvalý",
+      "appealFrom": "Proti tomuto banu se můžeš znovu odvolat od: {date}.",
+      "appeal": {
+        "title": "Odvolání podáno: {date}",
+        "state": {
+          "open": "Čeká na rozhodnutí",
+          "upheld": "Rozhodnuto: ban zůstává beze změny",
+          "shortened": "Rozhodnuto: ban byl zkrácen",
+          "lifted": "Rozhodnuto: ban byl zrušen"
+        },
+        "decided": "Rozhodnuto: {date}",
+        "explanation": "Zdůvodnění moderátora",
+        "you": "Ty",
+        "moderator": "Moderátor"
+      },
+      "form": {
+        "appealTitle": "Odvolat se proti tomuto banu",
+        "appealLabel": "Popiš nám vlastními slovy, co se stalo",
+        "appealHint": "Nejvýše {max} znaků. Čte to člověk, a nikdy to není moderátor, který ban udělil.",
+        "send": "Odeslat odvolání",
+        "sent": "Tvoje odvolání bylo odesláno. Snažíme se odpovědět do 7 dnů.",
+        "messageLabel": "Přidat zprávu k tomuto odvolání",
+        "sendMessage": "Odeslat zprávu",
+        "messageSent": "Tvoje zpráva byla odeslána.",
+        "sending": "Odesílání…",
+        "empty": "Nejdřív něco napiš."
+      },
+      "error": {
+        "cantAppeal": "Proti tomuto banu se teď nelze odvolat.",
+        "refused": "Tohle nebylo přijato. Načti stránku znovu a zkus to ještě jednou.",
+        "invalid": "Tento text nelze odeslat. Možná je prázdný nebo příliš dlouhý.",
+        "full": "Toto odvolání už má tolik zpráv, kolik jich pojme. Počkej prosím na odpověď.",
+        "other": "Něco se pokazilo a nic se neodeslalo. Zkus to za chvíli znovu.",
+        "signedOut": "Tvoje přihlášení skončilo. Přihlas se znovu a pokračuj."
+      },
+      "exported": "Tvoje údaje byly staženy.",
+      "exportFailed": "Nepodařilo se získat tvoje údaje. Zkus to za chvíli znovu.",
+      "removed": {
+        "one": "Byl smazán {count} záznam.",
+        "few": "Byly smazány {count} záznamy.",
+        "many": "Bylo smazáno {count} záznamu.",
+        "other": "Bylo smazáno {count} záznamů."
+      },
+      "keptTitle": "Zatím zůstává:",
+      "keptActive": "Ban ({category}) zůstává, protože je stále aktivní.",
+      "keptAppeal": "Ban ({category}) zůstává, protože je k němu otevřené odvolání.",
+      "keptReview": "Hlášení zůstává, protože se ještě prověřuje.",
+      "keptOther": "Jeden záznam zatím zůstává.",
+      "goes": "Sám se smaže: {date}.",
+      "eraseFailed": "Nepodařilo se smazat tvoje údaje a nic se nezměnilo. Zkus to za chvíli znovu.",
+      "signedOutNow": "Jsi odhlášen."
     }
   },
   "catalog": {

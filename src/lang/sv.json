@@ -928,13 +928,113 @@
       }
     }
   },
+  "bans": {
+    "page": {
+      "title": "Rent spel på Modstoke",
+      "lede": "Hur Modstoke-servrar hanterar fusk, vem som kan stänga av dig och vad du kan göra åt det.",
+      "checks": {
+        "title": "Vad som kontrolleras",
+        "where": "Kontrollerna körs på servern du spelar på. Inget installeras på din dator utöver själva moddarna: ingen drivrutin, ingen skanner, inget som läser dina andra program eller filer.",
+        "how": "Servern tittar på vad ditt spel ber den att göra och nekar det som spelets regler inte tillåter:",
+        "movement": {
+          "title": "Rörelse:",
+          "text": "fart, flygning och teleportering."
+        },
+        "damage": {
+          "title": "Skada:",
+          "text": "hur snabbt, på vilket avstånd och om du kunde se målet."
+        },
+        "items": {
+          "title": "Föremål:",
+          "text": "inventarie, tillverkning och byggande som spelet inte skulle tillåta."
+        },
+        "limits": "Vi publicerar vad som kontrolleras. Vi publicerar inte de exakta gränserna, eftersom det skulle visa fuskmakare hur de håller sig under dem."
+      },
+      "steps": {
+        "title": "Vad som händer när en kontroll misslyckas",
+        "blocked": {
+          "title": "Handlingen blockeras.",
+          "text": "Du ser en varning som säger vad som blockerades och hur många försök som är kvar."
+        },
+        "jailed": "{jailed} på den servern en stund. Det sker automatiskt och går över av sig självt.",
+        "jailedLead": "Efter 5 blockerade handlingar på 30 minuter hamnar du i fängelse",
+        "never": {
+          "title": "Inget stänger av dig automatiskt.",
+          "text": "Bevis som servern inte är säker på räknas aldrig emot dig."
+        }
+      },
+      "kinds": {
+        "title": "Två slags avstängningar",
+        "server": "{ban} är serverägarens beslut och gäller bara den servern. Ägarna sköter sina egna servrar, så fråga dem. Modstoke granskar inte serveravstängningar.",
+        "serverBan": "En serveravstängning",
+        "network": "{ban} gäller på alla servrar som har valt att följa Modstokes lista. Bara en Modstoke-moderator kan utfärda en, och bara efter att ha tittat på bevisen som en server har skickat. En första nätverksavstängning varar upp till 30 dagar, en andra upp till 180 dagar, och en tredje kan vara permanent.",
+        "networkBan": "En nätverksavstängning",
+        "owners": "Serverägarna bestämmer om deras server följer listan. Det är av tills de slår på det, och en ägare kan ändå släppa in en viss spelare."
+      },
+      "banned": {
+        "title": "Om du blir avstängd",
+        "told": "Spelet säger det till dig. Du ser orsaken, slutdatumet och en länk till din överklagandesida. Du kopplas aldrig bort utan förklaring.",
+        "see": "På modstoke.com kan du {signIn} för att se:",
+        "signIn": "logga in med Steam",
+        "what": "vad avstängningen gäller och när den upphör;",
+        "evidence": "en sammanfattning av vad servern registrerade;",
+        "state": "läget för ditt överklagande, om du har gjort ett."
+      },
+      "appeal": {
+        "title": "Överklaga",
+        "open": "Öppna ett överklagande från sidan för din avstängning och berätta med egna ord vad som hände.",
+        "person": "{decides}, och aldrig moderatorn som utfärdade avstängningen.",
+        "decides": "En människa bestämmer",
+        "time": "Vi försöker svara inom 7 dagar. Svaret kommer med en skriftlig förklaring.",
+        "meanwhile": "Så länge ditt överklagande är öppet räknas inget nytt automatiskt emot dig. Själva avstängningen gäller normalt fram till beslutet, men moderatorn kan pausa den under granskningen.",
+        "lifted": "Om avstängningen hävs försvinner den från listan inom en timme.",
+        "again": "Efter ett beslut kan du överklaga samma avstängning igen efter 30 dagar om du har något nytt att tillföra."
+      },
+      "data": {
+        "title": "Vad vi sparar",
+        "text": "Ditt SteamID, orsaken, sammanfattningen av bevisen, beslutet och ditt överklagande. Inga hårdvaru-ID:n, inga fingeravtryck, inga IP-adresser i avstängningsposten. Hela listan, med hur länge varje sak sparas, finns i vår {notice}.",
+        "notice": "integritetsinformation om avstängningar och överklaganden"
+      },
+      "contact": {
+        "title": "Frågor",
+        "text": "Fråga i {discord} eller mejla {email}. Lägg inte upp SteamID:n eller detaljer om avstängningar i offentliga kanaler.",
+        "discord": "vår Discord"
+      }
+    },
+    "mine": {
+      "title": "Dina avstängningar",
+      "description": "Dina nätverksavstängningar på Modstoke-servrar: vad var och en gäller, när den upphör, och dina överklaganden."
+    },
+    "appeal": {
+      "title": "Överklaga en avstängning",
+      "description": "Avstängningen som spelet berättade om, och var du överklagar den."
+    },
+    "app": {
+      "noscript": "Den här sidan behöver JavaScript för att visa dina avstängningar.",
+      "signInMine": "Logga in med Steam för att se dina avstängningar. Steam bekräftar vem du är, och vi ser aldrig ditt lösenord.",
+      "signInAppeal": "Logga in med Steam för att se den här avstängningen och överklaga den. Steam bekräftar vem du är, och vi ser aldrig ditt lösenord.",
+      "signIn": "Logga in med Steam",
+      "account": "Dina uppgifter",
+      "privacy": "Vad vi sparar och hur länge står i vår {notice}.",
+      "privacyLink": "integritetsinformation om avstängningar och överklaganden",
+      "export": "Ladda ner mina uppgifter",
+      "erase": "Be om radering",
+      "eraseAsk": "Det här raderar det vi har om dig som kan tas bort nu. En aktiv avstängning, ett öppet överklagande och en anmälan som fortfarande granskas sparas, och vi berättar vad som blir kvar och varför. Det går inte att ångra.",
+      "eraseYes": "Radera mina uppgifter",
+      "eraseNo": "Avbryt",
+      "signOut": "Logga ut",
+      "allBans": "Se alla dina avstängningar",
+      "about": "Så fungerar avstängningar och överklaganden"
+    }
+  },
   "legal": {
     "breadcrumb": "Sökväg",
     "home": "Hem",
     "effective": "Gäller från {date}",
     "onThisPage": "På den här sidan",
     "translationNote": "Det här är en översättning för din bekvämlighet. Den engelska versionen av dokumentet är den som gäller.",
-    "untranslated": "Det här dokumentet har inte översatts än, så det visas på engelska."
+    "untranslated": "Det här dokumentet har inte översatts än, så det visas på engelska.",
+    "draft": "Utkast. Gäller inte ännu."
   },
   "client": {
     "app": {
@@ -1039,6 +1139,87 @@
       "unsupportedReport": "Katalogen returnerade en rapport som inte stöds. Försök igen senare.",
       "invalidTitle": "Ogiltig serverlänk.",
       "invalidMessage": "Den här länken innehåller inget giltigt server-ID. Stäng den här panelen för att bläddra i katalogen."
+    },
+    "bans": {
+      "loading": "Läser in …",
+      "failed": "Vi kunde inte läsa in dina avstängningar. Kontrollera din anslutning och försök igen.",
+      "retry": "Försök igen",
+      "count": {
+        "one": "{count} avstängning på det här kontot.",
+        "other": "{count} avstängningar på det här kontot."
+      },
+      "none": "Det finns inga avstängningar på det här kontot.",
+      "notFound": "Ingen avstängning hittades för det här kontot.",
+      "badLink": "Den här länken säger inte vilken avstängning den gäller. Öppna länken från spelet igen, eller se alla dina avstängningar.",
+      "heading": "Avstängning: {category}",
+      "category": {
+        "movement": "Rörelse",
+        "damage": "Skada",
+        "items": "Föremål",
+        "building": "Byggande",
+        "evasion": "Kringgående av avstängning",
+        "other": "Annat"
+      },
+      "state": "Status",
+      "status": {
+        "active": "Aktiv",
+        "under_appeal": "Överklagad",
+        "lifted": "Hävd",
+        "expired": "Har gått ut"
+      },
+      "suspended": "Tillämpas inte medan den granskas.",
+      "reason": "Vad moderatorn skrev",
+      "from": "Från",
+      "until": "Till",
+      "permanent": "Permanent",
+      "appealFrom": "Du kan överklaga den här avstängningen igen från och med {date}.",
+      "appeal": {
+        "title": "Överklagande öppnat {date}",
+        "state": {
+          "open": "Väntar på beslut",
+          "upheld": "Beslut: avstängningen står kvar som den var",
+          "shortened": "Beslut: avstängningen kortades",
+          "lifted": "Beslut: avstängningen hävdes"
+        },
+        "decided": "Beslut fattat {date}",
+        "explanation": "Moderatorns förklaring",
+        "you": "Du",
+        "moderator": "Moderator"
+      },
+      "form": {
+        "appealTitle": "Överklaga den här avstängningen",
+        "appealLabel": "Berätta med egna ord vad som hände",
+        "appealHint": "Upp till {max} tecken. En människa läser det, och aldrig moderatorn som utfärdade avstängningen.",
+        "send": "Skicka överklagande",
+        "sent": "Ditt överklagande har skickats. Vi försöker svara inom 7 dagar.",
+        "messageLabel": "Lägg till ett meddelande i det här överklagandet",
+        "sendMessage": "Skicka meddelande",
+        "messageSent": "Ditt meddelande har skickats.",
+        "sending": "Skickar …",
+        "empty": "Skriv något först."
+      },
+      "error": {
+        "cantAppeal": "Den här avstängningen kan inte överklagas just nu.",
+        "refused": "Det godtogs inte. Ladda om sidan och försök igen.",
+        "invalid": "Den texten kan inte skickas. Den kan vara tom eller för lång.",
+        "full": "Det här överklagandet har fått så många meddelanden som det kan ta emot. Vänta på svaret.",
+        "other": "Något gick fel och inget skickades. Försök igen om en stund.",
+        "signedOut": "Din inloggning har gått ut. Logga in igen för att fortsätta."
+      },
+      "exported": "Dina uppgifter har laddats ner.",
+      "exportFailed": "Vi kunde inte hämta dina uppgifter. Försök igen om en stund.",
+      "removed": {
+        "one": "{count} post raderades.",
+        "other": "{count} poster raderades."
+      },
+      "keptTitle": "Sparas tills vidare:",
+      "keptActive": "En avstängning ({category}) sparas eftersom den fortfarande är aktiv.",
+      "keptAppeal": "En avstängning ({category}) sparas eftersom dess överklagande är öppet.",
+      "keptReview": "En anmälan sparas eftersom den fortfarande granskas.",
+      "keptOther": "En post sparas tills vidare.",
+      "goes": "Den raderas av sig själv {date}.",
+      "eraseFailed": "Vi kunde inte radera dina uppgifter, och inget ändrades. Försök igen om en stund.",
+      "signedOutNow": "Du är utloggad."
     }
   },
   "catalog": {

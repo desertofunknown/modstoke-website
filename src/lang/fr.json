@@ -928,13 +928,113 @@
       }
     }
   },
+  "bans": {
+    "page": {
+      "title": "Le fair-play sur Modstoke",
+      "lede": "Comment les serveurs Modstoke traitent la triche, qui peut vous bannir et ce que vous pouvez faire.",
+      "checks": {
+        "title": "Ce qui est vérifié",
+        "where": "Les vérifications se font sur le serveur où vous jouez. Rien n'est installé sur votre PC en dehors des mods eux-mêmes : ni pilote, ni scanner, rien qui lise vos autres programmes ou fichiers.",
+        "how": "Le serveur regarde ce que votre jeu lui demande de faire et refuse ce que les règles du jeu ne permettent pas :",
+        "movement": {
+          "title": "Déplacements :",
+          "text": "vitesse, vol et téléportation."
+        },
+        "damage": {
+          "title": "Dégâts :",
+          "text": "à quelle cadence, à quelle distance, et si vous pouviez voir la cible."
+        },
+        "items": {
+          "title": "Objets :",
+          "text": "inventaire, fabrication et construction que le jeu ne permettrait pas."
+        },
+        "limits": "Nous publions ce qui est vérifié. Nous ne publions pas les limites exactes, car cela indiquerait aux créateurs de triches comment rester en dessous."
+      },
+      "steps": {
+        "title": "Ce qui se passe quand une vérification échoue",
+        "blocked": {
+          "title": "L'action est bloquée.",
+          "text": "Vous voyez un avertissement qui indique ce qui a été bloqué et combien d'essais il vous reste."
+        },
+        "jailed": "{jailed} sur ce serveur pendant un moment. C'est automatique et cela se termine tout seul.",
+        "jailedLead": "Après 5 actions bloquées en 30 minutes, vous êtes mis en prison",
+        "never": {
+          "title": "Rien ne vous bannit automatiquement.",
+          "text": "Les éléments dont le serveur n'est pas sûr ne comptent jamais contre vous."
+        }
+      },
+      "kinds": {
+        "title": "Deux types de bannissement",
+        "server": "{ban} est la décision du propriétaire du serveur et ne s'applique qu'à ce serveur. Les propriétaires gèrent leurs propres serveurs : adressez-vous à eux. Modstoke ne réexamine pas les bannissements de serveur.",
+        "serverBan": "Un bannissement de serveur",
+        "network": "{ban} s'applique sur tous les serveurs qui ont choisi de suivre la liste de Modstoke. Seul un modérateur Modstoke peut le prononcer, et seulement après avoir examiné les preuves envoyées par un serveur. Un premier bannissement réseau dure jusqu'à 30 jours, un deuxième jusqu'à 180 jours, et un troisième peut être définitif.",
+        "networkBan": "Un bannissement réseau",
+        "owners": "Les propriétaires de serveur décident si leur serveur suit la liste. C'est désactivé tant qu'ils ne l'activent pas, et un propriétaire peut toujours laisser entrer un joueur en particulier."
+      },
+      "banned": {
+        "title": "Si vous êtes banni",
+        "told": "Le jeu vous le dit. Vous voyez le motif, la date de fin et un lien vers votre page de recours. Vous n'êtes jamais déconnecté sans explication.",
+        "see": "Sur modstoke.com, {signIn} pour voir :",
+        "signIn": "connectez-vous avec Steam",
+        "what": "le motif du bannissement et sa date de fin ;",
+        "evidence": "un résumé de ce que le serveur a enregistré ;",
+        "state": "l'état de votre recours, si vous en avez fait un."
+      },
+      "appeal": {
+        "title": "Faire un recours",
+        "open": "Ouvrez un recours depuis la page de votre bannissement et racontez-nous ce qui s'est passé, avec vos mots.",
+        "person": "{decides}, et jamais le modérateur qui a prononcé le bannissement.",
+        "decides": "C'est une personne qui décide",
+        "time": "Nous visons une réponse sous 7 jours. La réponse est accompagnée d'une explication écrite.",
+        "meanwhile": "Tant que votre recours est ouvert, rien de nouveau ne compte automatiquement contre vous. Le bannissement lui-même reste normalement en place jusqu'à la décision, mais le modérateur peut le suspendre pendant son examen.",
+        "lifted": "Si le bannissement est levé, il disparaît de la liste dans l'heure.",
+        "again": "Après une décision, vous pouvez refaire un recours contre le même bannissement au bout de 30 jours si vous avez quelque chose de nouveau à ajouter."
+      },
+      "data": {
+        "title": "Ce que nous conservons",
+        "text": "Votre SteamID, le motif, le résumé des preuves, la décision et votre recours. Aucun identifiant matériel, aucune empreinte, aucune adresse IP dans le dossier de bannissement. La liste complète, avec la durée de conservation de chaque élément, se trouve dans l'{notice}.",
+        "notice": "avis de confidentialité sur les bannissements et les recours"
+      },
+      "contact": {
+        "title": "Questions",
+        "text": "Demandez sur {discord} ou écrivez à {email}. Merci de ne pas publier de SteamID ni de détails de bannissement dans les salons publics.",
+        "discord": "notre Discord"
+      }
+    },
+    "mine": {
+      "title": "Vos bannissements",
+      "description": "Vos bannissements réseau sur les serveurs Modstoke : le motif de chacun, sa date de fin, et vos recours."
+    },
+    "appeal": {
+      "title": "Recours contre un bannissement",
+      "description": "Le bannissement que le jeu vous a signalé, et où faire un recours."
+    },
+    "app": {
+      "noscript": "Cette page a besoin de JavaScript pour afficher vos bannissements.",
+      "signInMine": "Connectez-vous avec Steam pour voir vos bannissements. Steam confirme qui vous êtes, et nous ne voyons jamais votre mot de passe.",
+      "signInAppeal": "Connectez-vous avec Steam pour voir ce bannissement et faire un recours. Steam confirme qui vous êtes, et nous ne voyons jamais votre mot de passe.",
+      "signIn": "Se connecter avec Steam",
+      "account": "Vos données",
+      "privacy": "Ce que nous conservons, et pendant combien de temps, se trouve dans l'{notice}.",
+      "privacyLink": "avis de confidentialité sur les bannissements et les recours",
+      "export": "Télécharger mes données",
+      "erase": "Demander la suppression",
+      "eraseAsk": "Cela supprime ce que nous détenons sur vous et qui peut l'être maintenant. Un bannissement actif, un recours ouvert et un signalement encore en cours d'examen sont conservés, et nous vous disons ce qui reste et pourquoi. C'est irréversible.",
+      "eraseYes": "Supprimer mes données",
+      "eraseNo": "Annuler",
+      "signOut": "Se déconnecter",
+      "allBans": "Voir tous vos bannissements",
+      "about": "Comment fonctionnent les bannissements et les recours"
+    }
+  },
   "legal": {
     "breadcrumb": "Fil d'Ariane",
     "home": "Accueil",
     "effective": "En vigueur le {date}",
     "onThisPage": "Sur cette page",
     "translationNote": "Ceci est une traduction fournie pour votre confort. C'est la version anglaise de ce document qui s'applique.",
-    "untranslated": "Ce document n'a pas encore été traduit, il est donc affiché en anglais."
+    "untranslated": "Ce document n'a pas encore été traduit, il est donc affiché en anglais.",
+    "draft": "Projet. Pas encore en vigueur."
   },
   "client": {
     "app": {
@@ -1039,6 +1139,87 @@
       "unsupportedReport": "L'annuaire a renvoyé un rapport non pris en charge. Veuillez réessayer plus tard.",
       "invalidTitle": "Lien de serveur invalide.",
       "invalidMessage": "Ce lien ne contient pas d'identifiant de serveur valide. Fermez ce panneau pour parcourir l'annuaire."
+    },
+    "bans": {
+      "loading": "Chargement…",
+      "failed": "Impossible de charger vos bannissements. Vérifiez votre connexion et réessayez.",
+      "retry": "Réessayer",
+      "count": {
+        "one": "{count} bannissement sur ce compte.",
+        "other": "{count} bannissements sur ce compte."
+      },
+      "none": "Il n'y a aucun bannissement sur ce compte.",
+      "notFound": "Aucun bannissement trouvé pour ce compte.",
+      "badLink": "Ce lien n'indique pas de quel bannissement il s'agit. Rouvrez le lien depuis le jeu, ou consultez tous vos bannissements.",
+      "heading": "Bannissement : {category}",
+      "category": {
+        "movement": "Déplacements",
+        "damage": "Dégâts",
+        "items": "Objets",
+        "building": "Construction",
+        "evasion": "Contournement d'un bannissement",
+        "other": "Autre"
+      },
+      "state": "État",
+      "status": {
+        "active": "Actif",
+        "under_appeal": "Recours en cours",
+        "lifted": "Levé",
+        "expired": "Expiré"
+      },
+      "suspended": "Non appliqué pendant son réexamen.",
+      "reason": "Ce que le modérateur a écrit",
+      "from": "Du",
+      "until": "Jusqu'au",
+      "permanent": "Définitif",
+      "appealFrom": "Vous pourrez refaire un recours contre ce bannissement à partir du {date}.",
+      "appeal": {
+        "title": "Recours ouvert le {date}",
+        "state": {
+          "open": "En attente d'une décision",
+          "upheld": "Décision : le bannissement reste tel quel",
+          "shortened": "Décision : le bannissement a été raccourci",
+          "lifted": "Décision : le bannissement a été levé"
+        },
+        "decided": "Décision rendue le {date}",
+        "explanation": "L'explication du modérateur",
+        "you": "Vous",
+        "moderator": "Modérateur"
+      },
+      "form": {
+        "appealTitle": "Faire un recours contre ce bannissement",
+        "appealLabel": "Racontez-nous ce qui s'est passé, avec vos mots",
+        "appealHint": "Jusqu'à {max} caractères. Une personne le lit, et jamais le modérateur qui a prononcé le bannissement.",
+        "send": "Envoyer le recours",
+        "sent": "Votre recours a été envoyé. Nous visons une réponse sous 7 jours.",
+        "messageLabel": "Ajouter un message à ce recours",
+        "sendMessage": "Envoyer le message",
+        "messageSent": "Votre message a été envoyé.",
+        "sending": "Envoi…",
+        "empty": "Écrivez d'abord quelque chose."
+      },
+      "error": {
+        "cantAppeal": "Ce bannissement ne peut pas faire l'objet d'un recours pour le moment.",
+        "refused": "Cela n'a pas été accepté. Rechargez la page et réessayez.",
+        "invalid": "Ce texte ne peut pas être envoyé. Il est peut-être vide ou trop long.",
+        "full": "Ce recours a reçu tous les messages qu'il peut contenir. Merci d'attendre la réponse.",
+        "other": "Un problème est survenu et rien n'a été envoyé. Réessayez dans un instant.",
+        "signedOut": "Votre connexion a expiré. Reconnectez-vous pour continuer."
+      },
+      "exported": "Vos données ont été téléchargées.",
+      "exportFailed": "Impossible de récupérer vos données. Réessayez dans un instant.",
+      "removed": {
+        "one": "{count} élément a été supprimé.",
+        "other": "{count} éléments ont été supprimés."
+      },
+      "keptTitle": "Conservé pour l'instant :",
+      "keptActive": "Un bannissement ({category}) est conservé parce qu'il est encore actif.",
+      "keptAppeal": "Un bannissement ({category}) est conservé parce que son recours est ouvert.",
+      "keptReview": "Un signalement est conservé parce qu'il est encore en cours d'examen.",
+      "keptOther": "Un élément est conservé pour l'instant.",
+      "goes": "Il sera supprimé automatiquement le {date}.",
+      "eraseFailed": "Impossible de supprimer vos données, et rien n'a été modifié. Réessayez dans un instant.",
+      "signedOutNow": "Vous êtes déconnecté."
     }
   },
   "catalog": {

@@ -10,6 +10,7 @@ import { renderDocs } from './docs-view.mjs';
 import { renderHosting } from './hosting-view.mjs';
 import { renderSupport } from './support-view.mjs';
 import { renderLegal } from './legal-view.mjs';
+import { renderBans } from './bans-view.mjs';
 import { LANGUAGES, translator } from './i18n.mjs';
 import { escapeHtml as e } from '../scripts/model.mjs';
 
@@ -58,7 +59,7 @@ function renderLanguage(data, assets, options, i) {
     page('/servers/', i.t('pages.servers'), wrapped(renderServers(i))),
     page('/hosting/', i.t('pages.hosting'), renderHosting(i)),
     page('/support/', i.t('pages.support'), renderSupport(i)),
-    ...[...renderGuides(options.releaseIndex, i), ...renderAppPolicies(i), ...renderLegal(i)].map(([path, title, description, body]) => page(path, title, wrapped(body), description)),
+    ...[...renderGuides(options.releaseIndex, i), ...renderAppPolicies(i), ...renderLegal(i), ...renderBans(i)].map(([path, title, description, body]) => page(path, title, wrapped(body), description)),
     page('/404/', i.t('pages.notFound'), notFound(i)),
   ];
 }

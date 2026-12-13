@@ -19,7 +19,7 @@ import { renderPages } from '../src/templates.mjs';
 import { languageScript } from '../src/layout.mjs';
 const assetBytes = {};
 const assets = {};
-for(const name of ['style.css','app.js','servers.css','servers.js','guides.css','support.js']) {
+for(const name of ['style.css','app.js','servers.css','servers.js','guides.css','support.js','bans.css','bans.js']) {
  assetBytes[name]=await readFile(resolve(root,'src',name));
  assets[name]=assetName(name,assetBytes[name]);
 }
@@ -42,7 +42,7 @@ const staging = await mkdtemp(resolve(root, '.build-stage-'));
 for (const [path,html] of pages) {
  const out=resolve(staging,path.slice(1)); await mkdir(out,{recursive:true}); await writeFile(resolve(out,'index.html'),html);
 }
-for(const name of ['style.css','app.js','servers.css','servers.js','guides.css','support.js','lang.js']) await writeFile(resolve(staging,assets[name]),assetBytes[name]);
+for(const name of ['style.css','app.js','servers.css','servers.js','guides.css','support.js','bans.css','bans.js','lang.js']) await writeFile(resolve(staging,assets[name]),assetBytes[name]);
 await writeFile(resolve(staging,'asset-manifest.json'),JSON.stringify(assets,null,2)+'\n');
 await writeFile(resolve(staging,'release-index.json'),JSON.stringify(releaseIndex,null,2)+'\n');
 await mkdir(resolve(staging,'community'),{recursive:true});
