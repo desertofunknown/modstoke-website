@@ -2,7 +2,7 @@
 
 Qué conserva Modstoke cuando un servidor denuncia trampas, cuando un moderador banea una cuenta en toda la red y cuando usted apela.
 
-Effective [date]
+Effective 17 December 2026
 
 ## Quién es responsable {#who}
 

@@ -2,7 +2,7 @@
 
 서버가 치팅을 신고할 때, 중재자가 계정을 네트워크 전체에서 차단할 때, 그리고 귀하가 이의를 제기할 때 Modstoke가 보관하는 정보를 설명합니다.
 
-Effective [date]
+Effective 17 December 2026
 
 ## 책임 주체 {#who}
 

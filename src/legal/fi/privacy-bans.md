@@ -2,7 +2,7 @@
 
 Mitä Modstoke säilyttää, kun palvelin ilmoittaa huijaamisesta, kun moderaattori antaa tilille koko verkostoa koskevan porttikiellon ja kun valitat.
 
-Effective [date]
+Effective 17 December 2026
 
 ## Kuka vastaa {#who}
 

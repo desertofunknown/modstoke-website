@@ -2,13 +2,13 @@
 
 Mitä Modstoke kerää, miksi, kuinka kauan säilytämme sitä ja mitä voit pyytää meitä tekemään sillä.
 
-Effective 12 November 2026
+Effective 17 December 2026
 
 ## Keitä me olemme ja mitä tämä kattaa {#scope}
 
 Modstokea ylläpitää OpenACAI Inc ("OpenACAI", "me", "meille"), Farmingtonissa, Missourissa toimiva 501(c)(3)-voittoa tavoittelematon yhteisö. Tämä seloste kattaa modstoke.comin, Modstoke-tilisi ja hostingpaneelin osoitteessa panel.modstoke.com, isännöimämme pelipalvelimet, modimme ja työkalumme sekä sivuston kautta tehdyt lahjoitukset.
 
-Discord-sovelluksiamme, Sentineliä ja Radiota, koskee [Discord-sovellusten tietosuojasivu](/apps/privacy/). OpenACAI:n muilla palveluilla on [oma selosteensa](https://openacai.com/privacy-policy/).
+Discord-sovelluksiamme, Sentineliä ja Radiota, koskee [Discord-sovellusten tietosuojasivu](/apps/privacy/). OpenACAI:n muilla palveluilla on [oma selosteensa](https://openacai.com/privacy-policy/). Koko verkon porttikieltoja ja valituksia koskee [porttikieltojen ja valitusten tietosuojailmoitus](/privacy/bans/).
 
 Lyhyt versio:
 

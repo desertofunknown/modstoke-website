@@ -2,7 +2,7 @@
 
 Co Modstoke uchovává, když server nahlásí podvádění, když moderátor zabanuje účet v celé síti a když se odvoláte.
 
-Effective [date]
+Effective 17 December 2026
 
 ## Kdo je odpovědný {#who}
 

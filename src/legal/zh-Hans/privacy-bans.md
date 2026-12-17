@@ -2,7 +2,7 @@
 
 当服务器举报作弊、管理员在整个网络范围内封禁某个账户，以及您提出申诉时，Modstoke 会保存哪些内容。
 
-Effective [date]
+Effective 17 December 2026
 
 ## 谁负责 {#who}
 

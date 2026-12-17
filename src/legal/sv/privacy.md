@@ -2,13 +2,13 @@
 
 Vad Modstoke samlar in, varför, hur länge vi sparar det och vad du kan be oss göra med det.
 
-Effective 12 November 2026
+Effective 17 December 2026
 
 ## Vilka vi är och vad detta omfattar {#scope}
 
 Modstoke drivs av OpenACAI Inc ("OpenACAI", "vi", "oss"), en ideell organisation enligt 501(c)(3) med säte i Farmington, Missouri. Policyn omfattar modstoke.com, ditt Modstoke-konto och hostingpanelen på panel.modstoke.com, de spelservrar vi hostar, våra moddar och verktyg samt donationer som görs via webbplatsen.
 
-Våra Discord-appar, Sentinel och Radio, omfattas av [integritetssidan för Discord-apparna](/apps/privacy/). OpenACAI:s övriga tjänster har [en egen policy](https://openacai.com/privacy-policy/).
+Våra Discord-appar, Sentinel och Radio, omfattas av [integritetssidan för Discord-apparna](/apps/privacy/). OpenACAI:s övriga tjänster har [en egen policy](https://openacai.com/privacy-policy/). Avstängningar i hela nätverket och överklaganden omfattas av [integritetsinformationen om avstängningar och överklaganden](/privacy/bans/).
 
 Den korta versionen:
 

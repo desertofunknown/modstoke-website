@@ -2,7 +2,7 @@
 
 Cosa conserva Modstoke quando un server segnala dei cheat, quando un moderatore banna un account su tutta la rete e quando Lei presenta ricorso.
 
-Effective [date]
+Effective 17 December 2026
 
 ## Chi è responsabile {#who}
 

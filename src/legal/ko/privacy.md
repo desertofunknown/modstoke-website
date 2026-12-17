@@ -2,13 +2,13 @@
 
 Modstoke가 무엇을 수집하는지, 왜 수집하는지, 얼마 동안 보관하는지, 그리고 회원님이 그 정보에 관하여 당사에 무엇을 요청하실 수 있는지 안내합니다.
 
-Effective 12 November 2026
+Effective 17 December 2026
 
 ## 당사 소개와 적용 범위 {#scope}
 
 Modstoke는 미주리주 파밍턴에 본사를 둔 501(c)(3) 비영리 단체 OpenACAI Inc("OpenACAI", "당사")가 운영합니다. 본 방침은 modstoke.com, 회원님의 Modstoke 계정과 panel.modstoke.com의 호스팅 패널, 당사가 호스팅하는 게임 서버, 당사의 모드와 도구, 그리고 사이트를 통해 이루어지는 기부에 적용됩니다.
 
-당사의 Discord 앱인 Sentinel과 Radio는 [Discord 앱 개인정보 페이지](/apps/privacy/)에서 다룹니다. OpenACAI의 다른 서비스에는 [별도의 방침](https://openacai.com/privacy-policy/)이 있습니다.
+당사의 Discord 앱인 Sentinel과 Radio는 [Discord 앱 개인정보 페이지](/apps/privacy/)에서 다룹니다. OpenACAI의 다른 서비스에는 [별도의 방침](https://openacai.com/privacy-policy/)이 있습니다. 네트워크 전체 차단과 이의 제기는 [차단 및 이의 제기 개인정보 고지](/privacy/bans/)에서 다룹니다.
 
 요약하면 다음과 같습니다.
 

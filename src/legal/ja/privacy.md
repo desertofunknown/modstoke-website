@@ -2,13 +2,13 @@
 
 Modstokeが何を収集し、なぜ収集し、どのくらいの期間保管し、それについて何を依頼できるかを説明します。
 
-Effective 12 November 2026
+Effective 17 December 2026
 
 ## 運営者と本ポリシーの対象 {#scope}
 
 Modstokeは、501(c)(3)の非営利団体であり、ミズーリ州ファーミントンに拠点を置くOpenACAI Inc(以下「OpenACAI」「当社」といいます)が運営しています。本ポリシーは、modstoke.com、お客様のModstokeアカウントと panel.modstoke.com のホスティングパネル、当社がホストするゲームサーバー、当社のMODとツール、および本サイトを通じて行われる寄付を対象とします。
 
-当社のDiscordアプリであるSentinelとRadioには、[Discordアプリのプライバシーページ](/apps/privacy/)が適用されます。OpenACAIのその他のサービスには、[独自のポリシー](https://openacai.com/privacy-policy/)があります。
+当社のDiscordアプリであるSentinelとRadioには、[Discordアプリのプライバシーページ](/apps/privacy/)が適用されます。OpenACAIのその他のサービスには、[独自のポリシー](https://openacai.com/privacy-policy/)があります。ネットワーク全体のBANと異議申し立てには、[BANと異議申し立てに関するプライバシー通知](/privacy/bans/)が適用されます。
 
 要点は次のとおりです。
 

@@ -2,7 +2,7 @@
 
 O que o Modstoke guarda quando um servidor denuncia trapaça, quando um moderador bane uma conta em toda a rede e quando você recorre.
 
-Effective [date]
+Effective 17 December 2026
 
 ## Quem é responsável {#who}
 

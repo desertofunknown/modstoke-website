@@ -2,13 +2,13 @@
 
 O que o Modstoke coleta, por quê, por quanto tempo guardamos e o que você pode nos pedir para fazer com isso.
 
-Effective 12 November 2026
+Effective 17 December 2026
 
 ## Quem somos e o que esta política abrange {#scope}
 
 O Modstoke é operado pela OpenACAI Inc ("OpenACAI", "nós"), uma organização sem fins lucrativos 501(c)(3) sediada em Farmington, Missouri. Esta política abrange o modstoke.com, sua conta Modstoke e o painel de hospedagem em panel.modstoke.com, os servidores de jogo que hospedamos, nossos mods e ferramentas e as doações feitas pelo site.
 
-Nossos apps para Discord, Sentinel e Radio, são abrangidos pela [página de privacidade dos apps para Discord](/apps/privacy/). Os outros serviços da OpenACAI têm [sua própria política](https://openacai.com/privacy-policy/).
+Nossos apps para Discord, Sentinel e Radio, são abrangidos pela [página de privacidade dos apps para Discord](/apps/privacy/). Os outros serviços da OpenACAI têm [sua própria política](https://openacai.com/privacy-policy/). Banimentos em toda a rede e recursos são abrangidos pelo [aviso de privacidade de banimentos e recursos](/privacy/bans/).
 
 A versão curta:
 

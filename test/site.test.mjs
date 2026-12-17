@@ -41,9 +41,11 @@ test('all local links and fragments resolve',async()=>{
   }
  }
 });
-test('ban pages are built in every language, in its own words, and stay unlisted',async()=>{
+test('ban pages are built in every language, in its own words, and only the personal ones are unlisted',async()=>{
  const sitemap=await readFile(new URL('../dist/sitemap.xml',import.meta.url),'utf8');
- assert.doesNotMatch(sitemap,/\/bans\/|\/404\//);
+ assert.doesNotMatch(sitemap,/\/bans\/(mine|appeal)\/|\/404\//);
+ assert.match(sitemap,/https:\/\/modstoke\.com\/bans\/<\/loc>/);
+ assert.match(sitemap,/https:\/\/modstoke\.com\/privacy\/bans\/<\/loc>/);
  const english=JSON.parse(await readFile(new URL('../src/lang/en.json',import.meta.url),'utf8'));
  const texts=(tree,out=[])=>{for(const value of Object.values(tree)) typeof value==='string'?out.push(value):texts(value,out);return out;};
  for(const [folder,code] of languages){
@@ -53,7 +55,7 @@ test('ban pages are built in every language, in its own words, and stay unlisted
   }
   for(const page of ['bans/','bans/mine/','bans/appeal/','privacy/bans/']){
    const html=await readFile(new URL('../dist/'+folder+page+'index.html',import.meta.url),'utf8');
-   assert.match(html,/<meta name="robots" content="noindex,follow">/,folder+page);
+   assert.equal(html.includes('<meta name="robots" content="noindex,follow">'),page==='bans/mine/'||page==='bans/appeal/',folder+page);
    assert.equal((html.match(/<h1[ >]/g)||[]).length,1,folder+page);
    assert.equal(/<script src="\/bans\.[a-f0-9]{16}\.js" defer>/.test(html),page.length>5&&page.startsWith('bans/'),folder+page);
   }

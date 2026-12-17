@@ -2,13 +2,13 @@
 
 Jaké údaje Modstoke shromažďuje, proč, jak dlouho je uchováváme a co můžete požadovat, abychom s nimi udělali.
 
-Effective 12 November 2026
+Effective 17 December 2026
 
 ## Kdo jsme a co tyto zásady zahrnují {#scope}
 
 Modstoke provozuje OpenACAI Inc („OpenACAI“, „my“, „nás“), nezisková organizace podle 501(c)(3) se sídlem ve Farmingtonu, Missouri. Tyto zásady se vztahují na modstoke.com, váš účet Modstoke a hostingový panel na panel.modstoke.com, herní servery, které hostujeme, naše mody a nástroje a dary poskytnuté prostřednictvím webu.
 
-Naše aplikace pro Discord, Sentinel a Radio, upravuje [stránka o ochraně osobních údajů aplikací pro Discord](/apps/privacy/). Ostatní služby OpenACAI mají [své vlastní zásady](https://openacai.com/privacy-policy/).
+Naše aplikace pro Discord, Sentinel a Radio, upravuje [stránka o ochraně osobních údajů aplikací pro Discord](/apps/privacy/). Ostatní služby OpenACAI mají [své vlastní zásady](https://openacai.com/privacy-policy/). Bany v celé síti a odvolání proti nim upravují [informace o soukromí pro bany a odvolání](/privacy/bans/).
 
 Ve stručnosti:
 

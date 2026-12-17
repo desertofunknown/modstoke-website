@@ -2,13 +2,13 @@
 
 Modstoke 蒐集什麼、為什麼蒐集、保存多久，以及您可以要求我們如何處理這些資料。
 
-Effective 12 November 2026
+Effective 17 December 2026
 
 ## 我們是誰，以及本政策涵蓋的範圍 {#scope}
 
 Modstoke 由 OpenACAI Inc（以下稱「OpenACAI」或「我們」）營運，這是一個總部設於 密蘇里州法明頓的 501(c)(3) 非營利組織。本政策涵蓋 modstoke.com、您的 Modstoke 帳號與 panel.modstoke.com 上的代管面板、我們代管的遊戲伺服器、我們的模組與工具，以及透過本網站進行的捐款。
 
-我們的 Discord 應用程式 Sentinel 與 Radio，適用 [Discord 應用程式隱私權頁面](/apps/privacy/)。OpenACAI 的其他服務另有[各自的政策](https://openacai.com/privacy-policy/)。
+我們的 Discord 應用程式 Sentinel 與 Radio，適用 [Discord 應用程式隱私權頁面](/apps/privacy/)。OpenACAI 的其他服務另有[各自的政策](https://openacai.com/privacy-policy/)。全網封鎖與申訴適用[封鎖與申訴隱私權聲明](/privacy/bans/)。
 
 簡要說明：
 

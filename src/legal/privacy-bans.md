@@ -2,7 +2,7 @@
 
 What Modstoke keeps when a server reports cheating, when a moderator bans an account across the network, and when you appeal.
 
-Effective [date]
+Effective 17 December 2026
 
 ## Who is responsible {#who}
 

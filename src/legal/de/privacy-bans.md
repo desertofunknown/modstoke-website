@@ -2,7 +2,7 @@
 
 Was Modstoke speichert, wenn ein Server Cheaten meldet, wenn ein Moderator ein Konto im gesamten Netzwerk sperrt und wenn Sie Einspruch einlegen.
 
-Effective [date]
+Effective 17 December 2026
 
 ## Wer verantwortlich ist {#who}
 

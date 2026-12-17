@@ -2,7 +2,7 @@
 
 Co Modstoke przechowuje, gdy serwer zgłasza oszukiwanie, gdy moderator banuje konto w całej sieci i gdy gracz składa odwołanie.
 
-Effective [date]
+Effective 17 December 2026
 
 ## Kto odpowiada {#who}
 

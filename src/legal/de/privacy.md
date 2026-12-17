@@ -2,13 +2,13 @@
 
 Was Modstoke erhebt, warum, wie lange wir es aufbewahren und was Sie damit von uns verlangen können.
 
-Effective 12 November 2026
+Effective 17 December 2026
 
 ## Wer wir sind und was dies abdeckt {#scope}
 
 Modstoke wird betrieben von OpenACAI Inc („OpenACAI“, „wir“, „uns“), einer gemeinnützigen 501(c)(3)-Organisation mit Sitz in Farmington, Missouri. Diese Erklärung gilt für modstoke.com, Ihr Modstoke-Konto und das Hosting-Panel unter panel.modstoke.com, die von uns gehosteten Gameserver, unsere Mods und Tools sowie Spenden, die über die Website getätigt werden.
 
-Unsere Discord-Apps Sentinel und Radio werden von der [Datenschutzseite für Discord-Apps](/apps/privacy/) abgedeckt. Für die anderen Dienste von OpenACAI gilt [eine eigene Erklärung](https://openacai.com/privacy-policy/).
+Unsere Discord-Apps Sentinel und Radio werden von der [Datenschutzseite für Discord-Apps](/apps/privacy/) abgedeckt. Für die anderen Dienste von OpenACAI gilt [eine eigene Erklärung](https://openacai.com/privacy-policy/). Netzwerkweite Sperren und Einsprüche werden vom [Datenschutzhinweis zu Sperren und Einsprüchen](/privacy/bans/) abgedeckt.
 
 Die Kurzfassung:
 

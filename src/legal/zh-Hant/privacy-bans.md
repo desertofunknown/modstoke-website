@@ -2,7 +2,7 @@
 
 當伺服器檢舉作弊、版主在整個網路範圍內封鎖某個帳號，以及您提出申訴時，Modstoke 會保存哪些內容。
 
-Effective [date]
+Effective 17 December 2026
 
 ## 誰負責 {#who}
 

@@ -2,7 +2,7 @@
 
 Ce que Modstoke conserve lorsqu'un serveur signale de la triche, lorsqu'un modérateur bannit un compte sur tout le réseau et lorsque vous faites un recours.
 
-Effective [date]
+Effective 17 December 2026
 
 ## Qui est responsable {#who}
 

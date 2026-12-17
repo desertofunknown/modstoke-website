@@ -2,7 +2,7 @@
 
 Bir sunucu hile bildirdiğinde, bir moderatör bir hesabı tüm ağda banladığında ve siz itiraz ettiğinizde Modstoke'un neleri sakladığı.
 
-Effective [date]
+Effective 17 December 2026
 
 ## Kim sorumlu {#who}
 

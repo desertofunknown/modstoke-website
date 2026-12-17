@@ -2,13 +2,13 @@
 
 Modstoke'un neleri topladığı, neden topladığı, ne kadar süre sakladığımız ve bunlarla ilgili bizden neler isteyebileceğiniz.
 
-Effective 12 November 2026
+Effective 17 December 2026
 
 ## Biz kimiz ve bu politika neleri kapsar {#scope}
 
 Modstoke, Farmington, Missouri merkezli, 501(c)(3) statüsünde kâr amacı gütmeyen bir kuruluş olan OpenACAI Inc ("OpenACAI", "biz", "bize") tarafından işletilir. Bu politika modstoke.com'u, Modstoke hesabınızı ve panel.modstoke.com adresindeki barındırma panelini, barındırdığımız oyun sunucularını, modlarımızı ve araçlarımızı ve site üzerinden yapılan bağışları kapsar.
 
-Discord uygulamalarımız Sentinel ve Radio, [Discord uygulaması gizlilik sayfası](/apps/privacy/) kapsamındadır. OpenACAI'nin diğer hizmetlerinin [kendi politikası](https://openacai.com/privacy-policy/) vardır.
+Discord uygulamalarımız Sentinel ve Radio, [Discord uygulaması gizlilik sayfası](/apps/privacy/) kapsamındadır. OpenACAI'nin diğer hizmetlerinin [kendi politikası](https://openacai.com/privacy-policy/) vardır. Ağ genelindeki banlar ve itirazlar, [banlar ve itirazlar gizlilik bildirimi](/privacy/bans/) kapsamındadır.
 
 Kısa özet:
 

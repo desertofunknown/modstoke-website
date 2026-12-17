@@ -2,7 +2,7 @@
 
 Vad Modstoke sparar när en server rapporterar fusk, när en moderator stänger av ett konto i hela nätverket och när du överklagar.
 
-Effective [date]
+Effective 17 December 2026
 
 ## Vem som ansvarar {#who}
 

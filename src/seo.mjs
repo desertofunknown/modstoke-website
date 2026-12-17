@@ -7,7 +7,7 @@ const LOCALES = { en: 'en_US', de: 'de_DE', fr: 'fr_FR', es: 'es_ES', it: 'it_IT
 
 // Pages kept out of search results and the sitemap. The two account pages always are. The fair play
 // page and its privacy notice are until their text is approved: take them off this list to publish them.
-const UNLISTED = ['/404/', '/bans/mine/', '/bans/appeal/', '/bans/', '/privacy/bans/'];
+const UNLISTED = ['/404/', '/bans/mine/', '/bans/appeal/'];
 const slugs = LANGUAGES.map(l => l.slug).filter(Boolean);
 const english = path => (slugs.includes(path.split('/')[1]) ? path.slice(path.indexOf('/', 1)) : path);
 
