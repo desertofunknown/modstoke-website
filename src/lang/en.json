@@ -1,17 +1,31 @@
 {
   "_about": "modstoke.com text, English. This is the source language: every other file translates these keys. Text in {braces} is filled in by the site and must stay as written. The rules are the Modstoke Loader's (docs/localization.md in the Loader).",
   "seo": {
-    "home": {
-      "title": "Modstoke: Sons of the Forest mods, Mod Manager and Loader",
-      "description": "Free Sons of the Forest mods and the tools to run them: Modstoke Manager for Windows, the Modstoke Loader, and mods like Client, Admin, Terraforming and Virginia."
+    "front": {
+      "title": "Modstoke: Mods for Sons of the Forest, ROUNDS and GPS5",
+      "description": "Free mods and the tools to run them, by OpenACAI: Modstoke Manager for Windows, our loaders, and mods for Sons of the Forest, ROUNDS and Geo-Political Simulator 5."
     },
-    "mods": {
-      "title": "Sons of the Forest Mods | Modstoke",
-      "description": "Modstoke mods for Sons of the Forest: Client (tablet, drone and the Kestrel plane), Admin host tools, Terraforming and Virginia. Versions, requirements and multiplayer notes."
+    "store": {
+      "title": "Mods for Sons of the Forest, ROUNDS and GPS5 | Modstoke",
+      "description": "Every Modstoke mod in one place, by game: what it does, what it needs, whether your friends need it too, and what is still in development."
+    },
+    "games": {
+      "sons-of-the-forest": {
+        "title": "Sons of the Forest Mods, Mod Manager and Loader | Modstoke",
+        "description": "Free Sons of the Forest mods: Client with the tablet, drone and Kestrel plane, Admin host tools, Terraforming and Virginia, plus Modstoke Manager and the Modstoke Loader."
+      },
+      "rounds": {
+        "title": "ROUNDS Mods | Modstoke",
+        "description": "Mods for ROUNDS by OpenACAI. Sibling Rivalry, with party events, mystery crates and seven new cards, is in development."
+      },
+      "gps5": {
+        "title": "Geo-Political Simulator 5 Mods and Mod Loader | Modstoke",
+        "description": "Mods and a mod loader for Geo-Political Simulator 5, in development: faster loading, Vulkan graphics, a new interface, real-world data and dozens of fixes."
+      }
     },
     "tools": {
-      "title": "Modstoke Manager, Loader and SDK for Sons of the Forest",
-      "description": "Download Modstoke Manager for Windows, add the Modstoke Loader to Sons of the Forest and build mods against the SDK that ships with it."
+      "title": "Modstoke Manager, Loader and SDK | Modstoke",
+      "description": "Download Modstoke Manager for Windows, add the Modstoke Loader to Sons of the Forest, build mods with its SDK, and see what loads mods in ROUNDS and GPS5."
     },
     "docs": {
       "title": "Modstoke Docs for Players and Mod Authors",
@@ -35,20 +49,20 @@
     },
     "notFound": {
       "title": "Page not found | Modstoke",
-      "description": "This page could not be found. Head back to Modstoke for Sons of the Forest mods, tools and guides."
+      "description": "This page could not be found. Head back to Modstoke for mods, tools and guides."
     },
     "pageTitle": "{page} | Modstoke",
-    "imageAlt": "Modstoke, mods and tools for Sons of the Forest",
-    "organization": "Free modding tools and a community for Sons of the Forest, by OpenACAI."
+    "familyImageAlt": "Modstoke: free mods for Sons of the Forest, ROUNDS and Geo-Political Simulator 5",
+    "family": "Free mods and modding tools for Sons of the Forest, ROUNDS and Geo-Political Simulator 5, by OpenACAI."
   },
   "nav": {
+    "games": "Games",
     "mods": "Mods",
     "tools": "Tools",
     "servers": "Servers",
     "hosting": "Hosting",
     "guides": "Guides",
-    "docs": "Docs",
-    "releases": "Releases"
+    "docs": "Docs"
   },
   "layout": {
     "skip": "Skip to content",
@@ -64,7 +78,7 @@
     "translated": "Translated from English. Corrections are welcome in our Discord."
   },
   "footer": {
-    "about": "Free mods and tools for Sons of the Forest, made by OpenACAI, a nonprofit, as part of {gamhon}, its program for mental health and social connection through games. Not affiliated with Endnight Games.",
+    "family": "Free mods and tools for Sons of the Forest, ROUNDS and Geo-Political Simulator 5, made by OpenACAI, a nonprofit, as part of {gamhon}, its program for mental health and social connection through games. Not affiliated with or endorsed by Endnight Games, Landfall or Eversim.",
     "label": "Footer",
     "play": "Play",
     "build": "Build",
@@ -108,16 +122,12 @@
   },
   "home": {
     "hero": {
-      "alt": "Evening light on the snowy peaks above the island's pine forest",
       "title": "Mods that feel like part of the game.",
-      "lede": "Modstoke is a mod loader, a desktop manager and, so far, four mods of our own: Client, Admin, Terraforming and Virginia. It's all free, made by OpenACAI, a nonprofit.",
       "download": "Download Manager {version}",
-      "seeMods": "See the mods",
       "file": "Windows · {size}",
       "fileSigned": "Windows · {size} · signed by OpenACAI"
     },
     "mods": {
-      "title": "Our mods",
       "all": "All mods"
     },
     "setup": {
@@ -135,9 +145,7 @@
         "body": "Most people want Client. If you host, add Admin as well."
       },
       "backup": "Back up your saves first. The {guide} goes through it step by step.",
-      "guideLink": "install guide",
-      "shotAlt": "Modstoke Manager showing its mod list for Sons of the Forest",
-      "shotCaption": "The Manager's mod list. The entries shown come from SOTF Mods, not from this site."
+      "guideLink": "install guide"
     },
     "releases": {
       "title": "Latest releases",
@@ -154,6 +162,112 @@
       "browse": "Browse servers",
       "join": "Join the Discord"
     }
+  },
+  "front": {
+    "lede": "Free mods and the tools to run them, for three games so far. Pick yours.",
+    "store": "Browse all mods",
+    "pick": "Pick your game",
+    "ready": "Ready to play",
+    "works": "In the works",
+    "worksNote": "These aren't out yet. {discord} hears about test builds first.",
+    "manager": {
+      "title": "One Manager, a workspace for each game",
+      "what": "The Manager finds your games through Steam, installs the loader each one needs and keeps their mods apart.",
+      "now": "The version you can download today covers Sons of the Forest. ROUNDS and Geo-Political Simulator 5 come with the next one.",
+      "more": "About the Manager",
+      "shotAlt": "Modstoke Manager's overview page for Sons of the Forest"
+    }
+  },
+  "games": {
+    "seeMods": {
+      "one": "See the mod",
+      "other": "See the {count} mods"
+    },
+    "notAffiliated": "Not affiliated with or endorsed by {maker}. {game} belongs to its owners.",
+    "world": {
+      "title": "Play with others",
+      "find": {
+        "title": "Find a server",
+        "body": "Worlds whose hosts chose to list them, with the mods each one needs."
+      },
+      "rent": {
+        "title": "Rent a server",
+        "body": "A dedicated server with the Loader and our mods ready to go. Opening soon."
+      },
+      "guides": {
+        "title": "Read a guide",
+        "body": "Installing the Manager, and what to do when a mod acts up."
+      }
+    },
+    "sons-of-the-forest": {
+      "alt": "Evening light on the snowy peaks above the island's pine forest",
+      "lede": "Fly a small plane around the island, dig into the ground, or keep a world for your friends in order. All of it runs on the Modstoke Loader, and the Manager sets it up for you."
+    },
+    "rounds": {
+      "alt": "Two round fighters trading shots across floating platforms",
+      "lede": "Random party events, mystery crates and cards the game never had. Our first ROUNDS mod is in the works.",
+      "points": {
+        "title": "How it'll work",
+        "1": {
+          "title": "BepInEx does the loading",
+          "body": "It's what ROUNDS mods already use, so there's no new loader to learn."
+        },
+        "2": {
+          "title": "The Manager does the rest",
+          "body": "Turn mods on and off, read the log, and start ROUNDS with or without them. That comes with its next version."
+        },
+        "3": {
+          "title": "Only among friends",
+          "body": "Sibling Rivalry works in local games and in private games you join with a code, never against strangers."
+        }
+      }
+    },
+    "gps5": {
+      "alt": "The Earth from space at dusk, with lines running between capitals",
+      "lede": "Saves that load in seconds, a new game that starts in the real world of January 2024, and a new interface. Our own loader brings it in without changing a single file of the game.",
+      "points": {
+        "title": "A loader made for this game",
+        "1": {
+          "title": "Your game stays as it is",
+          "body": "The loader changes none of the files that came with the game. Delete it and everything is back, and your saves work either way."
+        },
+        "2": {
+          "title": "Mods share the same tables",
+          "body": "When several mods edit the same data, their changes are merged. If two want the same cell, the later one wins and the log says so."
+        },
+        "3": {
+          "title": "Make your own",
+          "body": "Write a mod in C# or C++, or without any code by replacing a file or patching a table."
+        },
+        "4": {
+          "title": "Crashes leave a trace",
+          "body": "A log and a crash report, so the problem can be found and fixed."
+        }
+      }
+    }
+  },
+  "store": {
+    "lede": "Everything we make, for every game we cover. When the Modstoke store opens, other authors' mods will be listed here too, and the Manager will install them for you.",
+    "byGame": "Mods by game",
+    "allGames": "All games",
+    "game": "Game",
+    "inDevelopment": "In development",
+    "ready": {
+      "one": "{count} mod, ready to play",
+      "other": "{count} mods, ready to play"
+    },
+    "state": {
+      "any": "Any status",
+      "ready": "Ready to download"
+    },
+    "follow": "Follow it on Discord",
+    "notOut": "Nothing to download yet. Our Discord hears about test builds first.",
+    "upcomingMeta": "In development, by OpenACAI",
+    "measured": "What it changes, measured",
+    "was": "was {value}",
+    "allFigures": "All the figures",
+    "noMatch": "No mod matches that.",
+    "clear": "Clear the filters"
   },
   "hosting": {
     "eyebrow": "Server hosting",
@@ -362,7 +476,7 @@
   "tools": {
     "eyebrow": "Tools",
     "title": "Manager, Loader and SDK",
-    "lede": "Players need the Manager and the Loader. Mod authors build against the SDK, which comes with the Loader.",
+    "lede": "The Manager looks after your mods, and each game has a loader that runs them. Mod authors build against the SDK, which comes with the Loader.",
     "installGuide": "Install guide",
     "trailer": {
       "watch": "Watch the {name} trailer on YouTube",
@@ -376,12 +490,13 @@
       "preview": "preview"
     },
     "manager": {
-      "what": "A Windows app for your Sons of the Forest mods. It finds your game, installs the Loader and keeps your mods in one place. You can browse SOTF Mods and Nexus Mods from it, find a server to join or set up your own dedicated server.",
+      "what": "A Windows app that keeps your mods in one place. Today's version is for Sons of the Forest: it finds your game, installs the Loader, and lets you browse SOTF Mods and Nexus Mods, find a server to join or set up your own.",
       "store": "When the Modstoke store opens, the Manager is how you'll install from it: it checks every file against the signed catalog before anything is extracted.",
-      "download": "Download Manager"
+      "download": "Download Manager",
+      "next": "ROUNDS and Geo-Political Simulator 5 come with the next version, each with a workspace of its own."
     },
     "loader": {
-      "what": "The loader behind every Modstoke mod. Install it once, then add the mods you want. It puts a Mods menu on the title and pause screens, where each mod keeps its settings, and it ships with the .NET runtime it needs.",
+      "what": "The loader behind every Modstoke mod for Sons of the Forest. Install it once, then add the mods you want. It puts a Mods menu on the title and pause screens, where each mod keeps its settings, and it ships with the .NET runtime it needs.",
       "legacy": "Older RedLoader and BepInEx mods keep working alongside it.",
       "onReleases": "Loader on Releases",
       "nexus": "Nexus page",
@@ -389,9 +504,14 @@
       "shotCaption": "The Mods menu the Loader adds to the game"
     },
     "sdk": {
-      "what": "The interfaces mods build against. They ship inside the Loader, so there's nothing separate to download: reference the Loader assembly from your project and test against the same Loader version your players run.",
+      "what": "The interfaces Sons of the Forest mods build against. They ship inside the Loader, so there's nothing separate to download: reference the Loader assembly from your project and test against the same Loader version your players run.",
       "notes": "The {notes} cover package layout, the manifest and testing on a separate copy of the game.",
       "notesLink": "creator notes"
+    },
+    "others": {
+      "title": "Loaders for the other games",
+      "rounds": "Our ROUNDS mod runs on BepInEx, the loader ROUNDS mods already use. It's made by the BepInEx team.",
+      "gps5": "We're writing a loader for this one ourselves. It changes none of the game's files, and it takes mods in C#, C++ or no code at all."
     }
   },
   "guides": {
@@ -728,17 +848,12 @@
     },
     "list": {
       "title": "Mods",
-      "lede": "These are the mods we make ourselves. They all run on the Modstoke Loader, and for now you download them from Nexus Mods. When the Modstoke store opens, the Manager will install them for you and other authors' mods will be listed here too.",
       "search": "Search mods",
-      "anyMultiplayer": "Any multiplayer setup",
+      "anyMultiplayer": "Any multiplayer",
       "count": {
         "one": "{count} mod",
         "other": "{count} mods"
-      },
-      "note": "Every mod here needs the {loader}. The {guide} covers setting it up with the Manager.",
-      "installGuide": "install guide",
-      "details": "Details",
-      "nexusPage": "Nexus page"
+      }
     },
     "page": {
       "breadcrumb": "Breadcrumb",
@@ -843,8 +958,8 @@
     },
     "project": {
       "title": "The project",
-      "about": "Modstoke is a modding project by OpenACAI, a nonprofit. It's a mod loader, a desktop manager and a set of mods for Sons of the Forest, with a community around them on Discord. Everything is free and you don't need an account to use this site.",
-      "endnight": "We aren't connected to Endnight Games. Please don't take Modstoke problems to their support."
+      "about": "Modstoke is a modding project by OpenACAI, a nonprofit. We make a mod manager, loaders and mods for Sons of the Forest, ROUNDS and Geo-Political Simulator 5, with a community around them on Discord. Everything is free and you don't need an account to use this site.",
+      "endnight": "We aren't connected to Endnight Games, Landfall or Eversim. Please don't take Modstoke problems to their support."
     },
     "players": {
       "title": "For players",
@@ -890,7 +1005,8 @@
       "releases": "Every release on the {releases} page lists its version, changes, compatibility, size and SHA-256, so you can check a file you downloaded is the one we published.",
       "releasesLink": "Releases",
       "checksum": "A checksum tells you the bytes match; it doesn't prove who published them. The Modstoke store will add signatures for that, so the Manager can refuse anything that wasn't published by us or a reviewed author."
-    }
+    },
+    "scope": "It's all about Sons of the Forest for now. Notes for ROUNDS and Geo-Political Simulator 5 come with their mods."
   },
   "knowledge": {
     "sdkEyebrow": "SDK DEVELOPMENT",

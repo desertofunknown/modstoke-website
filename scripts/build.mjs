@@ -1,3 +1,4 @@
+import { setTimeout } from 'node:timers/promises';
 import { readFile, readdir, mkdir, writeFile, copyFile, mkdtemp, rename, rmdir } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
@@ -7,7 +8,7 @@ import { assetName } from './assets.mjs';
 import { projectKnowledgeSnapshot } from '../src/project-knowledge-view.mjs';
 import { sitemap, robots } from '../src/seo.mjs';
 import { validateReleaseIndex, verifiedArtifacts, verifyCopiedArtifact, loaderManifest, packageInventoryPath } from './releases.mjs';
-import { validateStoreCatalog, availableMedia, mediaVariants } from './store.mjs';
+import { validateStoreCatalog, availableMedia, mediaVariants, managerCatalogs } from './store.mjs';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const data = validate(JSON.parse(await readFile(resolve(root, 'data/site.json'), 'utf8')));
 const releaseIndex = validateReleaseIndex(JSON.parse(await readFile(resolve(root, 'data/releases.json'), 'utf8')));
@@ -17,6 +18,7 @@ const catalog = validateStoreCatalog(JSON.parse(await readFile(resolve(root, 'da
 const media = await availableMedia(root, catalog);
 import { renderPages } from '../src/templates.mjs';
 import { languageScript } from '../src/layout.mjs';
+import { sceneFiles } from '../src/game-art.mjs';
 const assetBytes = {};
 const assets = {};
 for(const name of ['style.css','app.js','servers.css','servers.js','guides.css','support.js','bans.css','bans.js']) {
@@ -27,12 +29,21 @@ for(const name of ['style.css','app.js','servers.css','servers.js','guides.css',
 assetBytes['lang.js']=Buffer.from(languageScript());
 assets['lang.js']=assetName('lang.js',assetBytes['lang.js']);
 const screenshots = {};
-for(const file of ['manager-catalog.png','manager-catalog.webp','manager-catalog-1200.webp','manager-catalog-800.webp','manager-trailer.jpg','manager-trailer.webp','manager-trailer-800.webp','loader-trailer.jpg','loader-trailer.webp','loader-trailer-800.webp','modstoke-social.png','modstoke-logo.png','home/golden-mountains-1200.webp','home/golden-mountains-2400.webp','home/golden-mountains-2400.jpg',...mediaVariants('/assets/tools/loader-mods-menu-1600.webp').map(path=>path.slice('/assets/'.length))]) {
+for(const file of ['manager-overview.webp','manager-overview-800.webp','manager-trailer.jpg','manager-trailer.webp','manager-trailer-800.webp','loader-trailer.jpg','loader-trailer.webp','loader-trailer-800.webp','modstoke-social.jpg','modstoke-logo.png',...sceneFiles,...mediaVariants('/assets/tools/loader-mods-menu-1600.webp').map(path=>path.slice('/assets/'.length))]) {
  try { screenshots[file]=await readFile(resolve(root,'src/assets',file)); }
  catch(error) { if(error.code!=='ENOENT') throw error; }
 }
 const toolShots = mediaVariants('/assets/tools/loader-mods-menu-1600.webp').every(path=>screenshots[path.slice('/assets/'.length)]) ? ['loader-mods-menu'] : [];
 const pages = renderPages(data, assets, {screenshots:Object.keys(screenshots), releaseIndex, projectKnowledge, catalog, media, toolShots});
+// Windows refuses to move a folder while a virus scan still has one of its files open.
+async function move(from, to, tries = 20) {
+  try { await rename(from, to); }
+  catch (error) {
+    if (error.code !== 'EPERM' || !tries) throw error;
+    await setTimeout(100);
+    await move(from, to, tries - 1);
+  }
+}
 const lock = resolve(root, '.build-lock');
 await mkdir(lock); // Refuse concurrent publishers rather than interleave output.
 let previous;
@@ -45,6 +56,7 @@ for (const [path,html] of pages) {
 for(const name of ['style.css','app.js','servers.css','servers.js','guides.css','support.js','bans.css','bans.js','lang.js']) await writeFile(resolve(staging,assets[name]),assetBytes[name]);
 await writeFile(resolve(staging,'asset-manifest.json'),JSON.stringify(assets,null,2)+'\n');
 await writeFile(resolve(staging,'release-index.json'),JSON.stringify(releaseIndex,null,2)+'\n');
+for(const [game,list] of Object.entries(managerCatalogs(catalog,media))) { await mkdir(resolve(staging,'store',game),{recursive:true}); await writeFile(resolve(staging,'store',game,'catalog.json'),JSON.stringify(list,null,2)+'\n'); }
 await mkdir(resolve(staging,'community'),{recursive:true});
 await writeFile(resolve(staging,'community/knowledge.json'),JSON.stringify(projectKnowledge,null,2)+'\n');
 await copyFile(resolve(root,'src/favicon.svg'),resolve(staging,'favicon.svg'));
@@ -84,11 +96,11 @@ for (const record of releaseIndex.releases.filter(x=>x.product==='loader')) {
 // outside the serving root rather than deleting unknown/user-added content.
 await mkdir(resolve(root, '.build-backups'), { recursive: true });
 previous = resolve(root, '.build-backups', basename(staging));
-try { await rename(resolve(root, 'dist'), previous); movedPrevious = true; }
+try { await move(resolve(root, 'dist'), previous); movedPrevious = true; }
 catch (error) { if (error.code !== 'ENOENT') throw error; }
-try { await rename(staging, resolve(root, 'dist')); }
+try { await move(staging, resolve(root, 'dist')); }
 catch (error) {
-  if (movedPrevious) await rename(previous, resolve(root, 'dist'));
+  if (movedPrevious) await move(previous, resolve(root, 'dist'));
   throw error;
 }
 console.log(`Built ${pages.length} pages and ${hostedArtifacts.length} verified release artifacts from a fresh allowlisted staging tree. Previous output preserved outside dist.`);

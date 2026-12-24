@@ -4,7 +4,9 @@ import { renderServers } from './servers-view.mjs';
 import { renderReleasePage } from './release-view.mjs';
 import { createLayout } from './layout.mjs';
 import { renderHome } from './home-view.mjs';
-import { renderModList, renderModPage, modPath } from './mods-view.mjs';
+import { gamePath } from './game-art.mjs';
+import { renderGame } from './games-view.mjs';
+import { renderModList, renderModPage, modPath, shown } from './mods-view.mjs';
 import { renderTools } from './tools-view.mjs';
 import { renderDocs } from './docs-view.mjs';
 import { renderHosting } from './hosting-view.mjs';
@@ -39,19 +41,23 @@ function renderLanguage(data, assets, options, i) {
   const catalog = options.catalog || emptyCatalog;
   const present = options.media || new Set();
   const releaseIndex = options.releaseIndex || { latest: { manager: null, loader: null }, releases: [] };
-  const layout = createLayout({ assets, releaseIndex });
-  const page = (path, title, body, description) => [i.href(path), layout(path, title, body, description, i)];
+  const { games } = data;
+  const layout = createLayout({ assets, releaseIndex, games });
+  const page = (path, title, body, description, game) => [i.href(path), layout(path, title, body, description, i, game)];
   // Views written for the old layout bring no page width of their own.
   const wrapped = body => `<div class="wrap">${body}</div>`;
 
   const releasePage = renderReleasePage(releaseIndex, data.games[0].name, i);
-  const modPages = catalog.mods
-    .filter(mod => mod.status === 'listed')
-    .map(mod => page(modPath(mod), e(mod.name.replace(/^Modstoke /, '')), renderModPage(mod, present, i), i.own(`catalog.${mod.id}.summary`) || e(mod.summary)));
+  const gamePages = games.map(game => page(gamePath(game), e(game.name), renderGame(game, { catalog, present, releaseIndex, files }, i), '', game));
+  const modPages = shown(catalog).map(mod => {
+    const game = games.find(entry => entry.id === mod.game);
+    return page(modPath(mod), e(mod.name.replace(/^Modstoke /, '')), renderModPage(mod, game, present, files, i), i.own(`catalog.${mod.id}.summary`) || e(mod.summary), game);
+  });
 
   return [
-    page('/', i.t('pages.overview'), renderHome({ catalog, present, releaseIndex, showManager: files.includes('manager-catalog.png'), showHero: files.includes('home/golden-mountains-2400.jpg') }, i)),
-    page('/mods/', i.t('pages.mods'), renderModList(catalog, present, i)),
+    page('/', i.t('pages.overview'), renderHome({ games, catalog, present, releaseIndex, files }, i)),
+    ...gamePages,
+    page('/mods/', i.t('pages.mods'), renderModList({ catalog, games }, present, i)),
     ...modPages,
     page('/tools/', i.t('pages.tools'), renderTools({ releaseIndex, files, loaderShot: options.toolShots?.includes('loader-mods-menu') }, i)),
     page('/docs/', i.t('pages.docs'), renderDocs({ projectKnowledge: options.projectKnowledge, releaseIndex }, i)),

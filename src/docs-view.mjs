@@ -11,7 +11,7 @@ export function renderDocs({ projectKnowledge, releaseIndex }, i = translator('e
   return `<section class="page-head wrap">
   <p class="eyebrow">${i.t('docs.eyebrow')}</p>
   <h1>${i.t('docs.title')}</h1>
-  <p class="lede">${i.t('docs.lede', { guides: link('/guides/', 'docs.guidesLink') })}</p>
+  <p class="lede">${i.t('docs.lede', { guides: link('/guides/', 'docs.guidesLink') })} ${i.t('docs.scope')}</p>
 </section>
 <div class="wrap docs">
   <nav class="docs-nav" aria-label="${i.t('docs.onThisPage')}">

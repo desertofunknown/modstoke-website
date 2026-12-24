@@ -1,15 +1,16 @@
 import { escapeHtml as e } from '../scripts/model.mjs';
 import { seoHead } from './seo.mjs';
 import { selectedRelease } from './release-view.mjs';
+import { emblem, gamePath } from './game-art.mjs';
 import { LANGUAGES, translator } from './i18n.mjs';
 
 export const discordUrl = 'https://discord.gg/T2Tjh5ECS';
 // Where a rented server is run from, and where a beta code is used.
 export const panelUrl = 'https://panel.modstoke.com/';
 export const arrow = '<span aria-hidden="true">↗</span>';
-export const mark = '<svg viewBox="0 0 40 30" aria-hidden="true"><path d="M0 30V0h8l12 17L32 0h8v30H29V16l-9 12-9-12v14z" fill="currentColor"/></svg>';
+export const mark = '<svg viewBox="0 0 256 256" aria-hidden="true"><rect width="256" height="256" rx="52" fill="#171c1e"/><path d="M48 196V91H76L128 143L180 91H208V196H175V143L128 188L81 143V196H48Z" fill="#f2a64b"/><path d="M110 88L132 32L155 86L132 110L110 88Z" fill="#ed663e"/></svg>';
 
-const nav = [['/mods/', 'mods'], ['/tools/', 'tools'], ['/servers/', 'servers'], ['/hosting/', 'hosting'], ['/guides/', 'guides'], ['/docs/', 'docs'], ['/releases/', 'releases']];
+const nav = [['/mods/', 'mods'], ['/tools/', 'tools'], ['/servers/', 'servers'], ['/hosting/', 'hosting'], ['/guides/', 'guides'], ['/docs/', 'docs']];
 
 export function megabytes(bytes) {
   return `${(bytes / 1e6).toFixed(bytes < 1e7 ? 1 : 0)} MB`;
@@ -62,12 +63,13 @@ fetch("/cdn-cgi/trace").then(function(r){return r.text()}).then(function(t){var 
 `;
 }
 
-export function createLayout({ assets, releaseIndex }) {
+export function createLayout({ assets, releaseIndex, games = [] }) {
   const manager = releaseIndex && selectedRelease(releaseIndex, 'manager');
   const loader = releaseIndex && selectedRelease(releaseIndex, 'loader');
 
-  // path is the page's address in English; i is the language it is drawn in.
-  return function layout(path, title, body, description, i = translator('en')) {
+  // path is the page's address in English; i is the language it is drawn in; game is the one the
+  // page is about, whose colour it takes.
+  return function layout(path, title, body, description, i = translator('en'), game = null) {
     const strip = [
       manager && `<a href="${i.href('/releases/')}#${e(manager.releaseId)}">Manager <span class="mono">${e(manager.version)}</span></a>`,
       loader && `<a href="${i.href('/releases/')}#${e(loader.releaseId)}">Loader <span class="mono">${e(loader.version)}</span></a>`,
@@ -77,6 +79,7 @@ export function createLayout({ assets, releaseIndex }) {
       : '';
     const section = ['/guides/', '/mods/'].find(prefix => path.startsWith(prefix)) || path;
     const links = nav.map(([url, key]) => `<a href="${i.href(url)}"${section === url ? ' aria-current="page"' : ''}>${i.t(`nav.${key}`)}</a>`).join('');
+    const gameLinks = games.map(entry => `<a class="game-${e(entry.id)}" href="${i.href(gamePath(entry))}"${path === gamePath(entry) ? ' aria-current="page"' : ''}>${emblem(entry.id)}<span>${e(entry.name)}</span></a>`).join('');
     const languages = LANGUAGES.map(l => `<a href="${l.slug ? '/' + l.slug : ''}${path}" hreflang="${l.code}" lang="${l.code}" data-lang="${l.code}"${l.code === i.code ? ' aria-current="true"' : ''}>${e(l.name)}</a>`).join('');
     const account = path === '/bans/mine/' || path === '/bans/appeal/';
     const extra = path === '/servers/'
@@ -88,7 +91,7 @@ export function createLayout({ assets, releaseIndex }) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-${seoHead(path, title, description, i)}
+${seoHead(path, title, description, i, game)}
 ${path === '/404/' ? '' : `<script src="/${e(assets['lang.js'])}"></script>\n`}<meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0d0f13">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -99,7 +102,7 @@ ${path === '/404/' ? '' : `<script src="/${e(assets['lang.js'])}"></script>\n`}<
 ${extra}
 <script type="application/json" id="site-text">${i.client(['client.'])}</script>
 </head>
-<body>
+<body${game ? ` class="game-${e(game.id)}"` : ''}>
 <a class="skip" href="#main">${i.t('layout.skip')}</a>
 <div class="release-strip">
   <div class="wrap">
@@ -111,13 +114,13 @@ ${extra}
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="${i.href('/')}" aria-label="${i.t('layout.home')}">${mark}<span>MODSTOKE</span></a>
-    <details class="menu">
+    <details class="menu" name="header-menu">
       <summary>${i.t('layout.menu')}</summary>
-      <nav aria-label="${i.t('layout.mainNav')}">${links}</nav>
+      <nav aria-label="${i.t('layout.mainNav')}"><div class="menu-games">${gameLinks}</div>${links}</nav>
     </details>
-    <nav class="desktop-nav" aria-label="${i.t('layout.mainNav')}">${links}</nav>
+    <nav class="desktop-nav" aria-label="${i.t('layout.mainNav')}"><details class="games-menu" name="header-menu"><summary${game && path === gamePath(game) ? ' class="current"' : ''}>${i.t('nav.games')}</summary><div>${gameLinks}</div></details>${links}</nav>
     ${download}
-    <details class="lang-menu">
+    <details class="lang-menu" name="header-menu">
       <summary aria-label="${i.t('layout.language')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>${e(i.name)}</span></summary>
       <nav aria-label="${i.t('layout.language')}"><p>${i.t('layout.languageNote')}</p>${languages}</nav>
     </details>
@@ -130,9 +133,10 @@ ${body}
   <div class="wrap">
     <div class="footer-brand">
       <a class="brand" href="${i.href('/')}">${mark}<span>MODSTOKE</span></a>
-      <p>${i.t('footer.about', { gamhon: `<a href="${i.href('/support/')}#gamhon">GAMHON</a>` })}</p>${i.code === 'en' ? '' : `<p class="footer-translated">${i.t('layout.translated')}</p>`}
+      <p>${i.t('footer.family', { gamhon: `<a href="${i.href('/support/')}#gamhon">GAMHON</a>` })}</p>${i.code === 'en' ? '' : `<p class="footer-translated">${i.t('layout.translated')}</p>`}
     </div>
     <nav class="footer-links" aria-label="${i.t('footer.label')}">
+      <div><h2>${i.t('nav.games')}</h2>${games.map(entry => `<a href="${i.href(gamePath(entry))}">${e(entry.name)}</a>`).join('')}</div>
       <div><h2>${i.t('footer.play')}</h2><a href="${i.href('/mods/')}">${i.t('footer.mods')}</a><a href="${i.href('/servers/')}">${i.t('footer.servers')}</a><a href="${i.href('/hosting/')}">${i.t('footer.rent')}</a><a href="${panelUrl}">${i.t('footer.panel')}</a><a href="${i.href('/guides/install-modstoke-manager/')}">${i.t('footer.install')}</a><a href="${i.href('/guides/sons-of-the-forest-mod-troubleshooting/')}">${i.t('footer.troubleshooting')}</a></div>
       <div><h2>${i.t('footer.build')}</h2><a href="${i.href('/tools/')}">${i.t('footer.tools')}</a><a href="${i.href('/docs/')}#authors">${i.t('footer.makeMod')}</a><a href="${i.href('/releases/')}">${i.t('footer.releases')}</a></div>
       <div><h2>${i.t('footer.community')}</h2><a href="${discordUrl}">${i.t('footer.discord')}</a><a href="${i.href('/support/')}">${i.t('footer.support')}</a><a href="${i.href('/support/')}#gamhon">GAMHON</a><a href="${i.href('/apps/')}">${i.t('footer.apps')}</a><a href="${i.href('/privacy/')}">${i.t('footer.privacy')}</a><a href="${i.href('/terms/')}">${i.t('footer.terms')}</a></div>

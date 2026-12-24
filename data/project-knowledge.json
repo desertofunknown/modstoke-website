@@ -6,9 +6,10 @@
     {
       "id": "overview",
       "title": "Welcome to Modstoke",
-      "summary": "Free modding tools and a community for Sons of the Forest players, mod creators and server hosts, alongside Tithewood, our medieval roleplay game on BYOND. Developed by OpenACAI; independent of Endnight Games.",
+      "summary": "Free mods and modding tools for Sons of the Forest, ROUNDS and Geo-Political Simulator 5, with a community for players, mod creators and server hosts, alongside Tithewood, our medieval roleplay game on BYOND. Developed by OpenACAI; independent of Endnight Games, Landfall and Eversim.",
       "facts": [
         "Manager brings mod sources and setup management together in a Windows desktop app. Download the current release from Releases and follow the installation guide.",
+        "The Sons of the Forest mods are out. The mods for ROUNDS and Geo-Political Simulator 5 are still in development, with nothing to download yet; https://modstoke.com/mods/ lists them all.",
         "Loader and the SDK are being developed as an independent mod runtime, with compatibility identities for BepInEx, RedLoader and SonsSdk. This is a development direction, not a promise that every existing mod works.",
         "Ask for setup help, share a mod idea, find a co-op crew, or tell us which player and creator problems matter most. All advertised Modstoke tools are free."
       ],
@@ -18,7 +19,11 @@
         "openacai",
         "project",
         "about",
-        "community"
+        "community",
+        "games",
+        "rounds",
+        "gps5",
+        "geopolitical"
       ]
     },
     {

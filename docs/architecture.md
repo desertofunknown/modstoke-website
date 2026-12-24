@@ -6,10 +6,12 @@ The site is a static Node-generated portal. Templates render pages from curated 
 
 Routes:
 
-- `/`: what Modstoke is, the mods, getting set up, latest releases and community links
-- `/mods/`: the mod list, filtered in the browser and complete without JavaScript
+- `/`: pick a game, what's ready and what's in the works, the Manager, latest releases and community links
+- `/{game}/`: one page per game in `data/site.json`: its mods, how they load and what else there is for it
+- `/mods/`: every game's mods, filtered in the browser and complete without JavaScript
 - `/mods/{slug}/`: one page per listed mod, with `#v{version}` anchors for each release
-- `/tools/`: Manager, Loader and SDK
+- `/tools/`: Manager, Loader and SDK, and what loads mods in the other games
+- `/store/{game}/catalog.json`: mod texts and pictures for the Manager's store page
 - `/docs/`: notes for players and mod authors
 - `/releases/`: selected and retained Manager and Loader releases
 - `/servers/`: the community server directory
@@ -19,6 +21,8 @@ Routes:
 - `/404/`: not-found page
 
 Mods come from `data/store/catalog.json`, which uses the store catalog schema 1 shared with the Manager (`kind: "modstoke.store-catalog"`). `scripts/store.mjs` validates it. A release with `package: null` is listed but not installable from the store; its files are linked through `crossRefs` (Nexus Mods for now). The file is a build input only and is not published at `/store/v1/` until the catalog is signed. Media files sit under `src/assets/mods/{slug}/` as a 1600 px WebP (the recorded file, with its SHA-256), an 800 px WebP and a 1600 px JPEG. Like the other captures they are kept out of git; a missing image is skipped, and a present one must match its hash.
+
+A mod with a `package`, the id its game's store installs, also goes into `/store/{game}/catalog.json`. The Manager's store page reads it at `/store/{game}/{channel}/catalog.json` for the short text (`brief`), description, pictures and changes; Caddy answers every channel with the same file.
 
 `data/site.json` keeps its legacy gate: its `mods` and `releases` arrays stay empty.
 

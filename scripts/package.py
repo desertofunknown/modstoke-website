@@ -16,7 +16,7 @@ source = ['.gitignore','.nvmrc','README.md','package.json','data/site.json','dat
 'src/app.js','src/catalog-view.mjs','src/release-view.mjs','src/templates.mjs','src/style.css','src/favicon.svg',
 'test/catalog-view.test.mjs','test/assets.test.mjs','test/model.test.mjs','test/site.test.mjs','test/safe-files.test.mjs','test/catalog.test.mjs','test/releases.test.mjs','test/release-view.test.mjs']
 static = ['index.html','mods/index.html','tools/index.html','docs/index.html','releases/index.html','404/index.html','asset-manifest.json','release-index.json','favicon.svg']
-for image in ['assets/manager-catalog.png','assets/admin-world-preview.png']:
+for image in ['assets/manager-overview.webp','assets/admin-world-preview.png']:
     if (root/'dist'/image).is_file(): static.append(image)
 # Derive the only permitted generated asset names from source bytes; never
 # trust arbitrary paths in the output manifest.

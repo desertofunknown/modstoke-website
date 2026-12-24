@@ -12,7 +12,8 @@ export function validate(data) {
       ids.add(item.id);
     }
   }
-  if(!data.games.length || data.games.some(game => typeof game.name !== 'string' || !game.name.trim() || game.status !== 'planned')) throw Error('Invalid planned game');
+  const filled = value => typeof value === 'string' && value.trim();
+  if(!data.games.length || data.games.some(game => !['name','maker','loader'].every(key => filled(game[key])) || !Number.isInteger(game.steamAppId) || !['released','in-development'].includes(game.status))) throw Error('Invalid game');
   // Product downloads use the separate, reviewed data/releases.json adapter.
   if (data.mods.length || data.releases.length) throw new Error('Legacy site.json mods/releases must remain empty. Use data/releases.json for verified product files; see docs/architecture.md.');
   if (data.products.some(x => x.status !== 'unpublished')) throw new Error('Product publication is not configured');

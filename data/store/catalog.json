@@ -3,11 +3,23 @@
   "kind": "modstoke.store-catalog",
   "generatedUtc": "2026-11-05T00:00:00Z",
   "minManagerVersion": "0.3.0",
-  "game": {
-    "id": "sons-of-the-forest",
-    "steamAppId": 1326470,
-    "currentBuild": null
-  },
+  "games": [
+    {
+      "id": "sons-of-the-forest",
+      "steamAppId": 1326470,
+      "currentBuild": null
+    },
+    {
+      "id": "rounds",
+      "steamAppId": 1557740,
+      "currentBuild": null
+    },
+    {
+      "id": "gps5",
+      "steamAppId": 3107770,
+      "currentBuild": null
+    }
+  ],
   "publishers": [
     {
       "id": "openacai",
@@ -21,6 +33,7 @@
     {
       "id": "modstoke.client",
       "slug": "modstoke.client",
+      "game": "sons-of-the-forest",
       "name": "Modstoke Client",
       "publisher": "openacai",
       "publisherSinceUtc": "2026-10-20T00:00:00Z",
@@ -144,6 +157,7 @@
     {
       "id": "com.openacai.sotf.admin",
       "slug": "com.openacai.sotf.admin",
+      "game": "sons-of-the-forest",
       "name": "Modstoke Admin",
       "publisher": "openacai",
       "publisherSinceUtc": "2026-10-20T00:00:00Z",
@@ -239,6 +253,7 @@
     {
       "id": "modstoke.terraforming",
       "slug": "modstoke.terraforming",
+      "game": "sons-of-the-forest",
       "name": "Modstoke Terraforming",
       "publisher": "openacai",
       "publisherSinceUtc": "2026-10-20T00:00:00Z",
@@ -327,6 +342,7 @@
     {
       "id": "modstoke.virginia",
       "slug": "modstoke.virginia",
+      "game": "sons-of-the-forest",
       "name": "Modstoke Virginia",
       "publisher": "openacai",
       "publisherSinceUtc": "2026-10-20T00:00:00Z",
@@ -410,6 +426,286 @@
           "yanked": null
         }
       ]
+    },
+    {
+      "id": "gps5.performance",
+      "slug": "gps5.performance",
+      "game": "gps5",
+      "package": "performance",
+      "name": "Performance",
+      "publisher": "openacai",
+      "kind": "mod",
+      "status": "upcoming",
+      "summary": "Loads a save in under three seconds instead of 36 and cuts the wait on slow days. The game itself plays the same.",
+      "brief": "Loads a save in under three seconds instead of 36, and slow days pass faster.",
+      "description": "Performance speeds the game up without changing what it does. Saves are packed and unpacked on several threads, the map's pictures are ready before you need them, and the economy does each calculation once instead of several times.\n\nYour save is still a normal save. The game opens it without the mod.\n\n- Loading, saving and starting a new game are much shorter\n- Days pass faster, and the slowest ones most of all\n- Parts of the game's memory that aren't in use go back to Windows\n- Each part looks for the code it replaces and leaves it alone if the game has changed",
+      "category": "performance",
+      "tags": [
+        "speed",
+        "loading",
+        "saves"
+      ],
+      "fact": {
+        "value": "2.6 s",
+        "label": "to load a save that took 36 s"
+      },
+      "measured": {
+        "without": "Without",
+        "with": "With",
+        "note": "Measured on one PC (Ryzen 7 9850X3D) in a new game as the US, both with our other mods.",
+        "rows": [
+          {
+            "label": "Start to the main menu",
+            "without": "22 s",
+            "with": "13 s"
+          },
+          {
+            "label": "Loading a save",
+            "without": "36 s",
+            "with": "2.6 s"
+          },
+          {
+            "label": "From there to the map",
+            "without": "10 s",
+            "with": "1.4 s"
+          },
+          {
+            "label": "Saving",
+            "without": "32 s",
+            "with": "3 s"
+          },
+          {
+            "label": "The slowest day of an economy step",
+            "without": "15 s",
+            "with": "4 s"
+          },
+          {
+            "label": "16 days in all, with one economy step",
+            "without": "46 s",
+            "with": "18 s"
+          }
+        ]
+      },
+      "media": [],
+      "releases": []
+    },
+    {
+      "id": "gps5.interface",
+      "slug": "gps5.interface",
+      "game": "gps5",
+      "package": "interface",
+      "name": "Interface",
+      "publisher": "openacai",
+      "kind": "mod",
+      "status": "upcoming",
+      "summary": "A new look for the whole game: bars over the map, new pages for laws, budget, people and foreign policy, and a new title screen.",
+      "brief": "A new look for the whole game, with new pages for laws, budget and foreign policy.",
+      "description": "Interface replaces the bars around the map and the pages you spend your time in. Your country, the date and four key figures sit at the top. Whoever wants to see you waits on the left, with a face and the time that's left.\n\nText and icons are drawn as shapes, so they're sharp from 1024x768 to 4K.\n\n- New pages for laws, the budget, the departments, foreign policy, parties, people and the news\n- Two countries compared side by side\n- A title screen with one list, and Continue at the top\n- It's off until you turn it on in its settings",
+      "category": "interface",
+      "tags": [
+        "interface",
+        "map",
+        "keyboard"
+      ],
+      "media": [
+        {
+          "kind": "image",
+          "path": "/assets/mods/gps5.interface/compare-countries-1600.webp",
+          "sha256": "878f5d90a62e4d10d4d2a1917ef9dc2a7a39a953c325a98e5340e2a924822ea9",
+          "width": 1600,
+          "height": 900,
+          "alt": "Mexico and the United States compared side by side in the new interface",
+          "caption": "Two countries compared"
+        },
+        {
+          "kind": "image",
+          "path": "/assets/mods/gps5.interface/map-1600.webp",
+          "sha256": "89b829b972be43259a71d3e8c5deeb9394ddf0f335ba7e71e6f7097561f31fcf",
+          "width": 1600,
+          "height": 900,
+          "alt": "The map of the United States with the new bars around it",
+          "caption": "The new bars over the map"
+        },
+        {
+          "kind": "image",
+          "path": "/assets/mods/gps5.interface/letter-1600.webp",
+          "sha256": "2b8c5e3466475ed23f8ab7ce086dcce49b11e2cb6c9507e08a5152767e055ec7",
+          "width": 1600,
+          "height": 900,
+          "alt": "A letter inviting the president to a film festival, with buttons to accept or refuse",
+          "caption": "A letter"
+        },
+        {
+          "kind": "image",
+          "path": "/assets/mods/gps5.interface/diary-1600.webp",
+          "sha256": "20b56cd0da5fddf3f4884484616776c9fd894023eac42d083c4c14ba27317a26",
+          "width": 1600,
+          "height": 900,
+          "alt": "The diary for January 2024 in the new interface",
+          "caption": "The diary"
+        },
+        {
+          "kind": "image",
+          "path": "/assets/mods/gps5.interface/orders-1600.webp",
+          "sha256": "7fd2ae653f3ae760707479671c9bef2bb6163b32f8ae13436ca4e978e89fb877",
+          "width": 1600,
+          "height": 900,
+          "alt": "Troops listed on the military map with the new order buttons",
+          "caption": "Orders on the military map"
+        }
+      ],
+      "releases": []
+    },
+    {
+      "id": "gps5.world-data",
+      "slug": "gps5.world-data",
+      "game": "gps5",
+      "package": "world_data",
+      "name": "World Data",
+      "publisher": "openacai",
+      "kind": "mod",
+      "status": "upcoming",
+      "summary": "Starts a new game in the real world of January 2024, with population, migration and GDP from the UN, UNAIDS and the World Bank.",
+      "brief": "Starts a new game in the real world of January 2024, with figures from the UN.",
+      "description": "World Data puts the published figures for January 2024 into a new game: population by single year of age, births, deaths and migration from the UN, HIV and AIDS from UNAIDS, and GDP from the World Bank where the game was more than 10 % off.\n\nMigration keeps following the UN's projections as you play, and whatever your laws and wars do comes on top.\n\nIt changes new games that start on 1 January 2024. Older saves stay as they were.",
+      "category": "data",
+      "tags": [
+        "data",
+        "population",
+        "economy"
+      ],
+      "fact": {
+        "value": "50 countries",
+        "label": "had a population more than 10 % off"
+      },
+      "media": [],
+      "releases": []
+    },
+    {
+      "id": "gps5.vulkan",
+      "slug": "gps5.vulkan",
+      "game": "gps5",
+      "package": "vulkan",
+      "name": "Vulkan",
+      "publisher": "openacai",
+      "kind": "mod",
+      "status": "upcoming",
+      "summary": "Draws the game with Vulkan instead of OpenGL: smoother when time runs fast, with sharper maps and cleaner edges.",
+      "brief": "Draws the game with Vulkan: smoother when time runs fast, and with sharper maps.",
+      "description": "Vulkan draws on a thread of its own, which leaves the game's main thread more time for the simulation. The map and the globe stay sharp where you see them at a slant, and lines and edges are smooth.\n\nIt needs a graphics card with a Vulkan 1.3 driver. Without one the game uses OpenGL as before. So far it has only been played on one graphics card, so we need testers.",
+      "category": "graphics",
+      "tags": [
+        "graphics",
+        "performance",
+        "vulkan"
+      ],
+      "fact": {
+        "value": "194 fps",
+        "label": "on the map with time running fast, up from 116"
+      },
+      "measured": {
+        "without": "OpenGL",
+        "with": "Vulkan",
+        "note": "Measured on one PC with a GeForce RTX 5080 at 2560x1440, both with Performance. The main menu ran into the screen's limit of 240.",
+        "rows": [
+          {
+            "label": "Main menu",
+            "without": "185 fps",
+            "with": "240 fps"
+          },
+          {
+            "label": "Map, paused",
+            "without": "156 fps",
+            "with": "183 fps"
+          },
+          {
+            "label": "Map, time running fast",
+            "without": "116 fps",
+            "with": "194 fps"
+          },
+          {
+            "label": "Slowest frame in 100",
+            "without": "25 ms",
+            "with": "9 ms"
+          }
+        ]
+      },
+      "media": [],
+      "releases": []
+    },
+    {
+      "id": "gps5.game-fixes",
+      "slug": "gps5.game-fixes",
+      "game": "gps5",
+      "package": "game_fixes",
+      "name": "Game Fixes",
+      "publisher": "openacai",
+      "kind": "mod",
+      "status": "upcoming",
+      "summary": "Repairs mistakes in the game's code: a world market that works, GDP that stops jumping, factories that make something and wars that don't hold up the day.",
+      "brief": "Repairs the world market, GDP that jumps, idle factories and wars that hold up the day.",
+      "description": "Game Fixes repairs what goes wrong in the game's own code. Some of what it fixes:\n\n- GDP no longer jumps every two weeks, and saves are repaired when they load\n- The world market settles, so the smallest countries no longer take every shortage alone\n- New factories, wells and mines produce something\n- Companies stop hiring the same unemployed people several times over\n- Borders are as long as they really are, and so are the walls along them\n- Wars between other countries no longer hold up your game\n- Texts nobody has translated yet show in English instead of nothing",
+      "category": "fixes",
+      "tags": [
+        "fixes",
+        "economy",
+        "simulation"
+      ],
+      "fact": {
+        "value": "34 fixes",
+        "label": "to the economy, borders, wars and more"
+      },
+      "media": [],
+      "releases": []
+    },
+    {
+      "id": "gps5.text-fixes",
+      "slug": "gps5.text-fixes",
+      "game": "gps5",
+      "package": "text_fixes",
+      "name": "Text Fixes",
+      "publisher": "openacai",
+      "kind": "mod",
+      "status": "upcoming",
+      "summary": "Corrects names and labels in the game's tables, in all nine languages.",
+      "brief": "Corrects names and labels in the game's tables, in all nine languages.",
+      "description": "Names that were never translated into English, statistics with the wrong label, and \"None\" for a spot with nothing in the ground.\n\nIt has no code, only edits to the game's tables, so it's also a good first mod to look at if you want to make one.",
+      "category": "fixes",
+      "tags": [
+        "fixes",
+        "translation"
+      ],
+      "fact": {
+        "value": "9 languages",
+        "label": "with names and labels put right"
+      },
+      "media": [],
+      "releases": []
+    },
+    {
+      "id": "rounds.sibling-rivalry",
+      "slug": "rounds.sibling-rivalry",
+      "game": "rounds",
+      "package": "siblingrivalry.rounds",
+      "name": "Sibling Rivalry",
+      "publisher": "openacai",
+      "kind": "mod",
+      "status": "upcoming",
+      "summary": "Random party events, mystery crates with seven new cards, maps made of blocks, and a key for every prank you'd pull on a sibling.",
+      "brief": "Random party events, mystery crates with seven new cards, and a key for every prank.",
+      "description": "Sibling Rivalry is for playing ROUNDS with someone you like to annoy.\n\nParty mode picks a random event for each fight, the same for both of you. Mystery crates drop into the fight, and whoever breaks one keeps the card inside: a wrecking ball, a pet moon, a leash, an echo of yourself, a hive, a comet or a beanstalk.\n\nBlock World covers the maps in blocks you can dig through and build with. Then there are the pranks, each on its own key.\n\nIt only works in local games and in private games you join with a code.",
+      "category": "gameplay",
+      "tags": [
+        "party",
+        "cards",
+        "pranks"
+      ],
+      "fact": {
+        "value": "7 new cards",
+        "label": "out of mystery crates"
+      },
+      "media": [],
+      "releases": []
     }
   ],
   "revocations": []

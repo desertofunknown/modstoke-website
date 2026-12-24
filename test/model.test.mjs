@@ -10,4 +10,4 @@ test('legacy site data cannot become downloads',()=>{const d=structuredClone(sou
 test('unreviewed mods cannot become catalog entries',()=>{const d=structuredClone(source);d.mods.push({id:'mod'});assert.throws(()=>validate(d),/Legacy site.json/);});
 test('tool publication blocked until contract review',()=>{const d=structuredClone(source);d.products[0].status='released';assert.throws(()=>validate(d),/publication/);});
 test('escapes all HTML attribute delimiters',()=>assert.equal(escapeHtml('<img a="x">&\''),'&lt;img a=&quot;x&quot;&gt;&amp;&#39;'));
-test('brand and planned games require valid display metadata',()=>{for(const change of [d=>d.name='',d=>d.organization=null,d=>d.games[0].name='',d=>d.games=[]]){const d=structuredClone(source);change(d);assert.throws(()=>validate(d));}});
+test('brand and games require valid display metadata',()=>{for(const change of [d=>d.name='',d=>d.organization=null,d=>d.games[0].name='',d=>d.games[0].maker='',d=>d.games[0].status='planned',d=>d.games=[]]){const d=structuredClone(source);change(d);assert.throws(()=>validate(d));}});

@@ -6,7 +6,29 @@
     {
       "id": "sons-of-the-forest",
       "name": "Sons of the Forest",
-      "status": "planned"
+      "maker": "Endnight Games",
+      "steamAppId": 1326470,
+      "loader": "Modstoke Loader",
+      "nexusGame": "sonsoftheforest",
+      "status": "released"
+    },
+    {
+      "id": "rounds",
+      "name": "ROUNDS",
+      "maker": "Landfall",
+      "steamAppId": 1557740,
+      "loader": "BepInEx",
+      "nexusGame": null,
+      "status": "in-development"
+    },
+    {
+      "id": "gps5",
+      "name": "Geo-Political Simulator 5",
+      "maker": "Eversim",
+      "steamAppId": 3107770,
+      "loader": "Modstoke Loader",
+      "nexusGame": null,
+      "status": "in-development"
     }
   ],
   "products": [

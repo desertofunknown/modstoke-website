@@ -1,8 +1,8 @@
 # Modstoke website
 
-A community-oriented website for Modstoke, the free modding tools project by OpenACAI. Sons of the Forest is the initial game focus.
+A community-oriented website for Modstoke, the free modding tools project by OpenACAI. It covers Sons of the Forest, ROUNDS and Geo-Political Simulator 5.
 
-This repository contains the static site: the mod pages, tool overviews, guides and creator notes. It does not contain Manager, Loader, SDK or mod binaries.
+This repository contains the static site: a page per game, the mod pages, tool overviews, guides and creator notes. It does not contain Manager, Loader, SDK or mod binaries.
 
 Join the [Modstoke Discord](https://discord.gg/T2Tjh5ECS) to connect with the community. The permanent invite opens in #welcome.
 
@@ -32,7 +32,8 @@ The build writes `dist/`. Serve that directory through a web server rather than 
 
 - `src/templates.mjs`: assembles every route from the views below
 - `src/layout.mjs`: page shell, release strip, header, phone menu and footer
-- `src/home-view.mjs`, `src/mods-view.mjs`, `src/tools-view.mjs`, `src/docs-view.mjs`: page content
+- `src/home-view.mjs`, `src/games-view.mjs`, `src/mods-view.mjs`, `src/tools-view.mjs`, `src/docs-view.mjs`: page content
+- `src/game-art.mjs`: each game's emblem and scene picture; `scripts/art/`: how the drawn scenes and the share picture are made
 - `src/style.css`: site styles; `src/fonts/`: Roboto subsets (Apache 2.0, licence alongside)
 - `src/app.js`: the mod list filter
 - `src/guides-view.mjs`, `src/guides.css`: install and troubleshooting guides
@@ -43,8 +44,8 @@ The build writes `dist/`. Serve that directory through a web server rather than 
 - `src/seo.mjs`: sitemap, robots and page metadata
 - `src/i18n.mjs`, `src/lang/`: the site's text in the game's sixteen languages (see below)
 - `src/legal/<code>/`: translations of the terms, the privacy policy and the bans privacy notice, shown under a note that the English applies
-- `data/store/catalog.json`: the mods, in the store catalog format shared with the Manager
-- `data/site.json`: brand and game metadata
+- `data/store/catalog.json`: the mods of every game, in the store catalog format shared with the Manager
+- `data/site.json`: brand, and the games in the order they're shown
 - `data/releases.json`: reviewed product download selection
 - `deploy/caddy/modstoke.caddy`: the site's Caddy block
 - `scripts/`: build, local server, packaging and checks
@@ -53,7 +54,7 @@ The build writes `dist/`. Serve that directory through a web server rather than 
 
 ## Languages
 
-Every page is built once per language: English at `/`, the others under their own folder (`/fr/hosting/`, `/zh-hans/`). The text lives in `src/lang/<code>.json`, in the same format as the Modstoke Loader's and the panel's language files: nested keys, `{name}` placeholders, counted text as an object of plural forms (`one`, `few`, `many`, `other`), and `_` keys or whole-line `//` comments for notes. `en.json` is the source; a key missing from another language shows in English, and a key missing from English stops the build. Text that comes from the data files is translated in the same file and shows in English until it is: mods under `catalog.<mod id>` (`summary`, `description`, `inTesting`, `changelog.<version>`, and `media.<picture file>.alt` / `caption`), release notes under `releaseNotes.<release id>`, and the Docs topics under `knowledge.topics.<topic id>` (`facts` one per line).
+Every page is built once per language: English at `/`, the others under their own folder (`/fr/hosting/`, `/zh-hans/`). The text lives in `src/lang/<code>.json`, in the same format as the Modstoke Loader's and the panel's language files: nested keys, `{name}` placeholders, counted text as an object of plural forms (`one`, `few`, `many`, `other`), and `_` keys or whole-line `//` comments for notes. `en.json` is the source; a key missing from another language shows in English, and a key missing from English stops the build. Text that comes from the data files is translated in the same file and shows in English until it is: mods under `catalog.<mod id>` (`summary`, `description`, `inTesting`, `changelog.<version>`, `fact.value` / `label`, `measured.with` / `without` / `note` / `rows.<row, from 0>`, and `media.<picture file>.alt` / `caption`), release notes under `releaseNotes.<release id>`, and the Docs topics under `knowledge.topics.<topic id>` (`facts` one per line).
 
 To fix a translation, edit its file and rebuild. To add a language, add it to `LANGUAGES` in `src/i18n.mjs`, write its file and add its locale to `LOCALES` in `src/seo.mjs`.
 
@@ -61,7 +62,7 @@ To fix a translation, edit its file and rebuild. To add a language, add it to `L
 
 ## Publication state
 
-Product downloads use the validated `data/releases.json` adapter; it currently selects Manager 0.3.0 and Loader 0.4.1-net11-preview. Mods are listed from `data/store/catalog.json` and download from Nexus Mods until the store can host signed packages. The legacy `mods` and `releases` arrays in `data/site.json` stay empty. A screenshot of a desktop catalog is not an approval to copy those entries or distribute their files.
+Product downloads use the validated `data/releases.json` adapter; it currently selects Manager 0.3.0 and Loader 0.4.1-net11-preview. Mods are listed from `data/store/catalog.json` and download from Nexus Mods until the store can host signed packages. A mod with the status `upcoming` is shown as in development, without a version or a download. The legacy `mods` and `releases` arrays in `data/site.json` stay empty. A screenshot of a desktop catalog is not an approval to copy those entries or distribute their files.
 
 The SDK interfaces live with the Loader. A Loader release is selected only when one ZIP contains the Loader and SDK (and the client companion, if one is bundled), with its per-file manifest and package inventory. Admin has a public repository with project documentation; its source import is pending, and there is no downloadable Admin package here. See [release publication](docs/release-publication.md) for the exact file, index and verification gates.
 
@@ -73,7 +74,8 @@ Screenshot binaries are excluded from the public source bundle. The site builds 
 
 For an authorized visual preview, optional captures can be supplied at:
 
-- `src/assets/manager-catalog.webp`, with `-1200` and `-800` sizes (or `.png`)
+- `src/assets/manager-overview.webp`, with an `-800` size
+- `src/assets/games/`, the scene of each game that has no capture of its own
 - `src/assets/admin-world-preview.webp`, with `-1200` and `-800` sizes (or `.png`)
 
 Review the complete image for account names, player identifiers, credentials and private desktop content before adding it. The existing captions distinguish a development capture from a released product; do not remove those qualifications without checking the facts. Merely adding an image locally does not authorize publishing it.

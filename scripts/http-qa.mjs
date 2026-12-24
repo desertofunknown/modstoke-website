@@ -9,13 +9,14 @@ try {
  const js=html.match(/src="(\/app\.[a-f0-9]{16}\.js)"/)[1];
  const storeCatalog=JSON.parse(await (await import('node:fs/promises')).readFile(new URL('../data/store/catalog.json',import.meta.url),'utf8'));
  const modRoutes=storeCatalog.mods.map(mod=>`/mods/${mod.slug}/`);
- for(const route of ['/','/mods/',...modRoutes,'/tools/','/docs/','/releases/','/servers/','/hosting/','/support/',css,js,'/asset-manifest.json','/release-index.json','/favicon.svg','/fonts/roboto-400.woff2']){
+ for(const route of ['/','/sons-of-the-forest/','/rounds/','/gps5/','/mods/',...modRoutes,'/tools/','/docs/','/releases/','/servers/','/hosting/','/support/',css,js,'/asset-manifest.json','/release-index.json','/favicon.svg','/fonts/roboto-400.woff2']){
   const res=await fetch('http://127.0.0.1:4175'+route);assert.equal(res.status,200,route);
   assert.equal(res.headers.get('x-content-type-options'),'nosniff');
   assert.ok(res.headers.get('content-security-policy'));
  }
  for(const route of [css,js]) {const res=await fetch('http://127.0.0.1:4175'+route);assert.equal(res.headers.get('cache-control'),'public, max-age=31536000, immutable');}
  assert.equal((await fetch('http://127.0.0.1:4175/')).headers.get('cache-control'),'no-cache');
+ for(const game of ['gps5','rounds']){const list=await (await fetch(`http://127.0.0.1:4175/store/${game}/catalog.json`)).json();for(const mod of list.mods)for(const path of [mod.page,...mod.media.map(item=>item.path)])assert.equal((await fetch('http://127.0.0.1:4175'+path)).status,200,path);}
  const releases=await (await fetch('http://127.0.0.1:4175/release-index.json')).json();
  assert.equal(releases.schema,1);
  assert.ok(Array.isArray(releases.releases));

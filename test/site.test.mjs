@@ -9,7 +9,8 @@ const root = new URL('../',import.meta.url);
 const build = spawnSync(process.execPath,['scripts/build.mjs'],{cwd:root,encoding:'utf8'});
 assert.equal(build.status,0,build.stderr);
 const catalog=JSON.parse(await readFile(new URL('../data/store/catalog.json',import.meta.url),'utf8'));
-const english=['index.html','mods/index.html',...catalog.mods.map(mod=>`mods/${mod.slug}/index.html`),'tools/index.html','docs/index.html','releases/index.html','servers/index.html','hosting/index.html','support/index.html','404/index.html'];
+const site=JSON.parse(await readFile(new URL('../data/site.json',import.meta.url),'utf8'));
+const english=['index.html',...site.games.map(game=>`${game.id}/index.html`),'mods/index.html',...catalog.mods.map(mod=>`mods/${mod.slug}/index.html`),'tools/index.html','docs/index.html','releases/index.html','servers/index.html','hosting/index.html','support/index.html','404/index.html'];
 // Every page is built once per language, English at the root and the others in a folder each.
 const languages=[['','en'],...LANGUAGES.filter(l=>l.slug).map(l=>[l.slug+'/',l.code])];
 const pages=languages.flatMap(([folder])=>english.map(page=>folder+page));
@@ -28,6 +29,8 @@ test('all pages contain accessible navigation and unique main heading',async()=>
  }
 });
 test('all local links and fragments resolve',async()=>{
+ const files=new Map();
+ const read=target=>{if(!files.has(target))files.set(target,readFile(resolve(fileURLToPath(root),'dist','.'+target),'utf8'));return files.get(target);};
  for(const page of pages){
   const html=await readFile(new URL('../dist/'+page,import.meta.url),'utf8');
   for(const [,href] of html.matchAll(/href="([^"]+)"/g)){
@@ -36,7 +39,7 @@ test('all local links and fragments resolve',async()=>{
    if(url.origin==='https://modstoke.com') url.host='example.invalid';
    else if(url.origin!=='https://example.invalid') continue;
    const target=url.pathname.endsWith('/')?url.pathname+'index.html':url.pathname;
-   const contents=await readFile(resolve(fileURLToPath(root),'dist','.'+target),'utf8');
+   const contents=await read(target);
    if(url.hash) assert.ok(contents.includes(`id="${url.hash.slice(1)}"`),`${page}: ${href}`);
   }
  }
@@ -88,16 +91,14 @@ test('fresh output excludes stale files and preserves their bytes outside publis
  assert.equal(preserved,true);
 });
 
-test('selected product screenshots are copied unchanged with truthful captions',async()=>{
- for(const name of ['manager-catalog.png']){
+test('the Manager screenshot is copied unchanged',async()=>{
+ for(const name of ['manager-overview.webp']){
   let source;
   try { source=await readFile(new URL('../src/assets/'+name,import.meta.url)); }
   catch(error){if(error.code==='ENOENT')continue;throw error;}
   const output=await readFile(new URL('../dist/assets/'+name,import.meta.url));
   assert.deepEqual(output,source);
  }
- const home=await readFile(new URL('../dist/index.html',import.meta.url),'utf8');
- if(home.includes('manager-catalog.png')) assert.match(home,/come from SOTF Mods, not from this site/);
 });
 
 test('all pages reference exact content-hashed assets and no unversioned files',async()=>{
