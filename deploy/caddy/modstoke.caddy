@@ -49,9 +49,19 @@ modstoke.com {
 		header Content-Type "application/octet-stream"
 		file_server
 	}
-	@storeIndex path_regexp ^/store/[a-z][a-z0-9-]{0,31}/index\.json$
+	# Sons of the Forest and the Manager are at /store/<channel>/, the other games at /store/<game>/<channel>/.
+	# Every name is spelled out, so the old lists in a channel's history folder stay private.
+	@storeIndex path_regexp ^/store/(?:(?:(?:gps5|rounds)/)?(?:dev|test|stable)/index|(?:dev|test|stable)/manager)\.json$
 	handle @storeIndex {
 		root * /srv/www/modstoke/files
+		header Cache-Control "no-cache"
+		file_server
+	}
+	# How a game's mods are shown is part of the site and the same for every channel.
+	@storeCatalog path_regexp game ^/store/(gps5|rounds)/(?:dev|test|stable)/catalog\.json$
+	handle @storeCatalog {
+		rewrite * /store/{re.game.1}/catalog.json
+		root * /srv/www/modstoke/current
 		header Cache-Control "no-cache"
 		file_server
 	}
