@@ -1,17 +1,31 @@
 {
   "_about": "modstoke.com 的文字（繁體中文，臺灣用語）。由 en.json 翻譯而來，歡迎母語人士審校。{ } 中的內容由網站填入，請保持原樣。",
   "seo": {
-    "home": {
-      "title": "Modstoke：Sons of the Forest 模組、模組管理器與 Loader",
-      "description": "免費的 Sons of the Forest 模組，以及執行它們的工具：Windows 版 Modstoke Manager、Modstoke Loader，還有 Client、Admin、Terraforming、Virginia 等模組。"
+    "front": {
+      "title": "Modstoke：Sons of the Forest、ROUNDS 和 GPS5 模組",
+      "description": "OpenACAI 推出的免費模組與工具：Windows 版 Modstoke Manager、我們的載入器，以及 Sons of the Forest、ROUNDS 和 Geo-Political Simulator 5 的模組。"
     },
-    "mods": {
-      "title": "Sons of the Forest 模組 | Modstoke",
-      "description": "Sons of the Forest 的 Modstoke 模組：Client（平板、無人機和 Kestrel 飛機）、主機用的 Admin、Terraforming 和 Virginia。版本、需求與多人遊戲說明。"
+    "store": {
+      "title": "Sons of the Forest、ROUNDS 和 GPS5 模組 | Modstoke",
+      "description": "Modstoke 的模組全都在這裡，依遊戲分類：能做什麼、需要什麼、朋友要不要裝，還有哪些仍在開發中。"
+    },
+    "games": {
+      "sons-of-the-forest": {
+        "title": "Sons of the Forest 模組、模組管理器與載入器 | Modstoke",
+        "description": "Sons of the Forest 免費模組：附平板、無人機和 Kestrel 飛機的 Client、主機管理工具 Admin、Terraforming、Virginia，還有 Modstoke Manager 和 Modstoke Loader。"
+      },
+      "rounds": {
+        "title": "ROUNDS 模組 | Modstoke",
+        "description": "OpenACAI 的 ROUNDS 模組。Sibling Rivalry 開發中，有派對事件、神祕箱和七張新卡牌。"
+      },
+      "gps5": {
+        "title": "Geo-Political Simulator 5 模組與模組載入器 | Modstoke",
+        "description": "開發中的 Geo-Political Simulator 5 模組與載入器：讀取更快、Vulkan 繪圖、全新介面、現實世界資料，外加數十項修正。"
+      }
     },
     "tools": {
-      "title": "Sons of the Forest 的 Modstoke Manager、Loader 與 SDK",
-      "description": "下載 Windows 版 Modstoke Manager，把 Modstoke Loader 裝進 Sons of the Forest，再用隨附的 SDK 開發模組。"
+      "title": "Modstoke Manager、Loader 與 SDK | Modstoke",
+      "description": "下載 Windows 版 Modstoke Manager，幫 Sons of the Forest 裝上 Modstoke Loader，用它的 SDK 開發模組，並看看 ROUNDS 和 GPS5 用什麼載入模組。"
     },
     "docs": {
       "title": "給玩家與模組作者的 Modstoke 文件",
@@ -35,20 +49,20 @@
     },
     "notFound": {
       "title": "找不到頁面 | Modstoke",
-      "description": "找不到這個頁面。回到 Modstoke，看看 Sons of the Forest 的模組、工具與指南。"
+      "description": "找不到這個頁面。回 Modstoke 看看模組、工具和指南吧。"
     },
     "pageTitle": "{page} | Modstoke",
-    "imageAlt": "Modstoke，Sons of the Forest 的模組與工具",
-    "organization": "OpenACAI 為 Sons of the Forest 打造的免費模組工具與社群。"
+    "familyImageAlt": "Modstoke：Sons of the Forest、ROUNDS 和 Geo-Political Simulator 5 的免費模組",
+    "family": "Sons of the Forest、ROUNDS 和 Geo-Political Simulator 5 的免費模組與模組工具，由 OpenACAI 製作。"
   },
   "nav": {
+    "games": "遊戲",
     "mods": "模組",
     "tools": "工具",
     "servers": "伺服器",
     "hosting": "代管",
     "guides": "指南",
-    "docs": "文件",
-    "releases": "發布"
+    "docs": "文件"
   },
   "layout": {
     "skip": "跳到內容",
@@ -64,7 +78,7 @@
     "translated": "譯自英文，歡迎到我們的 Discord 指正。"
   },
   "footer": {
-    "about": "Sons of the Forest 的免費模組與工具，由非營利組織 OpenACAI 製作，是其透過遊戲促進心理健康與社交連結的計畫 {gamhon} 的一部分。與 Endnight Games 無關。",
+    "family": "Sons of the Forest、ROUNDS 和 Geo-Political Simulator 5 的免費模組與工具，由非營利組織 OpenACAI 製作，是其透過遊戲促進心理健康與社交連結的計畫 {gamhon} 的一部分。與 Endnight Games、Landfall、Eversim 無關，也未獲其認可。",
     "label": "頁尾",
     "play": "遊玩",
     "build": "開發",
@@ -108,16 +122,12 @@
   },
   "home": {
     "hero": {
-      "alt": "傍晚的光線灑在島上松林之上的雪峰",
       "title": "像遊戲本身一樣自然的模組。",
-      "lede": "Modstoke 是一個模組載入器、一個桌面管理器，以及目前四個我們自己做的模組：Client、Admin、Terraforming 和 Virginia。全部免費，由非營利組織 OpenACAI 製作。",
       "download": "下載 Manager {version}",
-      "seeMods": "看看模組",
       "file": "Windows · {size}",
       "fileSigned": "Windows · {size} · OpenACAI 簽章"
     },
     "mods": {
-      "title": "我們的模組",
       "all": "所有模組"
     },
     "setup": {
@@ -135,9 +145,7 @@
         "body": "大多數人會想要 Client。如果你要開伺服器，再加上 Admin。"
       },
       "backup": "先備份你的存檔。{guide}會一步步帶你完成。",
-      "guideLink": "安裝指南",
-      "shotAlt": "Modstoke Manager 顯示 Sons of the Forest 的模組清單",
-      "shotCaption": "Manager 的模組清單。所示項目來自 SOTF Mods，而不是本站。"
+      "guideLink": "安裝指南"
     },
     "releases": {
       "title": "最新發布",
@@ -154,6 +162,110 @@
       "browse": "瀏覽伺服器",
       "join": "加入 Discord"
     }
+  },
+  "front": {
+    "lede": "免費模組，加上執行模組的工具，目前支援三款遊戲。挑你玩的那款吧。",
+    "store": "瀏覽所有模組",
+    "pick": "選擇你的遊戲",
+    "ready": "現在就能玩",
+    "works": "開發中",
+    "worksNote": "這些還沒推出。測試版消息會最先在 {discord} 公布。",
+    "manager": {
+      "title": "一個 Manager，每款遊戲都有自己的工作區",
+      "what": "Manager 會透過 Steam 找到你的遊戲，裝好各自需要的載入器，並把它們的模組分開管理。",
+      "now": "現在能下載的版本支援 Sons of the Forest。ROUNDS 和 Geo-Political Simulator 5 會在下一版加入。",
+      "more": "認識 Manager",
+      "shotAlt": "Modstoke Manager 中 Sons of the Forest 的總覽頁面"
+    }
+  },
+  "games": {
+    "seeMods": {
+      "other": "查看 {count} 個模組"
+    },
+    "notAffiliated": "與 {maker} 無關，也未獲其認可。{game} 歸其權利人所有。",
+    "world": {
+      "title": "和別人一起玩",
+      "find": {
+        "title": "找伺服器",
+        "body": "主機方選擇公開的世界，以及每個世界需要的模組。"
+      },
+      "rent": {
+        "title": "租用伺服器",
+        "body": "專用伺服器，Loader 和我們的模組裝好即可用。即將開放。"
+      },
+      "guides": {
+        "title": "看指南",
+        "body": "怎麼安裝 Manager，以及模組出問題時該怎麼辦。"
+      }
+    },
+    "sons-of-the-forest": {
+      "alt": "傍晚的光線灑在島上松林之上的雪峰",
+      "lede": "開小飛機繞著島飛、往地下挖，或是把和朋友一起玩的世界管得好好的。這些都靠 Modstoke Loader 執行，Manager 會幫你裝好。"
+    },
+    "rounds": {
+      "alt": "兩個圓滾滾的角色在浮空平台間對轟",
+      "lede": "隨機派對事件、神祕箱，還有原版沒有的卡牌。我們的第一個 ROUNDS 模組正在開發中。",
+      "points": {
+        "title": "運作方式",
+        "1": {
+          "title": "載入交給 BepInEx",
+          "body": "ROUNDS 模組本來就在用它，不必再學新的載入器。"
+        },
+        "2": {
+          "title": "其他交給 Manager",
+          "body": "開關模組、查看記錄檔，要帶模組或不帶模組啟動 ROUNDS 都行。這些功能會在下一版推出。"
+        },
+        "3": {
+          "title": "只跟朋友玩",
+          "body": "Sibling Rivalry 只在本機遊戲和用代碼加入的私人遊戲裡運作，絕不會用在陌生人身上。"
+        }
+      }
+    },
+    "gps5": {
+      "alt": "黃昏時從太空看地球，各國首都之間有線條相連",
+      "lede": "幾秒就能讀完存檔、新遊戲從 2024 年 1 月的現實世界開局，還有全新介面。這些由我們自製的載入器帶進遊戲，完全不改任何遊戲檔案。",
+      "points": {
+        "title": "專為這款遊戲打造的載入器",
+        "1": {
+          "title": "遊戲本體維持原樣",
+          "body": "載入器不會更動遊戲內建的任何檔案。刪掉它就恢復原狀，存檔兩種情況都能用。"
+        },
+        "2": {
+          "title": "模組共用資料表",
+          "body": "多個模組修改同一份資料時，變更會合併。如果兩個模組改到同一格，以後載入的為準，記錄檔裡會寫明。"
+        },
+        "3": {
+          "title": "自己動手做",
+          "body": "可以用 C# 或 C++ 寫模組，也可以完全不寫程式，只替換檔案或修補資料表。"
+        },
+        "4": {
+          "title": "當機有跡可循",
+          "body": "會留下記錄檔和當機報告，方便找出問題並修好。"
+        }
+      }
+    }
+  },
+  "store": {
+    "lede": "我們做的所有東西，涵蓋支援的每款遊戲。等 Modstoke 商店開放後，其他作者的模組也會列在這裡，並由 Manager 幫你安裝。",
+    "byGame": "依遊戲瀏覽",
+    "allGames": "所有遊戲",
+    "game": "遊戲",
+    "inDevelopment": "開發中",
+    "ready": {
+      "other": "{count} 個模組，現在就能玩"
+    },
+    "state": {
+      "any": "任何狀態",
+      "ready": "可下載"
+    },
+    "follow": "到 Discord 追蹤消息",
+    "notOut": "目前還沒有東西可下載。測試版消息會最先在我們的 Discord 公布。",
+    "upcomingMeta": "開發中 · 作者 OpenACAI",
+    "measured": "實測改善",
+    "was": "原本是 {value}",
+    "allFigures": "所有數據",
+    "noMatch": "沒有符合的模組。",
+    "clear": "清除篩選"
   },
   "hosting": {
     "eyebrow": "伺服器代管",
@@ -362,7 +474,7 @@
   "tools": {
     "eyebrow": "工具",
     "title": "Manager、Loader 與 SDK",
-    "lede": "玩家需要 Manager 和 Loader。模組作者以 SDK 為基礎開發，SDK 隨 Loader 一起提供。",
+    "lede": "Manager 幫你管理模組，每款遊戲各有一個載入器負責執行。模組作者以 SDK 為基礎開發，SDK 隨 Loader 一起提供。",
     "installGuide": "安裝指南",
     "trailer": {
       "watch": "在 YouTube 上觀看 {name} 預告片",
@@ -376,12 +488,13 @@
       "preview": "預覽版"
     },
     "manager": {
-      "what": "一款管理 Sons of the Forest 模組的 Windows 應用程式。它會找到你的遊戲、安裝 Loader，並把你的模組集中在一處。你可以在其中瀏覽 SOTF Mods 和 Nexus Mods，找一台伺服器加入，或是架設你自己的專用伺服器。",
+      "what": "一款把模組集中管理的 Windows 應用程式。目前的版本支援 Sons of the Forest：它會找到你的遊戲、安裝 Loader，還能讓你瀏覽 SOTF Mods 和 Nexus Mods、找伺服器加入，或自己架一台。",
       "store": "等 Modstoke 商店開放後，你會透過 Manager 從中安裝：在解壓縮任何內容之前，它都會對照已簽章的目錄檢查每個檔案。",
-      "download": "下載 Manager"
+      "download": "下載 Manager",
+      "next": "ROUNDS 和 Geo-Political Simulator 5 會在下一版加入，各有自己的工作區。"
     },
     "loader": {
-      "what": "每個 Modstoke 模組背後的載入器。裝一次，再加入你想要的模組。它會在標題畫面和暫停畫面加上「Mods」選單，每個模組的設定都在那裡，並且自帶它所需的 .NET 執行環境。",
+      "what": "Sons of the Forest 的每個 Modstoke 模組都靠這個載入器執行。裝一次，再加入你想要的模組就好。它會在標題畫面和暫停畫面加上「Mods」選單，每個模組的設定都在那裡，並且自帶它所需的 .NET 執行環境。",
       "legacy": "較早的 RedLoader 和 BepInEx 模組可以繼續與它一起使用。",
       "onReleases": "發布頁上的 Loader",
       "nexus": "Nexus 頁面",
@@ -389,9 +502,14 @@
       "shotCaption": "Loader 為遊戲加入的「Mods」選單"
     },
     "sdk": {
-      "what": "模組所依據的介面。它們包含在 Loader 裡，所以沒有需要另外下載的東西：在你的專案中參照 Loader 組件，並用與玩家相同版本的 Loader 來測試。",
+      "what": "Sons of the Forest 模組所依據的介面。它們包含在 Loader 裡，所以沒有需要另外下載的東西：在你的專案中參照 Loader 組件，並用與玩家相同版本的 Loader 來測試。",
       "notes": "{notes}介紹了套件的結構、資訊清單，以及如何在遊戲的另一份副本上測試。",
       "notesLink": "作者說明"
+    },
+    "others": {
+      "title": "其他遊戲的載入器",
+      "rounds": "我們的 ROUNDS 模組執行在 BepInEx 上，這是 ROUNDS 模組本來就在用的載入器，由 BepInEx 團隊製作。",
+      "gps5": "這款遊戲的載入器是我們自己寫的。它不會改動任何遊戲檔案，C#、C++ 或完全不寫程式的模組都能載入。"
     }
   },
   "guides": {
@@ -728,16 +846,11 @@
     },
     "list": {
       "title": "模組",
-      "lede": "這些是我們自己做的模組。它們都執行在 Modstoke Loader 上，目前需要從 Nexus Mods 下載。等 Modstoke 商店開放後，Manager 會替你安裝它們，其他作者的模組也會列在這裡。",
       "search": "搜尋模組",
-      "anyMultiplayer": "任何多人遊戲方式",
+      "anyMultiplayer": "任何連線方式",
       "count": {
         "other": "{count} 個模組"
-      },
-      "note": "這裡的每個模組都需要{loader}。{guide}介紹了如何用 Manager 來安裝它。",
-      "installGuide": "安裝指南",
-      "details": "詳細資料",
-      "nexusPage": "Nexus 頁面"
+      }
     },
     "page": {
       "breadcrumb": "導覽路徑",
@@ -842,8 +955,8 @@
     },
     "project": {
       "title": "關於專案",
-      "about": "Modstoke 是非營利組織 OpenACAI 的模組專案。它包括一個模組載入器、一個桌面管理器，以及一批 Sons of the Forest 的模組，在 Discord 上還有圍繞它們的社群。一切都是免費的，使用本站不需要帳號。",
-      "endnight": "我們與 Endnight Games 沒有關係。請不要把 Modstoke 的問題拿去找他們的客服。"
+      "about": "Modstoke 是非營利組織 OpenACAI 的模組專案。我們為 Sons of the Forest、ROUNDS 和 Geo-Political Simulator 5 製作模組管理器、載入器和模組，在 Discord 上還有圍繞它們的社群。一切都是免費的，使用本站不需要帳號。",
+      "endnight": "我們與 Endnight Games、Landfall、Eversim 沒有關係。請不要把 Modstoke 的問題拿去找他們的客服。"
     },
     "players": {
       "title": "給玩家",
@@ -889,7 +1002,8 @@
       "releases": "{releases}頁面上的每個發布版本都列出版本號、更新內容、相容性、大小和 SHA-256，這樣你可以核對下載的檔案就是我們發布的那個。",
       "releasesLink": "發布",
       "checksum": "檢查碼只能告訴你位元組一致，不能證明是誰發布的。Modstoke 商店將為此加入簽章，這樣 Manager 就可以拒絕任何不是由我們或經過審核的作者發布的內容。"
-    }
+    },
+    "scope": "目前內容全是關於 Sons of the Forest。ROUNDS 和 Geo-Political Simulator 5 的說明會隨它們的模組一起推出。"
   },
   "knowledge": {
     "sdkEyebrow": "SDK 開發",
@@ -1312,6 +1426,108 @@
               }
             }
           }
+        }
+      }
+    },
+    "gps5": {
+      "performance": {
+        "summary": "讀檔從 36 秒縮短到 3 秒內，推進慢的那幾天也不用等那麼久。遊戲玩起來完全一樣。",
+        "description": "Performance 讓遊戲跑得更快，但不改變遊戲的行為。存檔的壓縮和解壓縮分散到多個執行緒，地圖圖片在用到之前就準備好，經濟系統的每項計算只做一次，不再重複好幾遍。\n\n你的存檔還是一般存檔，不裝模組也打得開。\n\n- 讀檔、存檔和開新遊戲快很多\n- 日期推進更快，最慢的那些日子改善最多\n- 遊戲中沒在用的記憶體會還給 Windows\n- 每個部分都會先檢查要取代的程式碼，如果遊戲有改動就不去碰它",
+        "fact": {
+          "value": "2.6 秒",
+          "label": "就讀完原本要 36 秒的存檔"
+        },
+        "measured": {
+          "without": "未安裝",
+          "with": "已安裝",
+          "note": "在一台 PC（Ryzen 7 9850X3D）上以美國開新遊戲測得，兩次都裝了我們的其他模組。",
+          "rows": {
+            "0": "啟動到主選單",
+            "1": "讀取存檔",
+            "2": "讀檔後進入地圖",
+            "3": "存檔",
+            "4": "經濟結算中最慢的一天",
+            "5": "共 16 天，含一次經濟結算"
+          }
+        }
+      },
+      "interface": {
+        "summary": "整個遊戲換新裝：地圖上的資訊列，法律、預算、人物和外交的新頁面，還有新的標題畫面。",
+        "description": "Interface 換掉了地圖周圍的資訊列，以及你常待的那些頁面。你的國家、日期和四項關鍵數據顯示在最上方。想見你的人排在左側，附上臉孔和剩餘時間。\n\n文字和圖示都以圖形方式繪製，從 1024x768 到 4K 都很清晰。\n\n- 法律、預算、各部會、外交、政黨、人物和新聞的新頁面\n- 兩個國家並排比較\n- 標題畫面只有一排選項，「繼續」放在最上面\n- 預設關閉，要到它的設定裡開啟",
+        "media": {
+          "compare-countries": {
+            "alt": "新介面中並排比較的墨西哥和美國",
+            "caption": "兩國比較"
+          },
+          "map": {
+            "alt": "美國地圖和周圍的新資訊列",
+            "caption": "地圖上的新資訊列"
+          },
+          "letter": {
+            "alt": "一封邀請總統出席影展的信，附接受和拒絕按鈕",
+            "caption": "信件"
+          },
+          "diary": {
+            "alt": "新介面中 2024 年 1 月的行程表",
+            "caption": "行程表"
+          },
+          "orders": {
+            "alt": "軍事地圖上列出的部隊和新的命令按鈕",
+            "caption": "在軍事地圖上下令"
+          }
+        }
+      },
+      "world-data": {
+        "summary": "讓新遊戲從 2024 年 1 月的現實世界開局，人口、移民和 GDP 資料來自聯合國、UNAIDS 和世界銀行。",
+        "description": "World Data 把 2024 年 1 月的公開數據放進新遊戲：聯合國的逐歲人口、出生、死亡和移民資料，UNAIDS 的 HIV 與愛滋病資料，以及在遊戲原值偏差超過 10% 之處採用世界銀行的 GDP。\n\n遊戲進行時，移民會持續依照聯合國的推估發展，你的法律和戰爭造成的影響再疊加上去。\n\n它只會改變從 2024 年 1 月 1 日開局的新遊戲。舊存檔維持原樣。",
+        "fact": {
+          "value": "50 個國家",
+          "label": "的人口原本偏差超過 10%"
+        }
+      },
+      "vulkan": {
+        "summary": "改用 Vulkan 取代 OpenGL 繪製遊戲：時間快轉時更順，地圖更清晰，邊緣更乾淨。",
+        "description": "Vulkan 用自己的執行緒繪圖，讓遊戲主執行緒有更多時間跑模擬。斜看地圖和地球儀時依然清晰，線條和邊緣也很平滑。\n\n需要顯示卡有支援 Vulkan 1.3 的驅動程式。沒有的話，遊戲照舊使用 OpenGL。目前只在一張顯示卡上玩過，所以我們需要測試者。",
+        "fact": {
+          "value": "194 fps",
+          "label": "時間快轉時的地圖幀率，原本是 116"
+        },
+        "measured": {
+          "without": "OpenGL",
+          "with": "Vulkan",
+          "note": "在一台配備 GeForce RTX 5080 的 PC 上以 2560x1440 測得，兩次都裝了 Performance。主選單頂到了螢幕上限 240。",
+          "rows": {
+            "0": "主選單",
+            "1": "地圖（暫停）",
+            "2": "地圖（時間快轉）",
+            "3": "每 100 幀中最慢的一幀"
+          }
+        }
+      },
+      "game-fixes": {
+        "summary": "修正遊戲程式碼的錯誤：世界市場正常運作、GDP 不再亂跳、工廠真的有產出，戰爭也不再拖住日期推進。",
+        "description": "Game Fixes 修正遊戲本身程式碼的問題。部分修正內容：\n\n- GDP 不再每兩週跳動一次，存檔會在讀取時修復\n- 世界市場趨於穩定，最小的國家不必再獨自承擔所有短缺\n- 新的工廠、油井和礦場會有產出\n- 公司不再把同一批失業者重複僱用好幾次\n- 邊界長度符合實際，沿著邊界的圍牆也一樣\n- 其他國家之間的戰爭不再卡住你的遊戲\n- 還沒人翻譯的文字會顯示英文，而不是一片空白",
+        "fact": {
+          "value": "34 項修正",
+          "label": "涵蓋經濟、邊界、戰爭等"
+        }
+      },
+      "text-fixes": {
+        "summary": "修正遊戲資料表中的名稱和標籤，九種語言全包。",
+        "description": "從沒翻成英文的名稱、標籤標錯的統計數據，還有地底下什麼都沒有的地點卻顯示「None」。\n\n它沒有任何程式碼，只是修改遊戲的資料表，所以如果你想做模組，拿它當第一個參考也很適合。",
+        "fact": {
+          "value": "9 種語言",
+          "label": "的名稱和標籤已修正"
+        }
+      }
+    },
+    "rounds": {
+      "sibling-rivalry": {
+        "summary": "隨機派對事件、裝著七張新卡牌的神祕箱、方塊組成的地圖，還有各種想拿來整兄弟姊妹的惡作劇，一招一個按鍵。",
+        "description": "Sibling Rivalry 是拿來跟你喜歡鬧的人一起玩 ROUNDS 用的。\n\n派對模式會幫每場對戰隨機挑一個事件，兩邊條件相同。神祕箱會掉進戰場，誰打破就拿走裡面的卡牌：拆除鐵球、寵物月亮、牽繩、你自己的分身、蜂巢、彗星或魔豆藤。\n\n方塊世界讓地圖蓋滿方塊，你可以挖穿它們，也可以拿來蓋東西。另外還有各種惡作劇，每個都有自己的按鍵。\n\n它只在本機遊戲和用代碼加入的私人遊戲裡運作。",
+        "fact": {
+          "value": "7 張新卡牌",
+          "label": "從神祕箱開出"
         }
       }
     }

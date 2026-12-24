@@ -1,17 +1,31 @@
 {
   "_about": "modstoke.com metinleri, Türkçe. en.json'dan çevrildi; ana dili Türkçe olanların düzeltmeleri memnuniyetle karşılanır. {Süslü parantez} içindeki metinleri site doldurur, olduğu gibi kalmalıdır.",
   "seo": {
-    "home": {
-      "title": "Modstoke: Sons of the Forest modları, mod yöneticisi ve Loader",
-      "description": "Sons of the Forest için ücretsiz modlar ve onları çalıştıracak araçlar: Windows için Modstoke Manager, Modstoke Loader ve Client, Admin, Terraforming, Virginia gibi modlar."
+    "front": {
+      "title": "Modstoke: Sons of the Forest, ROUNDS ve GPS5 modları",
+      "description": "OpenACAI'den ücretsiz modlar ve araçlar: Windows için Modstoke Manager, yükleyicilerimiz ve Sons of the Forest, ROUNDS, Geo-Political Simulator 5 modları."
     },
-    "mods": {
-      "title": "Sons of the Forest Modları | Modstoke",
-      "description": "Sons of the Forest için Modstoke modları: Client (tablet, drone ve Kestrel uçağı), Admin host araçları, Terraforming ve Virginia. Sürümler, gereksinimler ve çok oyunculu notları."
+    "store": {
+      "title": "Sons of the Forest, ROUNDS ve GPS5 modları | Modstoke",
+      "description": "Tüm Modstoke modları oyun oyun tek yerde: ne yapıyor, ne gerektiriyor, arkadaşlarında da olması lazım mı ve neler hâlâ geliştiriliyor."
+    },
+    "games": {
+      "sons-of-the-forest": {
+        "title": "Sons of the Forest modları, mod yöneticisi, Loader | Modstoke",
+        "description": "Ücretsiz Sons of the Forest modları: tablet, dron ve Kestrel uçağıyla Client, host araçları Admin, Terraforming, Virginia, ayrıca Modstoke Manager ve Loader."
+      },
+      "rounds": {
+        "title": "ROUNDS modları | Modstoke",
+        "description": "OpenACAI'den ROUNDS modları. Parti olayları, gizemli sandıklar ve yedi yeni kart içeren Sibling Rivalry geliştiriliyor."
+      },
+      "gps5": {
+        "title": "Geo-Political Simulator 5 modları ve mod yükleyici | Modstoke",
+        "description": "Geo-Political Simulator 5 için geliştirilen modlar ve yükleyici: hızlı yükleme, Vulkan grafikleri, yeni arayüz, gerçek dünya verileri ve onlarca düzeltme."
+      }
     },
     "tools": {
-      "title": "Sons of the Forest için Modstoke Manager, Loader ve SDK",
-      "description": "Windows için Modstoke Manager'ı indir, Modstoke Loader'ı Sons of the Forest'a ekle ve onunla gelen SDK'ya göre mod geliştir."
+      "title": "Modstoke Manager, Loader ve SDK | Modstoke",
+      "description": "Windows için Modstoke Manager'ı indir, Sons of the Forest'a Loader ekle, SDK'sıyla mod yap, ROUNDS ve GPS5'te modları neyin yüklediğini gör."
     },
     "docs": {
       "title": "Oyuncular ve Mod Yazarları için Modstoke Dokümanları",
@@ -35,20 +49,20 @@
     },
     "notFound": {
       "title": "Sayfa bulunamadı | Modstoke",
-      "description": "Bu sayfa bulunamadı. Sons of the Forest modları, araçları ve rehberleri için Modstoke'a dön."
+      "description": "Bu sayfa bulunamadı. Modlar, araçlar ve rehberler için Modstoke'a geri dön."
     },
     "pageTitle": "{page} | Modstoke",
-    "imageAlt": "Modstoke, Sons of the Forest için modlar ve araçlar",
-    "organization": "OpenACAI'den Sons of the Forest için ücretsiz mod araçları ve bir topluluk."
+    "familyImageAlt": "Modstoke: Sons of the Forest, ROUNDS ve Geo-Political Simulator 5 için ücretsiz modlar",
+    "family": "OpenACAI'den Sons of the Forest, ROUNDS ve Geo-Political Simulator 5 için ücretsiz modlar ve modlama araçları."
   },
   "nav": {
+    "games": "Oyunlar",
     "mods": "Modlar",
     "tools": "Araçlar",
     "servers": "Sunucular",
     "hosting": "Hosting",
     "guides": "Rehberler",
-    "docs": "Dokümanlar",
-    "releases": "Sürümler"
+    "docs": "Dokümanlar"
   },
   "layout": {
     "skip": "İçeriğe geç",
@@ -64,7 +78,7 @@
     "translated": "İngilizceden çevrildi. Düzeltmeler Discord'umuzda memnuniyetle karşılanır."
   },
   "footer": {
-    "about": "Sons of the Forest için ücretsiz modlar ve araçlar. Kâr amacı gütmeyen OpenACAI tarafından, oyunlarla ruh sağlığı ve sosyal bağ programı {gamhon} kapsamında yapılıyor. Endnight Games ile bağlantımız yok.",
+    "family": "Sons of the Forest, ROUNDS ve Geo-Political Simulator 5 için ücretsiz modlar ve araçlar. Kâr amacı gütmeyen OpenACAI tarafından, oyunlarla ruh sağlığı ve sosyal bağ programı {gamhon} kapsamında yapılıyor. Endnight Games, Landfall ya da Eversim ile bağlantımız yok, onlar tarafından desteklenmiyoruz.",
     "label": "Alt bilgi",
     "play": "Oyna",
     "build": "Geliştir",
@@ -108,16 +122,12 @@
   },
   "home": {
     "hero": {
-      "alt": "Adadaki çam ormanının üstünde, karlı zirvelerde akşam ışığı",
       "title": "Oyunun bir parçası gibi hissettiren modlar.",
-      "lede": "Modstoke bir mod yükleyici, bir masaüstü yönetici ve şimdilik kendi yaptığımız dört mod: Client, Admin, Terraforming ve Virginia. Hepsi ücretsiz, kâr amacı gütmeyen OpenACAI yapıyor.",
       "download": "Manager {version} indir",
-      "seeMods": "Modlara bak",
       "file": "Windows · {size}",
       "fileSigned": "Windows · {size} · OpenACAI imzalı"
     },
     "mods": {
-      "title": "Modlarımız",
       "all": "Tüm modlar"
     },
     "setup": {
@@ -135,9 +145,7 @@
         "body": "Çoğu kişi Client ister. Host oluyorsan Admin'i de ekle."
       },
       "backup": "Önce kayıtlarını yedekle. {guide} bunu adım adım anlatır.",
-      "guideLink": "Kurulum rehberi",
-      "shotAlt": "Sons of the Forest mod listesini gösteren Modstoke Manager",
-      "shotCaption": "Manager'ın mod listesi. Gösterilen modlar bu siteden değil, SOTF Mods'tan geliyor."
+      "guideLink": "Kurulum rehberi"
     },
     "releases": {
       "title": "Son sürümler",
@@ -154,6 +162,112 @@
       "browse": "Sunuculara göz at",
       "join": "Discord'a katıl"
     }
+  },
+  "front": {
+    "lede": "Ücretsiz modlar ve onları çalıştıran araçlar, şimdilik üç oyun için. Seninkini seç.",
+    "store": "Tüm modlara bak",
+    "pick": "Oyununu seç",
+    "ready": "Oynamaya hazır",
+    "works": "Yapım aşamasında",
+    "worksNote": "Bunlar henüz çıkmadı. Test sürümleri önce {discord} sunucumuzda duyurulur.",
+    "manager": {
+      "title": "Tek Manager, her oyuna ayrı alan",
+      "what": "Manager oyunlarını Steam üzerinden bulur, her birine gereken yükleyiciyi kurar ve modlarını ayrı tutar.",
+      "now": "Bugün indirebileceğin sürüm Sons of the Forest için. ROUNDS ve Geo-Political Simulator 5 bir sonraki sürümle geliyor.",
+      "more": "Manager hakkında",
+      "shotAlt": "Modstoke Manager'ın Sons of the Forest genel bakış sayfası"
+    }
+  },
+  "games": {
+    "seeMods": {
+      "one": "Moda bak",
+      "other": "{count} moda bak"
+    },
+    "notAffiliated": "{maker} ile bağlantımız yok, onun tarafından desteklenmiyoruz. {game} kendi sahiplerine aittir.",
+    "world": {
+      "title": "Başkalarıyla oyna",
+      "find": {
+        "title": "Sunucu bul",
+        "body": "Hostlarının listelemeyi seçtiği dünyalar ve her birinin gerektirdiği modlar."
+      },
+      "rent": {
+        "title": "Sunucu kirala",
+        "body": "Loader ve modlarımız hazır, dedicated bir sunucu. Yakında açılıyor."
+      },
+      "guides": {
+        "title": "Rehber oku",
+        "body": "Manager kurulumu ve bir mod sorun çıkarınca ne yapacağın."
+      }
+    },
+    "sons-of-the-forest": {
+      "alt": "Adadaki çam ormanının üstünde, karlı zirvelerde akşam ışığı",
+      "lede": "Küçük bir uçakla adanın üstünde uç, toprağı kaz ya da arkadaşların için bir dünyayı düzende tut. Hepsi Modstoke Loader üzerinde çalışıyor, kurulumu da Manager senin için yapıyor."
+    },
+    "rounds": {
+      "alt": "Havada süzülen platformlarda birbirine ateş eden iki yuvarlak dövüşçü",
+      "lede": "Rastgele parti olayları, gizemli sandıklar ve oyunda hiç olmayan kartlar. İlk ROUNDS modumuz yolda.",
+      "points": {
+        "title": "Nasıl çalışacak",
+        "1": {
+          "title": "Yükleme işi BepInEx'te",
+          "body": "ROUNDS modları zaten bunu kullanıyor, yani yeni bir yükleyici öğrenmene gerek yok."
+        },
+        "2": {
+          "title": "Gerisi Manager'da",
+          "body": "Modları aç kapat, logu oku ve ROUNDS'u modlu ya da modsuz başlat. Bunlar Manager'ın bir sonraki sürümüyle geliyor."
+        },
+        "3": {
+          "title": "Sadece arkadaşlar arasında",
+          "body": "Sibling Rivalry yerel oyunlarda ve kodla katılınan özel oyunlarda çalışır, yabancılara karşı asla."
+        }
+      }
+    },
+    "gps5": {
+      "alt": "Alacakaranlıkta uzaydan Dünya, başkentler arasında uzanan çizgiler",
+      "lede": "Saniyeler içinde yüklenen kayıtlar, Ocak 2024'ün gerçek dünyasında başlayan yeni oyun ve yeni bir arayüz. Hepsini kendi yükleyicimiz, oyunun tek bir dosyasını bile değiştirmeden getiriyor.",
+      "points": {
+        "title": "Bu oyuna özel bir yükleyici",
+        "1": {
+          "title": "Oyunun olduğu gibi kalır",
+          "body": "Yükleyici, oyunla gelen dosyaların hiçbirini değiştirmez. Silersen her şey eski haline döner, kayıtların da iki durumda da çalışır."
+        },
+        "2": {
+          "title": "Modlar aynı tabloları paylaşır",
+          "body": "Birkaç mod aynı veriyi düzenlerse değişiklikleri birleştirilir. İkisi aynı hücreyi isterse sonra gelen kazanır ve bu logda yazar."
+        },
+        "3": {
+          "title": "Kendi modunu yap",
+          "body": "C# ya da C++ ile mod yaz, ya da hiç kod yazmadan bir dosyayı değiştir veya bir tabloyu yamala."
+        },
+        "4": {
+          "title": "Çökmeler iz bırakır",
+          "body": "Bir log ve bir çökme raporu kalır, böylece sorun bulunup düzeltilebilir."
+        }
+      }
+    }
+  },
+  "store": {
+    "lede": "Desteklediğimiz her oyun için yaptığımız her şey. Modstoke mağazası açıldığında başka yazarların modları da burada listelenecek ve Manager onları senin için kuracak.",
+    "byGame": "Oyuna göre modlar",
+    "allGames": "Tüm oyunlar",
+    "game": "Oyun",
+    "inDevelopment": "Geliştiriliyor",
+    "ready": {
+      "one": "{count} mod, oynamaya hazır",
+      "other": "{count} mod, oynamaya hazır"
+    },
+    "state": {
+      "any": "Her durum",
+      "ready": "İndirilebilir"
+    },
+    "follow": "Discord'dan takip et",
+    "notOut": "Henüz indirilecek bir şey yok. Test sürümleri önce Discord'umuzda duyurulur.",
+    "upcomingMeta": "Geliştiriliyor, yapan OpenACAI",
+    "measured": "Ne değiştiriyor, ölçtük",
+    "was": "önceden {value}",
+    "allFigures": "Tüm rakamlar",
+    "noMatch": "Buna uyan mod yok.",
+    "clear": "Filtreleri temizle"
   },
   "hosting": {
     "eyebrow": "Sunucu hosting",
@@ -362,7 +476,7 @@
   "tools": {
     "eyebrow": "Araçlar",
     "title": "Manager, Loader ve SDK",
-    "lede": "Oyuncuların Manager'a ve Loader'a ihtiyacı var. Mod yazarları, Loader ile birlikte gelen SDK'ya göre geliştirir.",
+    "lede": "Manager modlarınla ilgilenir, her oyunun da modları çalıştıran bir yükleyicisi var. Mod yazarları, Loader ile birlikte gelen SDK'ya göre geliştirir.",
     "installGuide": "Kurulum rehberi",
     "trailer": {
       "watch": "{name} fragmanını YouTube'da izle",
@@ -376,12 +490,13 @@
       "preview": "önizleme"
     },
     "manager": {
-      "what": "Sons of the Forest modların için bir Windows uygulaması. Oyununu bulur, Loader'ı kurar ve modlarını tek yerde tutar. Buradan SOTF Mods ve Nexus Mods'a göz atabilir, katılacak bir sunucu bulabilir ya da kendi dedicated sunucunu kurabilirsin.",
+      "what": "Modlarını tek yerde tutan bir Windows uygulaması. Bugünkü sürüm Sons of the Forest için: oyununu bulur, Loader'ı kurar; SOTF Mods ve Nexus Mods'a göz atmanı, katılacak bir sunucu bulmanı ya da kendi sunucunu kurmanı sağlar.",
       "store": "Modstoke mağazası açıldığında oradan kurulumu Manager ile yapacaksın: bir şey çıkarılmadan önce her dosyayı imzalı katalogla karşılaştırır.",
-      "download": "Manager'ı indir"
+      "download": "Manager'ı indir",
+      "next": "ROUNDS ve Geo-Political Simulator 5 bir sonraki sürümle geliyor, her birinin kendi alanı olacak."
     },
     "loader": {
-      "what": "Her Modstoke modunun arkasındaki yükleyici. Bir kez kur, sonra istediğin modları ekle. Başlık ve duraklatma ekranlarına, her modun ayarlarını tuttuğu bir Mods menüsü ekler ve ihtiyaç duyduğu .NET çalışma zamanıyla birlikte gelir.",
+      "what": "Her Sons of the Forest Modstoke modunun arkasındaki yükleyici. Bir kez kur, sonra istediğin modları ekle. Başlık ve duraklatma ekranlarına, her modun ayarlarını tuttuğu bir Mods menüsü ekler ve ihtiyaç duyduğu .NET çalışma zamanıyla birlikte gelir.",
       "legacy": "Eski RedLoader ve BepInEx modları onun yanında çalışmaya devam eder.",
       "onReleases": "Sürümler sayfasında Loader",
       "nexus": "Nexus sayfası",
@@ -389,9 +504,14 @@
       "shotCaption": "Loader'ın oyuna eklediği Mods menüsü"
     },
     "sdk": {
-      "what": "Modların üzerine kurulduğu arayüzler. Loader'ın içinde gelirler, yani ayrıca indirilecek bir şey yok: projenden Loader derlemesine başvur ve oyuncularının kullandığı Loader sürümüyle test et.",
+      "what": "Sons of the Forest modlarının üzerine kurulduğu arayüzler. Loader'ın içinde gelirler, yani ayrıca indirilecek bir şey yok: projenden Loader derlemesine başvur ve oyuncularının kullandığı Loader sürümüyle test et.",
       "notes": "{notes}, paket düzenini, manifesti ve oyunun ayrı bir kopyasında test etmeyi kapsar.",
       "notesLink": "Yazar notları"
+    },
+    "others": {
+      "title": "Diğer oyunların yükleyicileri",
+      "rounds": "ROUNDS modumuz, ROUNDS modlarının zaten kullandığı yükleyici olan BepInEx üzerinde çalışır. Onu BepInEx ekibi yapıyor.",
+      "gps5": "Bu oyun için yükleyiciyi kendimiz yazıyoruz. Oyunun hiçbir dosyasını değiştirmez; C#, C++ ya da hiç kodsuz modları kabul eder."
     }
   },
   "guides": {
@@ -728,17 +848,12 @@
     },
     "list": {
       "title": "Modlar",
-      "lede": "Bunlar kendi yaptığımız modlar. Hepsi Modstoke Loader üzerinde çalışır ve şimdilik Nexus Mods'tan indirirsin. Modstoke mağazası açıldığında Manager bunları senin için kuracak ve başka yazarların modları da burada listelenecek.",
       "search": "Mod ara",
       "anyMultiplayer": "Her çok oyunculu düzen",
       "count": {
         "one": "{count} mod",
         "other": "{count} mod"
-      },
-      "note": "Buradaki her mod {loader} ister. Manager ile kurulumu {guide} anlatır.",
-      "installGuide": "Kurulum rehberi",
-      "details": "Ayrıntılar",
-      "nexusPage": "Nexus sayfası"
+      }
     },
     "page": {
       "breadcrumb": "Gezinme yolu",
@@ -843,8 +958,8 @@
     },
     "project": {
       "title": "Proje",
-      "about": "Modstoke, kâr amacı gütmeyen OpenACAI'nin bir mod projesi. Sons of the Forest için bir mod yükleyici, bir masaüstü yönetici ve bir mod seti; etrafında da Discord'da bir topluluk var. Her şey ücretsiz ve bu siteyi kullanmak için hesaba gerek yok.",
-      "endnight": "Endnight Games ile bağlantımız yok. Lütfen Modstoke sorunlarını onların desteğine götürme."
+      "about": "Modstoke, kâr amacı gütmeyen OpenACAI'nin bir mod projesi. Sons of the Forest, ROUNDS ve Geo-Political Simulator 5 için bir mod yöneticisi, yükleyiciler ve modlar yapıyoruz; etrafında da Discord'da bir topluluk var. Her şey ücretsiz ve bu siteyi kullanmak için hesaba gerek yok.",
+      "endnight": "Endnight Games, Landfall ya da Eversim ile bağlantımız yok. Lütfen Modstoke sorunlarını onların desteğine götürme."
     },
     "players": {
       "title": "Oyuncular için",
@@ -890,7 +1005,8 @@
       "releases": "{releases} sayfasındaki her sürüm; sürümünü, değişiklikleri, uyumluluğu, boyutu ve SHA-256'yı listeler; böylece indirdiğin dosyanın yayımladığımız dosya olduğunu kontrol edebilirsin.",
       "releasesLink": "Sürümler",
       "checksum": "Sağlama toplamı baytların eşleştiğini söyler; kimin yayımladığını kanıtlamaz. Modstoke mağazası bunun için imza ekleyecek; böylece Manager, bizim ya da incelenmiş bir yazarın yayımlamadığı her şeyi reddedebilecek."
-    }
+    },
+    "scope": "Şimdilik her şey Sons of the Forest üzerine. ROUNDS ve Geo-Political Simulator 5 notları, modlarıyla birlikte gelecek."
   },
   "knowledge": {
     "sdkEyebrow": "SDK GELİŞTİRME",
@@ -1319,6 +1435,108 @@
               }
             }
           }
+        }
+      }
+    },
+    "gps5": {
+      "performance": {
+        "summary": "Bir kaydı 36 saniye yerine üç saniyeden kısa sürede yükler ve yavaş günlerdeki beklemeyi azaltır. Oyunun kendisi aynı oynanır.",
+        "description": "Performance, oyunun yaptığı şeyi değiştirmeden onu hızlandırır. Kayıtlar birkaç iş parçacığında paketlenip açılır, harita görselleri sen ihtiyaç duymadan hazır olur ve ekonomi her hesabı birkaç kez yerine bir kez yapar.\n\nKaydın yine normal bir kayıt. Oyun onu mod olmadan da açar.\n\n- Yükleme, kaydetme ve yeni oyun başlatma çok daha kısa\n- Günler daha hızlı geçer, en çok da en yavaş olanlar\n- Oyunun belleğinin kullanılmayan kısımları Windows'a geri döner\n- Her parça değiştireceği kodu arar, oyun değişmişse ona dokunmaz",
+        "fact": {
+          "value": "2,6 sn",
+          "label": "36 sn süren bir kaydı yüklemek"
+        },
+        "measured": {
+          "without": "Modsuz",
+          "with": "Modlu",
+          "note": "Tek bir bilgisayarda (Ryzen 7 9850X3D), ABD ile yeni bir oyunda, ikisinde de diğer modlarımız açıkken ölçüldü.",
+          "rows": {
+            "0": "Açılıştan ana menüye",
+            "1": "Kayıt yükleme",
+            "2": "Oradan haritaya",
+            "3": "Kaydetme",
+            "4": "Ekonomi adımlı en yavaş gün",
+            "5": "Bir ekonomi adımı dahil, toplam 16 gün"
+          }
+        }
+      },
+      "interface": {
+        "summary": "Tüm oyuna yeni bir görünüm: haritanın üstünde çubuklar, yasalar, bütçe, kişiler ve dış politika için yeni sayfalar ve yeni bir başlık ekranı.",
+        "description": "Interface, haritanın çevresindeki çubukları ve vaktini geçirdiğin sayfaları değiştirir. Ülken, tarih ve dört temel rakam en üstte durur. Seni görmek isteyenler solda bekler; yüzleri ve kalan süre görünür.\n\nYazılar ve simgeler şekil olarak çizilir, bu yüzden 1024x768'den 4K'ya kadar nettir.\n\n- Yasalar, bütçe, bakanlıklar, dış politika, partiler, kişiler ve haberler için yeni sayfalar\n- İki ülkeyi yan yana karşılaştırma\n- Tek listeli ve en üstte Devam Et olan bir başlık ekranı\n- Ayarlarından açana kadar kapalıdır",
+        "media": {
+          "compare-countries": {
+            "alt": "Yeni arayüzde yan yana karşılaştırılan Meksika ve ABD",
+            "caption": "İki ülke karşılaştırması"
+          },
+          "map": {
+            "alt": "Çevresinde yeni çubuklarla ABD haritası",
+            "caption": "Haritadaki yeni çubuklar"
+          },
+          "letter": {
+            "alt": "Başkanı bir film festivaline davet eden, kabul ve ret düğmeli bir mektup",
+            "caption": "Bir mektup"
+          },
+          "diary": {
+            "alt": "Yeni arayüzde Ocak 2024 ajandası",
+            "caption": "Ajanda"
+          },
+          "orders": {
+            "alt": "Askeri haritada yeni emir düğmeleriyle listelenen birlikler",
+            "caption": "Askeri haritada emirler"
+          }
+        }
+      },
+      "world-data": {
+        "summary": "Yeni oyunu Ocak 2024'ün gerçek dünyasında başlatır; nüfus, göç ve GSYH verileri BM, UNAIDS ve Dünya Bankası'ndan.",
+        "description": "World Data, Ocak 2024 için yayımlanmış rakamları yeni oyuna koyar: BM'den her yaşa göre nüfus, doğum, ölüm ve göç, UNAIDS'ten HIV ve AIDS, oyunun %10'dan fazla saptığı yerlerde de Dünya Bankası'ndan GSYH.\n\nSen oynarken göç BM tahminlerini izlemeye devam eder, yasalarının ve savaşlarının etkisi de bunun üstüne eklenir.\n\n1 Ocak 2024'te başlayan yeni oyunları değiştirir. Eski kayıtlar olduğu gibi kalır.",
+        "fact": {
+          "value": "50 ülke",
+          "label": "nüfusu %10'dan fazla yanlıştı"
+        }
+      },
+      "vulkan": {
+        "summary": "Oyunu OpenGL yerine Vulkan ile çizer: zaman hızlı akarken daha akıcı, haritalar daha net, kenarlar daha temiz.",
+        "description": "Vulkan kendi iş parçacığında çizer, böylece oyunun ana iş parçacığına simülasyon için daha fazla zaman kalır. Harita ve küre eğik açıdan bakınca da net kalır, çizgiler ve kenarlar pürüzsüzdür.\n\nVulkan 1.3 sürücüsü olan bir ekran kartı gerekir. Yoksa oyun eskisi gibi OpenGL kullanır. Şimdiye kadar yalnızca tek bir ekran kartında oynandı, o yüzden testçiye ihtiyacımız var.",
+        "fact": {
+          "value": "194 FPS",
+          "label": "haritada zaman hızlı akarken, önceden 116"
+        },
+        "measured": {
+          "without": "OpenGL",
+          "with": "Vulkan",
+          "note": "GeForce RTX 5080'li tek bir bilgisayarda 2560x1440'ta, ikisinde de Performance açıkken ölçüldü. Ana menü ekranın 240 sınırına dayandı.",
+          "rows": {
+            "0": "Ana menü",
+            "1": "Harita, duraklatılmış",
+            "2": "Harita, zaman hızlı",
+            "3": "100 karede en yavaşı"
+          }
+        }
+      },
+      "game-fixes": {
+        "summary": "Oyunun kodundaki hataları giderir: çalışan bir dünya pazarı, zıplamayı bırakan GSYH, bir şeyler üreten fabrikalar ve günü bekletmeyen savaşlar.",
+        "description": "Game Fixes, oyunun kendi kodunda ters giden şeyleri onarır. Düzelttiklerinden bazıları:\n\n- GSYH artık iki haftada bir zıplamıyor, kayıtlar da yüklenirken onarılıyor\n- Dünya pazarı dengeye oturuyor, her kıtlığı artık yalnızca en küçük ülkeler çekmiyor\n- Yeni fabrikalar, kuyular ve madenler bir şeyler üretiyor\n- Şirketler aynı işsizleri tekrar tekrar işe almayı bırakıyor\n- Sınırlar gerçekteki uzunluğunda, boylarındaki duvarlar da öyle\n- Diğer ülkeler arasındaki savaşlar artık oyununu bekletmiyor\n- Henüz kimsenin çevirmediği metinler boş kalmak yerine İngilizce görünüyor",
+        "fact": {
+          "value": "34 düzeltme",
+          "label": "ekonomi, sınırlar, savaşlar ve fazlası"
+        }
+      },
+      "text-fixes": {
+        "summary": "Oyunun tablolarındaki adları ve etiketleri dokuz dilin hepsinde düzeltir.",
+        "description": "İngilizceye hiç çevrilmemiş adlar, yanlış etiketli istatistikler ve toprağın altında hiçbir şey olmayan yerde yazan \"None\".\n\nİçinde kod yok, sadece oyunun tablolarında düzenlemeler var; o yüzden mod yapmak istiyorsan ilk bakılacak iyi bir örnek.",
+        "fact": {
+          "value": "9 dil",
+          "label": "düzeltilmiş ad ve etiketlerle"
+        }
+      }
+    },
+    "rounds": {
+      "sibling-rivalry": {
+        "summary": "Rastgele parti olayları, yedi yeni kartlı gizemli sandıklar, bloklardan haritalar ve kardeşine yapacağın her eşek şakası için ayrı bir tuş.",
+        "description": "Sibling Rivalry, ROUNDS'u sinir etmeyi sevdiğin biriyle oynamak için.\n\nParti modu her dövüş için rastgele bir olay seçer, ikiniz için de aynısı. Dövüşün ortasına gizemli sandıklar düşer ve sandığı kıran içindeki kartı alır: bir yıkım güllesi, evcil bir ay, bir tasma, kendi yankın, bir kovan, bir kuyruklu yıldız ya da bir fasulye sırığı.\n\nBlok Dünyası haritaları kazıp geçebileceğin ve bir şeyler inşa edebileceğin bloklarla kaplar. Bir de eşek şakaları var, her biri ayrı tuşta.\n\nYalnızca yerel oyunlarda ve kodla katılınan özel oyunlarda çalışır.",
+        "fact": {
+          "value": "7 yeni kart",
+          "label": "gizemli sandıklardan çıkıyor"
         }
       }
     }

@@ -1,17 +1,31 @@
 {
   "_about": "modstoke.com-texter på svenska (du-form). Översatta från en.json; synpunkter från modersmålstalare är välkomna. Text inom {klammerparenteser} fylls i av sajten och ska stå kvar som den är.",
   "seo": {
-    "home": {
-      "title": "Modstoke: mods till Sons of the Forest, Mod Manager och Loader",
-      "description": "Gratis mods till Sons of the Forest och verktygen för att köra dem: Modstoke Manager för Windows, Modstoke Loader och mods som Client, Admin och Virginia."
+    "front": {
+      "title": "Modstoke: Mods till Sons of the Forest, ROUNDS och GPS5",
+      "description": "Gratis mods och verktyg från OpenACAI: Modstoke Manager för Windows, våra loaders och mods till Sons of the Forest, ROUNDS och Geo-Political Simulator 5."
     },
-    "mods": {
-      "title": "Mods till Sons of the Forest | Modstoke",
-      "description": "Modstoke-mods till Sons of the Forest: Client (surfplatta, drönare, planet Kestrel), Admin-värdverktyg, Terraforming, Virginia. Versioner, krav och multiplayer."
+    "store": {
+      "title": "Mods till Sons of the Forest, ROUNDS och GPS5 | Modstoke",
+      "description": "Alla Modstoke-mods på ett ställe, spel för spel: vad de gör, vad de kräver, om dina vänner också behöver dem och vad som fortfarande utvecklas."
+    },
+    "games": {
+      "sons-of-the-forest": {
+        "title": "Sons of the Forest-mods, modhanterare och Loader | Modstoke",
+        "description": "Gratis mods till Sons of the Forest: Client med surfplatta, drönare och Kestrel-plan, Admin för värdar, Terraforming och Virginia, plus Modstoke Manager och Loader."
+      },
+      "rounds": {
+        "title": "ROUNDS-mods | Modstoke",
+        "description": "Mods till ROUNDS från OpenACAI. Sibling Rivalry, med partyhändelser, mysterielådor och sju nya kort, är under utveckling."
+      },
+      "gps5": {
+        "title": "Mods och modloader till Geo-Political Simulator 5 | Modstoke",
+        "description": "Mods och modloader till Geo-Political Simulator 5, under utveckling: snabbare laddning, Vulkan-grafik, nytt gränssnitt, verklig världsdata och massor av fixar."
+      }
     },
     "tools": {
-      "title": "Modstoke Manager, Loader och SDK för Sons of the Forest",
-      "description": "Ladda ner Modstoke Manager för Windows, lägg till Modstoke Loader i Sons of the Forest och bygg mods med SDK:n som följer med."
+      "title": "Modstoke Manager, Loader och SDK | Modstoke",
+      "description": "Ladda ner Modstoke Manager för Windows, lägg till Modstoke Loader i Sons of the Forest, bygg mods med dess SDK och se vad som laddar mods i ROUNDS och GPS5."
     },
     "docs": {
       "title": "Modstoke-dokumentation för spelare och modförfattare",
@@ -35,20 +49,20 @@
     },
     "notFound": {
       "title": "Sidan hittades inte | Modstoke",
-      "description": "Sidan hittades inte. Gå tillbaka till Modstoke för mods, verktyg och guider till Sons of the Forest."
+      "description": "Sidan hittades inte. Gå tillbaka till Modstoke för mods, verktyg och guider."
     },
     "pageTitle": "{page} | Modstoke",
-    "imageAlt": "Modstoke, mods och verktyg för Sons of the Forest",
-    "organization": "Gratis modverktyg och en community för Sons of the Forest, av OpenACAI."
+    "familyImageAlt": "Modstoke: gratis mods till Sons of the Forest, ROUNDS och Geo-Political Simulator 5",
+    "family": "Gratis mods och moddningsverktyg till Sons of the Forest, ROUNDS och Geo-Political Simulator 5 från OpenACAI."
   },
   "nav": {
+    "games": "Spel",
     "mods": "Mods",
     "tools": "Verktyg",
     "servers": "Servrar",
     "hosting": "Hosting",
     "guides": "Guider",
-    "docs": "Dokument",
-    "releases": "Utgåvor"
+    "docs": "Dokument"
   },
   "layout": {
     "skip": "Hoppa till innehållet",
@@ -64,7 +78,7 @@
     "translated": "Översatt från engelska. Rättelser är välkomna i vår Discord."
   },
   "footer": {
-    "about": "Gratis mods och verktyg för Sons of the Forest, gjorda av OpenACAI, en ideell organisation, som en del av {gamhon}, dess program för psykisk hälsa och social samvaro genom spel. Inte knutna till Endnight Games.",
+    "family": "Gratis mods och verktyg för Sons of the Forest, ROUNDS och Geo-Political Simulator 5, gjorda av OpenACAI, en ideell organisation, som en del av {gamhon}, dess program för psykisk hälsa och social samvaro genom spel. Inte knutna till eller godkända av Endnight Games, Landfall eller Eversim.",
     "label": "Sidfot",
     "play": "Spela",
     "build": "Bygg",
@@ -108,16 +122,12 @@
   },
   "home": {
     "hero": {
-      "alt": "Kvällsljus över de snöiga topparna ovanför öns tallskog",
       "title": "Mods som känns som en del av spelet.",
-      "lede": "Modstoke är en modloader, en skrivbordshanterare och hittills fyra egna mods: Client, Admin, Terraforming och Virginia. Allt är gratis och görs av OpenACAI, en ideell organisation.",
       "download": "Ladda ner Manager {version}",
-      "seeMods": "Se modsen",
       "file": "Windows · {size}",
       "fileSigned": "Windows · {size} · signerad av OpenACAI"
     },
     "mods": {
-      "title": "Våra mods",
       "all": "Alla mods"
     },
     "setup": {
@@ -135,9 +145,7 @@
         "body": "De flesta vill ha Client. Om du är värd, lägg till Admin också."
       },
       "backup": "Säkerhetskopiera dina sparfiler först. {guide} går igenom det steg för steg.",
-      "guideLink": "Installationsguiden",
-      "shotAlt": "Modstoke Manager med sin modlista för Sons of the Forest",
-      "shotCaption": "Managers modlista. Posterna som visas kommer från SOTF Mods, inte från den här sajten."
+      "guideLink": "Installationsguiden"
     },
     "releases": {
       "title": "Senaste utgåvorna",
@@ -154,6 +162,112 @@
       "browse": "Bläddra bland servrar",
       "join": "Gå med i Discord"
     }
+  },
+  "front": {
+    "lede": "Gratis mods och verktygen för att köra dem, än så länge till tre spel. Välj ditt.",
+    "store": "Bläddra bland alla mods",
+    "pick": "Välj ditt spel",
+    "ready": "Klara att spela",
+    "works": "På gång",
+    "worksNote": "De här är inte släppta än. {discord} får höra om testversioner först.",
+    "manager": {
+      "title": "En Manager, en arbetsyta för varje spel",
+      "what": "Manager hittar dina spel via Steam, installerar den loader varje spel behöver och håller deras mods åtskilda.",
+      "now": "Versionen du kan ladda ner idag gäller Sons of the Forest. ROUNDS och Geo-Political Simulator 5 kommer med nästa.",
+      "more": "Om Manager",
+      "shotAlt": "Modstoke Managers översiktssida för Sons of the Forest"
+    }
+  },
+  "games": {
+    "seeMods": {
+      "one": "Se modden",
+      "other": "Se alla {count} mods"
+    },
+    "notAffiliated": "Inte knutna till eller godkända av {maker}. {game} tillhör sina ägare.",
+    "world": {
+      "title": "Spela med andra",
+      "find": {
+        "title": "Hitta en server",
+        "body": "Världar vars värdar valt att lista dem, med de mods som var och en kräver."
+      },
+      "rent": {
+        "title": "Hyr en server",
+        "body": "En dedikerad server med Loader och våra mods klara att köra. Öppnar snart."
+      },
+      "guides": {
+        "title": "Läs en guide",
+        "body": "Hur du installerar Manager och vad du gör när en mod krånglar."
+      }
+    },
+    "sons-of-the-forest": {
+      "alt": "Kvällsljus över de snöiga topparna ovanför öns tallskog",
+      "lede": "Flyg ett litet plan runt ön, gräv dig ner i marken eller håll ordning på en värld åt dina vänner. Allt körs på Modstoke Loader, och Manager ställer in den åt dig."
+    },
+    "rounds": {
+      "alt": "Två runda kämpar skjuter på varandra mellan svävande plattformar",
+      "lede": "Slumpade partyhändelser, mysterielådor och kort som spelet aldrig haft. Vår första ROUNDS-mod är på gång.",
+      "points": {
+        "title": "Så kommer det funka",
+        "1": {
+          "title": "BepInEx sköter laddningen",
+          "body": "Det är vad ROUNDS-mods redan använder, så du behöver inte lära dig någon ny loader."
+        },
+        "2": {
+          "title": "Manager fixar resten",
+          "body": "Slå på och av mods, läs loggen och starta ROUNDS med eller utan dem. Det kommer med nästa version."
+        },
+        "3": {
+          "title": "Bara bland vänner",
+          "body": "Sibling Rivalry funkar i lokala matcher och i privata matcher man går med i med en kod, aldrig mot främlingar."
+        }
+      }
+    },
+    "gps5": {
+      "alt": "Jorden sedd från rymden i skymningen, med linjer mellan huvudstäder",
+      "lede": "Sparfiler som laddas på några sekunder, ett nytt spel som börjar i den verkliga världen i januari 2024 och ett nytt gränssnitt. Vår egen loader får in allt utan att ändra en enda av spelets filer.",
+      "points": {
+        "title": "En loader gjord för det här spelet",
+        "1": {
+          "title": "Ditt spel förblir som det är",
+          "body": "Loadern ändrar ingen av filerna som följde med spelet. Ta bort den så är allt som förut, och dina sparfiler funkar oavsett."
+        },
+        "2": {
+          "title": "Mods delar på tabellerna",
+          "body": "När flera mods ändrar samma data slås ändringarna ihop. Vill två ha samma cell vinner den senare, och det står i loggen."
+        },
+        "3": {
+          "title": "Gör en egen",
+          "body": "Skriv en mod i C# eller C++, eller helt utan kod genom att byta ut en fil eller patcha en tabell."
+        },
+        "4": {
+          "title": "Krascher lämnar spår",
+          "body": "En logg och en kraschrapport, så att felet går att hitta och fixa."
+        }
+      }
+    }
+  },
+  "store": {
+    "lede": "Allt vi gör, för alla spel vi täcker. När Modstoke-butiken öppnar listas andra författares mods här också, och Manager installerar dem åt dig.",
+    "byGame": "Mods per spel",
+    "allGames": "Alla spel",
+    "game": "Spel",
+    "inDevelopment": "Under utveckling",
+    "ready": {
+      "one": "{count} mod, klar att spela",
+      "other": "{count} mods, klara att spela"
+    },
+    "state": {
+      "any": "Alla statusar",
+      "ready": "Kan laddas ner"
+    },
+    "follow": "Följ på Discord",
+    "notOut": "Inget att ladda ner än. Vår Discord får höra om testversioner först.",
+    "upcomingMeta": "Under utveckling av OpenACAI",
+    "measured": "Vad den ändrar, uppmätt",
+    "was": "förut {value}",
+    "allFigures": "Alla siffror",
+    "noMatch": "Ingen mod matchar det.",
+    "clear": "Rensa filtren"
   },
   "hosting": {
     "eyebrow": "Serverhosting",
@@ -362,7 +476,7 @@
   "tools": {
     "eyebrow": "Verktyg",
     "title": "Manager, Loader och SDK",
-    "lede": "Spelare behöver Manager och Loader. Modförfattare bygger mot SDK:n, som följer med Loader.",
+    "lede": "Manager tar hand om dina mods, och varje spel har en loader som kör dem. Modförfattare bygger mot SDK:n, som följer med Loader.",
     "installGuide": "Installationsguide",
     "trailer": {
       "watch": "Se trailern för {name} på YouTube",
@@ -376,12 +490,13 @@
       "preview": "förhandsversion"
     },
     "manager": {
-      "what": "En Windows-app för dina Sons of the Forest-mods. Den hittar ditt spel, installerar Loader och håller dina mods på ett ställe. Du kan bläddra bland SOTF Mods och Nexus Mods från den, hitta en server att gå med i eller sätta upp din egen dedikerade server.",
+      "what": "En Windows-app som håller dina mods på ett ställe. Dagens version är för Sons of the Forest: den hittar ditt spel, installerar Loader och låter dig bläddra bland SOTF Mods och Nexus Mods, hitta en server att gå med i eller sätta upp en egen.",
       "store": "När Modstoke-butiken öppnar är Manager sättet att installera därifrån: den kontrollerar varje fil mot den signerade katalogen innan något packas upp.",
-      "download": "Ladda ner Manager"
+      "download": "Ladda ner Manager",
+      "next": "ROUNDS och Geo-Political Simulator 5 kommer med nästa version, med en egen arbetsyta för varje."
     },
     "loader": {
-      "what": "Loadern bakom varje Modstoke-mod. Installera den en gång och lägg sedan till de mods du vill ha. Den lägger till en Mods-meny på titel- och pausskärmen, där varje mod har sina inställningar, och den levereras med den .NET-runtime den behöver.",
+      "what": "Loadern bakom varje Modstoke-mod till Sons of the Forest. Installera den en gång och lägg sedan till de mods du vill ha. Den lägger till en Mods-meny på titel- och pausskärmen, där varje mod har sina inställningar, och den levereras med den .NET-runtime den behöver.",
       "legacy": "Äldre RedLoader- och BepInEx-mods fortsätter fungera vid sidan av den.",
       "onReleases": "Loader bland utgåvorna",
       "nexus": "Nexus-sida",
@@ -389,9 +504,14 @@
       "shotCaption": "Mods-menyn som Loader lägger till i spelet"
     },
     "sdk": {
-      "what": "Gränssnitten som mods byggs mot. De ingår i Loader, så det finns inget separat att ladda ner: referera till Loader-assemblyn från ditt projekt och testa mot samma Loader-version som dina spelare kör.",
+      "what": "Gränssnitten som mods till Sons of the Forest byggs mot. De ingår i Loader, så det finns inget separat att ladda ner: referera till Loader-assemblyn från ditt projekt och testa mot samma Loader-version som dina spelare kör.",
       "notes": "{notes} täcker paketens uppbyggnad, manifestet och testning på en separat kopia av spelet.",
       "notesLink": "Anteckningarna för skapare"
+    },
+    "others": {
+      "title": "Loaders för de andra spelen",
+      "rounds": "Vår ROUNDS-mod körs på BepInEx, loadern som ROUNDS-mods redan använder. Den görs av BepInEx-teamet.",
+      "gps5": "Till det här spelet skriver vi en egen loader. Den ändrar ingen av spelets filer och tar mods i C#, C++ eller helt utan kod."
     }
   },
   "guides": {
@@ -728,17 +848,12 @@
     },
     "list": {
       "title": "Mods",
-      "lede": "Det här är de mods vi gör själva. De kör alla på Modstoke Loader, och för tillfället laddar du ner dem från Nexus Mods. När Modstoke-butiken öppnar installerar Manager dem åt dig, och andra författares mods listas också här.",
       "search": "Sök mods",
-      "anyMultiplayer": "Valfri multiplayer-uppsättning",
+      "anyMultiplayer": "All multiplayer",
       "count": {
         "one": "{count} mod",
         "other": "{count} mods"
-      },
-      "note": "Varje mod här kräver {loader}. {guide} går igenom hur du ställer in den med Manager.",
-      "installGuide": "Installationsguiden",
-      "details": "Detaljer",
-      "nexusPage": "Nexus-sida"
+      }
     },
     "page": {
       "breadcrumb": "Sökväg",
@@ -843,8 +958,8 @@
     },
     "project": {
       "title": "Projektet",
-      "about": "Modstoke är ett moddningsprojekt av OpenACAI, en ideell organisation. Det är en modloader, en skrivbordshanterare och en uppsättning mods till Sons of the Forest, med en community runt dem på Discord. Allt är gratis och du behöver inget konto för att använda den här sajten.",
-      "endnight": "Vi har ingen koppling till Endnight Games. Ta inte Modstoke-problem till deras support."
+      "about": "Modstoke är ett moddningsprojekt av OpenACAI, en ideell organisation. Vi gör en modhanterare, loaders och mods till Sons of the Forest, ROUNDS och Geo-Political Simulator 5, med en community runt dem på Discord. Allt är gratis och du behöver inget konto för att använda den här sajten.",
+      "endnight": "Vi har ingen koppling till Endnight Games, Landfall eller Eversim. Ta inte Modstoke-problem till deras support."
     },
     "players": {
       "title": "För spelare",
@@ -890,7 +1005,8 @@
       "releases": "Varje utgåva på sidan {releases} anger version, ändringar, kompatibilitet, storlek och SHA-256, så att du kan kontrollera att en fil du laddat ner är den vi publicerade.",
       "releasesLink": "Utgåvor",
       "checksum": "En kontrollsumma visar att byten stämmer; den bevisar inte vem som publicerade dem. Modstoke-butiken lägger till signaturer för det, så att Manager kan vägra allt som inte publicerats av oss eller en granskad författare."
-    }
+    },
+    "scope": "Än så länge handlar allt om Sons of the Forest. Info om ROUNDS och Geo-Political Simulator 5 kommer tillsammans med deras mods."
   },
   "knowledge": {
     "sdkEyebrow": "SDK-UTVECKLING",
@@ -1319,6 +1435,108 @@
               }
             }
           }
+        }
+      }
+    },
+    "gps5": {
+      "performance": {
+        "summary": "Laddar en sparfil på under tre sekunder istället för 36 och kortar väntan på tröga dagar. Själva spelandet är som förut.",
+        "description": "Performance snabbar upp spelet utan att ändra vad det gör. Sparfiler packas och packas upp på flera trådar, kartans bilder är klara innan du behöver dem och ekonomin gör varje uträkning en gång istället för flera.\n\nDin sparfil är fortfarande en vanlig sparfil. Spelet öppnar den utan modden.\n\n- Att ladda, spara och starta ett nytt spel går mycket snabbare\n- Dagarna går fortare, allra mest de långsammaste\n- Delar av spelets minne som inte används lämnas tillbaka till Windows\n- Varje del letar upp koden den ersätter och låter den vara om spelet har ändrats",
+        "fact": {
+          "value": "2,6 s",
+          "label": "att ladda en sparfil som tog 36 s"
+        },
+        "measured": {
+          "without": "Utan",
+          "with": "Med",
+          "note": "Uppmätt på en dator (Ryzen 7 9850X3D) i ett nytt spel som USA, båda gångerna med våra andra mods.",
+          "rows": {
+            "0": "Start till huvudmenyn",
+            "1": "Ladda en sparfil",
+            "2": "Därifrån till kartan",
+            "3": "Spara",
+            "4": "Långsammaste dagen i ett ekonomisteg",
+            "5": "16 dagar totalt, med ett ekonomisteg"
+          }
+        }
+      },
+      "interface": {
+        "summary": "Nytt utseende för hela spelet: fält över kartan, nya sidor för lagar, budget, personer och utrikespolitik och en ny titelskärm.",
+        "description": "Interface byter ut fälten runt kartan och sidorna du tillbringar din tid på. Ditt land, datumet och fyra viktiga siffror ligger högst upp. Den som vill träffa dig väntar till vänster, med ett ansikte och tiden som är kvar.\n\nText och ikoner ritas som former, så de är skarpa från 1024x768 till 4K.\n\n- Nya sidor för lagar, budgeten, departementen, utrikespolitik, partier, personer och nyheterna\n- Två länder jämförda sida vid sida\n- En titelskärm med en enda lista och ”Fortsätt” högst upp\n- Den är avstängd tills du slår på den i dess inställningar",
+        "media": {
+          "compare-countries": {
+            "alt": "Mexiko och USA jämförda sida vid sida i det nya gränssnittet",
+            "caption": "Två länder jämförda"
+          },
+          "map": {
+            "alt": "Kartan över USA med de nya fälten runt om",
+            "caption": "De nya fälten över kartan"
+          },
+          "letter": {
+            "alt": "Ett brev som bjuder in presidenten till en filmfestival, med knappar för att tacka ja eller nej",
+            "caption": "Ett brev"
+          },
+          "diary": {
+            "alt": "Kalendern för januari 2024 i det nya gränssnittet",
+            "caption": "Kalendern"
+          },
+          "orders": {
+            "alt": "Trupper listade på militärkartan med de nya orderknapparna",
+            "caption": "Order på militärkartan"
+          }
+        }
+      },
+      "world-data": {
+        "summary": "Startar ett nytt spel i den verkliga världen i januari 2024, med befolkning, migration och BNP från FN, UNAIDS och Världsbanken.",
+        "description": "World Data lägger in de publicerade siffrorna för januari 2024 i ett nytt spel: befolkning per ettårsklass, födslar, dödsfall och migration från FN, hiv och aids från UNAIDS och BNP från Världsbanken där spelet låg mer än 10 % fel.\n\nMigrationen fortsätter följa FN:s prognoser medan du spelar, och det dina lagar och krig leder till kommer ovanpå det.\n\nModden ändrar nya spel som börjar den 1 januari 2024. Äldre sparfiler förblir som de var.",
+        "fact": {
+          "value": "50 länder",
+          "label": "hade en befolkning som låg över 10 % fel"
+        }
+      },
+      "vulkan": {
+        "summary": "Ritar spelet med Vulkan istället för OpenGL: mjukare när tiden går fort, med skarpare kartor och renare kanter.",
+        "description": "Vulkan ritar på en egen tråd, vilket ger spelets huvudtråd mer tid för simuleringen. Kartan och jordgloben förblir skarpa där du ser dem snett, och linjer och kanter är jämna.\n\nDet krävs ett grafikkort med en drivrutin för Vulkan 1.3. Utan en sådan använder spelet OpenGL som förut. Än så länge har det bara spelats på ett enda grafikkort, så vi behöver testare.",
+        "fact": {
+          "value": "194 fps",
+          "label": "på kartan med snabb tid, upp från 116"
+        },
+        "measured": {
+          "without": "OpenGL",
+          "with": "Vulkan",
+          "note": "Uppmätt på en dator med ett GeForce RTX 5080 i 2560x1440, båda gångerna med Performance. Huvudmenyn slog i skärmens gräns på 240.",
+          "rows": {
+            "0": "Huvudmenyn",
+            "1": "Kartan, pausad",
+            "2": "Kartan, snabb tid",
+            "3": "Långsammaste bildrutan av 100"
+          }
+        }
+      },
+      "game-fixes": {
+        "summary": "Lagar fel i spelets kod: en världsmarknad som funkar, BNP som slutar hoppa, fabriker som tillverkar något och krig som inte bromsar dagen.",
+        "description": "Game Fixes lagar det som går fel i spelets egen kod. En del av det den fixar:\n\n- BNP hoppar inte längre varannan vecka, och sparfiler repareras när de laddas\n- Världsmarknaden stabiliseras, så att de minsta länderna inte längre får ta varje brist ensamma\n- Nya fabriker, borrhål och gruvor producerar något\n- Företag slutar anställa samma arbetslösa flera gånger om\n- Gränserna är lika långa som i verkligheten, och det är murarna längs dem också\n- Krig mellan andra länder bromsar inte längre ditt spel\n- Texter som ingen har översatt än visas på engelska istället för inte alls",
+        "fact": {
+          "value": "34 fixar",
+          "label": "för ekonomin, gränserna, krigen och mer"
+        }
+      },
+      "text-fixes": {
+        "summary": "Rättar namn och etiketter i spelets tabeller, på alla nio språken.",
+        "description": "Namn som aldrig översattes till engelska, statistik med fel etikett och ”None” för en plats utan något i marken.\n\nDen har ingen kod, bara ändringar i spelets tabeller, så den är också en bra första mod att kika på om du vill göra en egen.",
+        "fact": {
+          "value": "9 språk",
+          "label": "med rättade namn och etiketter"
+        }
+      }
+    },
+    "rounds": {
+      "sibling-rivalry": {
+        "summary": "Slumpade partyhändelser, mysterielådor med sju nya kort, banor byggda av block och en knapp för varje bus man kan dra mot ett syskon.",
+        "description": "Sibling Rivalry är till för att spela ROUNDS med någon du gillar att reta.\n\nPartyläget väljer en slumpad händelse för varje fajt, samma för er båda. Mysterielådor trillar ner i fajten, och den som slår sönder en får behålla kortet inuti: en rivningskula, en husdjursmåne, ett koppel, ett eko av dig själv, en bikupa, en komet eller en bönstjälk.\n\nBlockvärlden täcker banorna med block som du kan gräva dig igenom och bygga med. Sen har vi busen, vart och ett på sin egen knapp.\n\nDet funkar bara i lokala matcher och i privata matcher man går med i med en kod.",
+        "fact": {
+          "value": "7 nya kort",
+          "label": "ur mysterielådor"
         }
       }
     }

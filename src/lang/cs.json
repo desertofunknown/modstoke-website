@@ -1,17 +1,31 @@
 {
   "_about": "Texty modstoke.com česky. Přeloženo z en.json; připomínky rodilých mluvčích jsou vítané. Text ve {složených závorkách} doplňuje web a musí zůstat beze změny.",
   "seo": {
-    "home": {
-      "title": "Modstoke: mody pro Sons of the Forest, správce modů a Loader",
-      "description": "Mody zdarma pro Sons of the Forest a nástroje k jejich spuštění: Modstoke Manager pro Windows, Modstoke Loader a mody jako Client, Admin, Terraforming a Virginia."
+    "front": {
+      "title": "Modstoke: mody pro Sons of the Forest, ROUNDS a GPS5",
+      "description": "Mody zdarma a nástroje k nim od OpenACAI: Modstoke Manager pro Windows, naše loadery a mody pro Sons of the Forest, ROUNDS a Geo-Political Simulator 5."
     },
-    "mods": {
-      "title": "Mody pro Sons of the Forest | Modstoke",
-      "description": "Mody Modstoke pro Sons of the Forest: Client (tablet, dron a letadlo Kestrel), nástroje hostitele Admin, Terraforming a Virginia. Verze, požadavky a poznámky k multiplayeru."
+    "store": {
+      "title": "Mody pro Sons of the Forest, ROUNDS a GPS5 | Modstoke",
+      "description": "Všechny mody Modstoke na jednom místě, podle her: co dělají, co potřebují, jestli je musí mít i tví přátelé a co se ještě vyvíjí."
+    },
+    "games": {
+      "sons-of-the-forest": {
+        "title": "Mody, Manager a Loader pro Sons of the Forest | Modstoke",
+        "description": "Mody pro Sons of the Forest zdarma: Client s tabletem, dronem a letadlem Kestrel, Admin pro hostitele, Terraforming, Virginia a také Modstoke Manager a Loader."
+      },
+      "rounds": {
+        "title": "Mody pro ROUNDS | Modstoke",
+        "description": "Mody pro ROUNDS od OpenACAI. Sibling Rivalry s party událostmi, tajemnými bednami a sedmi novými kartami je ve vývoji."
+      },
+      "gps5": {
+        "title": "Mody a loader pro Geo-Political Simulator 5 | Modstoke",
+        "description": "Mody a loader pro Geo-Political Simulator 5 ve vývoji: rychlejší načítání, grafika přes Vulkan, nové rozhraní, skutečná data a desítky oprav."
+      }
     },
     "tools": {
-      "title": "Modstoke Manager, Loader a SDK pro Sons of the Forest",
-      "description": "Stáhni si Modstoke Manager pro Windows, přidej do Sons of the Forest Modstoke Loader a vytvářej mody pomocí SDK, které se k němu přibaluje."
+      "title": "Modstoke Manager, Loader a SDK | Modstoke",
+      "description": "Stáhni si Modstoke Manager pro Windows, přidej Modstoke Loader do Sons of the Forest, tvoř mody s jeho SDK a zjisti, co načítá mody v ROUNDS a GPS5."
     },
     "docs": {
       "title": "Dokumentace Modstoke pro hráče a autory modů",
@@ -35,20 +49,20 @@
     },
     "notFound": {
       "title": "Stránka nenalezena | Modstoke",
-      "description": "Tuto stránku se nepodařilo najít. Vrať se na Modstoke pro mody, nástroje a návody k Sons of the Forest."
+      "description": "Tuhle stránku se nepodařilo najít. Vrať se na Modstoke pro mody, nástroje a návody."
     },
     "pageTitle": "{page} | Modstoke",
-    "imageAlt": "Modstoke, mody a nástroje pro Sons of the Forest",
-    "organization": "Nástroje pro modování zdarma a komunita pro Sons of the Forest od OpenACAI."
+    "familyImageAlt": "Modstoke: mody zdarma pro Sons of the Forest, ROUNDS a Geo-Political Simulator 5",
+    "family": "Mody a moddingové nástroje zdarma pro Sons of the Forest, ROUNDS a Geo-Political Simulator 5 od OpenACAI."
   },
   "nav": {
+    "games": "Hry",
     "mods": "Mody",
     "tools": "Nástroje",
     "servers": "Servery",
     "hosting": "Hosting",
     "guides": "Návody",
-    "docs": "Dokumentace",
-    "releases": "Vydání"
+    "docs": "Dokumentace"
   },
   "layout": {
     "skip": "Přeskočit na obsah",
@@ -64,7 +78,7 @@
     "translated": "Přeloženo z angličtiny. Opravy uvítáme na našem Discordu."
   },
   "footer": {
-    "about": "Mody a nástroje zdarma pro Sons of the Forest od neziskové organizace OpenACAI, v rámci programu {gamhon} o duševním zdraví a sociálních vazbách přes hry. Bez spojení s Endnight Games.",
+    "family": "Mody a nástroje zdarma pro Sons of the Forest, ROUNDS a Geo-Political Simulator 5 od neziskové organizace OpenACAI, v rámci programu {gamhon} o duševním zdraví a sociálních vazbách přes hry. Bez spojení s Endnight Games, Landfall či Eversim a bez jejich podpory.",
     "label": "Patička",
     "play": "Hraj",
     "build": "Tvoř",
@@ -108,16 +122,12 @@
   },
   "home": {
     "hero": {
-      "alt": "Večerní světlo na zasněžených vrcholech nad borovým lesem ostrova",
       "title": "Mody, které působí jako součást hry.",
-      "lede": "Modstoke je loader modů, desktopový správce a zatím čtyři naše vlastní mody: Client, Admin, Terraforming a Virginia. Všechno zdarma, od neziskové organizace OpenACAI.",
       "download": "Stáhnout Manager {version}",
-      "seeMods": "Zobrazit mody",
       "file": "Windows · {size}",
       "fileSigned": "Windows · {size} · podepsáno OpenACAI"
     },
     "mods": {
-      "title": "Naše mody",
       "all": "Všechny mody"
     },
     "setup": {
@@ -135,9 +145,7 @@
         "body": "Většina lidí chce Client. Pokud hostuješ, přidej i Admin."
       },
       "backup": "Nejdřív si zálohuj uložené hry. Krok za krokem to popisuje {guide}.",
-      "guideLink": "návod k instalaci",
-      "shotAlt": "Modstoke Manager se seznamem modů pro Sons of the Forest",
-      "shotCaption": "Seznam modů v Manageru. Zobrazené položky pocházejí ze SOTF Mods, ne z tohoto webu."
+      "guideLink": "návod k instalaci"
     },
     "releases": {
       "title": "Nejnovější vydání",
@@ -154,6 +162,116 @@
       "browse": "Procházet servery",
       "join": "Připojit se na Discord"
     }
+  },
+  "front": {
+    "lede": "Mody zdarma a nástroje k nim, zatím pro tři hry. Vyber si tu svou.",
+    "store": "Projít všechny mody",
+    "pick": "Vyber si hru",
+    "ready": "Připraveno ke hraní",
+    "works": "Připravujeme",
+    "worksNote": "Tyhle ještě nevyšly. O testovacích verzích se {discord} dozví jako první.",
+    "manager": {
+      "title": "Jeden Manager, pracovní prostor pro každou hru",
+      "what": "Manager najde tvoje hry přes Steam, nainstaluje loader, který která potřebuje, a jejich mody drží zvlášť.",
+      "now": "Verze, kterou si můžeš stáhnout dnes, je pro Sons of the Forest. ROUNDS a Geo-Political Simulator 5 přijdou s tou další.",
+      "more": "O Manageru",
+      "shotAlt": "Stránka s přehledem pro Sons of the Forest v Modstoke Manageru"
+    }
+  },
+  "games": {
+    "seeMods": {
+      "one": "Zobrazit mod",
+      "few": "Zobrazit {count} mody",
+      "many": "Zobrazit {count} modu",
+      "other": "Zobrazit {count} modů"
+    },
+    "notAffiliated": "Bez spojení se společností {maker} a bez její podpory. {game} patří svým vlastníkům.",
+    "world": {
+      "title": "Hraj s ostatními",
+      "find": {
+        "title": "Najdi server",
+        "body": "Světy, které jejich hostitelé nechali zveřejnit, i s mody, které každý vyžaduje."
+      },
+      "rent": {
+        "title": "Pronajmi si server",
+        "body": "Dedikovaný server s Loaderem a našimi mody připravenými k použití. Brzy spouštíme."
+      },
+      "guides": {
+        "title": "Přečti si návod",
+        "body": "Jak nainstalovat Manager a co dělat, když mod zlobí."
+      }
+    },
+    "sons-of-the-forest": {
+      "alt": "Večerní světlo na zasněžených vrcholech nad borovým lesem ostrova",
+      "lede": "Lítej po ostrově malým letadlem, kopej do země nebo udržuj pořádek ve světě pro přátele. Všechno běží na Modstoke Loaderu a Manager ti to nastaví."
+    },
+    "rounds": {
+      "alt": "Dva kulatí bojovníci po sobě střílejí mezi vznášejícími se plošinami",
+      "lede": "Náhodné party události, tajemné bedny a karty, které hra nikdy neměla. Náš první mod pro ROUNDS se právě chystá.",
+      "points": {
+        "title": "Jak to bude fungovat",
+        "1": {
+          "title": "O načítání se stará BepInEx",
+          "body": "Mody pro ROUNDS ho už používají, takže se nemusíš učit žádný nový loader."
+        },
+        "2": {
+          "title": "Zbytek zařídí Manager",
+          "body": "Zapínej a vypínej mody, čti log a spouštěj ROUNDS s nimi i bez nich. To přijde s jeho další verzí."
+        },
+        "3": {
+          "title": "Jen mezi přáteli",
+          "body": "Sibling Rivalry funguje v lokálních hrách a v soukromých, kam se připojíš přes kód, nikdy proti cizím lidem."
+        }
+      }
+    },
+    "gps5": {
+      "alt": "Země z vesmíru za soumraku s linkami mezi hlavními městy",
+      "lede": "Uložené hry, které se načtou za pár sekund, nová hra, která začíná ve skutečném světě z ledna 2024, a nové rozhraní. Náš vlastní loader to všechno přidá, aniž by změnil jediný soubor hry.",
+      "points": {
+        "title": "Loader dělaný přímo pro tuhle hru",
+        "1": {
+          "title": "Tvoje hra zůstane, jak je",
+          "body": "Loader nemění žádný ze souborů, které přišly s hrou. Smaž ho a všechno je zpátky, a uložené hry fungují tak i tak."
+        },
+        "2": {
+          "title": "Mody sdílejí stejné tabulky",
+          "body": "Když stejná data upravuje víc modů, jejich změny se sloučí. Pokud dva chtějí stejnou buňku, vyhraje ten pozdější a log to oznámí."
+        },
+        "3": {
+          "title": "Udělej si vlastní",
+          "body": "Napiš mod v C# nebo C++, nebo úplně bez kódu tím, že nahradíš soubor nebo upravíš tabulku."
+        },
+        "4": {
+          "title": "Po pádech zůstane stopa",
+          "body": "Log a hlášení o pádu, aby se problém dal najít a opravit."
+        }
+      }
+    }
+  },
+  "store": {
+    "lede": "Všechno, co děláme, pro každou hru, které se věnujeme. Až se otevře obchod Modstoke, budou tu i mody od jiných autorů a Manager je nainstaluje za tebe.",
+    "byGame": "Mody podle her",
+    "allGames": "Všechny hry",
+    "game": "Hra",
+    "inDevelopment": "Ve vývoji",
+    "ready": {
+      "one": "{count} mod připravený ke hraní",
+      "few": "{count} mody připravené ke hraní",
+      "many": "{count} modu připraveného ke hraní",
+      "other": "{count} modů připravených ke hraní"
+    },
+    "state": {
+      "any": "Jakýkoli stav",
+      "ready": "Ke stažení"
+    },
+    "follow": "Sleduj na Discordu",
+    "notOut": "Zatím není co stáhnout. O testovacích verzích se náš Discord dozví jako první.",
+    "upcomingMeta": "Ve vývoji, od OpenACAI",
+    "measured": "Co mění, v číslech",
+    "was": "dřív {value}",
+    "allFigures": "Všechna čísla",
+    "noMatch": "Žádný mod neodpovídá.",
+    "clear": "Zrušit filtry"
   },
   "hosting": {
     "eyebrow": "Hosting serverů",
@@ -362,7 +480,7 @@
   "tools": {
     "eyebrow": "Nástroje",
     "title": "Manager, Loader a SDK",
-    "lede": "Hráči potřebují Manager a Loader. Autoři modů tvoří pomocí SDK, které je součástí Loaderu.",
+    "lede": "Manager se stará o tvoje mody a každá hra má loader, který je spouští. Autoři modů tvoří pomocí SDK, které je součástí Loaderu.",
     "installGuide": "Návod k instalaci",
     "trailer": {
       "watch": "Podívej se na trailer {name} na YouTube",
@@ -376,12 +494,13 @@
       "preview": "náhled"
     },
     "manager": {
-      "what": "Aplikace pro Windows pro tvoje mody do Sons of the Forest. Najde tvoji hru, nainstaluje Loader a drží tvoje mody na jednom místě. Můžeš v ní procházet SOTF Mods a Nexus Mods, najít server, ke kterému se připojíš, nebo si nastavit vlastní dedikovaný server.",
+      "what": "Aplikace pro Windows, která drží tvoje mody na jednom místě. Dnešní verze je pro Sons of the Forest: najde tvoji hru, nainstaluje Loader a můžeš v ní procházet SOTF Mods a Nexus Mods, najít server, ke kterému se připojíš, nebo si nastavit vlastní.",
       "store": "Až se otevře obchod Modstoke, přes Manager z něj budeš instalovat: než se cokoli rozbalí, zkontroluje každý soubor podle podepsaného katalogu.",
-      "download": "Stáhnout Manager"
+      "download": "Stáhnout Manager",
+      "next": "ROUNDS a Geo-Political Simulator 5 přijdou s další verzí, každá s vlastním pracovním prostorem."
     },
     "loader": {
-      "what": "Loader, na kterém běží každý mod Modstoke. Nainstaluješ ho jednou a pak přidáváš mody, které chceš. Přidá nabídku Mody na úvodní obrazovku a do pauzy, kde má každý mod své nastavení, a nese s sebou potřebný runtime .NET.",
+      "what": "Loader, na kterém běží každý mod Modstoke pro Sons of the Forest. Nainstaluješ ho jednou a pak přidáváš mody, které chceš. Přidá nabídku Mody na úvodní obrazovku a do pauzy, kde má každý mod své nastavení, a nese s sebou potřebný runtime .NET.",
       "legacy": "Starší mody pro RedLoader a BepInEx fungují vedle něj dál.",
       "onReleases": "Loader ve Vydáních",
       "nexus": "Stránka na Nexusu",
@@ -389,9 +508,14 @@
       "shotCaption": "Nabídka Mody, kterou Loader přidává do hry"
     },
     "sdk": {
-      "what": "Rozhraní, proti kterým se mody vytvářejí. Jsou uvnitř Loaderu, takže není co samostatně stahovat: odkaž se v projektu na assembly Loaderu a testuj se stejnou verzí Loaderu, jakou používají tvoji hráči.",
+      "what": "Rozhraní, proti kterým se vytvářejí mody pro Sons of the Forest. Jsou uvnitř Loaderu, takže není co samostatně stahovat: odkaž se v projektu na assembly Loaderu a testuj se stejnou verzí Loaderu, jakou používají tvoji hráči.",
       "notes": "{notes} popisují strukturu balíčku, manifest a testování na samostatné kopii hry.",
       "notesLink": "Poznámky pro tvůrce"
+    },
+    "others": {
+      "title": "Loadery pro ostatní hry",
+      "rounds": "Náš mod pro ROUNDS běží na BepInEx, loaderu, který mody pro ROUNDS už používají. Dělá ho tým BepInEx.",
+      "gps5": "Loader pro tuhle hru si píšeme sami. Nemění žádné soubory hry a bere mody v C#, C++ nebo úplně bez kódu."
     }
   },
   "guides": {
@@ -728,19 +852,14 @@
     },
     "list": {
       "title": "Mody",
-      "lede": "Tohle jsou mody, které děláme sami. Všechny běží na Modstoke Loaderu a zatím si je stahuješ z Nexus Mods. Až se otevře obchod Modstoke, Manager je nainstaluje za tebe a objeví se tu i mody od jiných autorů.",
       "search": "Hledat mody",
-      "anyMultiplayer": "Jakékoli nastavení multiplayeru",
+      "anyMultiplayer": "Jakýkoli multiplayer",
       "count": {
         "one": "{count} mod",
         "few": "{count} mody",
         "many": "{count} modu",
         "other": "{count} modů"
-      },
-      "note": "Každý mod tady potřebuje {loader}. Nastavení s Managerem popisuje {guide}.",
-      "installGuide": "návod k instalaci",
-      "details": "Podrobnosti",
-      "nexusPage": "Stránka na Nexusu"
+      }
     },
     "page": {
       "breadcrumb": "Drobečková navigace",
@@ -845,8 +964,8 @@
     },
     "project": {
       "title": "Projekt",
-      "about": "Modstoke je modovací projekt neziskové organizace OpenACAI. Je to loader modů, desktopový správce a sada modů pro Sons of the Forest s komunitou kolem nich na Discordu. Všechno je zdarma a k používání tohoto webu nepotřebuješ účet.",
-      "endnight": "S Endnight Games nejsme nijak spojeni. Prosíme, neposílej problémy s Modstoke jejich podpoře."
+      "about": "Modstoke je modovací projekt neziskové organizace OpenACAI. Děláme správce modů, loadery a mody pro Sons of the Forest, ROUNDS a Geo-Political Simulator 5 a kolem nich je komunita na Discordu. Všechno je zdarma a k používání tohoto webu nepotřebuješ účet.",
+      "endnight": "S Endnight Games, Landfall ani Eversim nejsme nijak spojeni. Prosíme, neposílej problémy s Modstoke jejich podpoře."
     },
     "players": {
       "title": "Pro hráče",
@@ -892,7 +1011,8 @@
       "releases": "Každé vydání na stránce {releases} uvádí verzi, změny, kompatibilitu, velikost a SHA-256, takže můžeš ověřit, že stažený soubor je ten, který jsme zveřejnili.",
       "releasesLink": "Vydání",
       "checksum": "Kontrolní součet říká, že bajty souhlasí; nedokazuje, kdo je zveřejnil. K tomu obchod Modstoke přidá podpisy, aby Manager mohl odmítnout všechno, co nezveřejnili my nebo prověřený autor."
-    }
+    },
+    "scope": "Zatím se tu všechno točí kolem Sons of the Forest. Informace o ROUNDS a Geo-Political Simulator 5 přijdou spolu s jejich mody."
   },
   "knowledge": {
     "sdkEyebrow": "VÝVOJ SE SDK",
@@ -1333,6 +1453,108 @@
               }
             }
           }
+        }
+      }
+    },
+    "gps5": {
+      "performance": {
+        "summary": "Načte uloženou hru za necelé tři sekundy místo 36 a zkrátí čekání v pomalých dnech. Samotná hra se hraje stejně.",
+        "description": "Performance hru zrychlí, aniž by měnil, co dělá. Uložené hry se balí a rozbalují na několika vláknech, obrázky mapy jsou připravené dřív, než je potřebuješ, a ekonomika počítá každý výpočet jednou místo několikrát.\n\nTvoje uložená hra je pořád normální uložená hra. Hra ji otevře i bez modu.\n\n- Načítání, ukládání a spuštění nové hry jsou mnohem kratší\n- Dny utíkají rychleji, a ty nejpomalejší nejvíc\n- Části paměti hry, které se nepoužívají, se vracejí Windows\n- Každá část si najde kód, který nahrazuje, a pokud se hra změnila, nechá ho být",
+        "fact": {
+          "value": "2,6 s",
+          "label": "na načtení hry, které trvalo 36 s"
+        },
+        "measured": {
+          "without": "Bez modu",
+          "with": "S modem",
+          "note": "Měřeno na jednom PC (Ryzen 7 9850X3D) v nové hře za USA, v obou případech s našimi ostatními mody.",
+          "rows": {
+            "0": "Od spuštění do hlavní nabídky",
+            "1": "Načtení uložené hry",
+            "2": "Odtud na mapu",
+            "3": "Ukládání",
+            "4": "Nejpomalejší den s krokem ekonomiky",
+            "5": "16 dní celkem, včetně jednoho kroku ekonomiky"
+          }
+        }
+      },
+      "interface": {
+        "summary": "Nový vzhled celé hry: lišty nad mapou, nové stránky pro zákony, rozpočet, lidi a zahraniční politiku a nová úvodní obrazovka.",
+        "description": "Interface nahrazuje lišty kolem mapy a stránky, na kterých trávíš čas. Tvoje země, datum a čtyři klíčová čísla jsou nahoře. Kdo tě chce vidět, čeká vlevo, s obličejem a zbývajícím časem.\n\nText a ikony se kreslí jako tvary, takže jsou ostré od 1024x768 po 4K.\n\n- Nové stránky pro zákony, rozpočet, resorty, zahraniční politiku, strany, lidi a zprávy\n- Dvě země porovnané vedle sebe\n- Úvodní obrazovka s jedním seznamem a volbou Pokračovat nahoře\n- Je vypnutý, dokud ho nezapneš v jeho nastavení",
+        "media": {
+          "compare-countries": {
+            "alt": "Mexiko a Spojené státy porovnané vedle sebe v novém rozhraní",
+            "caption": "Porovnání dvou zemí"
+          },
+          "map": {
+            "alt": "Mapa Spojených států s novými lištami okolo",
+            "caption": "Nové lišty nad mapou"
+          },
+          "letter": {
+            "alt": "Dopis s pozvánkou prezidenta na filmový festival s tlačítky pro přijetí a odmítnutí",
+            "caption": "Dopis"
+          },
+          "diary": {
+            "alt": "Diář na leden 2024 v novém rozhraní",
+            "caption": "Diář"
+          },
+          "orders": {
+            "alt": "Seznam vojsk na vojenské mapě s novými tlačítky rozkazů",
+            "caption": "Rozkazy na vojenské mapě"
+          }
+        }
+      },
+      "world-data": {
+        "summary": "Spustí novou hru ve skutečném světě z ledna 2024, s počtem obyvatel, migrací a HDP podle OSN, UNAIDS a Světové banky.",
+        "description": "World Data dává do nové hry zveřejněné údaje za leden 2024: obyvatelstvo po jednotlivých ročnících, porody, úmrtí a migraci z OSN, HIV a AIDS z UNAIDS a HDP ze Světové banky tam, kde se hra mýlila o víc než 10 %.\n\nMigrace se během hraní dál řídí projekcemi OSN a to, co udělají tvoje zákony a války, se přičte navíc.\n\nMění nové hry, které začínají 1. ledna 2024. Starší uložené hry zůstávají, jak byly.",
+        "fact": {
+          "value": "50 zemí",
+          "label": "mělo počet obyvatel mimo o víc než 10 %"
+        }
+      },
+      "vulkan": {
+        "summary": "Vykresluje hru přes Vulkan místo OpenGL: plynulejší, když čas běží rychle, s ostřejšími mapami a čistšími hranami.",
+        "description": "Vulkan vykresluje na vlastním vlákně, takže hlavnímu vláknu hry zbývá víc času na simulaci. Mapa a glóbus zůstávají ostré i tam, kde je vidíš pod úhlem, a čáry a hrany jsou hladké.\n\nPotřebuje grafickou kartu s ovladačem pro Vulkan 1.3. Bez ní hra používá OpenGL jako dřív. Zatím se s tím hrálo jen na jedné grafické kartě, takže potřebujeme testery.",
+        "fact": {
+          "value": "194 fps",
+          "label": "na mapě s rychle běžícím časem, dřív 116"
+        },
+        "measured": {
+          "without": "OpenGL",
+          "with": "Vulkan",
+          "note": "Měřeno na jednom PC s GeForce RTX 5080 v rozlišení 2560x1440, v obou případech s modem Performance. Hlavní nabídka narazila na limit obrazovky 240.",
+          "rows": {
+            "0": "Hlavní nabídka",
+            "1": "Mapa, pauza",
+            "2": "Mapa, čas běží rychle",
+            "3": "Nejpomalejší snímek ze 100"
+          }
+        }
+      },
+      "game-fixes": {
+        "summary": "Opravuje chyby v kódu hry: světový trh, který funguje, HDP, které přestane skákat, továrny, které něco vyrábějí, a války, které nezdržují den.",
+        "description": "Game Fixes opravuje, co se kazí v samotném kódu hry. Něco z toho, co opravuje:\n\n- HDP už neskáče každé dva týdny a uložené hry se při načtení opraví\n- Světový trh se ustálí, takže nejmenší země už každý nedostatek neodnášejí samy\n- Nové továrny, vrty a doly něco produkují\n- Firmy přestanou najímat stejné nezaměstnané několikrát po sobě\n- Hranice jsou tak dlouhé, jak opravdu jsou, a zdi podél nich taky\n- Války mezi jinými zeměmi už nezdržují tvoji hru\n- Texty, které ještě nikdo nepřeložil, se zobrazí anglicky místo ničeho",
+        "fact": {
+          "value": "34 oprav",
+          "label": "v ekonomice, hranicích, válkách a dalších věcech"
+        }
+      },
+      "text-fixes": {
+        "summary": "Opravuje názvy a popisky v tabulkách hry, ve všech devíti jazycích.",
+        "description": "Názvy, které nikdo nikdy nepřeložil do angličtiny, statistiky se špatným popiskem a „None“ na místě, kde v zemi nic není.\n\nNemá žádný kód, jen úpravy tabulek hry, takže je to i dobrý první mod na prozkoumání, pokud si chceš nějaký udělat.",
+        "fact": {
+          "value": "9 jazyků",
+          "label": "s opravenými názvy a popisky"
+        }
+      }
+    },
+    "rounds": {
+      "sibling-rivalry": {
+        "summary": "Náhodné party události, tajemné bedny se sedmi novými kartami, mapy z bloků a klávesa na každý naschvál, který bys udělal sourozenci.",
+        "description": "Sibling Rivalry je na hraní ROUNDS s někým, koho rád štveš.\n\nParty režim vybere pro každý souboj náhodnou událost, pro oba stejnou. Do souboje padají tajemné bedny a kdo některou rozbije, nechá si kartu, která je v ní: demoliční kouli, ochočený měsíc, vodítko, vlastní ozvěnu, úl, kometu nebo kouzelný fazolový stonek.\n\nBlokový svět pokryje mapy bloky, kterými se dá prokopat a ze kterých se dá stavět. A pak jsou tu naschvály, každý na vlastní klávese.\n\nFunguje to jen v lokálních hrách a v soukromých, kam se připojíš přes kód.",
+        "fact": {
+          "value": "7 nových karet",
+          "label": "z tajemných beden"
         }
       }
     }

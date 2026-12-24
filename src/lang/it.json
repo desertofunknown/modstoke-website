@@ -1,17 +1,31 @@
 {
   "_about": "Testi di modstoke.com in italiano, tradotti da en.json. Il testo tra {parentesi graffe} viene inserito dal sito e deve restare com'è. Le regole sono quelle del Modstoke Loader. Una revisione di madrelingua è benvenuta.",
   "seo": {
-    "home": {
-      "title": "Modstoke: mod per Sons of the Forest, gestore di mod e Loader",
-      "description": "Mod gratuite per Sons of the Forest e gli strumenti per usarle: Modstoke Manager per Windows, il Modstoke Loader e mod come Client, Admin, Terraforming e Virginia."
+    "front": {
+      "title": "Modstoke: mod per Sons of the Forest, ROUNDS e GPS5",
+      "description": "Mod gratis e strumenti di OpenACAI: Modstoke Manager per Windows, i nostri caricatori e mod per Sons of the Forest, ROUNDS e Geo-Political Simulator 5."
     },
-    "mods": {
-      "title": "Mod per Sons of the Forest | Modstoke",
-      "description": "Le mod Modstoke per Sons of the Forest: Client (tablet, drone, aereo Kestrel), Admin per gli host, Terraforming e Virginia. Versioni e requisiti."
+    "store": {
+      "title": "Mod per Sons of the Forest, ROUNDS e GPS5 | Modstoke",
+      "description": "Tutte le mod di Modstoke in un posto, gioco per gioco: cosa fanno, cosa richiedono, se servono anche ai tuoi amici e quali sono ancora in sviluppo."
+    },
+    "games": {
+      "sons-of-the-forest": {
+        "title": "Mod, gestore e caricatore per Sons of the Forest | Modstoke",
+        "description": "Mod gratis per Sons of the Forest: Client (tablet, drone, aereo Kestrel), Admin per gli host, Terraforming, Virginia, Modstoke Manager e il Modstoke Loader."
+      },
+      "rounds": {
+        "title": "Mod per ROUNDS | Modstoke",
+        "description": "Mod per ROUNDS di OpenACAI. Sibling Rivalry, con eventi festa, casse misteriose e sette carte nuove, è in sviluppo."
+      },
+      "gps5": {
+        "title": "Mod e caricatore di mod per Geo-Political Simulator 5 | Modstoke",
+        "description": "Mod e caricatore per Geo-Political Simulator 5, in sviluppo: caricamenti più rapidi, grafica Vulkan, nuova interfaccia, dati reali e decine di correzioni."
+      }
     },
     "tools": {
-      "title": "Modstoke Manager, Loader e SDK per Sons of the Forest",
-      "description": "Scarica Modstoke Manager per Windows, aggiungi il Modstoke Loader a Sons of the Forest e crea mod con l'SDK incluso."
+      "title": "Modstoke Manager, Loader e SDK | Modstoke",
+      "description": "Scarica Modstoke Manager per Windows, aggiungi il Modstoke Loader a Sons of the Forest, crea mod con il suo SDK e scopri cosa le carica in ROUNDS e GPS5."
     },
     "docs": {
       "title": "Documentazione Modstoke per giocatori e autori di mod",
@@ -35,20 +49,20 @@
     },
     "notFound": {
       "title": "Pagina non trovata | Modstoke",
-      "description": "Questa pagina non è stata trovata. Torna su Modstoke per mod, strumenti e guide di Sons of the Forest."
+      "description": "Pagina non trovata. Torna su Modstoke per mod, strumenti e guide."
     },
     "pageTitle": "{page} | Modstoke",
-    "imageAlt": "Modstoke, mod e strumenti per Sons of the Forest",
-    "organization": "Strumenti per mod gratuiti e una community per Sons of the Forest, di OpenACAI."
+    "familyImageAlt": "Modstoke: mod gratis per Sons of the Forest, ROUNDS e Geo-Political Simulator 5",
+    "family": "Mod e strumenti di modding gratuiti per Sons of the Forest, ROUNDS e Geo-Political Simulator 5, di OpenACAI."
   },
   "nav": {
+    "games": "Giochi",
     "mods": "Mod",
     "tools": "Strumenti",
     "servers": "Server",
     "hosting": "Hosting",
     "guides": "Guide",
-    "docs": "Docs",
-    "releases": "Versioni"
+    "docs": "Docs"
   },
   "layout": {
     "skip": "Vai al contenuto",
@@ -64,7 +78,7 @@
     "translated": "Tradotto dall'inglese. Le correzioni sono benvenute sul nostro Discord."
   },
   "footer": {
-    "about": "Mod e strumenti gratuiti per Sons of the Forest, creati da OpenACAI, un'organizzazione senza scopo di lucro, nell'ambito di {gamhon}, il suo programma di salute mentale e socialità con i giochi. Non affiliato a Endnight Games.",
+    "family": "Mod e strumenti gratuiti per Sons of the Forest, ROUNDS e Geo-Political Simulator 5, creati da OpenACAI, un'organizzazione senza scopo di lucro, nell'ambito di {gamhon}, il suo programma di salute mentale e socialità con i giochi. Nessuna affiliazione o approvazione da parte di Endnight Games, Landfall o Eversim.",
     "label": "Piè di pagina",
     "play": "Gioca",
     "build": "Crea",
@@ -108,16 +122,12 @@
   },
   "home": {
     "hero": {
-      "alt": "La luce della sera sulle vette innevate sopra la pineta dell'isola",
       "title": "Mod che sembrano parte del gioco.",
-      "lede": "Modstoke è un caricatore di mod, un gestore per desktop e, per ora, quattro mod nostre: Client, Admin, Terraforming e Virginia. È tutto gratuito, creato da OpenACAI, un'organizzazione senza scopo di lucro.",
       "download": "Scarica il Manager {version}",
-      "seeMods": "Vedi le mod",
       "file": "Windows · {size}",
       "fileSigned": "Windows · {size} · firmato da OpenACAI"
     },
     "mods": {
-      "title": "Le nostre mod",
       "all": "Tutte le mod"
     },
     "setup": {
@@ -135,9 +145,7 @@
         "body": "La maggior parte delle persone vuole Client. Se fai da host, aggiungi anche Admin."
       },
       "backup": "Fai prima un backup dei tuoi salvataggi. La {guide} ti accompagna passo passo.",
-      "guideLink": "guida all'installazione",
-      "shotAlt": "Modstoke Manager con la sua lista di mod per Sons of the Forest",
-      "shotCaption": "La lista di mod del Manager. Le voci mostrate arrivano da SOTF Mods, non da questo sito."
+      "guideLink": "guida all'installazione"
     },
     "releases": {
       "title": "Ultime versioni",
@@ -154,6 +162,112 @@
       "browse": "Sfoglia i server",
       "join": "Unisciti al Discord"
     }
+  },
+  "front": {
+    "lede": "Mod gratis e gli strumenti per usarle, per ora per tre giochi. Scegli il tuo.",
+    "store": "Sfoglia tutte le mod",
+    "pick": "Scegli il tuo gioco",
+    "ready": "Pronte da giocare",
+    "works": "In lavorazione",
+    "worksNote": "Non sono ancora uscite. Le versioni di prova arrivano prima su {discord}.",
+    "manager": {
+      "title": "Un solo Manager, uno spazio per ogni gioco",
+      "what": "Il Manager trova i tuoi giochi tramite Steam, installa il caricatore che serve a ciascuno e tiene separate le loro mod.",
+      "now": "La versione che puoi scaricare oggi è per Sons of the Forest. ROUNDS e Geo-Political Simulator 5 arrivano con la prossima.",
+      "more": "Scopri il Manager",
+      "shotAlt": "La pagina panoramica di Modstoke Manager per Sons of the Forest"
+    }
+  },
+  "games": {
+    "seeMods": {
+      "one": "Vedi la mod",
+      "other": "Vedi le {count} mod"
+    },
+    "notAffiliated": "Nessuna affiliazione o approvazione da parte di {maker}. {game} appartiene ai rispettivi proprietari.",
+    "world": {
+      "title": "Gioca con altri",
+      "find": {
+        "title": "Trova un server",
+        "body": "Mondi che gli host hanno scelto di elencare, con le mod che servono a ciascuno."
+      },
+      "rent": {
+        "title": "Affitta un server",
+        "body": "Un server dedicato con il Loader e le nostre mod già pronti. Apre presto."
+      },
+      "guides": {
+        "title": "Leggi una guida",
+        "body": "Come installare il Manager e cosa fare quando una mod fa i capricci."
+      }
+    },
+    "sons-of-the-forest": {
+      "alt": "La luce della sera sulle vette innevate sopra la pineta dell'isola",
+      "lede": "Vola sull'isola con un piccolo aereo, scava il terreno o tieni in ordine un mondo per i tuoi amici. Gira tutto sul Modstoke Loader, e il Manager lo installa per te."
+    },
+    "rounds": {
+      "alt": "Due lottatori tondi che si sparano tra piattaforme sospese",
+      "lede": "Eventi festa a caso, casse misteriose e carte che il gioco non ha mai avuto. La nostra prima mod per ROUNDS è in lavorazione.",
+      "points": {
+        "title": "Come funzionerà",
+        "1": {
+          "title": "A caricare ci pensa BepInEx",
+          "body": "Le mod di ROUNDS lo usano già, quindi non c'è un nuovo caricatore da imparare."
+        },
+        "2": {
+          "title": "Il Manager fa il resto",
+          "body": "Attiva e disattiva le mod, leggi il log e avvia ROUNDS con o senza. Arriva con la sua prossima versione."
+        },
+        "3": {
+          "title": "Solo tra amici",
+          "body": "Sibling Rivalry funziona nelle partite locali e in quelle private in cui entri con un codice, mai contro sconosciuti."
+        }
+      }
+    },
+    "gps5": {
+      "alt": "La Terra vista dallo spazio al crepuscolo, con linee che collegano le capitali",
+      "lede": "Salvataggi che si caricano in pochi secondi, una nuova partita che parte dal mondo reale di gennaio 2024 e una nuova interfaccia. Il nostro caricatore aggiunge tutto senza modificare neanche un file del gioco.",
+      "points": {
+        "title": "Un caricatore fatto per questo gioco",
+        "1": {
+          "title": "Il tuo gioco resta com'è",
+          "body": "Il caricatore non modifica nessuno dei file originali del gioco. Cancellalo e torna tutto come prima, e i tuoi salvataggi funzionano in entrambi i casi."
+        },
+        "2": {
+          "title": "Le mod condividono le stesse tabelle",
+          "body": "Se più mod modificano gli stessi dati, le modifiche vengono unite. Se due vogliono la stessa cella, vince l'ultima e il log lo segnala."
+        },
+        "3": {
+          "title": "Crea la tua",
+          "body": "Scrivi una mod in C# o C++, oppure senza codice, sostituendo un file o ritoccando una tabella."
+        },
+        "4": {
+          "title": "I crash lasciano tracce",
+          "body": "Un log e un report del crash, così il problema si può trovare e sistemare."
+        }
+      }
+    }
+  },
+  "store": {
+    "lede": "Tutto quello che creiamo, per ogni gioco che seguiamo. Quando aprirà lo store di Modstoke, qui ci saranno anche le mod di altri autori e il Manager le installerà per te.",
+    "byGame": "Mod per gioco",
+    "allGames": "Tutti i giochi",
+    "game": "Gioco",
+    "inDevelopment": "In sviluppo",
+    "ready": {
+      "one": "{count} mod, pronta da giocare",
+      "other": "{count} mod, pronte da giocare"
+    },
+    "state": {
+      "any": "Qualsiasi stato",
+      "ready": "Pronta da scaricare"
+    },
+    "follow": "Seguila su Discord",
+    "notOut": "Ancora niente da scaricare. Le versioni di prova arrivano prima sul nostro Discord.",
+    "upcomingMeta": "In sviluppo, di OpenACAI",
+    "measured": "Cosa cambia, dati alla mano",
+    "was": "prima: {value}",
+    "allFigures": "Tutti i numeri",
+    "noMatch": "Nessuna mod corrisponde.",
+    "clear": "Azzera i filtri"
   },
   "hosting": {
     "eyebrow": "Hosting di server",
@@ -362,7 +476,7 @@
   "tools": {
     "eyebrow": "Strumenti",
     "title": "Manager, Loader e SDK",
-    "lede": "I giocatori hanno bisogno del Manager e del Loader. Gli autori di mod sviluppano con l'SDK, che arriva con il Loader.",
+    "lede": "Il Manager si occupa delle tue mod, e ogni gioco ha un caricatore che le fa girare. Gli autori di mod sviluppano con l'SDK, che arriva con il Loader.",
     "installGuide": "Guida all'installazione",
     "trailer": {
       "watch": "Guarda il trailer di {name} su YouTube",
@@ -376,12 +490,13 @@
       "preview": "anteprima"
     },
     "manager": {
-      "what": "Un'app per Windows per le tue mod di Sons of the Forest. Trova il gioco, installa il Loader e tiene le tue mod in un unico posto. Da lì puoi sfogliare SOTF Mods e Nexus Mods, trovare un server a cui unirti o configurare il tuo server dedicato.",
+      "what": "Un'app per Windows che tiene le tue mod in un unico posto. La versione di oggi è per Sons of the Forest: trova il gioco, installa il Loader e ti fa sfogliare SOTF Mods e Nexus Mods, trovare un server a cui unirti o configurare il tuo.",
       "store": "Quando aprirà lo store di Modstoke, il Manager sarà il modo per installare da lì: controlla ogni file con il catalogo firmato prima di estrarre qualsiasi cosa.",
-      "download": "Scarica il Manager"
+      "download": "Scarica il Manager",
+      "next": "ROUNDS e Geo-Political Simulator 5 arrivano con la prossima versione, ognuno con il suo spazio."
     },
     "loader": {
-      "what": "Il caricatore dietro ogni mod di Modstoke. Installalo una volta, poi aggiungi le mod che vuoi. Aggiunge un menu Mod nelle schermate del titolo e della pausa, dove ogni mod tiene le sue impostazioni, e include il runtime .NET di cui ha bisogno.",
+      "what": "Il caricatore dietro ogni mod di Modstoke per Sons of the Forest. Installalo una volta, poi aggiungi le mod che vuoi. Aggiunge un menu Mod nelle schermate del titolo e della pausa, dove ogni mod tiene le sue impostazioni, e include il runtime .NET di cui ha bisogno.",
       "legacy": "Le vecchie mod RedLoader e BepInEx continuano a funzionare insieme a lui.",
       "onReleases": "Loader nelle Versioni",
       "nexus": "Pagina Nexus",
@@ -389,9 +504,14 @@
       "shotCaption": "Il menu Mod che il Loader aggiunge al gioco"
     },
     "sdk": {
-      "what": "Le interfacce con cui si creano le mod. Sono incluse nel Loader, quindi non c'è nulla da scaricare a parte: fai riferimento all'assembly del Loader dal tuo progetto e prova con la stessa versione del Loader che usano i tuoi giocatori.",
+      "what": "Le interfacce con cui si creano le mod di Sons of the Forest. Sono incluse nel Loader, quindi non c'è nulla da scaricare a parte: fai riferimento all'assembly del Loader dal tuo progetto e prova con la stessa versione del Loader che usano i tuoi giocatori.",
       "notes": "Le {notes} riguardano la struttura del pacchetto, il manifest e i test su una copia separata del gioco.",
       "notesLink": "note per i creatori"
+    },
+    "others": {
+      "title": "I caricatori per gli altri giochi",
+      "rounds": "La nostra mod per ROUNDS gira su BepInEx, il caricatore che le mod di ROUNDS usano già. Lo sviluppa il team di BepInEx.",
+      "gps5": "Per questo gioco il caricatore lo stiamo scrivendo noi. Non modifica nessun file del gioco e accetta mod in C#, in C++ o senza codice."
     }
   },
   "guides": {
@@ -728,17 +848,12 @@
     },
     "list": {
       "title": "Mod",
-      "lede": "Queste sono le mod che creiamo noi. Girano tutte sul Modstoke Loader e, per ora, si scaricano da Nexus Mods. Quando aprirà lo store di Modstoke, il Manager le installerà per te e qui verranno elencate anche le mod di altri autori.",
       "search": "Cerca mod",
-      "anyMultiplayer": "Qualsiasi configurazione multigiocatore",
+      "anyMultiplayer": "Qualsiasi multiplayer",
       "count": {
         "one": "{count} mod",
         "other": "{count} mod"
-      },
-      "note": "Ogni mod qui richiede il {loader}. La {guide} spiega come configurarlo con il Manager.",
-      "installGuide": "guida all'installazione",
-      "details": "Dettagli",
-      "nexusPage": "Pagina Nexus"
+      }
     },
     "page": {
       "breadcrumb": "Percorso di navigazione",
@@ -843,8 +958,8 @@
     },
     "project": {
       "title": "Il progetto",
-      "about": "Modstoke è un progetto di mod di OpenACAI, un'organizzazione senza scopo di lucro. È un caricatore di mod, un gestore per desktop e un insieme di mod per Sons of the Forest, con una community intorno su Discord. È tutto gratuito e per usare questo sito non serve un account.",
-      "endnight": "Non siamo collegati a Endnight Games. Per favore, non portate i problemi di Modstoke al loro supporto."
+      "about": "Modstoke è un progetto di modding di OpenACAI, un'organizzazione senza scopo di lucro. Creiamo un gestore di mod, caricatori e mod per Sons of the Forest, ROUNDS e Geo-Political Simulator 5, con una community intorno su Discord. È tutto gratuito e per usare questo sito non serve un account.",
+      "endnight": "Non siamo collegati a Endnight Games, Landfall o Eversim. Per favore, non portate i problemi di Modstoke al loro supporto."
     },
     "players": {
       "title": "Per i giocatori",
@@ -890,7 +1005,8 @@
       "releases": "Ogni versione nella pagina {releases} indica numero, modifiche, compatibilità, dimensione e SHA-256, così puoi controllare che il file che hai scaricato sia quello che abbiamo pubblicato.",
       "releasesLink": "Versioni",
       "checksum": "Un checksum ti dice che i byte corrispondono; non prova chi li ha pubblicati. Lo store di Modstoke aggiungerà le firme per questo, così il Manager potrà rifiutare tutto ciò che non è stato pubblicato da noi o da un autore verificato."
-    }
+    },
+    "scope": "Per ora si parla solo di Sons of the Forest. Le note per ROUNDS e Geo-Political Simulator 5 arriveranno con le loro mod."
   },
   "knowledge": {
     "sdkEyebrow": "SVILUPPO CON L'SDK",
@@ -1319,6 +1435,108 @@
               }
             }
           }
+        }
+      }
+    },
+    "gps5": {
+      "performance": {
+        "summary": "Carica un salvataggio in meno di tre secondi invece di 36 e accorcia l'attesa nei giorni lenti. Il gioco in sé si gioca allo stesso modo.",
+        "description": "Performance velocizza il gioco senza cambiare quello che fa. I salvataggi vengono compressi e decompressi su più thread, le immagini della mappa sono pronte prima che ti servano e l'economia fa ogni calcolo una volta invece di più volte.\n\nIl tuo salvataggio resta un salvataggio normale. Il gioco lo apre anche senza la mod.\n\n- Caricare, salvare e iniziare una nuova partita richiede molto meno tempo\n- I giorni passano più in fretta, soprattutto quelli più lenti\n- La memoria del gioco non utilizzata torna a Windows\n- Ogni parte della mod cerca il codice che sostituisce e lo lascia stare se il gioco è cambiato",
+        "fact": {
+          "value": "2,6 s",
+          "label": "per un salvataggio che ci metteva 36 s"
+        },
+        "measured": {
+          "without": "Senza",
+          "with": "Con",
+          "note": "Misurato su un PC (Ryzen 7 9850X3D), in una nuova partita con gli Stati Uniti, in entrambi i casi con le altre nostre mod.",
+          "rows": {
+            "0": "Dall'avvio al menu principale",
+            "1": "Caricare un salvataggio",
+            "2": "Da lì alla mappa",
+            "3": "Salvare",
+            "4": "Giorno più lento di un ciclo economico",
+            "5": "16 giorni in tutto, con un ciclo economico"
+          }
+        }
+      },
+      "interface": {
+        "summary": "Un nuovo look per tutto il gioco: barre sopra la mappa, nuove pagine per leggi, bilancio, popolazione e politica estera, e una nuova schermata del titolo.",
+        "description": "Interface sostituisce le barre intorno alla mappa e le pagine in cui passi il tempo. Il tuo paese, la data e quattro dati chiave stanno in alto. Chi vuole vederti aspetta a sinistra, con il volto e il tempo che resta.\n\nTesti e icone sono disegnati come forme, quindi restano nitidi da 1024x768 al 4K.\n\n- Nuove pagine per leggi, bilancio, ministeri, politica estera, partiti, popolazione e notizie\n- Due paesi a confronto fianco a fianco\n- Una schermata del titolo con un solo elenco e Continua in cima\n- Resta disattivata finché non la attivi nelle sue impostazioni",
+        "media": {
+          "compare-countries": {
+            "alt": "Messico e Stati Uniti a confronto fianco a fianco nella nuova interfaccia",
+            "caption": "Due paesi a confronto"
+          },
+          "map": {
+            "alt": "La mappa degli Stati Uniti con le nuove barre intorno",
+            "caption": "Le nuove barre sulla mappa"
+          },
+          "letter": {
+            "alt": "Una lettera che invita il presidente a un festival del cinema, con i pulsanti per accettare o rifiutare",
+            "caption": "Una lettera"
+          },
+          "diary": {
+            "alt": "L'agenda di gennaio 2024 nella nuova interfaccia",
+            "caption": "L'agenda"
+          },
+          "orders": {
+            "alt": "Le truppe elencate sulla mappa militare con i nuovi pulsanti degli ordini",
+            "caption": "Ordini sulla mappa militare"
+          }
+        }
+      },
+      "world-data": {
+        "summary": "Fa iniziare una nuova partita nel mondo reale di gennaio 2024, con popolazione, migrazioni e PIL presi da ONU, UNAIDS e Banca Mondiale.",
+        "description": "World Data inserisce in una nuova partita i dati pubblicati per gennaio 2024: popolazione per singolo anno di età, nascite, morti e migrazioni dall'ONU, HIV e AIDS da UNAIDS, e il PIL dalla Banca Mondiale dove il gioco sbagliava di oltre il 10 %.\n\nLe migrazioni continuano a seguire le proiezioni dell'ONU mentre giochi, e gli effetti delle tue leggi e guerre si aggiungono sopra.\n\nCambia le nuove partite che iniziano il 1º gennaio 2024. I vecchi salvataggi restano com'erano.",
+        "fact": {
+          "value": "50 paesi",
+          "label": "avevano una popolazione sbagliata di oltre il 10 %"
+        }
+      },
+      "vulkan": {
+        "summary": "Disegna il gioco con Vulkan invece di OpenGL: più fluido quando il tempo scorre veloce, con mappe più nitide e bordi più puliti.",
+        "description": "Vulkan disegna su un thread tutto suo, così il thread principale del gioco ha più tempo per la simulazione. La mappa e il globo restano nitidi dove li vedi di sbieco, e linee e bordi sono lisci.\n\nServe una scheda video con un driver Vulkan 1.3. Senza, il gioco usa OpenGL come prima. Finora è stata provata su una sola scheda video, quindi cerchiamo tester.",
+        "fact": {
+          "value": "194 fps",
+          "label": "sulla mappa con il tempo accelerato, contro i 116 di prima"
+        },
+        "measured": {
+          "without": "OpenGL",
+          "with": "Vulkan",
+          "note": "Misurato su un PC con una GeForce RTX 5080 a 2560x1440, in entrambi i casi con Performance. Il menu principale ha raggiunto il limite dello schermo, 240.",
+          "rows": {
+            "0": "Menu principale",
+            "1": "Mappa, in pausa",
+            "2": "Mappa, tempo accelerato",
+            "3": "Il frame più lento su 100"
+          }
+        }
+      },
+      "game-fixes": {
+        "summary": "Ripara errori nel codice del gioco: un mercato mondiale che funziona, un PIL che smette di fare salti, fabbriche che producono qualcosa e guerre che non bloccano la giornata.",
+        "description": "Game Fixes ripara quello che va storto nel codice del gioco. Alcune delle cose che corregge:\n\n- Il PIL non fa più salti ogni due settimane, e i salvataggi vengono riparati quando li carichi\n- Il mercato mondiale si assesta, e i paesi più piccoli non si beccano più da soli ogni carenza\n- Le nuove fabbriche, i nuovi pozzi e le nuove miniere producono qualcosa\n- Le aziende smettono di assumere più volte gli stessi disoccupati\n- I confini sono lunghi quanto lo sono davvero, e così i muri che li seguono\n- Le guerre tra altri paesi non bloccano più la tua partita\n- I testi che nessuno ha ancora tradotto compaiono in inglese invece di non comparire",
+        "fact": {
+          "value": "34 correzioni",
+          "label": "a economia, confini, guerre e altro"
+        }
+      },
+      "text-fixes": {
+        "summary": "Corregge nomi ed etichette nelle tabelle del gioco, in tutte le nove lingue.",
+        "description": "Nomi mai tradotti in inglese, statistiche con l'etichetta sbagliata e \"None\" per un punto senza niente nel sottosuolo.\n\nNon ha codice, solo modifiche alle tabelle del gioco, quindi è anche una buona prima mod da studiare se vuoi crearne una.",
+        "fact": {
+          "value": "9 lingue",
+          "label": "con nomi ed etichette sistemati"
+        }
+      }
+    },
+    "rounds": {
+      "sibling-rivalry": {
+        "summary": "Eventi festa a caso, casse misteriose con sette carte nuove, mappe fatte di blocchi e un tasto per ogni scherzo che faresti a un fratello o una sorella.",
+        "description": "Sibling Rivalry è fatta per giocare a ROUNDS con qualcuno che ti piace stuzzicare.\n\nLa modalità festa sceglie un evento a caso per ogni scontro, uguale per entrambi. Nel bel mezzo della lotta cadono casse misteriose, e chi ne rompe una si tiene la carta che c'è dentro: una palla da demolizione, una luna domestica, un guinzaglio, un'eco di te stesso, un alveare, una cometa o una pianta di fagioli magici.\n\nMondo a blocchi ricopre le mappe con blocchi che puoi scavare e usare per costruire. E poi ci sono gli scherzi, ognuno con il suo tasto.\n\nFunziona solo nelle partite locali e in quelle private in cui entri con un codice.",
+        "fact": {
+          "value": "7 carte nuove",
+          "label": "dalle casse misteriose"
         }
       }
     }

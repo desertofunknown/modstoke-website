@@ -1,17 +1,31 @@
 {
   "_about": "modstoke.com-tekstit suomeksi (sinuttelu). Käännetty tiedostosta en.json; äidinkielisten puhujien korjaukset ovat tervetulleita. Aaltosulkeissa {näin} oleva teksti täytetään sivustolla, ja sen pitää pysyä sellaisenaan.",
   "seo": {
-    "home": {
-      "title": "Modstoke: Sons of the Forest -modit, Mod Manager ja Loader",
-      "description": "Ilmaisia Sons of the Forest -modeja ja työkalut niiden ajamiseen: Modstoke Manager Windowsille, Modstoke Loader sekä modit Client, Admin, Terraforming ja Virginia."
+    "front": {
+      "title": "Modstoke: modit Sons of the Forestiin, ROUNDSiin ja GPS5:een",
+      "description": "Ilmaiset modit ja työkalut OpenACAIlta: Modstoke Manager Windowsille, lataajamme sekä modit peleihin Sons of the Forest, ROUNDS ja Geo-Political Simulator 5."
     },
-    "mods": {
-      "title": "Sons of the Forest -modit | Modstoke",
-      "description": "Modstoken modit Sons of the Forest -peliin: Client (tabletti, drooni, Kestrel-kone), Admin-isäntätyökalut, Terraforming, Virginia. Versiot, vaatimukset, moninpeli."
+    "store": {
+      "title": "Modit: Sons of the Forest, ROUNDS ja GPS5 | Modstoke",
+      "description": "Kaikki Modstoke-modit yhdessä paikassa peleittäin: mitä ne tekevät, mitä ne vaativat, tarvitsevatko kaveritkin ne ja mitä on vielä työn alla."
+    },
+    "games": {
+      "sons-of-the-forest": {
+        "title": "Sons of the Forest -modit, modihallinta ja lataaja | Modstoke",
+        "description": "Ilmaiset Sons of the Forest -modit: Client (tabletti, drooni, Kestrel-kone), isännän Admin, Terraforming ja Virginia sekä Modstoke Manager ja Modstoke Loader."
+      },
+      "rounds": {
+        "title": "ROUNDS-modit | Modstoke",
+        "description": "OpenACAIn modit ROUNDSiin. Työn alla on Sibling Rivalry: bileyllätyksiä, mysteerilaatikoita ja seitsemän uutta korttia."
+      },
+      "gps5": {
+        "title": "Geo-Political Simulator 5 -modit ja modilataaja | Modstoke",
+        "description": "Työn alla Geo-Political Simulator 5:lle: modit ja modilataaja, nopeampi lataus, Vulkan-grafiikka, uusi käyttöliittymä, oikeaa maailmandataa ja kymmeniä korjauksia."
+      }
     },
     "tools": {
-      "title": "Modstoke Manager, Loader ja SDK Sons of the Forest -peliin",
-      "description": "Lataa Modstoke Manager Windowsille, lisää Modstoke Loader Sons of the Forest -peliin ja rakenna modeja sen mukana tulevalla SDK:lla."
+      "title": "Modstoke Manager, Loader ja SDK | Modstoke",
+      "description": "Lataa Modstoke Manager Windowsille, lisää Modstoke Loader Sons of the Forestiin, tee modeja SDK:lla ja katso, mikä lataa modit ROUNDSissa ja GPS5:ssä."
     },
     "docs": {
       "title": "Modstoken dokumentaatio pelaajille ja modintekijöille",
@@ -35,20 +49,20 @@
     },
     "notFound": {
       "title": "Sivua ei löytynyt | Modstoke",
-      "description": "Sivua ei löytynyt. Palaa Modstokeen Sons of the Forest -modien, työkalujen ja oppaiden pariin."
+      "description": "Sivua ei löytynyt. Palaa Modstokeen: modit, työkalut ja oppaat."
     },
     "pageTitle": "{page} | Modstoke",
-    "imageAlt": "Modstoke, modeja ja työkaluja Sons of the Forest -peliin",
-    "organization": "Ilmaisia modityökaluja ja yhteisö Sons of the Forest -peliin, OpenACAI:lta."
+    "familyImageAlt": "Modstoke: ilmaisia modeja peleihin Sons of the Forest, ROUNDS ja Geo-Political Simulator 5",
+    "family": "Ilmaisia modeja ja modaustyökaluja peleihin Sons of the Forest, ROUNDS ja Geo-Political Simulator 5, tekijänä OpenACAI."
   },
   "nav": {
+    "games": "Pelit",
     "mods": "Modit",
     "tools": "Työkalut",
     "servers": "Palvelimet",
     "hosting": "Hosting",
     "guides": "Oppaat",
-    "docs": "Dokumentit",
-    "releases": "Julkaisut"
+    "docs": "Dokumentit"
   },
   "layout": {
     "skip": "Siirry sisältöön",
@@ -64,7 +78,7 @@
     "translated": "Käännetty englannista. Korjaukset ovat tervetulleita Discordissamme."
   },
   "footer": {
-    "about": "Ilmaisia modeja ja työkaluja Sons of the Forest -peliin, tekijänä voittoa tavoittelematon OpenACAI osana {gamhon}-ohjelmaa, joka tukee mielenterveyttä ja sosiaalisia yhteyksiä pelien kautta. Ei yhteyttä Endnight Gamesiin.",
+    "family": "Ilmaisia modeja ja työkaluja peleihin Sons of the Forest, ROUNDS ja Geo-Political Simulator 5, tekijänä voittoa tavoittelematon OpenACAI osana {gamhon}-ohjelmaa, joka tukee mielenterveyttä ja sosiaalisia yhteyksiä pelien kautta. Ei yhteyttä Endnight Gamesiin, Landfalliin eikä Eversimiin, eivätkä ne ole hyväksyneet tätä.",
     "label": "Alatunniste",
     "play": "Pelaa",
     "build": "Rakenna",
@@ -108,16 +122,12 @@
   },
   "home": {
     "hero": {
-      "alt": "Iltavaloa lumisilla huipuilla saaren mäntymetsän yläpuolella",
       "title": "Modeja, jotka tuntuvat osalta peliä.",
-      "lede": "Modstoke on modilataaja, työpöytähallinta ja toistaiseksi neljä omaa modia: Client, Admin, Terraforming ja Virginia. Kaikki on ilmaista, ja sen tekee voittoa tavoittelematon OpenACAI.",
       "download": "Lataa Manager {version}",
-      "seeMods": "Katso modit",
       "file": "Windows · {size}",
       "fileSigned": "Windows · {size} · OpenACAI:n allekirjoittama"
     },
     "mods": {
-      "title": "Omat modimme",
       "all": "Kaikki modit"
     },
     "setup": {
@@ -135,9 +145,7 @@
         "body": "Useimmat haluavat Clientin. Jos isännöit peliä, lisää myös Admin."
       },
       "backup": "Varmuuskopioi tallennuksesi ensin. {guide} käy sen läpi vaihe vaiheelta.",
-      "guideLink": "Asennusopas",
-      "shotAlt": "Modstoke Manager näyttämässä Sons of the Forest -modiensa luettelon",
-      "shotCaption": "Managerin modiluettelo. Näytetyt kohdat tulevat SOTF Modsista, eivät tältä sivustolta."
+      "guideLink": "Asennusopas"
     },
     "releases": {
       "title": "Uusimmat julkaisut",
@@ -154,6 +162,112 @@
       "browse": "Selaa palvelimia",
       "join": "Liity Discordiin"
     }
+  },
+  "front": {
+    "lede": "Ilmaiset modit ja työkalut niiden pyörittämiseen, toistaiseksi kolmeen peliin. Valitse omasi.",
+    "store": "Selaa kaikkia modeja",
+    "pick": "Valitse pelisi",
+    "ready": "Valmiina pelattavaksi",
+    "works": "Työn alla",
+    "worksNote": "Näitä ei ole vielä julkaistu. {discord}-yhteisö kuulee testiversioista ensimmäisenä.",
+    "manager": {
+      "title": "Yksi Manager, oma työtila joka pelille",
+      "what": "Manager löytää pelisi Steamin kautta, asentaa kullekin sen tarvitseman lataajan ja pitää niiden modit erillään.",
+      "now": "Nyt ladattava versio on Sons of the Forestille. ROUNDS ja Geo-Political Simulator 5 tulevat seuraavassa.",
+      "more": "Lisää Managerista",
+      "shotAlt": "Modstoke Managerin Sons of the Forest -yleisnäkymä"
+    }
+  },
+  "games": {
+    "seeMods": {
+      "one": "Katso modi",
+      "other": "Katso kaikki {count} modia"
+    },
+    "notAffiliated": "{maker} ei liity tähän eikä ole hyväksynyt tätä. {game} kuuluu omistajilleen.",
+    "world": {
+      "title": "Pelaa muiden kanssa",
+      "find": {
+        "title": "Löydä palvelin",
+        "body": "Maailmoja, joiden isännät halusivat ne listalle, sekä kunkin vaatimat modit."
+      },
+      "rent": {
+        "title": "Vuokraa palvelin",
+        "body": "Dedicated-palvelin, jossa Loader ja modimme ovat valmiina. Aukeaa pian."
+      },
+      "guides": {
+        "title": "Lue opas",
+        "body": "Managerin asennus ja mitä tehdä, kun modi temppuilee."
+      }
+    },
+    "sons-of-the-forest": {
+      "alt": "Iltavaloa lumisilla huipuilla saaren mäntymetsän yläpuolella",
+      "lede": "Lennä pienellä koneella saaren ympäri, kaiva maata tai pidä kavereiden maailma järjestyksessä. Kaikki pyörii Modstoke Loaderilla, ja Manager laittaa sen kuntoon puolestasi."
+    },
+    "rounds": {
+      "alt": "Kaksi pyöreää taistelijaa ampumassa toisiaan leijuvien tasojen välillä",
+      "lede": "Satunnaisia bileyllätyksiä, mysteerilaatikoita ja kortteja, joita pelissä ei ole ennen ollut. Ensimmäinen ROUNDS-modimme on työn alla.",
+      "points": {
+        "title": "Näin se tulee toimimaan",
+        "1": {
+          "title": "BepInEx hoitaa latauksen",
+          "body": "ROUNDS-modit käyttävät sitä jo, joten uutta lataajaa ei tarvitse opetella."
+        },
+        "2": {
+          "title": "Manager hoitaa loput",
+          "body": "Kytke modeja päälle ja pois, lue lokia ja käynnistä ROUNDS niiden kanssa tai ilman. Tämä tulee Managerin seuraavassa versiossa."
+        },
+        "3": {
+          "title": "Vain kavereiden kesken",
+          "body": "Sibling Rivalry toimii paikallisissa peleissä ja yksityisissä peleissä, joihin liitytään koodilla, ei koskaan tuntemattomia vastaan."
+        }
+      }
+    },
+    "gps5": {
+      "alt": "Maapallo avaruudesta iltahämärässä, pääkaupunkien välillä viivoja",
+      "lede": "Tallennukset latautuvat sekunneissa, uusi peli alkaa tammikuun 2024 oikeasta maailmasta, ja käyttöliittymä on uusi. Oma lataajamme tuo kaiken peliin muuttamatta yhtäkään pelin tiedostoa.",
+      "points": {
+        "title": "Tätä peliä varten tehty lataaja",
+        "1": {
+          "title": "Pelisi pysyy ennallaan",
+          "body": "Lataaja ei muuta yhtäkään pelin mukana tullutta tiedostoa. Poista se, niin kaikki on kuten ennenkin, ja tallennuksesi toimivat kummassakin tapauksessa."
+        },
+        "2": {
+          "title": "Modit jakavat samat taulukot",
+          "body": "Kun useampi modi muokkaa samaa dataa, muutokset yhdistetään. Jos kaksi haluaa saman solun, myöhempi voittaa ja se näkyy lokissa."
+        },
+        "3": {
+          "title": "Tee omasi",
+          "body": "Kirjoita modi C#:lla tai C++:lla, tai tee se ilman koodia korvaamalla tiedosto tai paikkaamalla taulukko."
+        },
+        "4": {
+          "title": "Kaatumisista jää jälki",
+          "body": "Loki ja kaatumisraportti, jotta vika löytyy ja saadaan korjattua."
+        }
+      }
+    }
+  },
+  "store": {
+    "lede": "Kaikki, mitä teemme, jokaiseen peliin, jota tuemme. Kun Modstoke-kauppa aukeaa, muidenkin tekijöiden modit listataan täällä, ja Manager asentaa ne puolestasi.",
+    "byGame": "Modit peleittäin",
+    "allGames": "Kaikki pelit",
+    "game": "Peli",
+    "inDevelopment": "Työn alla",
+    "ready": {
+      "one": "{count} modi valmiina pelattavaksi",
+      "other": "{count} modia valmiina pelattavaksi"
+    },
+    "state": {
+      "any": "Kaikki tilat",
+      "ready": "Ladattavissa"
+    },
+    "follow": "Seuraa Discordissa",
+    "notOut": "Ei vielä mitään ladattavaa. Discordimme kuulee testiversioista ensimmäisenä.",
+    "upcomingMeta": "Työn alla, tekijä OpenACAI",
+    "measured": "Mitä se muuttaa, mitattuna",
+    "was": "ennen {value}",
+    "allFigures": "Kaikki lukemat",
+    "noMatch": "Yksikään modi ei vastaa hakua.",
+    "clear": "Tyhjennä suodattimet"
   },
   "hosting": {
     "eyebrow": "Palvelinhosting",
@@ -362,7 +476,7 @@
   "tools": {
     "eyebrow": "Työkalut",
     "title": "Manager, Loader ja SDK",
-    "lede": "Pelaajat tarvitsevat Managerin ja Loaderin. Modintekijät rakentavat SDK:ta vasten, joka tulee Loaderin mukana.",
+    "lede": "Manager pitää huolta modeistasi, ja joka pelillä on lataaja, joka pyörittää niitä. Modintekijät rakentavat SDK:ta vasten, joka tulee Loaderin mukana.",
     "installGuide": "Asennusopas",
     "trailer": {
       "watch": "Katso {name}-traileri YouTubessa",
@@ -376,12 +490,13 @@
       "preview": "esiversio"
     },
     "manager": {
-      "what": "Windows-sovellus Sons of the Forest -modeillesi. Se löytää pelisi, asentaa Loaderin ja pitää modisi yhdessä paikassa. Voit selata sillä SOTF Modsia ja Nexus Modsia, löytää palvelimen, johon liittyä, tai perustaa oman dedicated-palvelimen.",
+      "what": "Windows-sovellus, joka pitää modisi yhdessä paikassa. Nykyinen versio on Sons of the Forestille: se löytää pelisi, asentaa Loaderin ja antaa sinun selata SOTF Modsia ja Nexus Modsia, etsiä palvelimen, johon liittyä, tai perustaa oman.",
       "store": "Kun Modstoke-kauppa aukeaa, Manager on tapa asentaa sieltä: se tarkistaa jokaisen tiedoston allekirjoitettua luetteloa vasten ennen kuin mitään puretaan.",
-      "download": "Lataa Manager"
+      "download": "Lataa Manager",
+      "next": "ROUNDS ja Geo-Political Simulator 5 tulevat seuraavassa versiossa, kumpikin omalla työtilallaan."
     },
     "loader": {
-      "what": "Jokaisen Modstoke-modin takana oleva lataaja. Asenna se kerran ja lisää sitten haluamasi modit. Se tuo Mods-valikon otsikko- ja taukonäyttöön, jossa jokainen modi pitää asetuksiaan, ja sen mukana tulee tarvittava .NET-ajoympäristö.",
+      "what": "Lataaja jokaisen Sons of the Forestin Modstoke-modin takana. Asenna se kerran ja lisää sitten haluamasi modit. Se tuo Mods-valikon otsikko- ja taukonäyttöön, jossa jokainen modi pitää asetuksiaan, ja sen mukana tulee tarvittava .NET-ajoympäristö.",
       "legacy": "Vanhemmat RedLoader- ja BepInEx-modit toimivat sen rinnalla edelleen.",
       "onReleases": "Loader Julkaisut-sivulla",
       "nexus": "Nexus-sivu",
@@ -389,9 +504,14 @@
       "shotCaption": "Mods-valikko, jonka Loader lisää peliin"
     },
     "sdk": {
-      "what": "Rajapinnat, joita vasten modit rakennetaan. Ne tulevat Loaderin sisällä, joten erillistä ladattavaa ei ole: viittaa Loaderin assemblyyn projektistasi ja testaa samalla Loader-versiolla, jota pelaajasi ajavat.",
+      "what": "Rajapinnat, joita vasten Sons of the Forest -modit rakennetaan. Ne tulevat Loaderin sisällä, joten erillistä ladattavaa ei ole: viittaa Loaderin assemblyyn projektistasi ja testaa samalla Loader-versiolla, jota pelaajasi ajavat.",
       "notes": "{notes} kattavat pakettien rakenteen, manifestin ja testaamisen pelin erillisellä kopiolla.",
       "notesLink": "Tekijän huomautukset"
+    },
+    "others": {
+      "title": "Muiden pelien lataajat",
+      "rounds": "ROUNDS-modimme pyörii BepInExillä, lataajalla, jota ROUNDS-modit käyttävät jo. Sen tekee BepInEx-tiimi.",
+      "gps5": "Tälle pelille kirjoitamme lataajan itse. Se ei muuta pelin tiedostoja, ja sille voi tehdä modeja C#:lla, C++:lla tai kokonaan ilman koodia."
     }
   },
   "guides": {
@@ -728,17 +848,12 @@
     },
     "list": {
       "title": "Modit",
-      "lede": "Nämä ovat modit, jotka teemme itse. Ne kaikki toimivat Modstoke Loaderilla, ja toistaiseksi ne ladataan Nexus Modsista. Kun Modstoke-kauppa aukeaa, Manager asentaa ne puolestasi, ja muidenkin tekijöiden modit listataan täällä.",
       "search": "Hae modeja",
-      "anyMultiplayer": "Mikä tahansa moninpelitapa",
+      "anyMultiplayer": "Mikä tahansa moninpeli",
       "count": {
         "one": "{count} modi",
         "other": "{count} modia"
-      },
-      "note": "Kaikki täällä olevat modit tarvitsevat tämän: {loader}. {guide} käy läpi sen käyttöönoton Managerilla.",
-      "installGuide": "Asennusopas",
-      "details": "Tiedot",
-      "nexusPage": "Nexus-sivu"
+      }
     },
     "page": {
       "breadcrumb": "Polku",
@@ -843,8 +958,8 @@
     },
     "project": {
       "title": "Projekti",
-      "about": "Modstoke on OpenACAI:n, voittoa tavoittelemattoman järjestön, modausprojekti. Se on modilataaja, työpöytähallinta ja joukko modeja Sons of the Forest -peliin, ja niiden ympärillä on yhteisö Discordissa. Kaikki on ilmaista, eikä tämän sivuston käyttö vaadi tiliä.",
-      "endnight": "Meillä ei ole yhteyttä Endnight Gamesiin. Älä vie Modstoke-ongelmia heidän tukeensa."
+      "about": "Modstoke on OpenACAIn, voittoa tavoittelemattoman järjestön, modausprojekti. Teemme modihallintaa, lataajia ja modeja peleihin Sons of the Forest, ROUNDS ja Geo-Political Simulator 5, ja niiden ympärillä on yhteisö Discordissa. Kaikki on ilmaista, eikä tämän sivuston käyttö vaadi tiliä.",
+      "endnight": "Meillä ei ole yhteyttä Endnight Gamesiin, Landfalliin eikä Eversimiin. Älä vie Modstoke-ongelmia heidän tukeensa."
     },
     "players": {
       "title": "Pelaajille",
@@ -890,7 +1005,8 @@
       "releases": "Jokainen {releases}-sivun julkaisu kertoo versionsa, muutokset, yhteensopivuuden, koon ja SHA-256:n, joten voit tarkistaa, että lataamasi tiedosto on se, jonka julkaisimme.",
       "releasesLink": "Julkaisut",
       "checksum": "Tarkistussumma kertoo, että tavut täsmäävät; se ei todista, kuka ne julkaisi. Modstoke-kauppa lisää tähän allekirjoitukset, jotta Manager voi kieltäytyä kaikesta, mitä emme tai tarkistettu tekijä ole julkaisseet."
-    }
+    },
+    "scope": "Toistaiseksi kaikki koskee vain Sons of the Forestia. ROUNDSin ja Geo-Political Simulator 5:n ohjeet tulevat niiden modien mukana."
   },
   "knowledge": {
     "sdkEyebrow": "SDK-KEHITYS",
@@ -1319,6 +1435,108 @@
               }
             }
           }
+        }
+      }
+    },
+    "gps5": {
+      "performance": {
+        "summary": "Lataa tallennuksen alle kolmessa sekunnissa 36 sekunnin sijaan ja lyhentää odottelua hitaina päivinä. Itse pelaaminen ei muutu.",
+        "description": "Performance nopeuttaa peliä muuttamatta sitä, mitä se tekee. Tallennukset pakataan ja puretaan useassa säikeessä, kartan kuvat ovat valmiina ennen kuin tarvitset niitä, ja talous tekee jokaisen laskun kerran eikä moneen kertaan.\n\nTallennuksesi on yhä tavallinen tallennus. Peli avaa sen ilman modiakin.\n\n- Lataaminen, tallentaminen ja uuden pelin aloitus ovat paljon nopeampia\n- Päivät kuluvat nopeammin, ja eniten hitaimmat\n- Pelin muistista käyttämättömät osat palautuvat Windowsille\n- Jokainen osa etsii korvaamansa koodin ja jättää sen rauhaan, jos peli on muuttunut",
+        "fact": {
+          "value": "2,6 s",
+          "label": "lataukseen, joka kesti ennen 36 s"
+        },
+        "measured": {
+          "without": "Ilman",
+          "with": "Modilla",
+          "note": "Mitattu yhdellä PC:llä (Ryzen 7 9850X3D) uudessa pelissä Yhdysvaltoina, molemmat muiden modiemme kanssa.",
+          "rows": {
+            "0": "Käynnistyksestä päävalikkoon",
+            "1": "Tallennuksen lataus",
+            "2": "Siitä kartalle",
+            "3": "Tallentaminen",
+            "4": "Talousaskeleen hitain päivä",
+            "5": "16 päivää yhteensä, mukana yksi talousaskel"
+          }
+        }
+      },
+      "interface": {
+        "summary": "Uusi ilme koko peliin: palkit kartan päällä, uudet sivut laeille, budjetille, ihmisille ja ulkopolitiikalle sekä uusi aloitusnäyttö.",
+        "description": "Interface korvaa kartan ympärillä olevat palkit ja sivut, joilla vietät aikaasi. Maasi, päivämäärä ja neljä tärkeää lukua ovat ylhäällä. Ne, jotka haluavat tavata sinut, odottavat vasemmalla, kasvojen ja jäljellä olevan ajan kanssa.\n\nTeksti ja kuvakkeet piirretään muotoina, joten ne ovat teräviä resoluutiosta 1024x768 aina 4K:hon.\n\n- Uudet sivut laeille, budjetille, ministeriöille, ulkopolitiikalle, puolueille, ihmisille ja uutisille\n- Kaksi maata vertailussa vierekkäin\n- Aloitusnäyttö, jossa on yksi lista ja ”Jatka” ylimpänä\n- Se on pois päältä, kunnes kytket sen päälle sen asetuksista",
+        "media": {
+          "compare-countries": {
+            "alt": "Meksiko ja Yhdysvallat vierekkäin vertailussa uudessa käyttöliittymässä",
+            "caption": "Kahden maan vertailu"
+          },
+          "map": {
+            "alt": "Yhdysvaltain kartta ja uudet palkit sen ympärillä",
+            "caption": "Uudet palkit kartan päällä"
+          },
+          "letter": {
+            "alt": "Kirje, jossa presidentti kutsutaan elokuvajuhlille, ja napit kutsun hyväksymiseen tai hylkäämiseen",
+            "caption": "Kirje"
+          },
+          "diary": {
+            "alt": "Tammikuun 2024 kalenteri uudessa käyttöliittymässä",
+            "caption": "Kalenteri"
+          },
+          "orders": {
+            "alt": "Joukot listattuina sotilaskartalla uusien käskynappien kanssa",
+            "caption": "Käskyt sotilaskartalla"
+          }
+        }
+      },
+      "world-data": {
+        "summary": "Aloittaa uuden pelin tammikuun 2024 oikeasta maailmasta: väestö, muuttoliike ja BKT YK:lta, UNAIDSilta ja Maailmanpankilta.",
+        "description": "World Data tuo uuteen peliin tammikuun 2024 julkaistut luvut: väestön ikävuosittain, syntymät, kuolemat ja muuttoliikkeen YK:lta, HIVin ja AIDSin UNAIDSilta sekä BKT:n Maailmanpankilta siellä, missä peli heitti yli 10 %.\n\nMuuttoliike seuraa YK:n ennusteita pelin edetessä, ja lakiesi ja sotiesi vaikutukset tulevat sen päälle.\n\nModi muuttaa uudet pelit, jotka alkavat 1. tammikuuta 2024. Vanhemmat tallennukset pysyvät ennallaan.",
+        "fact": {
+          "value": "50 maata",
+          "label": "joiden väkiluku heitti yli 10 %"
+        }
+      },
+      "vulkan": {
+        "summary": "Piirtää pelin Vulkanilla OpenGL:n sijaan: sulavampi, kun aika kulkee nopeasti, terävämmät kartat ja siistimmät reunat.",
+        "description": "Vulkan piirtää omassa säikeessään, joten pelin pääsäikeelle jää enemmän aikaa simulaatiolle. Kartta ja karttapallo pysyvät terävinä myös vinosta katsottuina, ja viivat ja reunat ovat sileitä.\n\nSe vaatii näytönohjaimen, jossa on Vulkan 1.3 -ajuri. Ilman sitä peli käyttää OpenGL:ää kuten ennenkin. Toistaiseksi sitä on pelattu vain yhdellä näytönohjaimella, joten tarvitsemme testaajia.",
+        "fact": {
+          "value": "194 fps",
+          "label": "kartalla nopealla ajalla, ennen 116"
+        },
+        "measured": {
+          "without": "OpenGL",
+          "with": "Vulkan",
+          "note": "Mitattu yhdellä PC:llä, jossa on GeForce RTX 5080, tarkkuudella 2560x1440, molemmat Performancen kanssa. Päävalikossa tuli vastaan näytön raja, 240.",
+          "rows": {
+            "0": "Päävalikko",
+            "1": "Kartta, tauolla",
+            "2": "Kartta, nopea aika",
+            "3": "Hitain ruutu sadasta"
+          }
+        }
+      },
+      "game-fixes": {
+        "summary": "Korjaa pelin koodin virheitä: toimivat maailmanmarkkinat, BKT joka ei enää pompi, tehtaat jotka tuottavat jotain ja sodat jotka eivät jumita päivää.",
+        "description": "Game Fixes korjaa sen, mikä menee pieleen pelin omassa koodissa. Muun muassa nämä:\n\n- BKT ei enää pompi kahden viikon välein, ja tallennukset korjataan ladattaessa\n- Maailmanmarkkinat tasaantuvat, joten pienimmät maat eivät enää kärsi jokaista pulaa yksin\n- Uudet tehtaat, porakaivot ja kaivokset tuottavat jotain\n- Yritykset eivät enää palkkaa samoja työttömiä moneen kertaan\n- Rajat ovat yhtä pitkiä kuin oikeasti, ja niin ovat niiden vieressä kulkevat muuritkin\n- Muiden maiden väliset sodat eivät enää jumita peliäsi\n- Tekstit, joita kukaan ei ole vielä kääntänyt, näkyvät englanniksi eivätkä jää tyhjiksi",
+        "fact": {
+          "value": "34 korjausta",
+          "label": "talouteen, rajoihin, sotiin ja muuhun"
+        }
+      },
+      "text-fixes": {
+        "summary": "Korjaa pelin taulukoiden nimet ja otsikot kaikilla yhdeksällä kielellä.",
+        "description": "Nimiä, joita ei koskaan käännetty englanniksi, tilastoja väärällä otsikolla ja ”None” kohdassa, jossa maaperässä ei ole mitään.\n\nModissa ei ole koodia, pelkkiä muutoksia pelin taulukoihin, joten se on myös hyvä ensimmäinen tutkittava modi, jos haluat tehdä oman.",
+        "fact": {
+          "value": "9 kieltä",
+          "label": "joiden nimet ja otsikot on korjattu"
+        }
+      }
+    },
+    "rounds": {
+      "sibling-rivalry": {
+        "summary": "Satunnaisia bileyllätyksiä, mysteerilaatikoita ja seitsemän uutta korttia, palikoista tehtyjä kenttiä ja oma nappi joka jekulle, jonka tekisit sisaruksellesi.",
+        "description": "Sibling Rivalry on tehty siihen, kun pelaat ROUNDSia jonkun kanssa, jota tykkäät ärsyttää.\n\nBilemoodi arpoo joka taisteluun satunnaisen tapahtuman, saman teille molemmille. Taisteluun putoaa mysteerilaatikoita, ja joka sellaisen rikkoo, saa pitää sen sisältä löytyvän kortin: murskauskuula, lemmikkikuu, talutushihna, kaiku itsestäsi, mehiläispesä, komeetta tai pavunvarsi.\n\nPalikkamaailma peittää kentät palikoilla, joiden läpi voi kaivautua ja joilla voi rakentaa. Lisäksi on jekut, jokainen omalla napillaan.\n\nSe toimii vain paikallisissa peleissä ja yksityisissä peleissä, joihin liitytään koodilla.",
+        "fact": {
+          "value": "7 uutta korttia",
+          "label": "mysteerilaatikoista"
         }
       }
     }

@@ -1,17 +1,31 @@
 {
   "_about": "modstoke.com のテキスト（日本語）。en.json から翻訳したものです。ネイティブの方による確認・修正を歓迎します。{ } で囲まれた部分はサイトが埋め込むため、そのまま残しています。",
   "seo": {
-    "home": {
-      "title": "Modstoke: Sons of the Forest の Mod、Mod マネージャー、Loader",
-      "description": "無料の Sons of the Forest 用 Mod と、それを動かすツール。Windows 用の Modstoke Manager、Modstoke Loader、Client・Admin・Terraforming・Virginia などの Mod。"
+    "front": {
+      "title": "Modstoke：Sons of the Forest、ROUNDS、GPS5 の Mod",
+      "description": "OpenACAI の無料 Mod とツール。Windows 用の Modstoke Manager、自作ローダー、Sons of the Forest、ROUNDS、Geo-Political Simulator 5 向けの Mod があります。"
     },
-    "mods": {
-      "title": "Sons of the Forest の Mod | Modstoke",
-      "description": "Sons of the Forest 向けの Modstoke Mod。Client（タブレット、ドローン、Kestrel 機）、ホスト用の Admin、Terraforming、Virginia。バージョン、必要条件、マルチプレイの注意点。"
+    "store": {
+      "title": "Sons of the Forest、ROUNDS、GPS5 の Mod | Modstoke",
+      "description": "Modstoke の全 Mod をゲームごとにまとめて紹介。何ができるか、何が必要か、友だちも入れる必要があるか、そして開発中のものもわかります。"
+    },
+    "games": {
+      "sons-of-the-forest": {
+        "title": "Sons of the Forest の Mod・Mod マネージャー・ローダー | Modstoke",
+        "description": "Sons of the Forest の無料 Mod。タブレット、ドローン、飛行機 Kestrel が使える Client、ホスト用の Admin、Terraforming、Virginia に、Modstoke Manager と Modstoke Loader。"
+      },
+      "rounds": {
+        "title": "ROUNDS の Mod | Modstoke",
+        "description": "OpenACAI の ROUNDS 向け Mod。パーティーイベント、ミステリークレート、新カード 7 枚が入った Sibling Rivalry を開発中です。"
+      },
+      "gps5": {
+        "title": "Geo-Political Simulator 5 の Mod と Mod ローダー | Modstoke",
+        "description": "Geo-Political Simulator 5 向けの Mod とローダーを開発中。読み込みの高速化、Vulkan 描画、新しい UI、現実世界のデータ、数十件の修正。"
+      }
     },
     "tools": {
-      "title": "Sons of the Forest 用の Modstoke Manager、Loader、SDK",
-      "description": "Windows 用 Modstoke Manager をダウンロードし、Sons of the Forest に Modstoke Loader を追加して、付属の SDK で Mod を作れます。"
+      "title": "Modstoke Manager、Loader、SDK | Modstoke",
+      "description": "Windows 用 Modstoke Manager のダウンロード、Sons of the Forest への Modstoke Loader の導入、SDK での Mod 開発、ROUNDS と GPS5 のローダーについて。"
     },
     "docs": {
       "title": "プレイヤーと Mod 制作者向けの Modstoke ドキュメント",
@@ -35,20 +49,20 @@
     },
     "notFound": {
       "title": "ページが見つかりません | Modstoke",
-      "description": "このページは見つかりませんでした。Sons of the Forest の Mod、ツール、ガイドは Modstoke のトップへ。"
+      "description": "ページが見つかりませんでした。Mod、ツール、ガイドは Modstoke に戻ってご覧ください。"
     },
     "pageTitle": "{page} | Modstoke",
-    "imageAlt": "Modstoke、Sons of the Forest の Mod とツール",
-    "organization": "OpenACAI による、Sons of the Forest 向けの無料 Mod ツールとコミュニティ。"
+    "familyImageAlt": "Modstoke：Sons of the Forest、ROUNDS、Geo-Political Simulator 5 の無料 Mod",
+    "family": "Sons of the Forest、ROUNDS、Geo-Political Simulator 5 の無料 Mod と Mod 用ツール。OpenACAI 製。"
   },
   "nav": {
+    "games": "ゲーム",
     "mods": "Mod",
     "tools": "ツール",
     "servers": "サーバー",
     "hosting": "ホスティング",
     "guides": "ガイド",
-    "docs": "ドキュメント",
-    "releases": "リリース"
+    "docs": "ドキュメント"
   },
   "layout": {
     "skip": "本文へ移動",
@@ -64,7 +78,7 @@
     "translated": "英語から翻訳しています。修正のご提案は Discord で歓迎します。"
   },
   "footer": {
-    "about": "Sons of the Forest 向けの無料 Mod とツール。非営利団体 OpenACAI が、ゲームを通じた心の健康とつながりのプログラム {gamhon} の一環として作っています。Endnight Games とは関係ありません。",
+    "family": "Sons of the Forest、ROUNDS、Geo-Political Simulator 5 向けの無料 Mod とツール。非営利団体 OpenACAI が、ゲームを通じた心の健康とつながりのプログラム {gamhon} の一環として作っています。Endnight Games、Landfall、Eversim とは関係がなく、各社の公認でもありません。",
     "label": "フッター",
     "play": "遊ぶ",
     "build": "作る",
@@ -108,16 +122,12 @@
   },
   "home": {
     "hero": {
-      "alt": "島の松林の上にそびえる雪山を照らす夕方の光",
       "title": "ゲームの一部のように感じられる Mod を。",
-      "lede": "Modstoke は、Mod ローダーとデスクトップ用マネージャー、そして今のところ自作の 4 つの Mod、Client、Admin、Terraforming、Virginia です。すべて無料で、非営利団体 OpenACAI が作っています。",
       "download": "Manager {version} をダウンロード",
-      "seeMods": "Mod を見る",
       "file": "Windows · {size}",
       "fileSigned": "Windows · {size} · OpenACAI 署名つき"
     },
     "mods": {
-      "title": "自作の Mod",
       "all": "すべての Mod"
     },
     "setup": {
@@ -135,9 +145,7 @@
         "body": "たいていの方は Client がおすすめです。ホストをするなら Admin も入れましょう。"
       },
       "backup": "まずセーブデータのバックアップを。{guide}で手順を順に説明しています。",
-      "guideLink": "インストールガイド",
-      "shotAlt": "Sons of the Forest の Mod 一覧を表示した Modstoke Manager",
-      "shotCaption": "Manager の Mod 一覧。表示されている項目は SOTF Mods のもので、このサイトのものではありません。"
+      "guideLink": "インストールガイド"
     },
     "releases": {
       "title": "最新リリース",
@@ -154,6 +162,110 @@
       "browse": "サーバーを探す",
       "join": "Discord に参加"
     }
+  },
+  "front": {
+    "lede": "無料の Mod と、それを動かすためのツール。今のところ 3 つのゲームに対応しています。好きなゲームを選んでください。",
+    "store": "すべての Mod を見る",
+    "pick": "ゲームを選ぶ",
+    "ready": "今すぐ遊べる",
+    "works": "開発中",
+    "worksNote": "こちらはまだ未公開です。テストビルドの情報は {discord} で最初にお知らせします。",
+    "manager": {
+      "title": "Manager は 1 つ、ゲームごとに専用スペース",
+      "what": "Manager は Steam からゲームを見つけ、それぞれに必要なローダーをインストールして、Mod をゲームごとに分けて管理します。",
+      "now": "今ダウンロードできるバージョンは Sons of the Forest 用です。ROUNDS と Geo-Political Simulator 5 は次のバージョンで対応します。",
+      "more": "Manager について",
+      "shotAlt": "Modstoke Manager の Sons of the Forest 概要ページ"
+    }
+  },
+  "games": {
+    "seeMods": {
+      "other": "{count} 件の Mod を見る"
+    },
+    "notAffiliated": "{maker} とは関係がなく、公認でもありません。{game} の権利は各権利者に帰属します。",
+    "world": {
+      "title": "みんなで遊ぶ",
+      "find": {
+        "title": "サーバーを探す",
+        "body": "ホストが掲載を選んだワールドと、それぞれに必要な Mod を確認できます。"
+      },
+      "rent": {
+        "title": "サーバーをレンタル",
+        "body": "Loader と自作 Mod がすぐ使える専用サーバー。まもなく開始します。"
+      },
+      "guides": {
+        "title": "ガイドを読む",
+        "body": "Manager のインストール方法と、Mod の調子がおかしいときの対処法。"
+      }
+    },
+    "sons-of-the-forest": {
+      "alt": "島の松林の上にそびえる雪山を照らす夕方の光",
+      "lede": "小型機で島を飛び回ったり、地面を掘ったり、友だちと遊ぶワールドを管理したり。どれも Modstoke Loader で動き、セットアップは Manager がやってくれます。"
+    },
+    "rounds": {
+      "alt": "浮かぶ足場の間で撃ち合う 2 体の丸いファイター",
+      "lede": "ランダムなパーティーイベント、ミステリークレート、本編にはなかったカード。初の ROUNDS 向け Mod を開発中です。",
+      "points": {
+        "title": "仕組み",
+        "1": {
+          "title": "読み込みは BepInEx",
+          "body": "ROUNDS の Mod ですでに使われているものなので、新しいローダーを覚える必要はありません。"
+        },
+        "2": {
+          "title": "あとは Manager におまかせ",
+          "body": "Mod のオン・オフ、ログの確認、Mod あり・なしでの ROUNDS の起動ができます。Manager の次のバージョンで対応します。"
+        },
+        "3": {
+          "title": "身内だけで",
+          "body": "Sibling Rivalry が動くのは、ローカル対戦と、コードで参加するプライベートゲームだけです。知らない人との対戦では動きません。"
+        }
+      }
+    },
+    "gps5": {
+      "alt": "首都と首都を線で結んだ、夕暮れの宇宙から見た地球",
+      "lede": "数秒で読み込めるセーブ、2024 年 1 月の現実世界から始まるニューゲーム、そして新しい UI。ゲームのファイルを 1 つも書き換えずに、自作のローダーがこれらを追加します。",
+      "points": {
+        "title": "このゲーム専用のローダー",
+        "1": {
+          "title": "ゲーム本体はそのまま",
+          "body": "ローダーはゲームに元からあるファイルを一切変更しません。削除すれば元どおりで、セーブはどちらの状態でも使えます。"
+        },
+        "2": {
+          "title": "テーブルは Mod で共有",
+          "body": "複数の Mod が同じデータを編集しても、変更はまとめて反映されます。同じマスがぶつかった場合は後の Mod が優先され、ログに記録されます。"
+        },
+        "3": {
+          "title": "自分でも作れる",
+          "body": "C# や C++ で書くのはもちろん、ファイルの差し替えやテーブルへのパッチなら、コードなしでも Mod を作れます。"
+        },
+        "4": {
+          "title": "クラッシュは記録に残る",
+          "body": "ログとクラッシュレポートが残るので、原因を突き止めて直せます。"
+        }
+      }
+    }
+  },
+  "store": {
+    "lede": "対応している全ゲーム向けの、私たちが作っているものすべてです。Modstoke ストアが始まったら、ほかの作者の Mod もここに並び、Manager でインストールできるようになります。",
+    "byGame": "ゲーム別の Mod",
+    "allGames": "すべてのゲーム",
+    "game": "ゲーム",
+    "inDevelopment": "開発中",
+    "ready": {
+      "other": "{count} 件の Mod が今すぐ遊べます"
+    },
+    "state": {
+      "any": "すべての状態",
+      "ready": "ダウンロード可能"
+    },
+    "follow": "Discord で続報を見る",
+    "notOut": "まだダウンロードできるものはありません。テストビルドの情報は Discord で最初にお知らせします。",
+    "upcomingMeta": "開発中 · OpenACAI 作",
+    "measured": "何が変わるか（実測）",
+    "was": "以前は {value}",
+    "allFigures": "すべての数値",
+    "noMatch": "該当する Mod はありません。",
+    "clear": "絞り込みを解除"
   },
   "hosting": {
     "eyebrow": "サーバーホスティング",
@@ -362,7 +474,7 @@
   "tools": {
     "eyebrow": "ツール",
     "title": "Manager、Loader、SDK",
-    "lede": "プレイヤーに必要なのは Manager と Loader です。Mod 制作者は、Loader に付属する SDK に対して開発します。",
+    "lede": "Mod の管理は Manager、Mod を動かすのは各ゲームのローダーです。Mod 制作者は、Loader に付属する SDK に対して開発します。",
     "installGuide": "インストールガイド",
     "trailer": {
       "watch": "YouTube で {name} のトレーラーを見る",
@@ -376,12 +488,13 @@
       "preview": "プレビュー"
     },
     "manager": {
-      "what": "Sons of the Forest の Mod 用 Windows アプリです。ゲームを見つけ、Loader をインストールし、Mod を 1 か所にまとめて管理します。SOTF Mods と Nexus Mods を見たり、参加するサーバーを探したり、自分の専用サーバーを立てたりもできます。",
+      "what": "Mod を 1 か所にまとめて管理する Windows アプリです。現在のバージョンは Sons of the Forest 用で、ゲームを見つけて Loader をインストールし、SOTF Mods と Nexus Mods を見たり、参加するサーバーを探したり、自分のサーバーを立てたりできます。",
       "store": "Modstoke ストアが始まったら、そこからのインストールも Manager で行います。何かを展開する前に、すべてのファイルを署名つきカタログと照合します。",
-      "download": "Manager をダウンロード"
+      "download": "Manager をダウンロード",
+      "next": "ROUNDS と Geo-Political Simulator 5 は次のバージョンで対応し、それぞれに専用スペースが用意されます。"
     },
     "loader": {
-      "what": "Modstoke のすべての Mod の土台となるローダーです。一度インストールすれば、あとは好きな Mod を追加するだけ。タイトル画面とポーズ画面に Mods メニューが加わり、各 Mod の設定はそこにまとまります。必要な .NET ランタイムも同梱しています。",
+      "what": "Sons of the Forest 向けの Modstoke のすべての Mod の土台となるローダーです。一度インストールすれば、あとは好きな Mod を追加するだけ。タイトル画面とポーズ画面に Mods メニューが加わり、各 Mod の設定はそこにまとまります。必要な .NET ランタイムも同梱しています。",
       "legacy": "従来の RedLoader や BepInEx の Mod も、そのまま一緒に動きます。",
       "onReleases": "リリースの Loader",
       "nexus": "Nexus のページ",
@@ -389,9 +502,14 @@
       "shotCaption": "Loader がゲームに追加する Mods メニュー"
     },
     "sdk": {
-      "what": "Mod が開発の土台にするインターフェースです。Loader の中に入っているので、別にダウンロードするものはありません。プロジェクトから Loader のアセンブリを参照し、プレイヤーが使うのと同じバージョンの Loader でテストしてください。",
+      "what": "Sons of the Forest の Mod が開発の土台にするインターフェースです。Loader の中に入っているので、別にダウンロードするものはありません。プロジェクトから Loader のアセンブリを参照し、プレイヤーが使うのと同じバージョンの Loader でテストしてください。",
       "notes": "パッケージの構成、マニフェスト、ゲームのコピーでのテストについては、{notes}をご覧ください。",
       "notesLink": "制作者向けノート"
+    },
+    "others": {
+      "title": "ほかのゲームのローダー",
+      "rounds": "私たちの ROUNDS 向け Mod は、ROUNDS の Mod ですでに使われているローダー BepInEx で動きます。BepInEx は BepInEx チームが作っています。",
+      "gps5": "このゲームのローダーは自分たちで開発しています。ゲームのファイルは一切変更せず、C# や C++ の Mod も、コードなしの Mod も読み込めます。"
     }
   },
   "guides": {
@@ -728,16 +846,11 @@
     },
     "list": {
       "title": "Mod",
-      "lede": "ここにあるのは、私たち自身が作っている Mod です。すべて Modstoke Loader で動き、今のところ Nexus Mods からダウンロードします。Modstoke ストアが始まったら、Manager が代わりにインストールし、ほかの作者の Mod もここに並びます。",
       "search": "Mod を検索",
-      "anyMultiplayer": "すべてのマルチプレイ構成",
+      "anyMultiplayer": "すべてのマルチプレイ",
       "count": {
         "other": "{count} 件の Mod"
-      },
-      "note": "ここにある Mod はすべて{loader}が必要です。Manager での導入方法は{guide}をご覧ください。",
-      "installGuide": "インストールガイド",
-      "details": "詳細",
-      "nexusPage": "Nexus のページ"
+      }
     },
     "page": {
       "breadcrumb": "パンくずリスト",
@@ -842,8 +955,8 @@
     },
     "project": {
       "title": "プロジェクトについて",
-      "about": "Modstoke は、非営利団体 OpenACAI による Mod プロジェクトです。Sons of the Forest 向けの Mod ローダー、デスクトップ用マネージャー、いくつかの Mod があり、Discord にはそのまわりのコミュニティがあります。すべて無料で、このサイトを使うのにアカウントは要りません。",
-      "endnight": "私たちは Endnight Games とは関係ありません。Modstoke の問題を、彼らのサポートに持ち込まないでください。"
+      "about": "Modstoke は、非営利団体 OpenACAI による Mod プロジェクトです。Sons of the Forest、ROUNDS、Geo-Political Simulator 5 向けに Mod マネージャー、ローダー、Mod を作っていて、Discord にはそのまわりのコミュニティがあります。すべて無料で、このサイトを使うのにアカウントは要りません。",
+      "endnight": "私たちは Endnight Games、Landfall、Eversim とは関係ありません。Modstoke の問題を、各社のサポートに持ち込まないでください。"
     },
     "players": {
       "title": "プレイヤー向け",
@@ -889,7 +1002,8 @@
       "releases": "{releases}のページにある各リリースには、バージョン、変更点、互換性、サイズ、SHA-256 が載っています。ダウンロードしたファイルが私たちの公開したものか確かめられます。",
       "releasesLink": "リリース",
       "checksum": "チェックサムで分かるのは、バイト列が一致することだけで、だれが公開したかの証明にはなりません。そのための署名は Modstoke ストアが加える予定で、Manager は、私たちか審査を受けた作者が公開したもの以外を拒否できるようになります。"
-    }
+    },
+    "scope": "今のところ、内容はすべて Sons of the Forest についてです。ROUNDS と Geo-Political Simulator 5 の説明は、それぞれの Mod の公開にあわせて追加します。"
   },
   "knowledge": {
     "sdkEyebrow": "SDK 開発",
@@ -1312,6 +1426,108 @@
               }
             }
           }
+        }
+      }
+    },
+    "gps5": {
+      "performance": {
+        "summary": "36 秒かかっていたセーブの読み込みが 3 秒以内になり、重い日の待ち時間も短くなります。ゲームの内容は変わりません。",
+        "description": "Performance は、ゲームの挙動を変えずに動作を速くします。セーブの圧縮と展開は複数のスレッドで行い、マップの画像は必要になる前に用意し、経済の各計算は何度も繰り返さず 1 回で済ませます。\n\nセーブは普通のセーブのままで、Mod なしでも開けます。\n\n- 読み込み、セーブ、ニューゲームの開始が大幅に短縮\n- 日の進みが速くなり、特に一番遅い日ほど効果大\n- ゲームが使っていないメモリは Windows に返却\n- 各機能は置き換え対象のコードを確認し、ゲームが変わっていれば手を加えない",
+        "fact": {
+          "value": "2.6 秒",
+          "label": "36 秒かかっていたセーブの読み込み時間"
+        },
+        "measured": {
+          "without": "Mod なし",
+          "with": "Mod あり",
+          "note": "1 台の PC（Ryzen 7 9850X3D）で、アメリカでの新規ゲームを計測。どちらも私たちのほかの Mod を入れた状態です。",
+          "rows": {
+            "0": "起動からメインメニューまで",
+            "1": "セーブの読み込み",
+            "2": "そこからマップ表示まで",
+            "3": "セーブ",
+            "4": "経済処理でいちばん遅い日",
+            "5": "経済処理 1 回を含む 16 日間の合計"
+          }
+        }
+      },
+      "interface": {
+        "summary": "ゲーム全体の見た目を一新。マップ上のバー、法律・予算・人物・外交の新しいページ、新しいタイトル画面。",
+        "description": "Interface は、マップまわりのバーと、よく開くページを置き換えます。画面上部には自分の国、日付、4 つの主要な数値。面会を希望する人は、顔と残り時間つきで左側に並びます。\n\n文字とアイコンは図形として描くので、1024x768 から 4K までくっきり表示されます。\n\n- 法律、予算、省庁、外交、政党、人物、ニュースの新しいページ\n- 2 か国を並べて比較\n- 項目が 1 列に並び、一番上に「続ける」があるタイトル画面\n- 設定でオンにするまではオフ",
+        "media": {
+          "compare-countries": {
+            "alt": "新しい UI で並べて比較したメキシコとアメリカ",
+            "caption": "2 か国の比較"
+          },
+          "map": {
+            "alt": "新しいバーに囲まれたアメリカのマップ",
+            "caption": "マップ上の新しいバー"
+          },
+          "letter": {
+            "alt": "大統領を映画祭に招待する手紙と、受諾・拒否のボタン",
+            "caption": "手紙"
+          },
+          "diary": {
+            "alt": "新しい UI の 2024 年 1 月の予定表",
+            "caption": "予定表"
+          },
+          "orders": {
+            "alt": "軍事マップに一覧表示された部隊と、新しい命令ボタン",
+            "caption": "軍事マップでの命令"
+          }
+        }
+      },
+      "world-data": {
+        "summary": "国連、UNAIDS、世界銀行の人口・移住・GDP データを使って、2024 年 1 月の現実世界からニューゲームを始められます。",
+        "description": "World Data は、2024 年 1 月の公表値をニューゲームに反映します。国連の 1 歳刻みの年齢別人口、出生、死亡、移住、UNAIDS の HIV とエイズ、そしてゲームの値が 10% を超えてずれていた国の GDP には世界銀行の値を使います。\n\nプレイ中の移住は国連の将来推計に沿って進み、そこに法律や戦争の影響が上乗せされます。\n\n変わるのは、2024 年 1 月 1 日に始まるニューゲームです。以前のセーブはそのままです。",
+        "fact": {
+          "value": "50 か国",
+          "label": "の人口に 10% を超えるずれがありました"
+        }
+      },
+      "vulkan": {
+        "summary": "OpenGL の代わりに Vulkan で描画。時間の高速進行中もより滑らかで、マップは鮮明に、輪郭はきれいになります。",
+        "description": "Vulkan は専用のスレッドで描画するので、ゲームのメインスレッドはシミュレーションにより多くの時間を使えます。マップや地球儀は斜めから見ても鮮明で、線や輪郭も滑らかです。\n\nVulkan 1.3 対応ドライバーを持つグラフィックカードが必要です。ない場合は、これまでどおり OpenGL で動きます。今のところ 1 種類のグラフィックカードでしかプレイしていないので、テスターを募集しています。",
+        "fact": {
+          "value": "194 fps",
+          "label": "時間を高速で進めたマップで（以前は 116）"
+        },
+        "measured": {
+          "without": "OpenGL",
+          "with": "Vulkan",
+          "note": "GeForce RTX 5080 搭載の PC 1 台、2560x1440 で計測。どちらも Performance を使用。メインメニューは画面の上限の 240 に達しました。",
+          "rows": {
+            "0": "メインメニュー",
+            "1": "マップ（一時停止）",
+            "2": "マップ（高速進行）",
+            "3": "100 フレーム中で最も遅いフレーム"
+          }
+        }
+      },
+      "game-fixes": {
+        "summary": "ゲームのコードの不具合を修正。まともに動く世界市場、急に跳ねない GDP、ちゃんと生産する工場、日の進行を止めない戦争。",
+        "description": "Game Fixes は、ゲーム本体のコードの不具合を直します。主な修正内容：\n\n- GDP が 2 週間ごとに跳ねなくなり、セーブは読み込み時に修復\n- 世界市場が安定し、不足分を毎回一番小さい国々だけがかぶることがなくなる\n- 新しい工場、井戸、鉱山がちゃんと生産する\n- 企業が同じ失業者を何度も雇わなくなる\n- 国境の長さが実際どおりになり、国境沿いの壁の長さも同様\n- 他国どうしの戦争でゲームの進行が止まらなくなる\n- 未翻訳のテキストは、空白ではなく英語で表示",
+        "fact": {
+          "value": "34 件の修正",
+          "label": "経済、国境、戦争など"
+        }
+      },
+      "text-fixes": {
+        "summary": "ゲームのテーブルにある名称やラベルを、9 言語すべてで修正します。",
+        "description": "英語に翻訳されていなかった名称、ラベルが間違っている統計、地下に何もない場所に表示される「None」などを直します。\n\nコードは一切なく、ゲームのテーブルを編集しているだけなので、Mod を作ってみたい人が最初に参考にするのにもぴったりです。",
+        "fact": {
+          "value": "9 言語",
+          "label": "の名称とラベルを修正"
+        }
+      }
+    },
+    "rounds": {
+      "sibling-rivalry": {
+        "summary": "ランダムなパーティーイベント、新カード 7 枚が入ったミステリークレート、ブロックでできたマップ、そして兄弟姉妹に仕掛けたくなるイタズラ用のキー。",
+        "description": "Sibling Rivalry は、ちょっかいを出したくなる相手と ROUNDS を遊ぶための Mod です。\n\nパーティーモードでは、対戦ごとにランダムなイベントが選ばれ、二人とも同じ条件になります。ミステリークレートが戦いの中に落ちてきて、壊した人が中のカードをもらえます。中身は鉄球、ペットの月、リード、自分の分身、ハチの巣、彗星、豆の木です。\n\nブロックワールドでは、マップがブロックで覆われ、掘り進んだり、建てたりできます。さらに、それぞれ専用のキーで出せるイタズラもあります。\n\n動くのは、ローカル対戦と、コードで参加するプライベートゲームだけです。",
+        "fact": {
+          "value": "新カード 7 枚",
+          "label": "ミステリークレートから登場"
         }
       }
     }
