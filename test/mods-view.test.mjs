@@ -32,6 +32,7 @@ test('the Manager gets a list per game, by the ids its store installs', () => {
   assert.deepEqual(mod.changes, []);
   const pictures = lists.gps5.mods.find(entry => entry.id === 'interface').media;
   assert.deepEqual(Object.keys(pictures[0]), ['kind', 'path', 'alt']);
+  assert.equal(lists.rounds.mods[0].name, 'Sibling Rivalry');
   assert.deepEqual(managerCatalogs(catalog, new Set()).gps5.mods.find(entry => entry.id === 'interface').media, []);
 
   const released = structuredClone(catalog);

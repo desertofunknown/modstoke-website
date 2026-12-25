@@ -22,7 +22,7 @@ Routes:
 
 Mods come from `data/store/catalog.json`, which uses the store catalog schema 1 shared with the Manager (`kind: "modstoke.store-catalog"`). `scripts/store.mjs` validates it. A release with `package: null` is listed but not installable from the store; its files are linked through `crossRefs` (Nexus Mods for now). The file is a build input only and is not published at `/store/v1/` until the catalog is signed. Media files sit under `src/assets/mods/{slug}/` as a 1600 px WebP (the recorded file, with its SHA-256), an 800 px WebP and a 1600 px JPEG. Like the other captures they are kept out of git; a missing image is skipped, and a present one must match its hash.
 
-A mod with a `package`, the id its game's store installs, also goes into `/store/{game}/catalog.json`. The Manager's store page reads it at `/store/{game}/{channel}/catalog.json` for the short text (`brief`), description, pictures and changes; Caddy answers every channel with the same file.
+A mod with a `package`, the id its game's store installs, also goes into `/store/{game}/catalog.json`. The Manager's store page reads it at `/store/{game}/{channel}/catalog.json` for the name, short text (`brief`), description, pictures and changes; Caddy answers every channel with the same file.
 
 `data/site.json` keeps its legacy gate: its `mods` and `releases` arrays stay empty.
 

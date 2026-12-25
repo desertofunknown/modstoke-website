@@ -122,6 +122,7 @@ export function managerCatalogs(catalog, present) {
   for (const mod of catalog.mods.filter(entry => entry.package && entry.status !== 'yanked')) {
     (games[mod.game] ??= { mods: [] }).mods.push({
       id: mod.package,
+      name: mod.name,
       page: `/mods/${mod.slug}/`,
       summary: mod.brief,
       description: mod.description,
