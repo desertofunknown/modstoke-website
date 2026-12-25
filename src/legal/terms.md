@@ -33,7 +33,7 @@ You sign in with your Discord or Steam account, or with a username and password.
 Our mods and tools are free. Each download comes with its own licence, and that licence is what governs the software. Where a licence and these terms differ about the software itself, the licence wins.
 
 - Mods change how the game runs. They can break a save, conflict with each other, or stop working after a game update. Back up your saves, and use mods at your own risk.
-- You need your own legitimate copy of the game a mod is for, and you stay bound by its maker's terms and Steam's when you play. The makers are Endnight Games for Sons of the Forest, Landfall for ROUNDS and Eversim for Geo-Political Simulator 5.
+- You need your own legitimate copy of the game a mod is for, and you stay bound by its maker's terms and Steam's when you play. The makers are Endnight Games for Sons of the Forest, Landfall for ROUNDS and Eversim for the Geo-Political Simulator games.
 - Mods from other places, such as Nexus Mods or sotf-mods.com, belong to their authors. We don't write them, and listing or installing one through our tools isn't a promise that it is safe or works. The same goes for other people's software that the Manager gets for you, such as BepInEx for ROUNDS, which comes from its authors' page on GitHub under its own licence.
 - A server that runs Modstoke Admin can block actions, and its staff can mute, jail, kick or ban players. Those decisions are the server's own.
 
@@ -124,7 +124,7 @@ If you send us ideas or feedback, we may use them without owing you anything.
 
 The Modstoke name, logo and site are OpenACAI's. Our software is offered under the licence that comes with it. The panel is built on Pelican, which is open source under the AGPL, and we publish our panel plugins under the same licence.
 
-Sons of the Forest belongs to Endnight Games, ROUNDS to Landfall and Geo-Political Simulator 5 to Eversim, with everything in them. Steam belongs to Valve. Modstoke is not affiliated with or endorsed by any of them.
+Sons of the Forest belongs to Endnight Games, ROUNDS to Landfall and the Geo-Political Simulator games to Eversim, with everything in them. Steam belongs to Valve. Modstoke is not affiliated with or endorsed by any of them.
 
 ### Copyright complaints {#copyright}
 

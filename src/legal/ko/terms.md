@@ -33,7 +33,7 @@ Modstoke를 이용하시면 본 약관에 동의하시는 것입니다. 동의�
 당사의 모드와 도구는 무료입니다. 각 다운로드에는 고유의 라이선스가 포함되어 있으며, 소프트웨어는 그 라이선스에 따릅니다. 소프트웨어 자체에 관하여 라이선스와 본 약관이 다른 경우에는 라이선스가 우선합니다.
 
 - 모드는 게임이 작동하는 방식을 바꿉니다. 모드로 인해 저장 파일이 손상되거나, 모드끼리 충돌하거나, 게임 업데이트 후 작동하지 않을 수 있습니다. 저장 파일을 백업해 두시고, 모드는 본인의 책임하에 사용하십시오.
-- 회원님은 모드가 적용되는 게임의 정식 사본을 직접 보유하고 있어야 하며, 게임을 플레이할 때 해당 게임 제작사와 Steam의 약관에도 계속 구속됩니다. 제작사는 Sons of the Forest의 경우 Endnight Games, ROUNDS의 경우 Landfall, Geo-Political Simulator 5의 경우 Eversim입니다.
+- 회원님은 모드가 적용되는 게임의 정식 사본을 직접 보유하고 있어야 하며, 게임을 플레이할 때 해당 게임 제작사와 Steam의 약관에도 계속 구속됩니다. 제작사는 Sons of the Forest의 경우 Endnight Games, ROUNDS의 경우 Landfall, Geo-Political Simulator 시리즈의 경우 Eversim입니다.
 - Nexus Mods나 sotf-mods.com 등 다른 곳의 모드는 해당 제작자의 소유입니다. 당사는 그러한 모드를 제작하지 않으며, 당사 도구를 통해 모드를 목록에 표시하거나 설치하더라도 그 모드가 안전하거나 작동한다고 보증하는 것이 아닙니다. Manager가 회원님을 위해 받아 오는 다른 사람의 소프트웨어도 마찬가지입니다. 예를 들어 ROUNDS용 BepInEx는 해당 제작자의 GitHub 페이지에서 받아 오며 자체 라이선스가 적용됩니다.
 - Modstoke Admin을 실행하는 서버는 특정 동작을 차단할 수 있으며, 해당 서버의 운영진은 플레이어를 채팅 금지, 감금, 추방 또는 차단할 수 있습니다. 이러한 결정은 해당 서버 자체의 결정입니다.
 
@@ -124,7 +124,7 @@ OpenACAI는 501(c)(3) 비영리 단체입니다. 호스팅 요금제에 대해 �
 
 Modstoke의 이름, 로고 및 사이트는 OpenACAI의 소유입니다. 당사의 소프트웨어는 함께 제공되는 라이선스에 따라 제공됩니다. 패널은 AGPL 하의 오픈 소스인 Pelican을 기반으로 만들어졌으며, 당사는 당사의 패널 플러그인을 같은 라이선스로 공개합니다.
 
-Sons of the Forest는 Endnight Games, ROUNDS는 Landfall, Geo-Political Simulator 5는 Eversim의 소유이며, 각 게임 안의 모든 것도 마찬가지입니다. Steam은 Valve의 소유입니다. Modstoke는 이들 중 어느 곳과도 제휴 관계가 없으며 어느 곳의 보증도 받지 않았습니다.
+Sons of the Forest는 Endnight Games, ROUNDS는 Landfall, Geo-Political Simulator 시리즈는 Eversim의 소유이며, 각 게임 안의 모든 것도 마찬가지입니다. Steam은 Valve의 소유입니다. Modstoke는 이들 중 어느 곳과도 제휴 관계가 없으며 어느 곳의 보증도 받지 않았습니다.
 
 ### 저작권 관련 신고 {#copyright}
 

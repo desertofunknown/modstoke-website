@@ -33,7 +33,7 @@ Modstokeを利用することにより、お客様は本規約に同意したも
 当社のMODとツールは無料です。各ダウンロードにはそれぞれのライセンスが付属しており、ソフトウェアにはそのライセンスが適用されます。ソフトウェア自体についてライセンスと本規約が異なる場合は、ライセンスが優先されます。
 
 - MODはゲームの動作を変更します。セーブデータを壊したり、互いに競合したり、ゲームのアップデート後に動作しなくなったりすることがあります。セーブデータのバックアップを取り、MODは自己責任でご利用ください。
-- MODの対象となるゲームについて、お客様ご自身の正規のコピーが必要であり、プレイする際はそのゲームの開発元およびSteamの規約にも引き続き拘束されます。開発元は、Sons of the ForestがEndnight Games、ROUNDSがLandfall、Geo-Political Simulator 5がEversimです。
+- MODの対象となるゲームについて、お客様ご自身の正規のコピーが必要であり、プレイする際はそのゲームの開発元およびSteamの規約にも引き続き拘束されます。開発元は、Sons of the ForestがEndnight Games、ROUNDSがLandfall、Geo-Political SimulatorシリーズがEversimです。
 - Nexus Modsやsotf-mods.comなど他の場所のMODは、その作者のものです。当社はそれらを作成しておらず、当社のツールを通じてMODを一覧表示またはインストールすることは、それが安全である、または動作するという約束ではありません。Managerがお客様のために取得する他者のソフトウェアも同様です。たとえばROUNDS用のBepInExは、その作者のGitHubページから取得され、独自のライセンスが適用されます。
 - Modstoke Adminを実行しているサーバーは、操作をブロックでき、そのスタッフはプレイヤーをミュート、投獄、キック、またはBANできます。これらの判断はそのサーバー独自のものです。
 
@@ -124,7 +124,7 @@ OpenACAIは501(c)(3)の非営利団体です。ホスティングプランに対
 
 Modstokeの名称、ロゴ、サイトはOpenACAIのものです。当社のソフトウェアは、それに付属するライセンスのもとで提供されます。パネルは、AGPLのもとでオープンソースであるPelicanの上に構築されており、当社はパネルのプラグインを同じライセンスで公開しています。
 
-Sons of the ForestはEndnight Games、ROUNDSはLandfall、Geo-Political Simulator 5はEversimのものであり、それぞれのゲームに含まれるすべてのものも同様です。SteamはValveのものです。Modstokeは、いずれとも提携しておらず、いずれからも承認されていません。
+Sons of the ForestはEndnight Games、ROUNDSはLandfall、Geo-Political SimulatorシリーズはEversimのものであり、それぞれのゲームに含まれるすべてのものも同様です。SteamはValveのものです。Modstokeは、いずれとも提携しておらず、いずれからも承認されていません。
 
 ### 著作権に関する申立て {#copyright}
 

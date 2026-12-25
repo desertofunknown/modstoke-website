@@ -33,7 +33,7 @@ Discord veya Steam hesabınızla ya da bir kullanıcı adı ve parolayla giriş 
 Modlarımız ve araçlarımız ücretsizdir. Her indirmenin kendi lisansı vardır ve yazılımı yöneten o lisanstır. Yazılımın kendisi konusunda bir lisans ile bu şartlar farklıysa lisans geçerlidir.
 
 - Modlar oyunun çalışma biçimini değiştirir. Bir kaydı bozabilir, birbiriyle çakışabilir veya oyun güncellemesinden sonra çalışmayı bırakabilir. Kayıtlarınızı yedekleyin ve modları kendi sorumluluğunuzda kullanın.
-- Modun ait olduğu oyunun kendinize ait yasal bir kopyasına ihtiyacınız var ve oynarken oyunun yapımcısının ve Steam'in şartlarıyla bağlı kalırsınız. Yapımcılar: Sons of the Forest için Endnight Games, ROUNDS için Landfall ve Geo-Political Simulator 5 için Eversim.
+- Modun ait olduğu oyunun kendinize ait yasal bir kopyasına ihtiyacınız var ve oynarken oyunun yapımcısının ve Steam'in şartlarıyla bağlı kalırsınız. Yapımcılar: Sons of the Forest için Endnight Games, ROUNDS için Landfall ve Geo-Political Simulator oyunları için Eversim.
 - Nexus Mods veya sotf-mods.com gibi başka yerlerden gelen modlar yazarlarına aittir. Onları biz yazmıyoruz; araçlarımız aracılığıyla listelenmeleri veya kurulmaları, güvenli olduklarının ya da çalıştıklarının bir vaadi değildir. Aynısı, Manager'ın sizin için indirdiği, başkalarına ait yazılımlar için de geçerlidir; örneğin ROUNDS için BepInEx, yazarlarının GitHub sayfasından gelir ve kendi lisansına tabidir.
 - Modstoke Admin çalıştıran bir sunucu eylemleri engelleyebilir ve görevlileri oyuncuları susturabilir, hapse atabilir, atabilir veya yasaklayabilir. Bu kararlar sunucunun kendisine aittir.
 
@@ -124,7 +124,7 @@ Bize fikir veya geri bildirim gönderirseniz, size herhangi bir borcumuz olmadan
 
 Modstoke adı, logosu ve sitesi OpenACAI'ye aittir. Yazılımımız, beraberinde gelen lisans kapsamında sunulur. Panel, AGPL altında açık kaynaklı olan Pelican üzerine kuruludur ve panel eklentilerimizi aynı lisans altında yayımlarız.
 
-Sons of the Forest Endnight Games'e, ROUNDS Landfall'a, Geo-Political Simulator 5 ise Eversim'e aittir; içlerindeki her şey de buna dahildir. Steam, Valve'e aittir. Modstoke bunların hiçbiriyle bağlantılı değildir ve hiçbiri tarafından onaylanmamıştır.
+Sons of the Forest Endnight Games'e, ROUNDS Landfall'a, Geo-Political Simulator oyunları ise Eversim'e aittir; içlerindeki her şey de buna dahildir. Steam, Valve'e aittir. Modstoke bunların hiçbiriyle bağlantılı değildir ve hiçbiri tarafından onaylanmamıştır.
 
 ### Telif hakkı şikâyetleri {#copyright}
 

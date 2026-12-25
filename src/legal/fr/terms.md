@@ -33,7 +33,7 @@ Vous vous connectez avec votre compte Discord ou Steam, ou avec un nom d'utilisa
 Nos mods et outils sont gratuits. Chaque téléchargement est accompagné de sa propre licence, et c'est cette licence qui régit le logiciel. Lorsqu'une licence et ces conditions diffèrent au sujet du logiciel lui-même, c'est la licence qui prévaut.
 
 - Les mods modifient le fonctionnement du jeu. Ils peuvent corrompre une sauvegarde, entrer en conflit les uns avec les autres ou cesser de fonctionner après une mise à jour du jeu. Sauvegardez vos parties et utilisez les mods à vos propres risques.
-- Vous devez posséder votre propre copie légitime du jeu auquel un mod est destiné, et vous restez lié par les conditions de son créateur et de Steam lorsque vous jouez. Les créateurs sont Endnight Games pour Sons of the Forest, Landfall pour ROUNDS et Eversim pour Geo-Political Simulator 5.
+- Vous devez posséder votre propre copie légitime du jeu auquel un mod est destiné, et vous restez lié par les conditions de son créateur et de Steam lorsque vous jouez. Les créateurs sont Endnight Games pour Sons of the Forest, Landfall pour ROUNDS et Eversim pour les jeux Geo-Political Simulator.
 - Les mods venant d'ailleurs, comme Nexus Mods ou sotf-mods.com, appartiennent à leurs auteurs. Nous ne les écrivons pas, et le fait d'en lister ou d'en installer un avec nos outils n'est pas une promesse qu'il soit sûr ou qu'il fonctionne. Il en va de même des logiciels d'autres auteurs que le Manager récupère pour vous, comme BepInEx pour ROUNDS, qui provient de la page GitHub de ses auteurs et reste soumis à sa propre licence.
 - Un serveur qui fait tourner Modstoke Admin peut bloquer des actions, et son équipe peut rendre muets, emprisonner, expulser ou bannir des joueurs. Ces décisions appartiennent au serveur.
 
@@ -124,7 +124,7 @@ Si vous nous envoyez des idées ou des retours, nous pouvons les utiliser sans r
 
 Le nom Modstoke, le logo et le site appartiennent à OpenACAI. Nos logiciels sont proposés sous la licence qui les accompagne. Le panneau est construit sur Pelican, qui est open source sous licence AGPL, et nous publions nos plugins de panneau sous la même licence.
 
-Sons of the Forest appartient à Endnight Games, ROUNDS à Landfall et Geo-Political Simulator 5 à Eversim, avec tout ce qu'ils contiennent. Steam appartient à Valve. Modstoke n'est affilié à aucun d'entre eux ni approuvé par eux.
+Sons of the Forest appartient à Endnight Games, ROUNDS à Landfall et les jeux Geo-Political Simulator à Eversim, avec tout ce qu'ils contiennent. Steam appartient à Valve. Modstoke n'est affilié à aucun d'entre eux ni approuvé par eux.
 
 ### Réclamations pour atteinte au droit d'auteur {#copyright}
 

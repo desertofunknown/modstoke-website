@@ -33,7 +33,7 @@ Kirjaudut sisään Discord- tai Steam-tililläsi tai käyttäjätunnuksella ja s
 Modimme ja työkalumme ovat ilmaisia. Jokaisella latauksella on oma lisenssinsä, ja ohjelmistoa koskee nimenomaan se lisenssi. Jos lisenssi ja nämä ehdot poikkeavat toisistaan itse ohjelmiston osalta, lisenssi on ensisijainen.
 
 - Modit muuttavat sitä, miten peli toimii. Ne voivat rikkoa tallennuksen, olla ristiriidassa keskenään tai lakata toimimasta pelipäivityksen jälkeen. Varmuuskopioi tallennuksesi ja käytä modeja omalla vastuullasi.
-- Tarvitset oman laillisen kopion pelistä, jolle modi on tarkoitettu, ja pelin tekijän ja Steamin ehdot sitovat sinua edelleen pelatessasi. Tekijät ovat Endnight Games (Sons of the Forest), Landfall (ROUNDS) ja Eversim (Geo-Political Simulator 5).
+- Tarvitset oman laillisen kopion pelistä, jolle modi on tarkoitettu, ja pelin tekijän ja Steamin ehdot sitovat sinua edelleen pelatessasi. Tekijät ovat Endnight Games (Sons of the Forest), Landfall (ROUNDS) ja Eversim (Geo-Political Simulator -pelit).
 - Muualta, kuten Nexus Modsista tai sotf-mods.comista, tulevat modit kuuluvat tekijöilleen. Emme kirjoita niitä, eikä modin listaaminen tai asentaminen työkalujemme kautta ole lupaus siitä, että se on turvallinen tai toimii. Sama koskee muiden ohjelmistoja, jotka Manager hakee puolestasi, kuten ROUNDSin käyttämää BepInExiä, joka tulee tekijöidensä GitHub-sivulta ja jolla on oma lisenssinsä.
 - Palvelin, jolla Modstoke Admin on käytössä, voi estää toimintoja, ja sen henkilökunta voi mykistää, vangita, potkia tai bannata pelaajia. Nämä päätökset ovat palvelimen omia.
 
@@ -124,7 +124,7 @@ Jos lähetät meille ideoita tai palautetta, voimme käyttää niitä olematta s
 
 Modstoke-nimi, logo ja sivusto kuuluvat OpenACAI:lle. Ohjelmistoamme tarjotaan sen mukana tulevan lisenssin mukaisesti. Paneeli on rakennettu Pelicanin päälle, joka on avointa lähdekoodia AGPL-lisenssillä, ja julkaisemme paneelin lisäosamme samalla lisenssillä.
 
-Sons of the Forest kuuluu Endnight Gamesille, ROUNDS Landfallille ja Geo-Political Simulator 5 Eversimille kaikkine sisältöineen. Steam kuuluu Valvelle. Modstoke ei ole sidoksissa mihinkään niistä eikä mikään niistä tue sitä.
+Sons of the Forest kuuluu Endnight Gamesille, ROUNDS Landfallille ja Geo-Political Simulator -pelit Eversimille kaikkine sisältöineen. Steam kuuluu Valvelle. Modstoke ei ole sidoksissa mihinkään niistä eikä mikään niistä tue sitä.
 
 ### Tekijänoikeusvalitukset {#copyright}
 

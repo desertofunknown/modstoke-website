@@ -33,7 +33,7 @@ Přihlašujete se pomocí účtu na Discordu nebo na Steamu, případně uživat
 Naše mody a nástroje jsou zdarma. Ke každému souboru ke stažení patří vlastní licence a právě ta software upravuje. Pokud se licence a tyto podmínky v otázce samotného softwaru liší, má přednost licence.
 
 - Mody mění způsob, jakým hra běží. Mohou poškodit uloženou hru, kolidovat mezi sebou nebo přestat fungovat po aktualizaci hry. Zálohujte si uložené hry a mody používáte na vlastní riziko.
-- Potřebujete vlastní legitimní kopii hry, pro kterou je mod určený, a při hraní jste vázáni podmínkami jejího tvůrce a služby Steam. Tvůrci jsou Endnight Games (Sons of the Forest), Landfall (ROUNDS) a Eversim (Geo-Political Simulator 5).
+- Potřebujete vlastní legitimní kopii hry, pro kterou je mod určený, a při hraní jste vázáni podmínkami jejího tvůrce a služby Steam. Tvůrci jsou Endnight Games (Sons of the Forest), Landfall (ROUNDS) a Eversim (hry ze série Geo-Political Simulator).
 - Mody z jiných zdrojů, například z Nexus Mods nebo sotf-mods.com, patří jejich autorům. My je nevytváříme a to, že je naše nástroje zobrazují nebo instalují, není příslibem, že jsou bezpečné nebo že fungují. Totéž platí pro software jiných autorů, který pro vás Manager stáhne, například BepInEx pro ROUNDS, který pochází ze stránky svých autorů na GitHubu a má vlastní licenci.
 - Server, na kterém běží Modstoke Admin, může blokovat akce a jeho personál může hráče umlčet, uvěznit, vyhodit nebo jim zakázat přístup. Tato rozhodnutí jsou věcí daného serveru.
 
@@ -124,7 +124,7 @@ Pokud nám pošlete nápady nebo zpětnou vazbu, můžeme je použít, aniž byc
 
 Název Modstoke, logo a web patří OpenACAI. Náš software je nabízen na základě licence, která k němu patří. Panel je postaven na Pelican, což je open source software pod licencí AGPL, a naše pluginy pro panel zveřejňujeme pod toutéž licencí.
 
-Sons of the Forest patří společnosti Endnight Games, ROUNDS společnosti Landfall a Geo-Political Simulator 5 společnosti Eversim, se vším, co obsahují. Steam patří společnosti Valve. Modstoke není s žádnou z nich spojen ani jimi podporován.
+Sons of the Forest patří společnosti Endnight Games, ROUNDS společnosti Landfall a hry ze série Geo-Political Simulator společnosti Eversim, se vším, co obsahují. Steam patří společnosti Valve. Modstoke není s žádnou z nich spojen ani jimi podporován.
 
 ### Stížnosti na porušení autorských práv {#copyright}
 

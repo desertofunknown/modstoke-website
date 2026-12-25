@@ -33,7 +33,7 @@ Modstoke 由 OpenACAI Inc（“OpenACAI”、“我们”）运营。OpenACAI In
 我们的模组和工具是免费的。每个下载都附带其自己的许可，该许可决定该软件适用的规则。就软件本身而言，如果许可与本条款不一致，以许可为准。
 
 - 模组会改变游戏的运行方式。它们可能损坏存档、彼此冲突，或在游戏更新后失效。请备份您的存档，并自行承担使用模组的风险。
-- 您需要拥有模组所对应游戏的合法副本，并且在游玩时仍受该游戏开发商和 Steam 条款的约束。开发商分别是：Sons of the Forest 为 Endnight Games，ROUNDS 为 Landfall，Geo-Political Simulator 5 为 Eversim。
+- 您需要拥有模组所对应游戏的合法副本，并且在游玩时仍受该游戏开发商和 Steam 条款的约束。开发商分别是：Sons of the Forest 为 Endnight Games，ROUNDS 为 Landfall，Geo-Political Simulator 系列为 Eversim。
 - 来自其他地方的模组，例如 Nexus Mods 或 sotf-mods.com，归其作者所有。这些模组不是我们编写的，通过我们的工具列出或安装某个模组，并不代表我们保证它是安全的或能够正常运行。Manager 为您获取的他人软件也是如此，例如用于 ROUNDS 的 BepInEx，它来自其作者的 GitHub 页面，并适用其自身的许可证。
 - 运行 Modstoke Admin 的服务器可以拦截某些操作，其管理人员可以对玩家禁言、关押、踢出或封禁。这些决定属于该服务器自己的决定。
 
@@ -124,7 +124,7 @@ OpenACAI 是一家 501(c)(3) 非营利组织。您为托管套餐支付的、不
 
 Modstoke 的名称、标志和网站归 OpenACAI 所有。我们的软件按其附带的许可提供。面板建立在 Pelican 之上，Pelican 是依据 AGPL 的开源软件，我们以相同的许可发布我们的面板插件。
 
-Sons of the Forest 归 Endnight Games 所有，ROUNDS 归 Landfall 所有，Geo-Political Simulator 5 归 Eversim 所有，包括其中的一切。Steam 归 Valve 所有。Modstoke 与它们均无关联，也未获得它们的认可。
+Sons of the Forest 归 Endnight Games 所有，ROUNDS 归 Landfall 所有，Geo-Political Simulator 系列归 Eversim 所有，包括其中的一切。Steam 归 Valve 所有。Modstoke 与它们均无关联，也未获得它们的认可。
 
 ### 版权投诉 {#copyright}
 
