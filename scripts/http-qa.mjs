@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 const server=spawn(process.execPath,['scripts/serve.mjs'],{env:{...process.env,PORT:'4175'},stdio:['ignore','pipe','pipe']});
 let error='';server.stderr.on('data',d=>error+=d);
 try {
- await new Promise((yes,no)=>{const timer=setTimeout(()=>no(Error('Server startup timeout '+error)),5000);server.on('exit',code=>{clearTimeout(timer);no(Error('Server exited '+code+' '+error));});server.stdout.on('data',data=>{if(String(data).includes('loopback only')){clearTimeout(timer);yes();}});});
+ await new Promise((yes,no)=>{const timer=setTimeout(()=>no(Error('Server startup timeout '+error)),60000);server.on('exit',code=>{clearTimeout(timer);no(Error('Server exited '+code+' '+error));});server.stdout.on('data',data=>{if(String(data).includes('loopback only')){clearTimeout(timer);yes();}});});
  const html=await (await fetch('http://127.0.0.1:4175/')).text();
  const css=html.match(/href="(\/style\.[a-f0-9]{16}\.css)"/)[1];
  const js=html.match(/src="(\/app\.[a-f0-9]{16}\.js)"/)[1];

@@ -41,6 +41,7 @@ function renderLanguage(data, assets, options, i) {
   const catalog = options.catalog || emptyCatalog;
   const present = options.media || new Set();
   const releaseIndex = options.releaseIndex || { latest: { manager: null, loader: null }, releases: [] };
+  const bundles = options.bundles || [];
   const { games } = data;
   const layout = createLayout({ assets, releaseIndex, games });
   const page = (path, title, body, description, game) => [i.href(path), layout(path, title, body, description, i, game)];
@@ -48,14 +49,14 @@ function renderLanguage(data, assets, options, i) {
   const wrapped = body => `<div class="wrap">${body}</div>`;
 
   const releasePage = renderReleasePage(releaseIndex, data.games[0].name, i);
-  const gamePages = games.map(game => page(gamePath(game), e(game.name), renderGame(game, { catalog, present, releaseIndex, files }, i), '', game));
+  const gamePages = games.map(game => page(gamePath(game), e(game.name), renderGame(game, { catalog, bundles, present, releaseIndex, files }, i), '', game));
   const modPages = shown(catalog).map(mod => {
     const game = games.find(entry => entry.id === mod.game);
     return page(modPath(mod), e(mod.name.replace(/^Modstoke /, '')), renderModPage(mod, game, present, files, i), i.own(`catalog.${mod.id}.summary`) || e(mod.summary), game);
   });
 
   return [
-    page('/', i.t('pages.overview'), renderHome({ games, catalog, present, releaseIndex, files }, i)),
+    page('/', i.t('pages.overview'), renderHome({ games, catalog, bundles, present, releaseIndex, files }, i)),
     ...gamePages,
     page('/mods/', i.t('pages.mods'), renderModList({ catalog, games }, present, i)),
     ...modPages,

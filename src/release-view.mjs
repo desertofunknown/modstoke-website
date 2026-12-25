@@ -5,6 +5,12 @@ export function selectedRelease(index, product) {
   return index.releases.find(record => record.releaseId === index.latest[product]) || null;
 }
 
+// Managers before 0.4 only know Sons of the Forest.
+export function managerForAllGames(index) {
+  const manager = index && selectedRelease(index, 'manager');
+  return Boolean(manager) && !/^0\.[0-3]\./.test(manager.version);
+}
+
 function releaseEvidence(record, i) {
   const artifact=record.artifacts[0];
   const signing=artifact.signatureStatus==='verified'

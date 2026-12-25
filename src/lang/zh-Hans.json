@@ -20,7 +20,7 @@
       },
       "gps5": {
         "title": "Geo-Political Simulator 5 模组和模组加载器 | Modstoke",
-        "description": "Geo-Political Simulator 5 的模组和加载器，开发中：加载更快、Vulkan 画面、全新界面、现实世界数据，外加几十项修复。"
+        "description": "Geo-Political Simulator 5 的免费模组和加载器，一个 ZIP 搞定：加载更快、Vulkan 画面、现实世界数据，外加几十项修复。"
       }
     },
     "tools": {
@@ -175,7 +175,8 @@
       "what": "Manager 通过 Steam 找到你的游戏，装好各自需要的加载器，并把它们的模组分开管理。",
       "now": "现在能下载的版本支持 Sons of the Forest。ROUNDS 和 Geo-Political Simulator 5 会在下一个版本加入。",
       "more": "了解 Manager",
-      "shotAlt": "Modstoke Manager 中 Sons of the Forest 的概览页面"
+      "shotAlt": "Modstoke Manager 中 Sons of the Forest 的概览页面",
+      "nowAll": "它支持全部三款游戏。Geo-Political Simulator 5 的模组可以直接从它的商店安装。我们的 ROUNDS 模组还没有发布。"
     }
   },
   "games": {
@@ -213,7 +214,8 @@
         },
         "2": {
           "title": "剩下的交给 Manager",
-          "body": "开关模组、查看日志，带模组或不带模组启动 ROUNDS。这些功能会随下一个版本推出。"
+          "body": "开关模组、查看日志，带模组或不带模组启动 ROUNDS。这些功能会随下一个版本推出。",
+          "bodyNow": "开关模组、查看日志，带不带模组都能启动 ROUNDS。"
         },
         "3": {
           "title": "只和朋友玩",
@@ -223,7 +225,7 @@
     },
     "gps5": {
       "alt": "黄昏时从太空看到的地球，各国首都之间连着线",
-      "lede": "几秒读完存档，新游戏从 2024 年 1 月的现实世界开局，还有全新界面。我们自制的加载器把这些带进游戏，不改动任何一个游戏文件。",
+      "lede": "几秒读完存档，全新界面，使用真实名称的 2024 年 1 月现实世界，还有几十项修复。我们自制的加载器把这些带进游戏，不改动任何一个游戏文件。",
       "points": {
         "title": "专为这款游戏做的加载器",
         "1": {
@@ -242,11 +244,55 @@
           "title": "崩溃有迹可查",
           "body": "有日志和崩溃报告，方便找出问题并修好。"
         }
-      }
+      },
+      "install": {
+        "1": {
+          "title": "解压 ZIP。",
+          "body": "关闭游戏，把所有内容解压到游戏文件夹，让 {dll} 和 {exe} 放在一起。"
+        },
+        "2": {
+          "title": "从 Steam 启动游戏。",
+          "body": "启动画面会显示模组加载的过程。在游戏里，按 1 左边的键可以打开控制台。"
+        },
+        "3": {
+          "title": "改主意了？",
+          "body": "删除 {dll} 和 {folder} 文件夹即可。游戏自带的文件从未被改动。"
+        }
+      },
+      "known": {
+        "1": "你需要自己拥有 {version} 版的游戏。游戏更新后，部分功能可能会失效，直到我们跟上。",
+        "2": "暂时不支持 2026 版和 2027 版。它们是独立的游戏，两个我们都已经开始做了。",
+        "3": "请备份存档。存档在有没有模组时都能用，但这毕竟是首个版本。",
+        "4": "World Data 只影响从 2024 年 1 月 1 日开始的新游戏。",
+        "5": "Vulkan 目前只在一块 NVIDIA 显卡上玩过，从未在 AMD 或 Intel 上试过。如果画面不对，在 {file} 里写上 {setting}，游戏就会回到 OpenGL。",
+        "6": "有些日子仍然需要好几秒。",
+        "8": "Game Fixes 对你已有的存档也有效，所以其中的预算和数据可能会变化。",
+        "9": "日志和崩溃报告可能包含你电脑上的文件夹名称和游戏内存的一部分。只分享给你信任的人。",
+        "10": "新界面针对以国家元首身份游玩的情况。想换回游戏自带的界面，请先关闭游戏，然后在 {cfg} 里设置 {off}。"
+      },
+      "wrong": "版本号在标题画面的左下角。在 2026 版和 2027 版里，加载器不会加载任何模组。如果解压到了那里，请删除 {dll} 和 {folder} 文件夹。"
+    },
+    "bundle": {
+      "download": "下载加载器和模组",
+      "file": "ZIP · {size} · 适用于游戏版本 {version}",
+      "fileSigned": "ZIP · {size} · 适用于游戏版本 {version} · OpenACAI 签名",
+      "loader": "加载器",
+      "contents": "ZIP 里有什么",
+      "known": "须知",
+      "help": "哪里出了问题，或者想说说玩得怎么样？来 {discord} 找我们。",
+      "ledger": "加载器和模组，首个公开版本",
+      "ai": "是",
+      "install": "它和加载器以及我们的其他模组放在同一个 ZIP 里。下载和安装步骤见 {page} 页面。",
+      "manager": "不想自己解压？{manager} 会替你安装加载器和这些模组。",
+      "notYet": "暂时不支持 {edition}。它是独立的游戏，我们已经开始做了。",
+      "smaller": "这是模组较少的首个版本。暂未包含：{mods}。上方的加载时间是在 Geo-Political Simulator 5 中测得的，这里还没有人测过。安装和移除的方法相同。",
+      "parts": "{total} 个部分中的 {count} 个",
+      "only": "仅适用于 {game} {version} 版。",
+      "downloadFor": "下载 {game} 版"
     }
   },
   "store": {
-    "lede": "我们做的所有东西，涵盖支持的每款游戏。等 Modstoke 商店开放后，其他作者的模组也会列在这里，由 Manager 帮你安装。",
+    "lede": "我们做的所有东西，涵盖支持的每款游戏。以后其他作者的模组也会列在这里，由 Manager 帮你安装。",
     "byGame": "按游戏分类",
     "allGames": "所有游戏",
     "game": "游戏",
@@ -491,7 +537,10 @@
       "what": "一款把模组集中管理的 Windows 应用。目前的版本支持 Sons of the Forest：它会找到你的游戏、安装 Loader，还能让你浏览 SOTF Mods 和 Nexus Mods，找服务器加入，或者自己架一个。",
       "store": "等 Modstoke 商店开放后，你会通过 Manager 从中安装：在解压任何内容之前，它都会对照已签名的目录检查每个文件。",
       "download": "下载 Manager",
-      "next": "ROUNDS 和 Geo-Political Simulator 5 会在下一个版本加入，各有自己的工作区。"
+      "next": "ROUNDS 和 Geo-Political Simulator 5 会在下一个版本加入，各有自己的工作区。",
+      "whatAll": "一款 Windows 应用，把 Sons of the Forest、ROUNDS 和 Geo-Political Simulator 5 的模组放在一处管理。它会找到你的游戏，并安装每款游戏需要的东西。对于 Sons of the Forest，你还可以浏览 SOTF Mods 和 Nexus Mods、寻找服务器或搭建自己的服务器。",
+      "nextAll": "还在用 0.3 或更早的版本？请再下载一次安装程序。从 0.4.0 开始，Manager 会自己提示更新。",
+      "storeAll": "Modstoke 商店已内置。在解压任何内容之前，Manager 都会对照商店已签名的目录检查每个文件。"
     },
     "loader": {
       "what": "所有 Sons of the Forest 的 Modstoke 模组都靠这个加载器运行。装一次，再添加你想要的模组就行。它会在标题画面和暂停画面加上「Mods」菜单，每个模组的设置都在那里，并且自带它所需的 .NET 运行时。",
@@ -543,7 +592,7 @@
       "statusManager": "{manager}已提供 Windows 版。",
       "statusManagerPreview": "{manager}已提供 Windows 预览版。",
       "statusNoManager": "请到发布页查看 Manager 当前是否可用。",
-      "statusLoader": "带 SDK 的 Loader {version} 也在发布页上，Manager 可以替你安装。Client 等模组有各自的下载，Modstoke 目前还没有托管的模组目录。",
+      "statusLoader": "带 SDK 的 Loader {version} 也在发布页上，Manager 可以替你安装。Client 等模组有各自的下载，Modstoke 目前还没有托管的 Sons Of The Forest 模组目录。",
       "statusNoLoader": "完整的 Modstoke Loader、SDK 和 Client 整合包尚未发布，因此无法自动安装该整合包。Modstoke 目前也还没有托管的模组目录。",
       "reviewReleases": "查看当前发布",
       "cardsLabel": "可用的指南",
@@ -603,7 +652,7 @@
       },
       "next": {
         "title": "5. 添加模组前先确认要求",
-        "loader": "Modstoke 目前还没有托管的模组目录。请先通过 Manager 安装 Loader，再从各个模组自己的页面添加模组。",
+        "loader": "Modstoke 目前还没有托管的 Sons Of The Forest 模组目录。请先通过 Manager 安装 Loader，再从各个模组自己的页面添加模组。",
         "noLoader": "Modstoke 目前既没有托管的模组目录，也没有发布完整的 Loader、SDK 和 Client 整合包。缺少整合包是发布方面的限制，重装 Manager 解决不了。",
         "elsewhere": "对于从别处获得的模组，请阅读作者针对该确切版本给出的要求和安装说明。修改文件之前，先确认所支持的游戏版本和 Loader。不要以为为别的 Loader 写的模组也能在 Modstoke 上运行。",
         "continue": "遇到问题时请继续看{troubleshooting}，或阅读{docs}。",
@@ -634,7 +683,7 @@
         "gameTerm": "游戏或模组的行为",
         "game": "游戏无法启动、模组没有出现，或世界表现异常。在修改文件之前，请先确认准确的{link}。",
         "gameLink": "Loader 与模组要求",
-        "catalog": "Modstoke 目前还没有托管的模组目录。目录为空并不能证明你的游戏文件已损坏。"
+        "catalog": "Modstoke 目前还没有托管的 Sons Of The Forest 模组目录。目录为空并不能证明你的游戏文件已损坏。"
       },
       "protect": {
         "title": "修改前先保护存档",
@@ -862,7 +911,7 @@
       "aiYes": "有，已在 Nexus 上说明",
       "aiNo": "无",
       "downloadOnNexus": "在 Nexus 下载",
-      "storeNote": "从 Manager 一键安装，将随 Modstoke 商店一起提供。",
+      "storeNote": "这个模组还没有进入 Modstoke 商店，所以 Manager 暂时不能帮你安装。",
       "meta": "{version} · 更新于 {date} · 作者 OpenACAI",
       "whatsNew": "{version} 的新内容",
       "about": "简介",
@@ -1000,7 +1049,7 @@
       "title": "下载与更新",
       "releases": "{releases}页面上的每个发布版本都列出版本号、更新内容、兼容性、大小和 SHA-256，这样你可以核对下载的文件就是我们发布的那个。",
       "releasesLink": "发布",
-      "checksum": "校验和只能告诉你字节一致，不能证明是谁发布的。Modstoke 商店将为此加入签名，这样 Manager 就可以拒绝任何不是由我们或经过审核的作者发布的内容。"
+      "checksum": "校验和只能告诉你字节一致，不能证明是谁发布的。Modstoke 商店为此加入了签名，这样 Manager 就可以拒绝任何不是由我们或经过审核的作者发布的内容。"
     },
     "scope": "目前这里讲的都是 Sons of the Forest。ROUNDS 和 Geo-Political Simulator 5 的说明会随它们的模组一起推出。"
   },
@@ -1452,11 +1501,14 @@
             "4": "经济结算中最慢的一天",
             "5": "共 16 天，含一次经济结算"
           }
+        },
+        "changelog": {
+          "1.10": "首个公开版本。"
         }
       },
       "interface": {
-        "summary": "整个游戏换上新面貌：地图上的信息栏，法律、预算、人物和外交的新页面，还有新的标题画面。",
-        "description": "Interface 替换了地图周围的信息栏和你常用的那些页面。你的国家、日期和四项关键数据显示在顶部。想见你的人排在左侧，带着头像和剩余时间。\n\n文字和图标都以图形方式绘制，从 1024x768 到 4K 都很清晰。\n\n- 法律、预算、各部门、外交、政党、人物和新闻的新页面\n- 两个国家并排对比\n- 标题画面只有一列选项，「继续」排在最上面\n- 默认关闭，要在它的设置里打开",
+        "summary": "游戏换上新面貌：地图上的信息栏，法律、预算、人物和外交的新页面，还有新的标题画面。",
+        "description": "Interface 替换了地图周围的信息栏和你常用的那些页面。你的国家、日期和四项关键数据显示在顶部。想见你的人排在左侧，带着头像和剩余时间。\n\n文字和图标都以图形方式绘制，从 1024x768 到 4K 都很清晰。\n\n- 法律、预算、各部门、外交、政党、人物和新闻的新页面\n- 两个国家并排对比\n- 标题画面只有一列选项，「继续」排在最上面\n- 针对以国家元首身份游玩的情况。扮演反对派或公司时，仍使用游戏自带的界面\n- 电话、存档进度条和少数不常见的窗口仍是原来的样子\n- 不喜欢？在它的设置里关掉，游戏就会恢复原来的样子",
         "media": {
           "compare-countries": {
             "alt": "新界面中并排对比的墨西哥和美国",
@@ -1478,6 +1530,9 @@
             "alt": "军事地图上列出的部队和新的命令按钮",
             "caption": "在军事地图上下令"
           }
+        },
+        "changelog": {
+          "0.14.1": "首个公开版本。"
         }
       },
       "world-data": {
@@ -1486,6 +1541,9 @@
         "fact": {
           "value": "50 个国家",
           "label": "的人口原本偏差超过 10%"
+        },
+        "changelog": {
+          "1.1": "首个公开版本。"
         }
       },
       "vulkan": {
@@ -1505,14 +1563,20 @@
             "2": "地图（时间快进）",
             "3": "每 100 帧中最慢的一帧"
           }
+        },
+        "changelog": {
+          "0.10": "首个公开版本。"
         }
       },
       "game-fixes": {
         "summary": "修复游戏代码里的错误：世界市场能正常运转，GDP 不再乱跳，工厂真的有产出，战争也不再拖住日期推进。",
-        "description": "Game Fixes 修复游戏自身代码里的问题。部分修复内容：\n\n- GDP 不再每两周跳一次，存档在读取时会被修复\n- 世界市场趋于稳定，最小的国家不用再独自承担所有短缺\n- 新建的工厂、油井和矿场会有产出\n- 公司不再把同一批失业者重复雇好几次\n- 边境长度和实际一致，沿边境修的墙也一样\n- 其他国家之间的战争不再卡住你的游戏\n- 还没人翻译的文本会显示英文，而不是一片空白",
+        "description": "Game Fixes 修复游戏自身代码里的问题。部分修复内容：\n\n- GDP 不再每两周跳一次，存档在读取时会被修复\n- 无法存档时会有消息说明原因，存档过程中崩溃也不会再毁掉旧存档\n- 世界市场趋于稳定，最小的国家不用再独自承担所有短缺\n- 新建的工厂、油井和矿场会有产出\n- 公司不再把同一批失业者重复雇好几次\n- 边境长度和实际一致，沿边境修的墙也一样\n- 其他国家之间的战争不再卡住你的游戏\n- 还没人翻译的文本会显示英文，而不是一片空白",
         "fact": {
-          "value": "34 项修复",
+          "value": "35 项修复",
           "label": "涉及经济、边境、战争等"
+        },
+        "changelog": {
+          "1.18": "首个公开版本。"
         }
       },
       "text-fixes": {
@@ -1521,6 +1585,31 @@
         "fact": {
           "value": "9 种语言",
           "label": "的名称和标签已修正"
+        },
+        "changelog": {
+          "1.3": "首个公开版本。"
+        }
+      },
+      "skip-intro": {
+        "summary": "跳过开场视频，直接进入主菜单。",
+        "description": "去掉游戏启动时的视频，让你更快进入主菜单。\n\n它只做这一件事。",
+        "fact": {
+          "value": "0 段视频",
+          "label": "就能进入主菜单"
+        },
+        "changelog": {
+          "1.1": "首个公开版本。"
+        }
+      },
+      "real-names": {
+        "summary": "让游戏里的人物、政党、公司和职位使用 2024 年 1 月 1 日时的真实名称。",
+        "description": "游戏里的领导人、部长、政党和公司用的都是虚构的名字。Real Names 让 220 个国家的 13,800 人、1,660 个政党和其他团体以及 2,195 家公司使用 2024 年 1 月 1 日时的名称。\n\n游戏的九种语言都支持。已有存档里的名称也会改变，但你在编辑器里自己取的名字会保留。以后移除模组，这些存档里的人物仍会保留真实姓名。新增的政党只会出现在新游戏里。\n\n- 国家元首和政府首脑、部长、政党领袖和公司负责人\n- 游戏里原本没有的 1,365 个政党，它们会参加选举\n- 议会和职位使用各自的名称，例如德国联邦议院或美国财政部长\n- 只有最知名的议员使用真实姓名。大多数法官和将军，以及选举之后才出现的人物，仍然使用虚构的名字\n\n名称主要来自维基数据和维基百科。这些人物在游戏里的所作所为纯属虚构。",
+        "fact": {
+          "value": "13,800 人",
+          "label": "来自 220 个国家，使用真实姓名"
+        },
+        "changelog": {
+          "1.0": "首个公开版本。"
         }
       }
     },
@@ -1536,6 +1625,7 @@
     }
   },
   "releaseNotes": {
+    "manager-0-4-0": "现在每款游戏都有自己的工作区：Sons of the Forest、ROUNDS、Geo-Political Simulator 5 及其 2026 版和 2027 版。Manager 会通过 Steam 找到它们。Geo-Political Simulator 5 有了商店，可以安装和更新 Modstoke Loader 及其模组，并且只下载你还没有的文件。你还可以给这些模组排序、开启或关闭它们、修改设置、查看加载器日志，以及找到崩溃报告。适用于 BepInEx 5 的 ROUNDS 模组可以添加、开关和移除。“No Install”会把游戏的加载器和模组移到单独的文件夹，也可以移回来，让游戏文件夹保持 Steam 安装时的样子。从这个版本开始，Manager 会自己提示更新，未经你同意不会更新任何东西。2026 版和 2027 版目前还没有加载器。",
     "manager-0-3-0": "通过浏览器登录 Nexus Mods，不再需要个人 API 密钥。Manager 会跟随 Loader 新的 Modstoke 文件夹，你的 OpenACAI 模组和设置会在下次启动游戏时迁移过去。新增社区服务器浏览器，支持 modstoke:// 加入链接，另有专用服务器工具：游戏设置、管理员权限、实时控制台，以及更安全的停止和重启。新增面向游戏和服务器的 Loader 控制台，Loader 的安装现在只会修复或升级，绝不降级。可以在设置中选择皮肤：从你的游戏文件中读取的游戏原生外观，或简洁的 Modstoke 风格。启动更快，模组目录更稳固，并且对 Manager 读取、下载和安装的内容收紧了限制。",
     "loader-0-4-2-net11-preview": "可在 Linux 主机上通过 Wine 运行，因此现在能用于托管的专用服务器。修复了每个 Wine 安装上都会出现的启动失败。支持托管面板：返回 JSON 的控制台命令、实时状态文件、干净的存档与停止、玩家、存档槽和模组列表、事件流、崩溃报告、广播，以及每个模组的性能计时。模组可以声明描述和所需的最低 Loader 版本。为模组新增的 SDK 功能：主机命令、输入焦点所有者和菜单可见性。从旧版 Modstoke 或 OpenACAI 构建升级？请先运行 Modstoke Legacy Cleanup 1.1.0。",
     "loader-0-4-1-net11-preview": "修复了 Modstoke Manager 0.3.0 拒绝安装 Loader 的问题。其余与 0.4.0 相同：Loader 现在位于 Modstoke 文件夹中。你的模组和设置会在首次启动时从 OpenACAI 迁移过来，不会覆盖任何内容。运行在 .NET 11 RC3 上，已包含在下载中。Unity 基础库现在会在首次启动时从 modstoke.com 下载，不再随压缩包一起提供。新增与游戏自身菜单风格一致的游戏内 Mods 菜单，带有滚动条和平滑滚动。通过 SDK 保存的模组存档数据，现在会在你载入存档时恢复。修复了一个专用服务器的错误：过期的世界转移条目可能会阻止所有拾取和储物转移。启动日志会写明确切的 Loader 构建，并在 .NET 运行时不匹配时发出警告。从旧版 Modstoke 或 OpenACAI 构建升级？请先运行 Modstoke Legacy Cleanup 1.1.0，它已包含在此下载中。",

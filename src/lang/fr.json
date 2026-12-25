@@ -20,7 +20,7 @@
       },
       "gps5": {
         "title": "Mods et chargeur de mods Geo-Political Simulator 5 | Modstoke",
-        "description": "Mods et chargeur pour Geo-Political Simulator 5, en développement : chargements plus rapides, Vulkan, nouvelle interface, données réelles et plein de correctifs."
+        "description": "Mods gratuits et chargeur pour Geo-Political Simulator 5 dans un seul ZIP : chargements plus rapides, Vulkan, données réelles et des dizaines de correctifs."
       }
     },
     "tools": {
@@ -175,7 +175,8 @@
       "what": "Le Manager trouve vos jeux via Steam, installe le chargeur qu'il faut à chacun et garde leurs mods séparés.",
       "now": "La version disponible aujourd'hui gère Sons of the Forest. ROUNDS et Geo-Political Simulator 5 arrivent avec la prochaine.",
       "more": "En savoir plus sur le Manager",
-      "shotAlt": "La page d'aperçu de Modstoke Manager pour Sons of the Forest"
+      "shotAlt": "La page d'aperçu de Modstoke Manager pour Sons of the Forest",
+      "nowAll": "Il gère les trois jeux. Les mods de Geo-Political Simulator 5 s'installent directement depuis sa boutique. Notre mod pour ROUNDS n'est pas encore sorti."
     }
   },
   "games": {
@@ -214,7 +215,8 @@
         },
         "2": {
           "title": "Le Manager fait le reste",
-          "body": "Activez ou désactivez les mods, lisez le journal et lancez ROUNDS avec ou sans eux. Ça arrive avec sa prochaine version."
+          "body": "Activez ou désactivez les mods, lisez le journal et lancez ROUNDS avec ou sans eux. Ça arrive avec sa prochaine version.",
+          "bodyNow": "Activez ou désactivez des mods, lisez le journal et lancez ROUNDS avec ou sans eux."
         },
         "3": {
           "title": "Seulement entre amis",
@@ -224,7 +226,7 @@
     },
     "gps5": {
       "alt": "La Terre vue de l'espace au crépuscule, avec des lignes qui relient les capitales",
-      "lede": "Des sauvegardes qui se chargent en quelques secondes, une nouvelle partie qui commence dans le monde réel de janvier 2024 et une nouvelle interface. Notre propre chargeur ajoute tout ça sans modifier un seul fichier du jeu.",
+      "lede": "Des sauvegardes qui se chargent en quelques secondes, une nouvelle interface, le monde réel de janvier 2024 avec ses vrais noms et des dizaines de correctifs. Notre propre chargeur ajoute tout ça sans modifier un seul fichier du jeu.",
       "points": {
         "title": "Un chargeur fait pour ce jeu",
         "1": {
@@ -243,11 +245,55 @@
           "title": "Les plantages laissent une trace",
           "body": "Un journal et un rapport de plantage, pour pouvoir trouver le problème et le corriger."
         }
-      }
+      },
+      "install": {
+        "1": {
+          "title": "Décompressez le ZIP.",
+          "body": "Fermez le jeu et extrayez tout dans son dossier, pour que {dll} se trouve à côté de {exe}."
+        },
+        "2": {
+          "title": "Lancez le jeu depuis Steam.",
+          "body": "Un écran de démarrage montre le chargement des mods. En jeu, la touche à gauche du 1 ouvre la console."
+        },
+        "3": {
+          "title": "Vous avez changé d'avis ?",
+          "body": "Supprimez {dll} et le dossier {folder}. Les fichiers du jeu n'ont jamais été touchés."
+        }
+      },
+      "known": {
+        "1": "Il vous faut votre propre exemplaire du jeu, en version {version}. Après une mise à jour du jeu, certaines parties peuvent cesser de marcher le temps qu'on les adapte.",
+        "2": "Ça ne marche pas encore avec les éditions 2026 et 2027. Ce sont des jeux à part, et on a commencé à travailler sur les deux.",
+        "3": "Gardez une copie de vos sauvegardes. Elles marchent avec et sans les mods, mais c'est une première version.",
+        "4": "World Data ne change que les nouvelles parties qui commencent le 1er janvier 2024.",
+        "5": "Vulkan n'a été essayé que sur une seule carte NVIDIA, jamais sur AMD ou Intel. Si l'image est mauvaise, mettez {setting} dans {file} et le jeu repasse en OpenGL.",
+        "6": "Certains jours prennent encore plusieurs secondes.",
+        "8": "Game Fixes agit aussi sur les sauvegardes que vous avez déjà : leurs budgets et leurs chiffres peuvent donc changer.",
+        "9": "Le journal et les rapports de plantage peuvent contenir des noms de dossiers de votre PC et des parties de la mémoire du jeu. Ne les partagez qu'avec des personnes de confiance.",
+        "10": "La nouvelle interface est conçue pour jouer en chef d'État. Pour revenir à celle du jeu, fermez le jeu et mettez {off} dans {cfg}."
+      },
+      "wrong": "Le numéro se trouve en bas à gauche de l'écran titre. Dans l'édition 2026 ou 2027, le chargeur ne charge aucun mod. Si vous l'y avez décompressé, supprimez {dll} et le dossier {folder}."
+    },
+    "bundle": {
+      "download": "Télécharger le chargeur et les mods",
+      "file": "ZIP · {size} · pour la version {version} du jeu",
+      "fileSigned": "ZIP · {size} · pour la version {version} du jeu · signé par OpenACAI",
+      "loader": "Chargeur",
+      "contents": "Dans le ZIP",
+      "known": "Bon à savoir",
+      "help": "Quelque chose ne marche pas, ou envie de nous raconter ? On est sur {discord}.",
+      "ledger": "Chargeur et mods, première version publique",
+      "ai": "Oui",
+      "install": "Il est fourni dans un seul ZIP avec le chargeur et nos autres mods. Le téléchargement et les étapes sont sur la page {page}.",
+      "manager": "Pas envie de décompresser quoi que ce soit ? Le {manager} installe le chargeur et ces mods pour vous.",
+      "notYet": "Ça ne marche pas encore avec {edition}. C'est un jeu à part, et on a commencé à y travailler.",
+      "smaller": "Une première version avec moins de mods. Pas encore inclus : {mods}. Les temps de chargement en haut viennent de Geo-Political Simulator 5, personne ne les a mesurés ici. L'installation et la suppression se font de la même façon.",
+      "parts": "{count} parties sur {total}",
+      "only": "Uniquement pour {game}, version {version}.",
+      "downloadFor": "Télécharger pour {game}"
     }
   },
   "store": {
-    "lede": "Tout ce qu'on crée, pour tous les jeux qu'on couvre. Quand la boutique Modstoke ouvrira, les mods d'autres auteurs seront aussi listés ici, et le Manager les installera pour vous.",
+    "lede": "Tout ce qu'on crée, pour tous les jeux qu'on couvre. Plus tard, les mods d'autres auteurs seront aussi listés ici, et le Manager les installera pour vous.",
     "byGame": "Mods par jeu",
     "allGames": "Tous les jeux",
     "game": "Jeu",
@@ -493,7 +539,10 @@
       "what": "Une application Windows qui garde vos mods au même endroit. La version actuelle est pour Sons of the Forest : elle trouve votre jeu, installe le Loader et vous permet de parcourir SOTF Mods et Nexus Mods, de trouver un serveur à rejoindre ou de configurer le vôtre.",
       "store": "Quand la boutique Modstoke ouvrira, le Manager sera le moyen d'y installer des mods : il vérifie chaque fichier par rapport au catalogue signé avant d'extraire quoi que ce soit.",
       "download": "Télécharger le Manager",
-      "next": "ROUNDS et Geo-Political Simulator 5 arrivent avec la prochaine version, chacun avec son propre espace."
+      "next": "ROUNDS et Geo-Political Simulator 5 arrivent avec la prochaine version, chacun avec son propre espace.",
+      "whatAll": "Une application Windows qui garde vos mods au même endroit, pour Sons of the Forest, ROUNDS et Geo-Political Simulator 5. Elle trouve vos jeux et installe ce qu'il faut à chacun. Pour Sons of the Forest, vous pouvez aussi parcourir SOTF Mods et Nexus Mods, trouver un serveur ou créer le vôtre.",
+      "nextAll": "Encore en 0.3 ou plus ancien ? Téléchargez l'installateur une dernière fois. À partir de la 0.4.0, le Manager vous propose lui-même ses mises à jour.",
+      "storeAll": "La boutique Modstoke est intégrée. Le Manager vérifie chaque fichier par rapport au catalogue signé de la boutique avant d'extraire quoi que ce soit."
     },
     "loader": {
       "what": "Le chargeur derrière chaque mod Modstoke pour Sons of the Forest. Installez-le une fois, puis ajoutez les mods que vous voulez. Il ajoute un menu Mods aux écrans de titre et de pause, où chaque mod garde ses réglages, et il est livré avec le runtime .NET dont il a besoin.",
@@ -545,7 +594,7 @@
       "statusManager": "{manager} est disponible pour Windows.",
       "statusManagerPreview": "{manager} est disponible pour Windows en préversion.",
       "statusNoManager": "Consultez Versions pour savoir si le Manager est disponible.",
-      "statusLoader": "Le Loader {version} avec le SDK est aussi dans Versions, et le Manager peut l'installer pour vous. Des mods comme Client ont leurs propres téléchargements, et Modstoke n'a pas encore de catalogue de mods hébergé.",
+      "statusLoader": "Le Loader {version} avec le SDK est aussi dans Versions, et le Manager peut l'installer pour vous. Des mods comme Client ont leurs propres téléchargements, et Modstoke n'a pas encore de catalogue de mods hébergé pour Sons Of The Forest.",
       "statusNoLoader": "L'ensemble complet Modstoke Loader, SDK et client n'est pas publié. L'installation automatique de cet ensemble n'est pas disponible, et Modstoke n'a pas encore de catalogue de mods hébergé.",
       "reviewReleases": "Voir les versions actuelles",
       "cardsLabel": "Guides disponibles",
@@ -605,7 +654,7 @@
       },
       "next": {
         "title": "5. Vérifiez les prérequis avant d'ajouter des mods",
-        "loader": "Modstoke n'héberge pas encore de catalogue de mods. Installez d'abord le Loader depuis le Manager, puis ajoutez les mods depuis leurs propres pages.",
+        "loader": "Modstoke n'héberge pas encore de catalogue de mods pour Sons Of The Forest. Installez d'abord le Loader depuis le Manager, puis ajoutez les mods depuis leurs propres pages.",
         "noLoader": "Modstoke n'héberge actuellement ni catalogue de mods ni ensemble complet Loader, SDK et client. Un ensemble manquant est une limite de publication, pas quelque chose que réinstaller le Manager réglera.",
         "elsewhere": "Pour un mod obtenu ailleurs, lisez les prérequis et les instructions d'installation de son auteur pour sa version exacte. Vérifiez la version du jeu et le Loader pris en charge avant de modifier des fichiers. Ne partez pas du principe qu'un mod écrit pour un autre Loader fonctionnera avec Modstoke.",
         "continue": "Poursuivez avec {troubleshooting} si vous rencontrez un problème, ou lisez la {docs}.",
@@ -636,7 +685,7 @@
         "gameTerm": "Comportement du jeu ou d'un mod",
         "game": "Le jeu ne se lance pas, un mod n'apparaît pas ou un monde se comporte de façon inattendue. Vérifiez précisément {link} avant de modifier des fichiers.",
         "gameLink": "les prérequis du Loader et des mods",
-        "catalog": "Modstoke n'a pas encore de catalogue de mods hébergé. Un catalogue vide ne prouve pas que les fichiers de votre jeu sont endommagés."
+        "catalog": "Modstoke n'a pas encore de catalogue de mods hébergé pour Sons Of The Forest. Un catalogue vide ne prouve pas que les fichiers de votre jeu sont endommagés."
       },
       "protect": {
         "title": "Protégez vos parties avant de changer quoi que ce soit",
@@ -865,7 +914,7 @@
       "aiYes": "Oui, indiqué sur Nexus",
       "aiNo": "Non",
       "downloadOnNexus": "Télécharger sur Nexus",
-      "storeNote": "Les installations en un clic depuis le Manager arriveront avec la boutique Modstoke.",
+      "storeNote": "Ce mod n'est pas encore dans la boutique Modstoke, le Manager ne peut donc pas l'installer pour vous.",
       "meta": "{version} · mis à jour le {date} · par OpenACAI",
       "whatsNew": "Nouveautés de la version {version}",
       "about": "À propos",
@@ -1003,7 +1052,7 @@
       "title": "Téléchargements et mises à jour",
       "releases": "Chaque version de la page {releases} indique son numéro, ses changements, sa compatibilité, sa taille et son SHA-256, pour que vous puissiez vérifier que le fichier téléchargé est bien celui que nous avons publié.",
       "releasesLink": "Versions",
-      "checksum": "Une somme de contrôle vous dit que les octets correspondent ; elle ne prouve pas qui les a publiés. La boutique Modstoke ajoutera des signatures pour cela, afin que le Manager puisse refuser tout ce qui n'a pas été publié par nous ou par un auteur examiné."
+      "checksum": "Une somme de contrôle vous dit que les octets correspondent ; elle ne prouve pas qui les a publiés. La boutique Modstoke ajoute des signatures pour cela, afin que le Manager puisse refuser tout ce qui n'a pas été publié par nous ou par un auteur examiné."
     },
     "scope": "Pour l'instant, tout ici concerne Sons of the Forest. Les notes pour ROUNDS et Geo-Political Simulator 5 arriveront avec leurs mods."
   },
@@ -1461,11 +1510,14 @@
             "4": "Jour le plus lent d'un cycle économique",
             "5": "16 jours au total, dont un cycle économique"
           }
+        },
+        "changelog": {
+          "1.10": "Première version publique."
         }
       },
       "interface": {
-        "summary": "Un nouveau look pour tout le jeu : des barres par-dessus la carte, de nouvelles pages pour les lois, le budget, la population et la politique étrangère, et un nouvel écran titre.",
-        "description": "Interface remplace les barres autour de la carte et les pages où vous passez votre temps. Votre pays, la date et quatre chiffres clés sont en haut. Ceux qui veulent vous voir attendent à gauche, avec leur visage et le temps qu'il reste.\n\nLes textes et les icônes sont dessinés en formes vectorielles, donc ils restent nets de 1024x768 à la 4K.\n\n- De nouvelles pages pour les lois, le budget, les ministères, la politique étrangère, les partis, la population et les actualités\n- Deux pays comparés côte à côte\n- Un écran titre avec une seule liste, et Continuer tout en haut\n- Désactivé tant que vous ne l'activez pas dans ses réglages",
+        "summary": "Un nouveau look pour le jeu : des barres par-dessus la carte, de nouvelles pages pour les lois, le budget, la population et la politique étrangère, et un nouvel écran titre.",
+        "description": "Interface remplace les barres autour de la carte et les pages où vous passez votre temps. Votre pays, la date et quatre chiffres clés sont en haut. Ceux qui veulent vous voir attendent à gauche, avec leur visage et le temps qu'il reste.\n\nLes textes et les icônes sont dessinés en formes vectorielles, donc ils restent nets de 1024x768 à la 4K.\n\n- De nouvelles pages pour les lois, le budget, les ministères, la politique étrangère, les partis, la population et les actualités\n- Deux pays comparés côte à côte\n- Un écran titre avec une seule liste, et Continuer tout en haut\n- Conçu pour jouer en chef d'État. Dans l'opposition ou à la tête d'une entreprise, vous gardez l'interface du jeu\n- Le téléphone, la barre de sauvegarde et quelques fenêtres rares ont encore leur apparence d'origine\n- Pas pour vous ? Désactivez-le dans ses réglages et le jeu retrouve son apparence d'avant",
         "media": {
           "compare-countries": {
             "alt": "Le Mexique et les États-Unis comparés côte à côte dans la nouvelle interface",
@@ -1487,6 +1539,9 @@
             "alt": "La liste des troupes sur la carte militaire avec les nouveaux boutons d'ordres",
             "caption": "Les ordres sur la carte militaire"
           }
+        },
+        "changelog": {
+          "0.14.1": "Première version publique."
         }
       },
       "world-data": {
@@ -1495,6 +1550,9 @@
         "fact": {
           "value": "50 pays",
           "label": "avaient une population fausse de plus de 10 %"
+        },
+        "changelog": {
+          "1.1": "Première version publique."
         }
       },
       "vulkan": {
@@ -1514,14 +1572,20 @@
             "2": "Carte, temps en accéléré",
             "3": "Image la plus lente sur 100"
           }
+        },
+        "changelog": {
+          "0.10": "Première version publique."
         }
       },
       "game-fixes": {
         "summary": "Répare des erreurs dans le code du jeu : un marché mondial qui marche, un PIB qui arrête de faire des bonds, des usines qui produisent et des guerres qui ne bloquent plus la journée.",
-        "description": "Game Fixes répare ce qui cloche dans le code même du jeu. Quelques exemples de ce qu'il corrige :\n\n- Le PIB ne fait plus de bonds toutes les deux semaines, et les sauvegardes sont réparées au chargement\n- Le marché mondial se stabilise, et les plus petits pays n'encaissent plus seuls chaque pénurie\n- Les nouvelles usines, les nouveaux puits et les nouvelles mines produisent quelque chose\n- Les entreprises arrêtent d'embaucher plusieurs fois les mêmes chômeurs\n- Les frontières ont leur vraie longueur, tout comme les murs qui les longent\n- Les guerres entre d'autres pays ne bloquent plus votre partie\n- Les textes que personne n'a encore traduits s'affichent en anglais au lieu de rien",
+        "description": "Game Fixes répare ce qui cloche dans le code même du jeu. Quelques exemples de ce qu'il corrige :\n\n- Le PIB ne fait plus de bonds toutes les deux semaines, et les sauvegardes sont réparées au chargement\n- Si votre partie ne peut pas être sauvegardée, un message dit pourquoi, et un plantage pendant la sauvegarde ne détruit plus l'ancienne\n- Le marché mondial se stabilise, et les plus petits pays n'encaissent plus seuls chaque pénurie\n- Les nouvelles usines, les nouveaux puits et les nouvelles mines produisent quelque chose\n- Les entreprises arrêtent d'embaucher plusieurs fois les mêmes chômeurs\n- Les frontières ont leur vraie longueur, tout comme les murs qui les longent\n- Les guerres entre d'autres pays ne bloquent plus votre partie\n- Les textes que personne n'a encore traduits s'affichent en anglais au lieu de rien",
         "fact": {
-          "value": "34 correctifs",
+          "value": "35 correctifs",
           "label": "sur l'économie, les frontières, les guerres et plus"
+        },
+        "changelog": {
+          "1.18": "Première version publique."
         }
       },
       "text-fixes": {
@@ -1530,6 +1594,31 @@
         "fact": {
           "value": "9 langues",
           "label": "avec des noms et des libellés corrigés"
+        },
+        "changelog": {
+          "1.3": "Première version publique."
+        }
+      },
+      "skip-intro": {
+        "summary": "Passe les vidéos d'introduction et va droit au menu principal.",
+        "description": "Retire les vidéos du lancement du jeu, pour arriver plus vite au menu principal.\n\nC'est tout ce qu'il fait.",
+        "fact": {
+          "value": "0 vidéo",
+          "label": "avant le menu principal"
+        },
+        "changelog": {
+          "1.1": "Première version publique."
+        }
+      },
+      "real-names": {
+        "summary": "Donne aux personnes, partis, entreprises et fonctions du jeu leurs vrais noms, au 1er janvier 2024.",
+        "description": "Dans le jeu, les dirigeants, les ministres, les partis et les entreprises ont des noms inventés. Real Names donne à 13 800 personnes de 220 pays, à 1 660 partis et autres groupes et à 2 195 entreprises le nom qu'ils avaient le 1er janvier 2024.\n\nLe mod marche dans les neuf langues du jeu. Les noms changent aussi dans les sauvegardes que vous avez déjà, sauf ceux que vous avez donnés dans l'éditeur. Si vous retirez le mod plus tard, les personnes gardent leurs vrais noms dans ces sauvegardes. Les partis ajoutés n'arrivent qu'avec une nouvelle partie.\n\n- Chefs d'État et de gouvernement, ministres, chefs de parti et patrons d'entreprise\n- 1 365 partis absents du jeu, qui se présentent aux élections\n- Parlements et fonctions sous leur propre nom, comme le Bundestag ou le secrétaire au Trésor\n- Seuls les députés les plus connus sont réels. La plupart des juges et des généraux, et les personnes qui arrivent après une élection, gardent des noms inventés\n\nLes noms viennent surtout de Wikidata et de Wikipédia. Ce que ces personnes font dans votre partie est inventé.",
+        "fact": {
+          "value": "13 800 personnes",
+          "label": "de 220 pays sous leur vrai nom"
+        },
+        "changelog": {
+          "1.0": "Première version publique."
         }
       }
     },
@@ -1545,6 +1634,7 @@
     }
   },
   "releaseNotes": {
+    "manager-0-4-0": "Chaque jeu a maintenant son propre espace : Sons of the Forest, ROUNDS, Geo-Political Simulator 5 et ses éditions 2026 et 2027. Le Manager les trouve via Steam. Geo-Political Simulator 5 a une boutique qui installe et met à jour le Modstoke Loader et ses mods, et ne télécharge que les fichiers qui vous manquent. Vous pouvez aussi trier ces mods, les activer ou les désactiver, changer leurs réglages, suivre le journal du chargeur et retrouver les rapports de plantage. Les mods ROUNDS pour BepInEx 5 peuvent être ajoutés, activés, désactivés et supprimés. « No Install » déplace le chargeur et les mods d'un jeu dans un dossier à part, et les remet en place si vous voulez : le dossier du jeu reste tel que Steam l'a installé. À partir de cette version, le Manager vous propose lui-même ses mises à jour, et rien ne se met à jour sans votre accord. Il n'y a pas encore de chargeur pour les éditions 2026 et 2027.",
     "manager-0-3-0": "Connectez-vous à Nexus Mods depuis votre navigateur ; les clés d'API personnelles ne sont plus nécessaires. Le Manager suit le nouveau dossier Modstoke du Loader, et vos mods et réglages OpenACAI sont déplacés au prochain lancement du jeu. Nouveau : un navigateur de serveurs communautaires avec des liens de connexion modstoke://, ainsi que des outils pour serveurs dédiés : réglages de la partie, permissions du personnel, console en direct, arrêt et redémarrage plus sûrs. Une console du Loader pour les jeux et les serveurs, et les installations du Loader ne font plus que réparer ou mettre à jour, jamais revenir en arrière. Choisissez un habillage dans les Paramètres : l'aspect du jeu lui-même, lu depuis vos fichiers de jeu, ou le style Modstoke tout simple. Démarrage plus rapide, catalogue de mods plus solide et limites plus strictes sur ce que le Manager lit, télécharge et installe.",
     "loader-0-4-2-net11-preview": "Fonctionne sur des hôtes Linux sous Wine, donc désormais aussi sur les serveurs dédiés hébergés. Corrige un échec au démarrage sur toutes les installations Wine. Prise en charge des panneaux d'hébergement : commandes de console avec réponses JSON, fichier d'état en direct, sauvegarde et arrêt propres, listes des joueurs, des emplacements de sauvegarde et des mods, flux d'événements, rapports de plantage, annonces et mesure des performances par mod. Les mods peuvent déclarer une description et une version minimale du Loader. Nouvelles fonctions du SDK pour les mods : commandes de l'hôte, propriétaire du focus de saisie et visibilité du menu. Vous venez d'une ancienne version de Modstoke ou d'OpenACAI ? Lancez d'abord Modstoke Legacy Cleanup 1.1.0.",
     "loader-0-4-1-net11-preview": "Corrige le refus de Modstoke Manager 0.3.0 d'installer le Loader. Pour le reste, identique à la 0.4.0 : le Loader se trouve désormais dans un dossier Modstoke. Vos mods et réglages sont déplacés depuis OpenACAI au premier lancement, sans rien écraser. Fonctionne avec .NET 11 RC3, fourni dans le téléchargement. Les bibliothèques de base d'Unity sont désormais téléchargées depuis modstoke.com au premier lancement au lieu d'être livrées dans l'archive. Nouveau menu Mods en jeu, assorti aux menus du jeu, avec barre de défilement et défilement fluide. Les données de mod enregistrées via le SDK sont maintenant restaurées au chargement d'une sauvegarde. Correction d'un bug de serveur dédié où d'anciennes entrées de transfert du monde pouvaient bloquer tous les ramassages et transferts de stockage. Le journal de démarrage indique la version exacte du Loader et avertit si l'environnement .NET ne correspond pas. Vous venez d'une ancienne version de Modstoke ou d'OpenACAI ? Lancez d'abord Modstoke Legacy Cleanup 1.1.0 ; il est inclus dans ce téléchargement.",

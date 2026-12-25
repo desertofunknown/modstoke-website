@@ -1,10 +1,51 @@
 {
   "schema": 1,
   "latest": {
-    "manager": "manager-0-3-0",
+    "manager": "manager-0-4-0",
     "loader": "loader-0-4-2-net11-preview"
   },
   "releases": [
+    {
+      "releaseId": "manager-0-4-0",
+      "product": "manager",
+      "version": "0.4.0",
+      "channel": "stable",
+      "publishedUtc": "2026-12-25T07:20:00Z",
+      "sourceCommit": "6bbbe619ad55d6452608235cb1cfe28e1bf6bcbc",
+      "defaultLoaderReleaseId": null,
+      "notesPath": "/releases/#manager-0-4-0",
+      "changelog": "Every game has a workspace of its own now: Sons of the Forest, ROUNDS, Geo-Political Simulator 5 and its 2026 and 2027 Editions. The Manager finds them through Steam. Geo-Political Simulator 5 has a store that installs and updates the Modstoke Loader and its mods, and only downloads the files you don't have yet. You can also sort those mods, turn them on and off, change their settings, follow the loader's log and find crash reports. ROUNDS mods made for BepInEx 5 can be added, turned on and off, and removed. No Install moves a game's loader and mods into a folder of their own and back, so the game folder stays the way Steam installed it. From this version on, the Manager offers you its own updates, and nothing updates until you say so. There's no loader for the 2026 and 2027 Editions yet.",
+      "validation": {
+        "cleanSource": "passed",
+        "licenses": "passed",
+        "build": "passed",
+        "install": "passed",
+        "game": "not-applicable",
+        "multiplayer": "not-applicable",
+        "hostedFetch": "passed"
+      },
+      "artifacts": [
+        {
+          "kind": "manager-windows",
+          "sitePath": "/downloads/manager/0.4.0/Modstoke-Manager-0.4.0-x64-setup.exe",
+          "fileName": "Modstoke-Manager-0.4.0-x64-setup.exe",
+          "size": 6456168,
+          "sha256": "7C282AB073289683C3968C9A79EADCE2B662386BED2801D87B777ABFE4924DE9",
+          "signatureStatus": "verified",
+          "signingEvidence": {
+            "publisher": "OpenACAI Inc",
+            "verifiedUtc": "2026-12-25T03:31:37Z",
+            "files": [
+              {
+                "path": "Modstoke-Manager-0.4.0-x64-setup.exe",
+                "sha256": "7C282AB073289683C3968C9A79EADCE2B662386BED2801D87B777ABFE4924DE9",
+                "certificateThumbprint": "FFE1FD96229D94B16858A13B78639E58D79F0AD6"
+              }
+            ]
+          }
+        }
+      ]
+    },
     {
       "releaseId": "manager-0-3-0",
       "product": "manager",

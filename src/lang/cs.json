@@ -20,7 +20,7 @@
       },
       "gps5": {
         "title": "Mody a loader pro Geo-Political Simulator 5 | Modstoke",
-        "description": "Mody a loader pro Geo-Political Simulator 5 ve vývoji: rychlejší načítání, grafika přes Vulkan, nové rozhraní, skutečná data a desítky oprav."
+        "description": "Mody zdarma a loader pro Geo-Political Simulator 5 v jednom ZIPu: rychlejší načítání, grafika přes Vulkan, skutečná data a desítky oprav."
       }
     },
     "tools": {
@@ -175,7 +175,8 @@
       "what": "Manager najde tvoje hry přes Steam, nainstaluje loader, který která potřebuje, a jejich mody drží zvlášť.",
       "now": "Verze, kterou si můžeš stáhnout dnes, je pro Sons of the Forest. ROUNDS a Geo-Political Simulator 5 přijdou s tou další.",
       "more": "O Manageru",
-      "shotAlt": "Stránka s přehledem pro Sons of the Forest v Modstoke Manageru"
+      "shotAlt": "Stránka s přehledem pro Sons of the Forest v Modstoke Manageru",
+      "nowAll": "Umí všechny tři hry. Mody pro Geo-Political Simulator 5 se instalují přímo z jeho obchodu. Náš mod pro ROUNDS ještě nevyšel."
     }
   },
   "games": {
@@ -216,7 +217,8 @@
         },
         "2": {
           "title": "Zbytek zařídí Manager",
-          "body": "Zapínej a vypínej mody, čti log a spouštěj ROUNDS s nimi i bez nich. To přijde s jeho další verzí."
+          "body": "Zapínej a vypínej mody, čti log a spouštěj ROUNDS s nimi i bez nich. To přijde s jeho další verzí.",
+          "bodyNow": "Zapínej a vypínej mody, čti log a spouštěj ROUNDS s nimi i bez nich."
         },
         "3": {
           "title": "Jen mezi přáteli",
@@ -226,7 +228,7 @@
     },
     "gps5": {
       "alt": "Země z vesmíru za soumraku s linkami mezi hlavními městy",
-      "lede": "Uložené hry, které se načtou za pár sekund, nová hra, která začíná ve skutečném světě z ledna 2024, a nové rozhraní. Náš vlastní loader to všechno přidá, aniž by změnil jediný soubor hry.",
+      "lede": "Uložené hry, které se načtou za pár sekund, nové rozhraní, skutečný svět z ledna 2024 se skutečnými jmény a desítky oprav. Náš vlastní loader to všechno přidá, aniž by změnil jediný soubor hry.",
       "points": {
         "title": "Loader dělaný přímo pro tuhle hru",
         "1": {
@@ -245,11 +247,55 @@
           "title": "Po pádech zůstane stopa",
           "body": "Log a hlášení o pádu, aby se problém dal najít a opravit."
         }
-      }
+      },
+      "install": {
+        "1": {
+          "title": "Rozbal ZIP.",
+          "body": "Zavři hru a rozbal všechno do její složky, aby {dll} ležel vedle {exe}."
+        },
+        "2": {
+          "title": "Spusť hru ze Steamu.",
+          "body": "Úvodní obrazovka ukazuje, jak se mody načítají. Ve hře otevře konzoli klávesa vlevo od 1."
+        },
+        "3": {
+          "title": "Chceš to zase pryč?",
+          "body": "Smaž {dll} a složku {folder}. Souborů samotné hry se nikdy nic nedotklo."
+        }
+      },
+      "known": {
+        "1": "Potřebuješ vlastní kopii hry ve verzi {version}. Po aktualizaci hry můžou některé části přestat fungovat, než je doženeme.",
+        "2": "S edicemi 2026 a 2027 to zatím nefunguje. Jsou to samostatné hry a na obou jsme už začali pracovat.",
+        "3": "Nech si kopii uložených her. Fungují s mody i bez nich, ale tohle je první verze.",
+        "4": "World Data mění jen nové hry, které začínají 1. ledna 2024.",
+        "5": "Vulkan se zatím hrál jen na jedné kartě NVIDIA, nikdy na AMD ani Intelu. Když obraz vypadá špatně, dej do {file} řádek {setting} a hra se vrátí k OpenGL.",
+        "6": "Některé dny pořád trvají několik sekund.",
+        "8": "Game Fixes funguje i v uložených hrách, které už máš, takže se jejich rozpočty a čísla můžou změnit.",
+        "9": "Log a hlášení o pádech můžou obsahovat názvy složek z tvého počítače a části paměti hry. Sdílej je jen s lidmi, kterým věříš.",
+        "10": "Nové rozhraní je připravené pro hru za hlavu státu. Pokud se chceš vrátit k původnímu, zavři hru a nastav {off} v {cfg}."
+      },
+      "wrong": "Číslo najdeš vlevo dole na titulní obrazovce. V edici 2026 a 2027 loader nenačte žádné mody. Pokud ho máš rozbalený tam, smaž {dll} a složku {folder}."
+    },
+    "bundle": {
+      "download": "Stáhnout loader a mody",
+      "file": "ZIP · {size} · pro verzi hry {version}",
+      "fileSigned": "ZIP · {size} · pro verzi hry {version} · podepsáno OpenACAI",
+      "loader": "Loader",
+      "contents": "V ZIPu",
+      "known": "Dobré vědět",
+      "help": "Něco nefunguje, nebo nám chceš říct, jak to šlo? Jsme na {discord}.",
+      "ledger": "Loader a mody, první veřejná verze",
+      "ai": "Ano",
+      "install": "Je v jednom ZIPu s loaderem a našimi dalšími mody. Stažení i postup najdeš na stránce {page}.",
+      "manager": "Nechceš nic rozbalovat? {manager} nainstaluje loader i tyhle mody za tebe.",
+      "notYet": "S {edition} to zatím nefunguje. Je to samostatná hra a už jsme na ní začali pracovat.",
+      "smaller": "První verze s méně mody. Zatím chybí: {mods}. Časy načítání nahoře jsou z Geo-Political Simulator 5, tady je nikdo neměřil. Instaluje se a odstraňuje stejně.",
+      "parts": "{count} z {total} částí",
+      "only": "Jen pro {game}, verze {version}.",
+      "downloadFor": "Stáhnout pro {game}"
     }
   },
   "store": {
-    "lede": "Všechno, co děláme, pro každou hru, které se věnujeme. Až se otevře obchod Modstoke, budou tu i mody od jiných autorů a Manager je nainstaluje za tebe.",
+    "lede": "Všechno, co děláme, pro každou hru, které se věnujeme. Později tu budou i mody od jiných autorů a Manager je nainstaluje za tebe.",
     "byGame": "Mody podle her",
     "allGames": "Všechny hry",
     "game": "Hra",
@@ -497,7 +543,10 @@
       "what": "Aplikace pro Windows, která drží tvoje mody na jednom místě. Dnešní verze je pro Sons of the Forest: najde tvoji hru, nainstaluje Loader a můžeš v ní procházet SOTF Mods a Nexus Mods, najít server, ke kterému se připojíš, nebo si nastavit vlastní.",
       "store": "Až se otevře obchod Modstoke, přes Manager z něj budeš instalovat: než se cokoli rozbalí, zkontroluje každý soubor podle podepsaného katalogu.",
       "download": "Stáhnout Manager",
-      "next": "ROUNDS a Geo-Political Simulator 5 přijdou s další verzí, každá s vlastním pracovním prostorem."
+      "next": "ROUNDS a Geo-Political Simulator 5 přijdou s další verzí, každá s vlastním pracovním prostorem.",
+      "whatAll": "Aplikace pro Windows, která drží tvoje mody na jednom místě, pro Sons of the Forest, ROUNDS a Geo-Political Simulator 5. Najde tvoje hry a nainstaluje, co každá potřebuje. U Sons of the Forest můžeš také procházet SOTF Mods a Nexus Mods, najít server nebo si založit vlastní.",
+      "nextAll": "Máš ještě 0.3 nebo starší? Stáhni si instalátor ještě jednou. Od verze 0.4.0 ti Manager nabízí aktualizace sám.",
+      "storeAll": "Obchod Modstoke je přímo v něm. Než se cokoli rozbalí, Manager zkontroluje každý soubor podle podepsaného katalogu obchodu."
     },
     "loader": {
       "what": "Loader, na kterém běží každý mod Modstoke pro Sons of the Forest. Nainstaluješ ho jednou a pak přidáváš mody, které chceš. Přidá nabídku Mody na úvodní obrazovku a do pauzy, kde má každý mod své nastavení, a nese s sebou potřebný runtime .NET.",
@@ -549,7 +598,7 @@
       "statusManager": "{manager} je k dispozici pro Windows.",
       "statusManagerPreview": "{manager} je k dispozici pro Windows jako náhled.",
       "statusNoManager": "Dostupnost Manageru zkontroluj ve Vydáních.",
-      "statusLoader": "Loader {version} se SDK je také ve Vydáních a Manager ti ho může nainstalovat. Mody jako Client mají vlastní stažení a Modstoke zatím nemá hostovaný katalog modů.",
+      "statusLoader": "Loader {version} se SDK je také ve Vydáních a Manager ti ho může nainstalovat. Mody jako Client mají vlastní stažení a Modstoke zatím nemá hostovaný katalog modů pro Sons Of The Forest.",
       "statusNoLoader": "Kompletní balíček Modstoke Loader, SDK a client není zveřejněný. Automatická instalace tohoto balíčku není dostupná a Modstoke zatím nemá hostovaný katalog modů.",
       "reviewReleases": "Zobrazit aktuální vydání",
       "cardsLabel": "Dostupné návody",
@@ -609,7 +658,7 @@
       },
       "next": {
         "title": "5. Před přidáním modů zkontroluj požadavky",
-        "loader": "Modstoke zatím nehostuje katalog modů. Nejdřív nainstaluj Loader z Manageru a pak přidávej mody z jejich vlastních stránek.",
+        "loader": "Modstoke zatím nehostuje katalog modů pro Sons Of The Forest. Nejdřív nainstaluj Loader z Manageru a pak přidávej mody z jejich vlastních stránek.",
         "noLoader": "Modstoke teď nehostuje katalog modů ani nezveřejňuje kompletní balíček Loaderu, SDK a clientu. Chybějící balíček je omezení zveřejňování, které přeinstalování Manageru nevyřeší.",
         "elsewhere": "U modu získaného jinde si přečti požadavky a pokyny k instalaci od autora pro jeho přesnou verzi. Než změníš soubory, ověř podporovaný build hry a Loader. Nepředpokládej, že mod napsaný pro jiný Loader bude fungovat s Modstoke.",
         "continue": "Pokud narazíš na problém, pokračuj v {troubleshooting} nebo si přečti {docs}.",
@@ -640,7 +689,7 @@
         "gameTerm": "Chování hry nebo modu",
         "game": "Hra se nespustí, mod se neobjeví nebo se svět chová neočekávaně. Než změníš soubory, zkontroluj přesné {link}.",
         "gameLink": "požadavky Loaderu a modů",
-        "catalog": "Modstoke zatím nemá hostovaný katalog modů. Prázdný katalog není důkaz, že jsou soubory tvé hry poškozené."
+        "catalog": "Modstoke zatím nemá hostovaný katalog modů pro Sons Of The Forest. Prázdný katalog není důkaz, že jsou soubory tvé hry poškozené."
       },
       "protect": {
         "title": "Před změnami chraň uložené hry",
@@ -871,7 +920,7 @@
       "aiYes": "Ano, uvedeno na Nexusu",
       "aiNo": "Ne",
       "downloadOnNexus": "Stáhnout z Nexusu",
-      "storeNote": "Instalace jedním kliknutím z Manageru přijde s obchodem Modstoke.",
+      "storeNote": "Tenhle mod v obchodě Modstoke zatím není, takže ho za tebe Manager nainstalovat nemůže.",
       "meta": "{version} · aktualizováno {date} · od OpenACAI",
       "whatsNew": "Co je nového ve verzi {version}",
       "about": "O modu",
@@ -1009,7 +1058,7 @@
       "title": "Stažení a aktualizace",
       "releases": "Každé vydání na stránce {releases} uvádí verzi, změny, kompatibilitu, velikost a SHA-256, takže můžeš ověřit, že stažený soubor je ten, který jsme zveřejnili.",
       "releasesLink": "Vydání",
-      "checksum": "Kontrolní součet říká, že bajty souhlasí; nedokazuje, kdo je zveřejnil. K tomu obchod Modstoke přidá podpisy, aby Manager mohl odmítnout všechno, co nezveřejnili my nebo prověřený autor."
+      "checksum": "Kontrolní součet říká, že bajty souhlasí; nedokazuje, kdo je zveřejnil. K tomu obchod Modstoke přidává podpisy, aby Manager mohl odmítnout všechno, co nezveřejnili my nebo prověřený autor."
     },
     "scope": "Zatím se tu všechno točí kolem Sons of the Forest. Informace o ROUNDS a Geo-Political Simulator 5 přijdou spolu s jejich mody."
   },
@@ -1479,11 +1528,14 @@
             "4": "Nejpomalejší den s krokem ekonomiky",
             "5": "16 dní celkem, včetně jednoho kroku ekonomiky"
           }
+        },
+        "changelog": {
+          "1.10": "První veřejná verze."
         }
       },
       "interface": {
-        "summary": "Nový vzhled celé hry: lišty nad mapou, nové stránky pro zákony, rozpočet, lidi a zahraniční politiku a nová úvodní obrazovka.",
-        "description": "Interface nahrazuje lišty kolem mapy a stránky, na kterých trávíš čas. Tvoje země, datum a čtyři klíčová čísla jsou nahoře. Kdo tě chce vidět, čeká vlevo, s obličejem a zbývajícím časem.\n\nText a ikony se kreslí jako tvary, takže jsou ostré od 1024x768 po 4K.\n\n- Nové stránky pro zákony, rozpočet, resorty, zahraniční politiku, strany, lidi a zprávy\n- Dvě země porovnané vedle sebe\n- Úvodní obrazovka s jedním seznamem a volbou Pokračovat nahoře\n- Je vypnutý, dokud ho nezapneš v jeho nastavení",
+        "summary": "Nový vzhled hry: lišty nad mapou, nové stránky pro zákony, rozpočet, lidi a zahraniční politiku a nová úvodní obrazovka.",
+        "description": "Interface nahrazuje lišty kolem mapy a stránky, na kterých trávíš čas. Tvoje země, datum a čtyři klíčová čísla jsou nahoře. Kdo tě chce vidět, čeká vlevo, s obličejem a zbývajícím časem.\n\nText a ikony se kreslí jako tvary, takže jsou ostré od 1024x768 po 4K.\n\n- Nové stránky pro zákony, rozpočet, resorty, zahraniční politiku, strany, lidi a zprávy\n- Dvě země porovnané vedle sebe\n- Úvodní obrazovka s jedním seznamem a volbou Pokračovat nahoře\n- Je připravené pro hru za hlavu státu. V opozici nebo jako firma ti zůstane rozhraní hry\n- Telefon, ukazatel ukládání a pár vzácných oken vypadají ještě jako v originálu\n- Není to nic pro tebe? Vypni ho v jeho nastavení a hra bude vypadat jako dřív",
         "media": {
           "compare-countries": {
             "alt": "Mexiko a Spojené státy porovnané vedle sebe v novém rozhraní",
@@ -1505,6 +1557,9 @@
             "alt": "Seznam vojsk na vojenské mapě s novými tlačítky rozkazů",
             "caption": "Rozkazy na vojenské mapě"
           }
+        },
+        "changelog": {
+          "0.14.1": "První veřejná verze."
         }
       },
       "world-data": {
@@ -1513,6 +1568,9 @@
         "fact": {
           "value": "50 zemí",
           "label": "mělo počet obyvatel mimo o víc než 10 %"
+        },
+        "changelog": {
+          "1.1": "První veřejná verze."
         }
       },
       "vulkan": {
@@ -1532,14 +1590,20 @@
             "2": "Mapa, čas běží rychle",
             "3": "Nejpomalejší snímek ze 100"
           }
+        },
+        "changelog": {
+          "0.10": "První veřejná verze."
         }
       },
       "game-fixes": {
         "summary": "Opravuje chyby v kódu hry: světový trh, který funguje, HDP, které přestane skákat, továrny, které něco vyrábějí, a války, které nezdržují den.",
-        "description": "Game Fixes opravuje, co se kazí v samotném kódu hry. Něco z toho, co opravuje:\n\n- HDP už neskáče každé dva týdny a uložené hry se při načtení opraví\n- Světový trh se ustálí, takže nejmenší země už každý nedostatek neodnášejí samy\n- Nové továrny, vrty a doly něco produkují\n- Firmy přestanou najímat stejné nezaměstnané několikrát po sobě\n- Hranice jsou tak dlouhé, jak opravdu jsou, a zdi podél nich taky\n- Války mezi jinými zeměmi už nezdržují tvoji hru\n- Texty, které ještě nikdo nepřeložil, se zobrazí anglicky místo ničeho",
+        "description": "Game Fixes opravuje, co se kazí v samotném kódu hry. Něco z toho, co opravuje:\n\n- HDP už neskáče každé dva týdny a uložené hry se při načtení opraví\n- Když hru nejde uložit, zpráva řekne proč, a pád při ukládání už nezničí starou uloženou hru\n- Světový trh se ustálí, takže nejmenší země už každý nedostatek neodnášejí samy\n- Nové továrny, vrty a doly něco produkují\n- Firmy přestanou najímat stejné nezaměstnané několikrát po sobě\n- Hranice jsou tak dlouhé, jak opravdu jsou, a zdi podél nich taky\n- Války mezi jinými zeměmi už nezdržují tvoji hru\n- Texty, které ještě nikdo nepřeložil, se zobrazí anglicky místo ničeho",
         "fact": {
-          "value": "34 oprav",
+          "value": "35 oprav",
           "label": "v ekonomice, hranicích, válkách a dalších věcech"
+        },
+        "changelog": {
+          "1.18": "První veřejná verze."
         }
       },
       "text-fixes": {
@@ -1548,6 +1612,31 @@
         "fact": {
           "value": "9 jazyků",
           "label": "s opravenými názvy a popisky"
+        },
+        "changelog": {
+          "1.3": "První veřejná verze."
+        }
+      },
+      "skip-intro": {
+        "summary": "Přeskočí úvodní videa a jde rovnou do hlavní nabídky.",
+        "description": "Vynechá videa, kterými hra začíná, takže jsi v hlavní nabídce dřív.\n\nNic jiného nedělá.",
+        "fact": {
+          "value": "0 videí",
+          "label": "před hlavní nabídkou"
+        },
+        "changelog": {
+          "1.1": "První veřejná verze."
+        }
+      },
+      "real-names": {
+        "summary": "Dává lidem, stranám, firmám a úřadům ve hře jejich skutečná jména, podle stavu k 1. lednu 2024.",
+        "description": "Vůdci, ministři, strany a firmy mají ve hře vymyšlená jména. Real Names dává 13 800 lidem ve 220 zemích, 1 660 stranám a dalším skupinám a 2 195 firmám jména, která měli 1. ledna 2024.\n\nFunguje ve všech devíti jazycích hry. Jména se změní i v uložených hrách, které už máš, kromě těch, která jsi zadal v editoru. Když mod později odebereš, lidem v těchto uložených hrách skutečná jména zůstanou. Přidané strany přijdou jen s novou hrou.\n\n- Hlavy států a vlád, ministři, předsedové stran a šéfové firem\n- 1 365 stran, které hra nemá a které kandidují ve volbách\n- Parlamenty a úřady pod vlastním jménem, třeba Bundestag nebo ministr financí USA\n- Skuteční jsou jen nejznámější poslanci. Většina soudců a generálů a lidé, kteří se objeví po volbách, mají pořád vymyšlená jména\n\nJména pocházejí většinou z Wikidat a Wikipedie. Co tito lidé dělají ve tvé hře, je vymyšlené.",
+        "fact": {
+          "value": "13 800 lidí",
+          "label": "ve 220 zemích pod skutečným jménem"
+        },
+        "changelog": {
+          "1.0": "První veřejná verze."
         }
       }
     },
@@ -1563,6 +1652,7 @@
     }
   },
   "releaseNotes": {
+    "manager-0-4-0": "Každá hra má teď vlastní pracovní prostor: Sons of the Forest, ROUNDS, Geo-Political Simulator 5 a jeho edice 2026 a 2027. Manager je najde přes Steam. Geo-Political Simulator 5 má obchod, který instaluje a aktualizuje Modstoke Loader a jeho mody a stahuje jen soubory, které ti ještě chybí. Tyhle mody můžeš taky řadit, zapínat a vypínat, měnit jejich nastavení, sledovat log loaderu a najít hlášení o pádech. Mody do ROUNDS pro BepInEx 5 můžeš přidávat, zapínat, vypínat a odebírat. „No Install“ přesune loader a mody hry do vlastní složky a zase zpátky, takže složka hry zůstane tak, jak ji nainstaloval Steam. Od této verze ti Manager sám nabízí svoje aktualizace a nic se neaktualizuje, dokud neřekneš. Pro edice 2026 a 2027 zatím loader není.",
     "manager-0-3-0": "Přihlaš se k Nexus Mods přes prohlížeč; osobní klíče API už nejsou potřeba. Manager sleduje novou složku Modstoke u Loaderu a tvoje mody a nastavení OpenACAI se přesunou při dalším spuštění hry. Nový prohlížeč komunitních serverů s odkazy pro připojení modstoke://, k tomu nástroje pro dedikované servery: nastavení hry, oprávnění personálu, živá konzole a bezpečnější zastavení a restart. Konzole Loaderu pro hry a servery a instalace Loaderu teď jen opravují nebo aktualizují, nikdy nevracejí na starší verzi. V Nastavení si vyber skin: vzhled samotné hry načtený z jejích souborů, nebo obyčejný styl Modstoke. Rychlejší start, odolnější katalog modů a přísnější omezení toho, co Manager čte, stahuje a instaluje.",
     "loader-0-4-2-net11-preview": "Běží na linuxových hostech pod Wine, takže teď funguje i na hostovaných dedikovaných serverech. Opravuje selhání při startu na každé instalaci Wine. Podpora hostingového panelu: příkazy konzole s odpověďmi JSON, živý stavový soubor, čisté uložení a zastavení, seznamy hráčů, slotů uložených her a modů, proud událostí, hlášení o pádech, oznámení a měření výkonu jednotlivých modů. Mody mohou uvést popis a minimální verzi Loaderu. Nové funkce SDK pro mody: příkazy hostitele, vlastník fokusu vstupu a viditelnost menu. Přecházíš ze starší verze Modstoke nebo OpenACAI? Nejdřív spusť Modstoke Legacy Cleanup 1.1.0.",
     "loader-0-4-1-net11-preview": "Opravuje to, že Modstoke Manager 0.3.0 odmítal nainstalovat Loader. Jinak je stejná jako 0.4.0: Loader teď sídlí ve složce Modstoke. Tvoje mody a nastavení se při prvním spuštění přesunou z OpenACAI a nic se nepřepíše. Běží na .NET 11 RC3, který je součástí stažení. Základní knihovny Unity se teď při prvním spuštění stahují z modstoke.com místo toho, aby byly v archivu. Nové menu Mods ve hře, které ladí s vlastními menu hry, s posuvníkem a plynulým posouváním. Data modů uložená přes SDK se teď obnoví při načtení uložené hry. Opravena chyba dedikovaného serveru, kvůli které mohly zastaralé položky přenosu ve světě blokovat každé zvednutí i přenos do úložiště. Startovní log uvádí přesný build Loaderu a varuje, když prostředí .NET nesedí. Přecházíš ze starší verze Modstoke nebo OpenACAI? Nejdřív spusť Modstoke Legacy Cleanup 1.1.0; je součástí tohoto stažení.",

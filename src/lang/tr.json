@@ -20,7 +20,7 @@
       },
       "gps5": {
         "title": "Geo-Political Simulator 5 modları ve mod yükleyici | Modstoke",
-        "description": "Geo-Political Simulator 5 için geliştirilen modlar ve yükleyici: hızlı yükleme, Vulkan grafikleri, yeni arayüz, gerçek dünya verileri ve onlarca düzeltme."
+        "description": "Geo-Political Simulator 5 için ücretsiz modlar ve yükleyici, tek ZIP'te: hızlı yükleme, Vulkan grafikleri, gerçek dünya verileri ve onlarca düzeltme."
       }
     },
     "tools": {
@@ -175,7 +175,8 @@
       "what": "Manager oyunlarını Steam üzerinden bulur, her birine gereken yükleyiciyi kurar ve modlarını ayrı tutar.",
       "now": "Bugün indirebileceğin sürüm Sons of the Forest için. ROUNDS ve Geo-Political Simulator 5 bir sonraki sürümle geliyor.",
       "more": "Manager hakkında",
-      "shotAlt": "Modstoke Manager'ın Sons of the Forest genel bakış sayfası"
+      "shotAlt": "Modstoke Manager'ın Sons of the Forest genel bakış sayfası",
+      "nowAll": "Üç oyunu da destekler. Geo-Political Simulator 5 modları doğrudan mağazasından kurulur. ROUNDS modumuz henüz çıkmadı."
     }
   },
   "games": {
@@ -214,7 +215,8 @@
         },
         "2": {
           "title": "Gerisi Manager'da",
-          "body": "Modları aç kapat, logu oku ve ROUNDS'u modlu ya da modsuz başlat. Bunlar Manager'ın bir sonraki sürümüyle geliyor."
+          "body": "Modları aç kapat, logu oku ve ROUNDS'u modlu ya da modsuz başlat. Bunlar Manager'ın bir sonraki sürümüyle geliyor.",
+          "bodyNow": "Modları aç ve kapat, günlüğü oku ve ROUNDS'u onlarla ya da onlarsız başlat."
         },
         "3": {
           "title": "Sadece arkadaşlar arasında",
@@ -224,7 +226,7 @@
     },
     "gps5": {
       "alt": "Alacakaranlıkta uzaydan Dünya, başkentler arasında uzanan çizgiler",
-      "lede": "Saniyeler içinde yüklenen kayıtlar, Ocak 2024'ün gerçek dünyasında başlayan yeni oyun ve yeni bir arayüz. Hepsini kendi yükleyicimiz, oyunun tek bir dosyasını bile değiştirmeden getiriyor.",
+      "lede": "Saniyeler içinde yüklenen kayıtlar, yeni bir arayüz, gerçek adlarıyla Ocak 2024'ün gerçek dünyası ve onlarca düzeltme. Hepsini kendi yükleyicimiz, oyunun tek bir dosyasını bile değiştirmeden getiriyor.",
       "points": {
         "title": "Bu oyuna özel bir yükleyici",
         "1": {
@@ -243,11 +245,55 @@
           "title": "Çökmeler iz bırakır",
           "body": "Bir log ve bir çökme raporu kalır, böylece sorun bulunup düzeltilebilir."
         }
-      }
+      },
+      "install": {
+        "1": {
+          "title": "ZIP'i aç.",
+          "body": "Oyunu kapat ve her şeyi oyunun klasörüne çıkar; {dll}, {exe} dosyasının yanında olsun."
+        },
+        "2": {
+          "title": "Oyunu Steam'den başlat.",
+          "body": "Bir başlangıç ekranı modların yüklenişini gösterir. Oyunda 1'in solundaki tuş konsolu açar."
+        },
+        "3": {
+          "title": "Fikrini mi değiştirdin?",
+          "body": "{dll} dosyasını ve {folder} klasörünü sil. Oyunun kendi dosyalarına hiç dokunulmadı."
+        }
+      },
+      "known": {
+        "1": "Oyunun {version} sürümünün sana ait bir kopyası gerekir. Oyun güncellenirse, biz yetişene kadar bazı kısımlar çalışmayabilir.",
+        "2": "2026 ve 2027 sürümleriyle henüz çalışmıyor. Onlar ayrı oyunlar ve ikisi üzerinde de çalışmaya başladık.",
+        "3": "Kayıtlarının bir kopyasını sakla. Modlarla da modsuz da çalışırlar, ama bu bir ilk sürüm.",
+        "4": "World Data yalnızca 1 Ocak 2024'te başlayan yeni oyunları değiştirir.",
+        "5": "Vulkan şimdiye kadar yalnızca tek bir NVIDIA kartında oynandı, AMD veya Intel'de hiç denenmedi. Görüntü bozuksa {file} dosyasına {setting} yaz, oyun OpenGL'e döner.",
+        "6": "Bazı günler hâlâ birkaç saniye sürüyor.",
+        "8": "Game Fixes elindeki kayıtlarda da çalışır; bu yüzden bütçeleri ve rakamları değişebilir.",
+        "9": "Günlük ve çökme raporları bilgisayarındaki klasör adlarını ve oyun belleğinin parçalarını içerebilir. Onları yalnızca güvendiğin kişilerle paylaş.",
+        "10": "Yeni arayüz devlet başkanı olarak oynamak için yapıldı. Oyunun kendi arayüzüne dönmek için oyunu kapat ve {cfg} dosyasına {off} yaz."
+      },
+      "wrong": "Numara, başlık ekranının sol altında yazar. 2026 ve 2027 sürümlerinde yükleyici hiçbir modu yüklemez. Oraya çıkardıysan {dll} dosyasını ve {folder} klasörünü sil."
+    },
+    "bundle": {
+      "download": "Yükleyiciyi ve modları indir",
+      "file": "ZIP · {size} · oyunun {version} sürümü için",
+      "fileSigned": "ZIP · {size} · oyunun {version} sürümü için · OpenACAI imzalı",
+      "loader": "Yükleyici",
+      "contents": "ZIP'in içinde",
+      "known": "Bilmekte fayda var",
+      "help": "Bir şey mi bozuldu, yoksa nasıl gittiğini mi anlatmak istiyorsun? {discord} üzerindeyiz.",
+      "ledger": "Yükleyici ve modlar, herkese açık ilk sürüm",
+      "ai": "Evet",
+      "install": "Yükleyici ve diğer modlarımızla birlikte tek bir ZIP içinde gelir. İndirme ve adımlar {page} sayfasında.",
+      "manager": "Hiçbir şeyi kendin açmak istemiyor musun? {manager} yükleyiciyi ve bu modları senin için kurar.",
+      "notYet": "{edition} ile henüz çalışmıyor. O ayrı bir oyun ve üzerinde çalışmaya başladık.",
+      "smaller": "Daha az modlu bir ilk sürüm. Henüz içinde olmayanlar: {mods}. Yukarıdaki yükleme süreleri Geo-Political Simulator 5'e ait, burada kimse ölçmedi. Kurulumu ve kaldırması aynı.",
+      "parts": "{total} parçadan {count} tanesi",
+      "only": "Yalnızca {game}, sürüm {version} için.",
+      "downloadFor": "{game} için indir"
     }
   },
   "store": {
-    "lede": "Desteklediğimiz her oyun için yaptığımız her şey. Modstoke mağazası açıldığında başka yazarların modları da burada listelenecek ve Manager onları senin için kuracak.",
+    "lede": "Desteklediğimiz her oyun için yaptığımız her şey. İleride başka yazarların modları da burada listelenecek ve Manager onları senin için kuracak.",
     "byGame": "Oyuna göre modlar",
     "allGames": "Tüm oyunlar",
     "game": "Oyun",
@@ -493,7 +539,10 @@
       "what": "Modlarını tek yerde tutan bir Windows uygulaması. Bugünkü sürüm Sons of the Forest için: oyununu bulur, Loader'ı kurar; SOTF Mods ve Nexus Mods'a göz atmanı, katılacak bir sunucu bulmanı ya da kendi sunucunu kurmanı sağlar.",
       "store": "Modstoke mağazası açıldığında oradan kurulumu Manager ile yapacaksın: bir şey çıkarılmadan önce her dosyayı imzalı katalogla karşılaştırır.",
       "download": "Manager'ı indir",
-      "next": "ROUNDS ve Geo-Political Simulator 5 bir sonraki sürümle geliyor, her birinin kendi alanı olacak."
+      "next": "ROUNDS ve Geo-Political Simulator 5 bir sonraki sürümle geliyor, her birinin kendi alanı olacak.",
+      "whatAll": "Sons of the Forest, ROUNDS ve Geo-Political Simulator 5 modlarını tek yerde tutan bir Windows uygulaması. Oyunlarını bulur ve her birinin ihtiyacını kurar. Sons of the Forest için ayrıca SOTF Mods ve Nexus Mods'a göz atabilir, sunucu bulabilir ya da kendi sunucunu kurabilirsin.",
+      "nextAll": "Hâlâ 0.3 veya daha eskisinde misin? Kurulum dosyasını bir kez daha indir. 0.4.0'dan itibaren Manager güncellemelerini kendisi önerir.",
+      "storeAll": "Modstoke mağazası içinde gelir. Manager, bir şey çıkarılmadan önce her dosyayı mağazanın imzalı kataloğuyla karşılaştırır."
     },
     "loader": {
       "what": "Her Sons of the Forest Modstoke modunun arkasındaki yükleyici. Bir kez kur, sonra istediğin modları ekle. Başlık ve duraklatma ekranlarına, her modun ayarlarını tuttuğu bir Mods menüsü ekler ve ihtiyaç duyduğu .NET çalışma zamanıyla birlikte gelir.",
@@ -545,7 +594,7 @@
       "statusManager": "{manager} Windows için mevcut.",
       "statusManagerPreview": "{manager} Windows için önizleme olarak mevcut.",
       "statusNoManager": "Manager'ın güncel durumu için Sürümler sayfasına bak.",
-      "statusLoader": "SDK'lı Loader {version} da Sürümler sayfasında ve Manager onu senin için kurabilir. Client gibi modların kendi indirmeleri var; Modstoke'un henüz barındırılan bir mod kataloğu yok.",
+      "statusLoader": "SDK'lı Loader {version} da Sürümler sayfasında ve Manager onu senin için kurabilir. Client gibi modların kendi indirmeleri var; Modstoke'un Sons Of The Forest için henüz barındırılan bir mod kataloğu yok.",
       "statusNoLoader": "Modstoke Loader, SDK ve client paketinin tamamı yayımlanmadı. Bu paketin otomatik kurulumu kullanılamıyor ve Modstoke'un henüz barındırılan bir mod kataloğu yok.",
       "reviewReleases": "Güncel sürümlere bak",
       "cardsLabel": "Mevcut rehberler",
@@ -605,7 +654,7 @@
       },
       "next": {
         "title": "5. Mod eklemeden önce gereksinimleri kontrol et",
-        "loader": "Modstoke'un henüz barındırılan bir mod kataloğu yok. Önce Loader'ı Manager'dan kur, sonra modları kendi sayfalarından ekle.",
+        "loader": "Modstoke'un Sons Of The Forest için henüz barındırılan bir mod kataloğu yok. Önce Loader'ı Manager'dan kur, sonra modları kendi sayfalarından ekle.",
         "noLoader": "Modstoke şu anda barındırılan bir mod kataloğuna sahip değil ve Loader, SDK ve client paketinin tamamını yayımlamıyor. Eksik paket bir yayın sınırıdır; Manager'ı yeniden kurmak bunu düzeltmez.",
         "elsewhere": "Başka bir yerden aldığın mod için yazarın gereksinimlerini ve tam sürüme ait kurulum talimatlarını oku. Dosyaları değiştirmeden önce desteklenen oyun sürümünü ve Loader'ı doğrula. Farklı bir Loader için yazılmış bir modun Modstoke ile çalışacağını varsayma.",
         "continue": "Bir sorunla karşılaşırsan {troubleshooting} bölümünden devam et ya da {docs} oku.",
@@ -636,7 +685,7 @@
         "gameTerm": "Oyun ya da mod davranışı",
         "game": "Oyun açılmıyor, bir mod görünmüyor ya da bir dünya beklenmedik davranıyor. Dosyaları değiştirmeden önce tam {link} bölümünü kontrol et.",
         "gameLink": "Loader ve mod gereksinimleri",
-        "catalog": "Modstoke'un henüz barındırılan bir mod kataloğu yok. Boş bir katalog, oyun dosyalarının hasarlı olduğunun kanıtı değildir."
+        "catalog": "Modstoke'un Sons Of The Forest için henüz barındırılan bir mod kataloğu yok. Boş bir katalog, oyun dosyalarının hasarlı olduğunun kanıtı değildir."
       },
       "protect": {
         "title": "Değişiklik yapmadan önce kayıtları koru",
@@ -865,7 +914,7 @@
       "aiYes": "Evet, Nexus'ta belirtilmiş",
       "aiNo": "Hayır",
       "downloadOnNexus": "Nexus'tan indir",
-      "storeNote": "Manager'dan tek tıkla kurulum Modstoke mağazasıyla gelecek.",
+      "storeNote": "Bu mod henüz Modstoke mağazasında yok, bu yüzden Manager onu senin için kuramaz.",
       "meta": "{version} · güncelleme {date} · OpenACAI",
       "whatsNew": "{version} sürümünde yenilikler",
       "about": "Hakkında",
@@ -1003,7 +1052,7 @@
       "title": "İndirmeler ve güncellemeler",
       "releases": "{releases} sayfasındaki her sürüm; sürümünü, değişiklikleri, uyumluluğu, boyutu ve SHA-256'yı listeler; böylece indirdiğin dosyanın yayımladığımız dosya olduğunu kontrol edebilirsin.",
       "releasesLink": "Sürümler",
-      "checksum": "Sağlama toplamı baytların eşleştiğini söyler; kimin yayımladığını kanıtlamaz. Modstoke mağazası bunun için imza ekleyecek; böylece Manager, bizim ya da incelenmiş bir yazarın yayımlamadığı her şeyi reddedebilecek."
+      "checksum": "Sağlama toplamı baytların eşleştiğini söyler; kimin yayımladığını kanıtlamaz. Modstoke mağazası bunun için imza ekler; böylece Manager, bizim ya da incelenmiş bir yazarın yayımlamadığı her şeyi reddedebilecek."
     },
     "scope": "Şimdilik her şey Sons of the Forest üzerine. ROUNDS ve Geo-Political Simulator 5 notları, modlarıyla birlikte gelecek."
   },
@@ -1461,11 +1510,14 @@
             "4": "Ekonomi adımlı en yavaş gün",
             "5": "Bir ekonomi adımı dahil, toplam 16 gün"
           }
+        },
+        "changelog": {
+          "1.10": "Herkese açık ilk sürüm."
         }
       },
       "interface": {
-        "summary": "Tüm oyuna yeni bir görünüm: haritanın üstünde çubuklar, yasalar, bütçe, kişiler ve dış politika için yeni sayfalar ve yeni bir başlık ekranı.",
-        "description": "Interface, haritanın çevresindeki çubukları ve vaktini geçirdiğin sayfaları değiştirir. Ülken, tarih ve dört temel rakam en üstte durur. Seni görmek isteyenler solda bekler; yüzleri ve kalan süre görünür.\n\nYazılar ve simgeler şekil olarak çizilir, bu yüzden 1024x768'den 4K'ya kadar nettir.\n\n- Yasalar, bütçe, bakanlıklar, dış politika, partiler, kişiler ve haberler için yeni sayfalar\n- İki ülkeyi yan yana karşılaştırma\n- Tek listeli ve en üstte Devam Et olan bir başlık ekranı\n- Ayarlarından açana kadar kapalıdır",
+        "summary": "Oyuna yeni bir görünüm: haritanın üstünde çubuklar, yasalar, bütçe, kişiler ve dış politika için yeni sayfalar ve yeni bir başlık ekranı.",
+        "description": "Interface, haritanın çevresindeki çubukları ve vaktini geçirdiğin sayfaları değiştirir. Ülken, tarih ve dört temel rakam en üstte durur. Seni görmek isteyenler solda bekler; yüzleri ve kalan süre görünür.\n\nYazılar ve simgeler şekil olarak çizilir, bu yüzden 1024x768'den 4K'ya kadar nettir.\n\n- Yasalar, bütçe, bakanlıklar, dış politika, partiler, kişiler ve haberler için yeni sayfalar\n- İki ülkeyi yan yana karşılaştırma\n- Tek listeli ve en üstte Devam Et olan bir başlık ekranı\n- Devlet başkanı olarak oynamak için yapıldı. Muhalefette veya şirket olarak oyunun kendi arayüzü kalır\n- Telefon, kayıt çubuğu ve nadir çıkan birkaç pencere hâlâ orijinali gibi görünüyor\n- Sana göre değil mi? Ayarlarından kapat, oyun eskisi gibi görünsün",
         "media": {
           "compare-countries": {
             "alt": "Yeni arayüzde yan yana karşılaştırılan Meksika ve ABD",
@@ -1487,6 +1539,9 @@
             "alt": "Askeri haritada yeni emir düğmeleriyle listelenen birlikler",
             "caption": "Askeri haritada emirler"
           }
+        },
+        "changelog": {
+          "0.14.1": "Herkese açık ilk sürüm."
         }
       },
       "world-data": {
@@ -1495,6 +1550,9 @@
         "fact": {
           "value": "50 ülke",
           "label": "nüfusu %10'dan fazla yanlıştı"
+        },
+        "changelog": {
+          "1.1": "Herkese açık ilk sürüm."
         }
       },
       "vulkan": {
@@ -1514,14 +1572,20 @@
             "2": "Harita, zaman hızlı",
             "3": "100 karede en yavaşı"
           }
+        },
+        "changelog": {
+          "0.10": "Herkese açık ilk sürüm."
         }
       },
       "game-fixes": {
         "summary": "Oyunun kodundaki hataları giderir: çalışan bir dünya pazarı, zıplamayı bırakan GSYH, bir şeyler üreten fabrikalar ve günü bekletmeyen savaşlar.",
-        "description": "Game Fixes, oyunun kendi kodunda ters giden şeyleri onarır. Düzelttiklerinden bazıları:\n\n- GSYH artık iki haftada bir zıplamıyor, kayıtlar da yüklenirken onarılıyor\n- Dünya pazarı dengeye oturuyor, her kıtlığı artık yalnızca en küçük ülkeler çekmiyor\n- Yeni fabrikalar, kuyular ve madenler bir şeyler üretiyor\n- Şirketler aynı işsizleri tekrar tekrar işe almayı bırakıyor\n- Sınırlar gerçekteki uzunluğunda, boylarındaki duvarlar da öyle\n- Diğer ülkeler arasındaki savaşlar artık oyununu bekletmiyor\n- Henüz kimsenin çevirmediği metinler boş kalmak yerine İngilizce görünüyor",
+        "description": "Game Fixes, oyunun kendi kodunda ters giden şeyleri onarır. Düzelttiklerinden bazıları:\n\n- GSYH artık iki haftada bir zıplamıyor, kayıtlar da yüklenirken onarılıyor\n- Oyunun kaydedilemezse bir mesaj nedenini söyler ve kayıt sırasındaki bir çökme artık eski kaydını yok etmez\n- Dünya pazarı dengeye oturuyor, her kıtlığı artık yalnızca en küçük ülkeler çekmiyor\n- Yeni fabrikalar, kuyular ve madenler bir şeyler üretiyor\n- Şirketler aynı işsizleri tekrar tekrar işe almayı bırakıyor\n- Sınırlar gerçekteki uzunluğunda, boylarındaki duvarlar da öyle\n- Diğer ülkeler arasındaki savaşlar artık oyununu bekletmiyor\n- Henüz kimsenin çevirmediği metinler boş kalmak yerine İngilizce görünüyor",
         "fact": {
-          "value": "34 düzeltme",
+          "value": "35 düzeltme",
           "label": "ekonomi, sınırlar, savaşlar ve fazlası"
+        },
+        "changelog": {
+          "1.18": "Herkese açık ilk sürüm."
         }
       },
       "text-fixes": {
@@ -1530,6 +1594,31 @@
         "fact": {
           "value": "9 dil",
           "label": "düzeltilmiş ad ve etiketlerle"
+        },
+        "changelog": {
+          "1.3": "Herkese açık ilk sürüm."
+        }
+      },
+      "skip-intro": {
+        "summary": "Açılış videolarını atlar ve doğrudan ana menüye geçer.",
+        "description": "Oyunun başındaki videoları çıkarır, böylece ana menüye daha çabuk ulaşırsın.\n\nBaşka bir şey yapmaz.",
+        "fact": {
+          "value": "0 video",
+          "label": "ana menüden önce"
+        },
+        "changelog": {
+          "1.1": "Herkese açık ilk sürüm."
+        }
+      },
+      "real-names": {
+        "summary": "Oyundaki kişilere, partilere, şirketlere ve makamlara 1 Ocak 2024 itibarıyla gerçek adlarını verir.",
+        "description": "Oyunda liderlerin, bakanların, partilerin ve şirketlerin adları uydurmadır. Real Names, 220 ülkede 13.800 kişiye, 1.660 parti ve başka gruba ve 2.195 şirkete 1 Ocak 2024'teki adlarını verir.\n\nOyunun dokuz dilinin hepsinde çalışır. Elindeki kayıtlarda da adlar değişir, düzenleyicide senin verdiklerin hariç. Modu sonradan kaldırırsan o kayıtlardaki kişiler gerçek adlarını korur. Eklenen partiler yalnızca yeni bir oyunla gelir.\n\n- Devlet ve hükümet başkanları, bakanlar, parti liderleri ve şirket yöneticileri\n- Oyunda olmayan ve seçimlere giren 1.365 parti\n- Kendi adlarıyla parlamentolar ve makamlar, örneğin Bundestag ya da ABD Hazine Bakanı\n- Yalnızca en tanınmış milletvekilleri gerçek. Yargıçların ve generallerin çoğu ile bir seçimden sonra gelen kişilerin adları hâlâ uydurma\n\nAdların çoğu Vikiveri ve Vikipedi'den geliyor. Bu kişilerin oyununda yaptıkları tamamen kurgudur.",
+        "fact": {
+          "value": "13.800 kişi",
+          "label": "220 ülkede gerçek adıyla"
+        },
+        "changelog": {
+          "1.0": "Herkese açık ilk sürüm."
         }
       }
     },
@@ -1545,6 +1634,7 @@
     }
   },
   "releaseNotes": {
+    "manager-0-4-0": "Artık her oyunun kendi alanı var: Sons of the Forest, ROUNDS, Geo-Political Simulator 5 ve onun 2026 ile 2027 sürümleri. Manager bunları Steam üzerinden bulur. Geo-Political Simulator 5'in bir mağazası var: Modstoke Loader'ı ve modlarını kurup günceller, yalnızca sende olmayan dosyaları indirir. Bu modları sıralayabilir, açıp kapatabilir, ayarlarını değiştirebilir, yükleyicinin günlüğünü izleyebilir ve çökme raporlarını bulabilirsin. BepInEx 5 için yapılmış ROUNDS modları eklenebilir, açılıp kapatılabilir ve kaldırılabilir. “No Install”, bir oyunun yükleyicisini ve modlarını ayrı bir klasöre taşır, istersen geri de alır; böylece oyun klasörü Steam'in kurduğu gibi kalır. Bu sürümden itibaren Manager kendi güncellemelerini sana önerir ve sen onaylamadan hiçbir şey güncellenmez. 2026 ve 2027 sürümleri için henüz yükleyici yok.",
     "manager-0-3-0": "Nexus Mods'a tarayıcın üzerinden giriş yap; kişisel API anahtarlarına artık gerek yok. Manager, Loader'ın yeni Modstoke klasörünü takip eder; OpenACAI modların ve ayarların da oyunun bir sonraki açılışında taşınır. modstoke:// katılma bağlantılarıyla yeni topluluk sunucusu tarayıcısı ve ayrıca özel sunucu araçları: oyun ayarları, yetkili izinleri, canlı konsol ve daha güvenli durdurma ve yeniden başlatma. Oyunlar ve sunucular için bir Loader konsolu; Loader kurulumları artık yalnızca onarıyor ya da yükseltiyor, hiçbir zaman eski sürüme düşürmüyor. Ayarlar'dan bir görünüm seç: oyun dosyalarından okunan oyunun kendi görünümü ya da sade Modstoke stili. Daha hızlı açılış, daha sağlam bir mod kataloğu ve Manager'ın neyi okuyabileceği, indirebileceği ve kurabileceği konusunda daha sıkı sınırlar.",
     "loader-0-4-2-net11-preview": "Wine altında Linux ana makinelerinde çalışır, yani artık barındırılan özel sunucularda da çalışıyor. Her Wine kurulumunda açılışta görülen bir hatayı düzeltir. Hosting paneli desteği: JSON yanıtlı konsol komutları, canlı durum dosyası, temiz kaydetme ve durdurma, oyuncu, kayıt yuvası ve mod listeleri, olay akışı, çökme raporları, duyurular ve mod başına performans ölçümü. Modlar bir açıklama ve en düşük Loader sürümü bildirebilir. Modlar için yeni SDK özellikleri: ana makine komutları, girdi odağı sahibi ve menü görünürlüğü. Eski bir Modstoke ya da OpenACAI sürümünden mi geliyorsun? Önce Modstoke Legacy Cleanup 1.1.0'ı çalıştır.",
     "loader-0-4-1-net11-preview": "Modstoke Manager 0.3.0'ın Loader'ı kurmayı reddetmesini düzeltir. Bunun dışında 0.4.0 ile aynıdır: Loader artık bir Modstoke klasöründe duruyor. Modların ve ayarların ilk açılışta OpenACAI'den taşınır ve hiçbir şeyin üzerine yazılmaz. İndirmeyle birlikte gelen .NET 11 RC3 üzerinde çalışır. Unity temel kitaplıkları artık arşivle gelmek yerine ilk açılışta modstoke.com'dan iniyor. Oyunun kendi menüleriyle uyumlu, kaydırma çubuklu ve akıcı kaydırmalı yeni oyun içi Mods menüsü. SDK ile kaydedilen mod verileri artık bir kayıt yüklediğinde geri yükleniyor. Eski dünya aktarım girdilerinin her eşya almayı ve depolama aktarımını engelleyebildiği bir özel sunucu hatası düzeltildi. Açılış günlüğü tam Loader yapısını belirtir ve .NET çalışma zamanı uyuşmuyorsa uyarır. Eski bir Modstoke ya da OpenACAI sürümünden mi geliyorsun? Önce Modstoke Legacy Cleanup 1.1.0'ı çalıştır; bu indirmenin içinde var.",

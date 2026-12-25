@@ -24,6 +24,8 @@ Mods come from `data/store/catalog.json`, which uses the store catalog schema 1 
 
 A mod with a `package`, the id its game's store installs, also goes into `/store/{game}/catalog.json`. The Manager's store page reads it at `/store/{game}/{channel}/catalog.json` for the name, short text (`brief`), description, pictures and changes; Caddy answers every channel with the same file.
 
+A game in `data/bundles.json` offers its loader and mods as one ZIP at `/downloads/{game}/{version}/{fileName}`. The build checks the file under `artifacts/hosted/` against its size and SHA-256, and lists the mods it names at the versions they have in it. In the catalog those mods stay `upcoming`; without a record there is nothing to download. An edition of the game (`edition`) has a record of its own, a folder `{game}-{year}` and its own list for the Manager at `/store/{game}-{year}/catalog.json`. Its mods need their own `brief` and `description`, because the catalog's texts are about the first game.
+
 `data/site.json` keeps its legacy gate: its `mods` and `releases` arrays stay empty.
 
 ## Existing clients and future integration

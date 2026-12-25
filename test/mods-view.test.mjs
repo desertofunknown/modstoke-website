@@ -13,6 +13,7 @@ const site = await json('../data/site.json');
 const catalog = validateStoreCatalog(await json('../data/store/catalog.json'));
 const releaseIndex = validateReleaseIndex(await json('../data/releases.json'));
 const assets = { 'style.css': 'style.test.css', 'app.js': 'app.test.js', 'servers.css': 's.css', 'servers.js': 's.js', 'guides.css': 'g.css' };
+const manager = releaseIndex.releases.find(record => record.releaseId === releaseIndex.latest.manager);
 const allMedia = new Set(catalog.mods.flatMap(mod => mod.media.map(item => item.path)));
 const render = (options = {}) => Object.fromEntries(renderPages(site, assets, { releaseIndex, catalog, media: allMedia, screenshots: [], ...options }));
 
@@ -90,7 +91,7 @@ test('every game has a page in its own colour with its own mods and says whose g
     assert.ok(html.includes(`<body class="game-${game.id}">`), game.id);
     for (const mod of catalog.mods) assert.equal(html.includes(`href="/mods/${mod.slug}/"`), mod.game === game.id, `${game.id}: ${mod.slug}`);
     assert.ok(html.includes(`Not affiliated with or endorsed by ${game.maker}.`));
-    assert.equal(html.includes('Download Manager 0.3.0'), game.status === 'released', game.id);
+    assert.equal(html.includes(`Download Manager ${manager.version}`), game.status === 'released', game.id);
   }
 });
 

@@ -20,7 +20,7 @@
       },
       "gps5": {
         "title": "Geo-Political Simulator 5 -modit ja modilataaja | Modstoke",
-        "description": "Työn alla Geo-Political Simulator 5:lle: modit ja modilataaja, nopeampi lataus, Vulkan-grafiikka, uusi käyttöliittymä, oikeaa maailmandataa ja kymmeniä korjauksia."
+        "description": "Ilmaiset modit ja modilataaja Geo-Political Simulator 5:lle yhdessä ZIP-paketissa: nopeampi lataus, Vulkan-grafiikka, oikeaa maailmandataa ja kymmeniä korjauksia."
       }
     },
     "tools": {
@@ -175,7 +175,8 @@
       "what": "Manager löytää pelisi Steamin kautta, asentaa kullekin sen tarvitseman lataajan ja pitää niiden modit erillään.",
       "now": "Nyt ladattava versio on Sons of the Forestille. ROUNDS ja Geo-Political Simulator 5 tulevat seuraavassa.",
       "more": "Lisää Managerista",
-      "shotAlt": "Modstoke Managerin Sons of the Forest -yleisnäkymä"
+      "shotAlt": "Modstoke Managerin Sons of the Forest -yleisnäkymä",
+      "nowAll": "Se tukee kaikkia kolmea peliä. Geo-Political Simulator 5:n modit asentuvat suoraan sen kaupasta. ROUNDS-modimme ei ole vielä ulkona."
     }
   },
   "games": {
@@ -214,7 +215,8 @@
         },
         "2": {
           "title": "Manager hoitaa loput",
-          "body": "Kytke modeja päälle ja pois, lue lokia ja käynnistä ROUNDS niiden kanssa tai ilman. Tämä tulee Managerin seuraavassa versiossa."
+          "body": "Kytke modeja päälle ja pois, lue lokia ja käynnistä ROUNDS niiden kanssa tai ilman. Tämä tulee Managerin seuraavassa versiossa.",
+          "bodyNow": "Kytke modeja päälle ja pois, lue lokia ja käynnistä ROUNDS niiden kanssa tai ilman."
         },
         "3": {
           "title": "Vain kavereiden kesken",
@@ -224,7 +226,7 @@
     },
     "gps5": {
       "alt": "Maapallo avaruudesta iltahämärässä, pääkaupunkien välillä viivoja",
-      "lede": "Tallennukset latautuvat sekunneissa, uusi peli alkaa tammikuun 2024 oikeasta maailmasta, ja käyttöliittymä on uusi. Oma lataajamme tuo kaiken peliin muuttamatta yhtäkään pelin tiedostoa.",
+      "lede": "Tallennukset latautuvat sekunneissa, käyttöliittymä on uusi, mukana on tammikuun 2024 oikea maailma oikeine nimineen ja kymmeniä korjauksia. Oma lataajamme tuo kaiken peliin muuttamatta yhtäkään pelin tiedostoa.",
       "points": {
         "title": "Tätä peliä varten tehty lataaja",
         "1": {
@@ -243,11 +245,55 @@
           "title": "Kaatumisista jää jälki",
           "body": "Loki ja kaatumisraportti, jotta vika löytyy ja saadaan korjattua."
         }
-      }
+      },
+      "install": {
+        "1": {
+          "title": "Pura ZIP.",
+          "body": "Sulje peli ja pura kaikki sen kansioon niin, että {dll} on tiedoston {exe} vieressä."
+        },
+        "2": {
+          "title": "Käynnistä peli Steamista.",
+          "body": "Aloitusnäyttö näyttää modien latautumisen. Pelissä konsolin avaa näppäin ykkösen vasemmalla puolella."
+        },
+        "3": {
+          "title": "Muutitko mielesi?",
+          "body": "Poista {dll} ja kansio {folder}. Pelin omiin tiedostoihin ei ole koskettu."
+        }
+      },
+      "known": {
+        "1": "Tarvitset oman kappaleen pelistä, version {version}. Pelin päivityksen jälkeen osa voi lakata toimimasta, kunnes ehdimme perässä.",
+        "2": "Se ei vielä toimi 2026- eikä 2027-version kanssa. Ne ovat omia pelejään, ja olemme aloittaneet molempien parissa.",
+        "3": "Pidä kopio tallennuksistasi. Ne toimivat modeilla ja ilman, mutta tämä on ensimmäinen versio.",
+        "4": "World Data muuttaa vain uusia pelejä, jotka alkavat 1. tammikuuta 2024.",
+        "5": "Vulkania on toistaiseksi kokeiltu vain yhdellä NVIDIA-kortilla, ei koskaan AMD:llä tai Intelillä. Jos kuva näyttää väärältä, laita {setting} tiedostoon {file}, niin peli palaa OpenGL:ään.",
+        "6": "Jotkin päivät kestävät yhä useita sekunteja.",
+        "8": "Game Fixes toimii myös tallennuksissa, jotka sinulla jo on, joten niiden budjetit ja luvut voivat muuttua.",
+        "9": "Loki ja kaatumisraportit voivat sisältää kansioiden nimiä tietokoneeltasi ja osia pelin muistista. Jaa ne vain ihmisille, joihin luotat.",
+        "10": "Uusi käyttöliittymä on tehty valtionpäämiehenä pelaamiseen. Jos haluat palata pelin omaan, sulje peli ja aseta {off} tiedostoon {cfg}."
+      },
+      "wrong": "Numero näkyy aloitusruudun vasemmassa alakulmassa. 2026- ja 2027-versiossa lataaja ei lataa yhtään modia. Jos purit sen sinne, poista {dll} ja kansio {folder}."
+    },
+    "bundle": {
+      "download": "Lataa lataaja ja modit",
+      "file": "ZIP · {size} · pelin versiolle {version}",
+      "fileSigned": "ZIP · {size} · pelin versiolle {version} · OpenACAI:n allekirjoittama",
+      "loader": "Lataaja",
+      "contents": "ZIP-paketissa",
+      "known": "Hyvä tietää",
+      "help": "Menikö jokin rikki, tai haluatko vain kertoa, miten sujui? Olemme {discord}issa.",
+      "ledger": "Lataaja ja modit, ensimmäinen julkinen versio",
+      "ai": "Kyllä",
+      "install": "Se tulee samassa ZIP-paketissa lataajan ja muiden modiemme kanssa. Lataus ja ohjeet ovat sivulla {page}.",
+      "manager": "Etkö halua purkaa mitään itse? {manager} asentaa lataajan ja nämä modit puolestasi.",
+      "notYet": "Se ei vielä toimi pelissä {edition}. Se on oma pelinsä, ja olemme aloittaneet sen parissa.",
+      "smaller": "Ensimmäinen versio, jossa on vähemmän modeja. Vielä puuttuvat: {mods}. Yllä olevat latausajat ovat Geo-Political Simulator 5:stä, tässä niitä ei ole mitannut kukaan. Asennus ja poisto toimivat samalla tavalla.",
+      "parts": "{count}/{total} osaa",
+      "only": "Vain peliin {game}, versio {version}.",
+      "downloadFor": "Lataa peliin {game}"
     }
   },
   "store": {
-    "lede": "Kaikki, mitä teemme, jokaiseen peliin, jota tuemme. Kun Modstoke-kauppa aukeaa, muidenkin tekijöiden modit listataan täällä, ja Manager asentaa ne puolestasi.",
+    "lede": "Kaikki, mitä teemme, jokaiseen peliin, jota tuemme. Myöhemmin täällä on myös muiden tekijöiden modeja, ja Manager asentaa ne puolestasi.",
     "byGame": "Modit peleittäin",
     "allGames": "Kaikki pelit",
     "game": "Peli",
@@ -493,7 +539,10 @@
       "what": "Windows-sovellus, joka pitää modisi yhdessä paikassa. Nykyinen versio on Sons of the Forestille: se löytää pelisi, asentaa Loaderin ja antaa sinun selata SOTF Modsia ja Nexus Modsia, etsiä palvelimen, johon liittyä, tai perustaa oman.",
       "store": "Kun Modstoke-kauppa aukeaa, Manager on tapa asentaa sieltä: se tarkistaa jokaisen tiedoston allekirjoitettua luetteloa vasten ennen kuin mitään puretaan.",
       "download": "Lataa Manager",
-      "next": "ROUNDS ja Geo-Political Simulator 5 tulevat seuraavassa versiossa, kumpikin omalla työtilallaan."
+      "next": "ROUNDS ja Geo-Political Simulator 5 tulevat seuraavassa versiossa, kumpikin omalla työtilallaan.",
+      "whatAll": "Windows-sovellus, joka pitää modisi yhdessä paikassa: Sons of the Forest, ROUNDS ja Geo-Political Simulator 5. Se löytää pelisi ja asentaa sen, mitä kukin tarvitsee. Sons of the Forestissa voit myös selata SOTF Modsia ja Nexus Modsia, etsiä palvelimen tai pystyttää oman.",
+      "nextAll": "Onko sinulla vielä 0.3 tai vanhempi? Lataa asennusohjelma vielä kerran. Versiosta 0.4.0 alkaen Manager tarjoaa päivityksensä itse.",
+      "storeAll": "Modstoke-kauppa on mukana. Manager tarkistaa jokaisen tiedoston kaupan allekirjoitettua luetteloa vasten ennen kuin mitään puretaan."
     },
     "loader": {
       "what": "Lataaja jokaisen Sons of the Forestin Modstoke-modin takana. Asenna se kerran ja lisää sitten haluamasi modit. Se tuo Mods-valikon otsikko- ja taukonäyttöön, jossa jokainen modi pitää asetuksiaan, ja sen mukana tulee tarvittava .NET-ajoympäristö.",
@@ -545,7 +594,7 @@
       "statusManager": "{manager} on saatavilla Windowsille.",
       "statusManagerPreview": "{manager} on saatavilla Windowsille esiversiona.",
       "statusNoManager": "Tarkista Julkaisut-sivulta, onko Manager tällä hetkellä saatavilla.",
-      "statusLoader": "Loader {version} SDK:n kanssa on myös Julkaisut-sivulla, ja Manager voi asentaa sen puolestasi. Modeilla, kuten Clientilla, on omat latauksensa, eikä Modstokella ole vielä isännöityä modiluetteloa.",
+      "statusLoader": "Loader {version} SDK:n kanssa on myös Julkaisut-sivulla, ja Manager voi asentaa sen puolestasi. Modeilla, kuten Clientilla, on omat latauksensa, eikä Modstokella ole vielä isännöityä modiluetteloa Sons Of The Forestille.",
       "statusNoLoader": "Täydellistä Modstoke Loader-, SDK- ja Client-pakettia ei ole julkaistu. Tämän paketin automaattinen asennus ei ole käytettävissä, eikä Modstokella ole vielä isännöityä modiluetteloa.",
       "reviewReleases": "Katso nykyiset julkaisut",
       "cardsLabel": "Saatavilla olevat oppaat",
@@ -605,7 +654,7 @@
       },
       "next": {
         "title": "5. Tarkista vaatimukset ennen modien lisäämistä",
-        "loader": "Modstokella ei ole vielä isännöityä modiluetteloa. Asenna ensin Loader Managerista ja lisää sitten modit niiden omilta sivuilta.",
+        "loader": "Modstokella ei ole vielä isännöityä modiluetteloa Sons Of The Forestille. Asenna ensin Loader Managerista ja lisää sitten modit niiden omilta sivuilta.",
         "noLoader": "Modstokella ei tällä hetkellä ole isännöityä modiluetteloa, eikä se julkaise täydellistä Loader-, SDK- ja Client-pakettia. Puuttuva paketti johtuu julkaisun rajoituksesta, eikä Managerin uudelleenasennus korjaa sitä.",
         "elsewhere": "Muualta hankitun modin kohdalla lue tekijän vaatimukset ja asennusohjeet tarkalleen sille versiolle. Varmista tuettu pelin versio ja Loader ennen tiedostojen muuttamista. Älä oleta, että toista Loaderia varten kirjoitettu modi toimii Modstoken kanssa.",
         "continue": "Jatka kohtaan {troubleshooting}, jos kohtaat ongelman, tai lue {docs}.",
@@ -636,7 +685,7 @@
         "gameTerm": "Pelin tai modin toiminta",
         "game": "Peli ei käynnisty, modi ei näy tai maailma käyttäytyy odottamattomasti. Tarkista tarkat {link} ennen tiedostojen muuttamista.",
         "gameLink": "Loaderin ja modien vaatimukset",
-        "catalog": "Modstokella ei ole vielä isännöityä modiluetteloa. Tyhjä luettelo ei todista, että pelitiedostosi olisivat vaurioituneet."
+        "catalog": "Modstokella ei ole vielä isännöityä modiluetteloa Sons Of The Forestille. Tyhjä luettelo ei todista, että pelitiedostosi olisivat vaurioituneet."
       },
       "protect": {
         "title": "Suojaa tallennukset ennen muutoksia",
@@ -865,7 +914,7 @@
       "aiYes": "Kyllä, ilmoitettu Nexuksessa",
       "aiNo": "Ei",
       "downloadOnNexus": "Lataa Nexuksesta",
-      "storeNote": "Yhden napsautuksen asennukset Managerista tulevat Modstoke-kaupan mukana.",
+      "storeNote": "Tämä modi ei ole vielä Modstoke-kaupassa, joten Manager ei voi asentaa sitä puolestasi.",
       "meta": "{version} · päivitetty {date} · OpenACAI",
       "whatsNew": "Uutta versiossa {version}",
       "about": "Tietoa",
@@ -1461,11 +1510,14 @@
             "4": "Talousaskeleen hitain päivä",
             "5": "16 päivää yhteensä, mukana yksi talousaskel"
           }
+        },
+        "changelog": {
+          "1.10": "Ensimmäinen julkinen versio."
         }
       },
       "interface": {
-        "summary": "Uusi ilme koko peliin: palkit kartan päällä, uudet sivut laeille, budjetille, ihmisille ja ulkopolitiikalle sekä uusi aloitusnäyttö.",
-        "description": "Interface korvaa kartan ympärillä olevat palkit ja sivut, joilla vietät aikaasi. Maasi, päivämäärä ja neljä tärkeää lukua ovat ylhäällä. Ne, jotka haluavat tavata sinut, odottavat vasemmalla, kasvojen ja jäljellä olevan ajan kanssa.\n\nTeksti ja kuvakkeet piirretään muotoina, joten ne ovat teräviä resoluutiosta 1024x768 aina 4K:hon.\n\n- Uudet sivut laeille, budjetille, ministeriöille, ulkopolitiikalle, puolueille, ihmisille ja uutisille\n- Kaksi maata vertailussa vierekkäin\n- Aloitusnäyttö, jossa on yksi lista ja ”Jatka” ylimpänä\n- Se on pois päältä, kunnes kytket sen päälle sen asetuksista",
+        "summary": "Uusi ilme peliin: palkit kartan päällä, uudet sivut laeille, budjetille, ihmisille ja ulkopolitiikalle sekä uusi aloitusnäyttö.",
+        "description": "Interface korvaa kartan ympärillä olevat palkit ja sivut, joilla vietät aikaasi. Maasi, päivämäärä ja neljä tärkeää lukua ovat ylhäällä. Ne, jotka haluavat tavata sinut, odottavat vasemmalla, kasvojen ja jäljellä olevan ajan kanssa.\n\nTeksti ja kuvakkeet piirretään muotoina, joten ne ovat teräviä resoluutiosta 1024x768 aina 4K:hon.\n\n- Uudet sivut laeille, budjetille, ministeriöille, ulkopolitiikalle, puolueille, ihmisille ja uutisille\n- Kaksi maata vertailussa vierekkäin\n- Aloitusnäyttö, jossa on yksi lista ja ”Jatka” ylimpänä\n- Tehty valtionpäämiehenä pelaamiseen. Oppositiossa tai yrityksenä käytössä on pelin oma käyttöliittymä\n- Puhelin, tallennuspalkki ja muutama harvinainen ikkuna näyttävät vielä alkuperäisiltä\n- Eikö sovi sinulle? Kytke se pois sen asetuksista, niin peli näyttää samalta kuin ennen",
         "media": {
           "compare-countries": {
             "alt": "Meksiko ja Yhdysvallat vierekkäin vertailussa uudessa käyttöliittymässä",
@@ -1487,6 +1539,9 @@
             "alt": "Joukot listattuina sotilaskartalla uusien käskynappien kanssa",
             "caption": "Käskyt sotilaskartalla"
           }
+        },
+        "changelog": {
+          "0.14.1": "Ensimmäinen julkinen versio."
         }
       },
       "world-data": {
@@ -1495,6 +1550,9 @@
         "fact": {
           "value": "50 maata",
           "label": "joiden väkiluku heitti yli 10 %"
+        },
+        "changelog": {
+          "1.1": "Ensimmäinen julkinen versio."
         }
       },
       "vulkan": {
@@ -1514,14 +1572,20 @@
             "2": "Kartta, nopea aika",
             "3": "Hitain ruutu sadasta"
           }
+        },
+        "changelog": {
+          "0.10": "Ensimmäinen julkinen versio."
         }
       },
       "game-fixes": {
         "summary": "Korjaa pelin koodin virheitä: toimivat maailmanmarkkinat, BKT joka ei enää pompi, tehtaat jotka tuottavat jotain ja sodat jotka eivät jumita päivää.",
-        "description": "Game Fixes korjaa sen, mikä menee pieleen pelin omassa koodissa. Muun muassa nämä:\n\n- BKT ei enää pompi kahden viikon välein, ja tallennukset korjataan ladattaessa\n- Maailmanmarkkinat tasaantuvat, joten pienimmät maat eivät enää kärsi jokaista pulaa yksin\n- Uudet tehtaat, porakaivot ja kaivokset tuottavat jotain\n- Yritykset eivät enää palkkaa samoja työttömiä moneen kertaan\n- Rajat ovat yhtä pitkiä kuin oikeasti, ja niin ovat niiden vieressä kulkevat muuritkin\n- Muiden maiden väliset sodat eivät enää jumita peliäsi\n- Tekstit, joita kukaan ei ole vielä kääntänyt, näkyvät englanniksi eivätkä jää tyhjiksi",
+        "description": "Game Fixes korjaa sen, mikä menee pieleen pelin omassa koodissa. Muun muassa nämä:\n\n- BKT ei enää pompi kahden viikon välein, ja tallennukset korjataan ladattaessa\n- Jos peliä ei voi tallentaa, viesti kertoo syyn, eikä kaatuminen tallennuksen aikana enää tuhoa vanhaa tallennustasi\n- Maailmanmarkkinat tasaantuvat, joten pienimmät maat eivät enää kärsi jokaista pulaa yksin\n- Uudet tehtaat, porakaivot ja kaivokset tuottavat jotain\n- Yritykset eivät enää palkkaa samoja työttömiä moneen kertaan\n- Rajat ovat yhtä pitkiä kuin oikeasti, ja niin ovat niiden vieressä kulkevat muuritkin\n- Muiden maiden väliset sodat eivät enää jumita peliäsi\n- Tekstit, joita kukaan ei ole vielä kääntänyt, näkyvät englanniksi eivätkä jää tyhjiksi",
         "fact": {
-          "value": "34 korjausta",
+          "value": "35 korjausta",
           "label": "talouteen, rajoihin, sotiin ja muuhun"
+        },
+        "changelog": {
+          "1.18": "Ensimmäinen julkinen versio."
         }
       },
       "text-fixes": {
@@ -1530,6 +1594,31 @@
         "fact": {
           "value": "9 kieltä",
           "label": "joiden nimet ja otsikot on korjattu"
+        },
+        "changelog": {
+          "1.3": "Ensimmäinen julkinen versio."
+        }
+      },
+      "skip-intro": {
+        "summary": "Ohittaa alkuvideot ja menee suoraan päävalikkoon.",
+        "description": "Jättää pois videot, joilla peli alkaa, joten pääset päävalikkoon nopeammin.\n\nMuuta se ei tee.",
+        "fact": {
+          "value": "0 videota",
+          "label": "ennen päävalikkoa"
+        },
+        "changelog": {
+          "1.1": "Ensimmäinen julkinen versio."
+        }
+      },
+      "real-names": {
+        "summary": "Antaa pelin ihmisille, puolueille, yrityksille ja viroille oikeat nimet 1. tammikuuta 2024 mukaan.",
+        "description": "Pelissä johtajilla, ministereillä, puolueilla ja yrityksillä on keksityt nimet. Real Names antaa 13 800 ihmiselle 220 maassa, 1 660 puolueelle ja muulle ryhmälle ja 2 195 yritykselle nimet, jotka niillä oli 1. tammikuuta 2024.\n\nSe toimii pelin kaikilla yhdeksällä kielellä. Nimet vaihtuvat myös tallennuksissa, jotka sinulla jo on, paitsi ne, jotka olet antanut muokkaimessa. Jos poistat modin myöhemmin, näiden tallennusten ihmiset pitävät oikeat nimensä. Lisätyt puolueet tulevat vain uuden pelin mukana.\n\n- Valtionpäämiehet ja hallitusten johtajat, ministerit, puoluejohtajat ja yritysjohtajat\n- 1 365 puoluetta, joita pelissä ei ole ja jotka ovat mukana vaaleissa\n- Parlamentit ja virat omilla nimillään, kuten Bundestag tai Yhdysvaltain valtiovarainministeri\n- Vain tunnetuimmat kansanedustajat ovat oikeita. Useimmilla tuomareilla ja kenraaleilla sekä vaalien jälkeen tulevilla ihmisillä on yhä keksityt nimet\n\nNimet ovat enimmäkseen Wikidatasta ja Wikipediasta. Se, mitä nämä ihmiset pelissäsi tekevät, on keksittyä.",
+        "fact": {
+          "value": "13 800 ihmistä",
+          "label": "220 maassa oikealla nimellään"
+        },
+        "changelog": {
+          "1.0": "Ensimmäinen julkinen versio."
         }
       }
     },
@@ -1545,6 +1634,7 @@
     }
   },
   "releaseNotes": {
+    "manager-0-4-0": "Jokaisella pelillä on nyt oma työtilansa: Sons of the Forest, ROUNDS, Geo-Political Simulator 5 ja sen 2026- ja 2027-versiot. Manager löytää ne Steamin kautta. Geo-Political Simulator 5:llä on kauppa, joka asentaa ja päivittää Modstoke Loaderin ja sen modit ja lataa vain ne tiedostot, jotka sinulta puuttuvat. Voit myös järjestää näitä modeja, kytkeä niitä päälle ja pois, muuttaa niiden asetuksia, seurata lataajan lokia ja löytää kaatumisraportit. BepInEx 5:lle tehtyjä ROUNDS-modeja voi lisätä, kytkeä päälle ja pois ja poistaa. ”No Install” siirtää pelin lataajan ja modit omaan kansioonsa ja takaisin, joten pelikansio pysyy sellaisena kuin Steam sen asensi. Tästä versiosta alkaen Manager tarjoaa omia päivityksiään itse, eikä mikään päivity ennen kuin annat luvan. 2026- ja 2027-versioille ei ole vielä lataajaa.",
     "manager-0-3-0": "Kirjaudu Nexus Modsiin selaimen kautta; henkilökohtaisia API-avaimia ei enää tarvita. Manager seuraa Loaderin uutta Modstoke-kansiota, ja OpenACAI-modisi ja asetuksesi siirtyvät mukana seuraavassa pelin käynnistyksessä. Uutta: yhteisön palvelinselain modstoke://-liittymislinkkeineen sekä dedicated-palvelimien työkalut: peliasetukset, henkilökunnan oikeudet, reaaliaikainen konsoli sekä turvallisempi pysäytys ja uudelleenkäynnistys. Loader-konsoli peleille ja palvelimille, ja Loaderin asennukset vain korjaavat tai päivittävät, eivät koskaan palauta vanhempaan versioon. Valitse Asetuksista ulkoasu: pelin oma, pelitiedostoistasi luettu ulkoasu tai selkeä Modstoke-tyyli. Nopeampi käynnistys, vakaampi modikatalogi ja tiukemmat rajat sille, mitä Manager lukee, lataa ja asentaa.",
     "loader-0-4-2-net11-preview": "Toimii Linux-isännillä Winen alla, joten se toimii nyt hostatuilla dedicated-palvelimilla. Korjaa käynnistysvian, joka esiintyi jokaisessa Wine-asennuksessa. Hosting-paneelin tuki: konsolikomennot JSON-vastauksin, reaaliaikainen tilatiedosto, siisti tallennus ja pysäytys, pelaaja-, tallennuspaikka- ja modiluettelot, tapahtumavirta, kaatumisraportit, kuulutukset ja modikohtainen suorituskyvyn ajoitus. Modit voivat ilmoittaa kuvauksen ja vähimmäisversion Loaderille. Uusia SDK-ominaisuuksia modeille: isäntäkomennot, syötteen kohdistuksen omistaja ja valikon näkyvyys. Tuletko vanhemmasta Modstoke- tai OpenACAI-versiosta? Aja ensin Modstoke Legacy Cleanup 1.1.0.",
     "loader-0-4-1-net11-preview": "Korjaa vian, jonka vuoksi Modstoke Manager 0.3.0 kieltäytyi asentamasta Loaderia. Muuten sama kuin 0.4.0: Loader sijaitsee nyt Modstoke-kansiossa. Modisi ja asetuksesi siirtyvät OpenACAI:sta ensimmäisellä käynnistyksellä, eikä mitään korvata. Toimii .NET 11 RC3:lla, joka sisältyy lataukseen. Unityn peruskirjastot ladataan nyt modstoke.comista ensimmäisellä käynnistyksellä sen sijaan, että ne olisivat arkistossa. Uusi pelinsisäinen Mods-valikko, joka sopii pelin omiin valikoihin, vierityspalkilla ja pehmeällä vierityksellä. SDK:n kautta tallennettu modin tallennusdata palautetaan nyt, kun lataat tallennuksen. Korjattu dedicated-palvelimen vika, jossa vanhentuneet maailmansiirtomerkinnät saattoivat estää kaikki poiminnat ja varastosiirrot. Käynnistysloki kertoo Loaderin tarkan version ja varoittaa, jos .NET-ajoympäristö ei täsmää. Tuletko vanhemmasta Modstoke- tai OpenACAI-versiosta? Aja ensin Modstoke Legacy Cleanup 1.1.0; se sisältyy tähän lataukseen.",

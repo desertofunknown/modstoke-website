@@ -1,5 +1,5 @@
 import { escapeHtml as e } from '../scripts/model.mjs';
-import { selectedRelease } from './release-view.mjs';
+import { managerForAllGames, selectedRelease } from './release-view.mjs';
 import { arrow, megabytes, picture, shortDate } from './layout.mjs';
 import { emblem } from './game-art.mjs';
 import { translator } from './i18n.mjs';
@@ -23,6 +23,7 @@ const other = (id, name, i) => `<a class="tile game-${id}" href="${i.href(`/${id
 export function renderTools({ releaseIndex, files, loaderShot }, i = translator('en')) {
   const manager = releaseIndex && selectedRelease(releaseIndex, 'manager');
   const loader = releaseIndex && selectedRelease(releaseIndex, 'loader');
+  const allGames = managerForAllGames(releaseIndex);
   const shot = picture('/assets/tools/loader-mods-menu-1600.webp', i.t('tools.loader.shotAlt'), { sizes: '(max-width: 900px) 100vw, 560px' });
   return `<section class="page-head wrap">
   <p class="eyebrow">${i.t('tools.eyebrow')}</p>
@@ -33,9 +34,9 @@ export function renderTools({ releaseIndex, files, loaderShot }, i = translator(
 <section class="wrap tool" id="manager">
   <div class="tool-text">
     <h2>Modstoke Manager</h2>
-    <p>${i.t('tools.manager.what')}</p>
-    <p>${i.t('tools.manager.next')}</p>
-    <p>${i.t('tools.manager.store')}</p>
+    <p>${i.t(allGames ? 'tools.manager.whatAll' : 'tools.manager.what')}</p>
+    <p>${i.t(allGames ? 'tools.manager.nextAll' : 'tools.manager.next')}</p>
+    <p>${i.t(allGames ? 'tools.manager.storeAll' : 'tools.manager.store')}</p>
     ${fileLine(manager, i)}
     <div class="actions">${manager ? `<a class="button" href="${i.href(`/releases/#${manager.releaseId}`)}">${i.t('tools.manager.download')}</a>` : ''}<a class="text-link" href="${i.href('/guides/install-modstoke-manager/')}">${i.t('tools.installGuide')} ${arrow}</a></div>
   </div>

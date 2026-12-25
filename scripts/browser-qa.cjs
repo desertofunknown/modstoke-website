@@ -81,6 +81,8 @@ async function checkStore(context) {
   assert.ok(gps5 > 0 && gps5 < all, 'A game tab narrows the list');
   assert.match(page.url(), /game=gps5/);
   await page.locator('#state-filter').selectOption('ready');
+  assert.equal(await cards(), await page.locator('.mod-card[data-game="gps5"][data-state="ready"]').count(), 'The status filter works within a game');
+  await page.locator('.game-tabs a[data-game="rounds"]').click();
   assert.equal(await cards(), 0);
   assert.equal(await page.locator('.no-match').isVisible(), true);
   await page.locator('#clear-filters').click();

@@ -20,7 +20,7 @@
       },
       "gps5": {
         "title": "Geo-Political Simulator 5 Mods and Mod Loader | Modstoke",
-        "description": "Mods and a mod loader for Geo-Political Simulator 5, in development: faster loading, Vulkan graphics, a new interface, real-world data and dozens of fixes."
+        "description": "Free mods and a mod loader for Geo-Political Simulator 5 in one ZIP: faster loading, Vulkan graphics, real-world data and dozens of fixes."
       }
     },
     "tools": {
@@ -175,7 +175,8 @@
       "what": "The Manager finds your games through Steam, installs the loader each one needs and keeps their mods apart.",
       "now": "The version you can download today covers Sons of the Forest. ROUNDS and Geo-Political Simulator 5 come with the next one.",
       "more": "About the Manager",
-      "shotAlt": "Modstoke Manager's overview page for Sons of the Forest"
+      "shotAlt": "Modstoke Manager's overview page for Sons of the Forest",
+      "nowAll": "It covers all three games. The Geo-Political Simulator 5 mods install straight from its store. Our ROUNDS mod isn't out yet."
     }
   },
   "games": {
@@ -214,7 +215,8 @@
         },
         "2": {
           "title": "The Manager does the rest",
-          "body": "Turn mods on and off, read the log, and start ROUNDS with or without them. That comes with its next version."
+          "body": "Turn mods on and off, read the log, and start ROUNDS with or without them. That comes with its next version.",
+          "bodyNow": "Turn mods on and off, read the log, and start ROUNDS with or without them."
         },
         "3": {
           "title": "Only among friends",
@@ -224,7 +226,7 @@
     },
     "gps5": {
       "alt": "The Earth from space at dusk, with lines running between capitals",
-      "lede": "Saves that load in seconds, a new game that starts in the real world of January 2024, and a new interface. Our own loader brings it in without changing a single file of the game.",
+      "lede": "Saves that load in seconds, a new interface, the real world of January 2024 with its real names, and dozens of fixes. Our own loader brings it in without changing a single file of the game.",
       "points": {
         "title": "A loader made for this game",
         "1": {
@@ -243,11 +245,55 @@
           "title": "Crashes leave a trace",
           "body": "A log and a crash report, so the problem can be found and fixed."
         }
-      }
+      },
+      "install": {
+        "1": {
+          "title": "Unpack the ZIP.",
+          "body": "Close the game and extract everything into its folder, so {dll} sits next to {exe}."
+        },
+        "2": {
+          "title": "Start the game from Steam.",
+          "body": "A startup screen shows the mods loading. In the game, the key left of 1 opens the console."
+        },
+        "3": {
+          "title": "Changed your mind?",
+          "body": "Delete {dll} and the {folder} folder. The game's own files were never touched."
+        }
+      },
+      "known": {
+        "1": "You need your own copy of the game, version {version}. After a game update, parts of this may stop working until we've caught up.",
+        "2": "It doesn't work with the 2026 or 2027 Edition yet. Those are games of their own, and we've started on both.",
+        "3": "Keep a copy of your saves. They work with and without the mods, but this is a first release.",
+        "4": "World Data only changes new games that start on 1 January 2024.",
+        "5": "Vulkan has only been played on one NVIDIA card so far, never on AMD or Intel. If the picture looks wrong, put {setting} in {file} and the game is back on OpenGL.",
+        "6": "Some days still take several seconds.",
+        "8": "Game Fixes also works in saves you already have, so their budgets and figures can change.",
+        "9": "The log and crash reports can contain folder names from your PC and parts of the game's memory. Only share them with people you trust.",
+        "10": "The new interface covers playing as head of state. To go back to the game's own, close the game and put {off} in {cfg}."
+      },
+      "wrong": "The number is at the bottom left of the title screen. In the 2026 or 2027 Edition the loader doesn't load any mods. If you unpacked it there, delete {dll} and the {folder} folder."
+    },
+    "bundle": {
+      "download": "Download the loader and mods",
+      "file": "ZIP · {size} · for version {version} of the game",
+      "fileSigned": "ZIP · {size} · for version {version} of the game · signed by OpenACAI",
+      "loader": "Loader",
+      "contents": "In the ZIP",
+      "known": "Good to know",
+      "help": "Something broken, or just want to tell us how it went? We're on {discord}.",
+      "ledger": "Loader and mods, first public release",
+      "ai": "Yes",
+      "install": "It comes in one ZIP with the loader and our other mods. The download and the steps are on the {page} page.",
+      "manager": "Rather not unpack anything yourself? The {manager} installs the loader and these mods for you.",
+      "notYet": "It doesn't work with {edition} yet. That's a game of its own, and we've started on it.",
+      "smaller": "A first version with fewer mods. Not in it yet: {mods}. The loading times at the top are from Geo-Political Simulator 5. Nobody has measured them here. You install and remove it the same way.",
+      "parts": "{count} of {total} parts",
+      "only": "Only for {game}, version {version}.",
+      "downloadFor": "Download for {game}"
     }
   },
   "store": {
-    "lede": "Everything we make, for every game we cover. When the Modstoke store opens, other authors' mods will be listed here too, and the Manager will install them for you.",
+    "lede": "Everything we make, for every game we cover. Later, other authors' mods will be listed here too, and the Manager will install them for you.",
     "byGame": "Mods by game",
     "allGames": "All games",
     "game": "Game",
@@ -493,7 +539,10 @@
       "what": "A Windows app that keeps your mods in one place. Today's version is for Sons of the Forest: it finds your game, installs the Loader, and lets you browse SOTF Mods and Nexus Mods, find a server to join or set up your own.",
       "store": "When the Modstoke store opens, the Manager is how you'll install from it: it checks every file against the signed catalog before anything is extracted.",
       "download": "Download Manager",
-      "next": "ROUNDS and Geo-Political Simulator 5 come with the next version, each with a workspace of its own."
+      "next": "ROUNDS and Geo-Political Simulator 5 come with the next version, each with a workspace of its own.",
+      "whatAll": "A Windows app that keeps your mods in one place, for Sons of the Forest, ROUNDS and Geo-Political Simulator 5. It finds your games and installs what each one needs. For Sons of the Forest you can also browse SOTF Mods and Nexus Mods, find a server to join or set up your own.",
+      "nextAll": "Still on 0.3 or older? Download the setup once more. From 0.4.0 on, the Manager offers you its own updates.",
+      "storeAll": "The Modstoke store is built in. The Manager checks every file against the store's signed catalog before anything is extracted."
     },
     "loader": {
       "what": "The loader behind every Modstoke mod for Sons of the Forest. Install it once, then add the mods you want. It puts a Mods menu on the title and pause screens, where each mod keeps its settings, and it ships with the .NET runtime it needs.",
@@ -545,7 +594,7 @@
       "statusManager": "{manager} is available for Windows.",
       "statusManagerPreview": "{manager} is available for Windows as a preview.",
       "statusNoManager": "Check Releases for current Manager availability.",
-      "statusLoader": "Loader {version} with the SDK is on Releases too, and Manager can install it for you. Mods such as Client have their own downloads, and Modstoke has no hosted mod catalog yet.",
+      "statusLoader": "Loader {version} with the SDK is on Releases too, and Manager can install it for you. Mods such as Client have their own downloads, and Modstoke has no hosted mod catalog for Sons Of The Forest yet.",
       "statusNoLoader": "The complete Modstoke Loader, SDK and client bundle is not published. Automatic installation of that bundle is unavailable, and Modstoke has no hosted mod catalog yet.",
       "reviewReleases": "Review current releases",
       "cardsLabel": "Available guides",
@@ -605,7 +654,7 @@
       },
       "next": {
         "title": "5. Check requirements before adding mods",
-        "loader": "Modstoke does not host a mod catalog yet. Install the Loader from Manager first, then add mods from their own pages.",
+        "loader": "Modstoke does not host a mod catalog for Sons Of The Forest yet. Install the Loader from Manager first, then add mods from their own pages.",
         "noLoader": "Modstoke does not currently host a mod catalog or publish a complete Loader, SDK and client bundle. A missing bundle is a publication limit, not something reinstalling Manager will fix.",
         "elsewhere": "For a mod obtained elsewhere, read the author's requirements and installation instructions for its exact version. Confirm the supported game build and Loader before changing files. Do not assume a mod written for a different Loader will work with Modstoke.",
         "continue": "Continue with {troubleshooting} if you encounter a problem, or read the {docs}.",
@@ -636,7 +685,7 @@
         "gameTerm": "Game or mod behavior",
         "game": "The game fails to launch, a mod does not appear, or a world behaves unexpectedly. Check the exact {link} before changing files.",
         "gameLink": "Loader and mod requirements",
-        "catalog": "Modstoke has no hosted mod catalog yet. An empty catalog is not evidence that your game files are damaged."
+        "catalog": "Modstoke has no hosted mod catalog for Sons Of The Forest yet. An empty catalog is not evidence that your game files are damaged."
       },
       "protect": {
         "title": "Protect saves before making changes",
@@ -865,7 +914,7 @@
       "aiYes": "Yes, disclosed on Nexus",
       "aiNo": "No",
       "downloadOnNexus": "Download on Nexus",
-      "storeNote": "One-click installs from the Manager come with the Modstoke store.",
+      "storeNote": "This one isn't in the Modstoke store yet, so the Manager can't install it for you.",
       "meta": "{version} · updated {date} · by OpenACAI",
       "whatsNew": "What's new in {version}",
       "about": "About",
@@ -1003,7 +1052,7 @@
       "title": "Downloads and updates",
       "releases": "Every release on the {releases} page lists its version, changes, compatibility, size and SHA-256, so you can check a file you downloaded is the one we published.",
       "releasesLink": "Releases",
-      "checksum": "A checksum tells you the bytes match; it doesn't prove who published them. The Modstoke store will add signatures for that, so the Manager can refuse anything that wasn't published by us or a reviewed author."
+      "checksum": "A checksum tells you the bytes match; it doesn't prove who published them. The Modstoke store adds signatures for that, so the Manager can refuse anything that wasn't published by us or a reviewed author."
     },
     "scope": "It's all about Sons of the Forest for now. Notes for ROUNDS and Geo-Political Simulator 5 come with their mods."
   },

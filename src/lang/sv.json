@@ -20,7 +20,7 @@
       },
       "gps5": {
         "title": "Mods och modloader till Geo-Political Simulator 5 | Modstoke",
-        "description": "Mods och modloader till Geo-Political Simulator 5, under utveckling: snabbare laddning, Vulkan-grafik, nytt gränssnitt, verklig världsdata och massor av fixar."
+        "description": "Gratis moddar och en modloader till Geo-Political Simulator 5 i en ZIP: snabbare laddning, Vulkan-grafik, verklig världsdata och massor av fixar."
       }
     },
     "tools": {
@@ -175,7 +175,8 @@
       "what": "Manager hittar dina spel via Steam, installerar den loader varje spel behöver och håller deras mods åtskilda.",
       "now": "Versionen du kan ladda ner idag gäller Sons of the Forest. ROUNDS och Geo-Political Simulator 5 kommer med nästa.",
       "more": "Om Manager",
-      "shotAlt": "Modstoke Managers översiktssida för Sons of the Forest"
+      "shotAlt": "Modstoke Managers översiktssida för Sons of the Forest",
+      "nowAll": "Den klarar alla tre spelen. Moddarna till Geo-Political Simulator 5 installeras direkt från dess butik. Vår mod till ROUNDS är inte ute än."
     }
   },
   "games": {
@@ -214,7 +215,8 @@
         },
         "2": {
           "title": "Manager fixar resten",
-          "body": "Slå på och av mods, läs loggen och starta ROUNDS med eller utan dem. Det kommer med nästa version."
+          "body": "Slå på och av mods, läs loggen och starta ROUNDS med eller utan dem. Det kommer med nästa version.",
+          "bodyNow": "Slå på och av moddar, läs loggen och starta ROUNDS med eller utan dem."
         },
         "3": {
           "title": "Bara bland vänner",
@@ -224,7 +226,7 @@
     },
     "gps5": {
       "alt": "Jorden sedd från rymden i skymningen, med linjer mellan huvudstäder",
-      "lede": "Sparfiler som laddas på några sekunder, ett nytt spel som börjar i den verkliga världen i januari 2024 och ett nytt gränssnitt. Vår egen loader får in allt utan att ändra en enda av spelets filer.",
+      "lede": "Sparfiler som laddas på några sekunder, ett nytt gränssnitt, den verkliga världen i januari 2024 med riktiga namn och massor av fixar. Vår egen loader får in allt utan att ändra en enda av spelets filer.",
       "points": {
         "title": "En loader gjord för det här spelet",
         "1": {
@@ -243,11 +245,55 @@
           "title": "Krascher lämnar spår",
           "body": "En logg och en kraschrapport, så att felet går att hitta och fixa."
         }
-      }
+      },
+      "install": {
+        "1": {
+          "title": "Packa upp ZIP-filen.",
+          "body": "Stäng spelet och packa upp allt i dess mapp, så att {dll} ligger bredvid {exe}."
+        },
+        "2": {
+          "title": "Starta spelet från Steam.",
+          "body": "En startskärm visar hur moddarna laddas. I spelet öppnar tangenten till vänster om 1 konsolen."
+        },
+        "3": {
+          "title": "Ångrat dig?",
+          "body": "Ta bort {dll} och mappen {folder}. Spelets egna filer har aldrig rörts."
+        }
+      },
+      "known": {
+        "1": "Du behöver ett eget exemplar av spelet, version {version}. Efter en speluppdatering kan delar sluta fungera tills vi hunnit ikapp.",
+        "2": "Det fungerar inte med 2026- eller 2027-utgåvan än. De är egna spel, och vi har börjat med båda.",
+        "3": "Spara en kopia av dina sparfiler. De fungerar med och utan moddarna, men det här är en första version.",
+        "4": "World Data ändrar bara nya spel som börjar den 1 januari 2024.",
+        "5": "Vulkan har hittills bara spelats på ett enda NVIDIA-kort, aldrig på AMD eller Intel. Om bilden ser fel ut, skriv {setting} i {file} så går spelet tillbaka till OpenGL.",
+        "6": "Vissa dagar tar fortfarande flera sekunder.",
+        "8": "Game Fixes fungerar också i sparfiler du redan har, så deras budgetar och siffror kan ändras.",
+        "9": "Loggen och kraschrapporterna kan innehålla mappnamn från din dator och delar av spelets minne. Dela dem bara med folk du litar på.",
+        "10": "Det nya gränssnittet är gjort för att spela som statschef. För att gå tillbaka till spelets eget stänger du spelet och sätter {off} i {cfg}."
+      },
+      "wrong": "Numret står längst ner till vänster på titelskärmen. I utgåvan 2026 och 2027 laddar loadern inga mods. Om du har packat upp den där, ta bort {dll} och mappen {folder}."
+    },
+    "bundle": {
+      "download": "Ladda ner loadern och moddarna",
+      "file": "ZIP · {size} · för version {version} av spelet",
+      "fileSigned": "ZIP · {size} · för version {version} av spelet · signerad av OpenACAI",
+      "loader": "Loader",
+      "contents": "I ZIP-filen",
+      "known": "Bra att veta",
+      "help": "Är något trasigt, eller vill du berätta hur det gick? Vi finns på {discord}.",
+      "ledger": "Loader och moddar, första publika versionen",
+      "ai": "Ja",
+      "install": "Den ligger i en enda ZIP med loadern och våra andra moddar. Nedladdningen och stegen finns på sidan för {page}.",
+      "manager": "Vill du slippa packa upp något själv? {manager} installerar loadern och de här moddarna åt dig.",
+      "notYet": "Det fungerar inte med {edition} än. Det är ett eget spel, och vi har börjat med det.",
+      "smaller": "En första version med färre mods. Inte med än: {mods}. Laddningstiderna högst upp gäller Geo-Political Simulator 5, ingen har mätt dem här. Du installerar och tar bort den på samma sätt.",
+      "parts": "{count} av {total} delar",
+      "only": "Bara för {game}, version {version}.",
+      "downloadFor": "Ladda ner för {game}"
     }
   },
   "store": {
-    "lede": "Allt vi gör, för alla spel vi täcker. När Modstoke-butiken öppnar listas andra författares mods här också, och Manager installerar dem åt dig.",
+    "lede": "Allt vi gör, för alla spel vi täcker. Längre fram listas andra författares mods här också, och Manager installerar dem åt dig.",
     "byGame": "Mods per spel",
     "allGames": "Alla spel",
     "game": "Spel",
@@ -493,7 +539,10 @@
       "what": "En Windows-app som håller dina mods på ett ställe. Dagens version är för Sons of the Forest: den hittar ditt spel, installerar Loader och låter dig bläddra bland SOTF Mods och Nexus Mods, hitta en server att gå med i eller sätta upp en egen.",
       "store": "När Modstoke-butiken öppnar är Manager sättet att installera därifrån: den kontrollerar varje fil mot den signerade katalogen innan något packas upp.",
       "download": "Ladda ner Manager",
-      "next": "ROUNDS och Geo-Political Simulator 5 kommer med nästa version, med en egen arbetsyta för varje."
+      "next": "ROUNDS och Geo-Political Simulator 5 kommer med nästa version, med en egen arbetsyta för varje.",
+      "whatAll": "En Windows-app som håller dina moddar på ett ställe, för Sons of the Forest, ROUNDS och Geo-Political Simulator 5. Den hittar dina spel och installerar det varje spel behöver. För Sons of the Forest kan du också bläddra i SOTF Mods och Nexus Mods, hitta en server eller sätta upp en egen.",
+      "nextAll": "Kvar på 0.3 eller äldre? Ladda ner installationsfilen en gång till. Från 0.4.0 erbjuder Manager sina egna uppdateringar.",
+      "storeAll": "Modstoke-butiken är inbyggd. Manager kontrollerar varje fil mot butikens signerade katalog innan något packas upp."
     },
     "loader": {
       "what": "Loadern bakom varje Modstoke-mod till Sons of the Forest. Installera den en gång och lägg sedan till de mods du vill ha. Den lägger till en Mods-meny på titel- och pausskärmen, där varje mod har sina inställningar, och den levereras med den .NET-runtime den behöver.",
@@ -545,7 +594,7 @@
       "statusManager": "{manager} finns för Windows.",
       "statusManagerPreview": "{manager} finns för Windows som förhandsversion.",
       "statusNoManager": "Kolla Utgåvor för aktuell tillgänglighet av Manager.",
-      "statusLoader": "Loader {version} med SDK finns också bland utgåvorna, och Manager kan installera den åt dig. Mods som Client har egna nedladdningar, och Modstoke har ingen hostad modkatalog än.",
+      "statusLoader": "Loader {version} med SDK finns också bland utgåvorna, och Manager kan installera den åt dig. Mods som Client har egna nedladdningar, och Modstoke har ingen hostad modkatalog för Sons Of The Forest än.",
       "statusNoLoader": "Det kompletta paketet med Modstoke Loader, SDK och Client är inte publicerat. Automatisk installation av det paketet är inte tillgänglig, och Modstoke har ingen hostad modkatalog än.",
       "reviewReleases": "Se aktuella utgåvor",
       "cardsLabel": "Tillgängliga guider",
@@ -605,7 +654,7 @@
       },
       "next": {
         "title": "5. Kontrollera krav innan du lägger till mods",
-        "loader": "Modstoke har ingen hostad modkatalog än. Installera Loader från Manager först och lägg sedan till mods från deras egna sidor.",
+        "loader": "Modstoke har ingen hostad modkatalog för Sons Of The Forest än. Installera Loader från Manager först och lägg sedan till mods från deras egna sidor.",
         "noLoader": "Modstoke har för närvarande ingen hostad modkatalog och publicerar inget komplett paket med Loader, SDK och Client. Ett saknat paket är en publiceringsbegränsning, inte något som en ominstallation av Manager löser.",
         "elsewhere": "För en mod du fått från annat håll, läs författarens krav och installationsanvisningar för just den versionen. Bekräfta vilken spelversion och vilken Loader som stöds innan du ändrar filer. Anta inte att en mod som skrivits för en annan Loader fungerar med Modstoke.",
         "continue": "Fortsätt med {troubleshooting} om du stöter på ett problem, eller läs {docs}.",
@@ -636,7 +685,7 @@
         "gameTerm": "Spel- eller modbeteende",
         "game": "Spelet startar inte, en mod syns inte eller en värld beter sig oväntat. Kontrollera exakt vilka {link} som gäller innan du ändrar filer.",
         "gameLink": "krav för Loader och mods",
-        "catalog": "Modstoke har ingen hostad modkatalog än. En tom katalog är inget tecken på att dina spelfiler är skadade."
+        "catalog": "Modstoke har ingen hostad modkatalog för Sons Of The Forest än. En tom katalog är inget tecken på att dina spelfiler är skadade."
       },
       "protect": {
         "title": "Skydda sparfiler innan du gör ändringar",
@@ -865,7 +914,7 @@
       "aiYes": "Ja, anges på Nexus",
       "aiNo": "Nej",
       "downloadOnNexus": "Ladda ner på Nexus",
-      "storeNote": "Installation med ett klick från Manager kommer med Modstoke-butiken.",
+      "storeNote": "Den här finns inte i Modstoke-butiken än, så Manager kan inte installera den åt dig.",
       "meta": "{version} · uppdaterad {date} · av OpenACAI",
       "whatsNew": "Nytt i {version}",
       "about": "Om",
@@ -1461,11 +1510,14 @@
             "4": "Långsammaste dagen i ett ekonomisteg",
             "5": "16 dagar totalt, med ett ekonomisteg"
           }
+        },
+        "changelog": {
+          "1.10": "Första publika versionen."
         }
       },
       "interface": {
-        "summary": "Nytt utseende för hela spelet: fält över kartan, nya sidor för lagar, budget, personer och utrikespolitik och en ny titelskärm.",
-        "description": "Interface byter ut fälten runt kartan och sidorna du tillbringar din tid på. Ditt land, datumet och fyra viktiga siffror ligger högst upp. Den som vill träffa dig väntar till vänster, med ett ansikte och tiden som är kvar.\n\nText och ikoner ritas som former, så de är skarpa från 1024x768 till 4K.\n\n- Nya sidor för lagar, budgeten, departementen, utrikespolitik, partier, personer och nyheterna\n- Två länder jämförda sida vid sida\n- En titelskärm med en enda lista och ”Fortsätt” högst upp\n- Den är avstängd tills du slår på den i dess inställningar",
+        "summary": "Nytt utseende för spelet: fält över kartan, nya sidor för lagar, budget, personer och utrikespolitik och en ny titelskärm.",
+        "description": "Interface byter ut fälten runt kartan och sidorna du tillbringar din tid på. Ditt land, datumet och fyra viktiga siffror ligger högst upp. Den som vill träffa dig väntar till vänster, med ett ansikte och tiden som är kvar.\n\nText och ikoner ritas som former, så de är skarpa från 1024x768 till 4K.\n\n- Nya sidor för lagar, budgeten, departementen, utrikespolitik, partier, personer och nyheterna\n- Två länder jämförda sida vid sida\n- En titelskärm med en enda lista och ”Fortsätt” högst upp\n- Gjort för att spela som statschef. I oppositionen eller som företag behåller du spelets eget gränssnitt\n- Telefonen, sparfältet och några sällsynta fönster ser fortfarande ut som i originalet\n- Inget för dig? Stäng av den i dess inställningar så ser spelet ut som förut",
         "media": {
           "compare-countries": {
             "alt": "Mexiko och USA jämförda sida vid sida i det nya gränssnittet",
@@ -1487,6 +1539,9 @@
             "alt": "Trupper listade på militärkartan med de nya orderknapparna",
             "caption": "Order på militärkartan"
           }
+        },
+        "changelog": {
+          "0.14.1": "Första publika versionen."
         }
       },
       "world-data": {
@@ -1495,6 +1550,9 @@
         "fact": {
           "value": "50 länder",
           "label": "hade en befolkning som låg över 10 % fel"
+        },
+        "changelog": {
+          "1.1": "Första publika versionen."
         }
       },
       "vulkan": {
@@ -1514,14 +1572,20 @@
             "2": "Kartan, snabb tid",
             "3": "Långsammaste bildrutan av 100"
           }
+        },
+        "changelog": {
+          "0.10": "Första publika versionen."
         }
       },
       "game-fixes": {
         "summary": "Lagar fel i spelets kod: en världsmarknad som funkar, BNP som slutar hoppa, fabriker som tillverkar något och krig som inte bromsar dagen.",
-        "description": "Game Fixes lagar det som går fel i spelets egen kod. En del av det den fixar:\n\n- BNP hoppar inte längre varannan vecka, och sparfiler repareras när de laddas\n- Världsmarknaden stabiliseras, så att de minsta länderna inte längre får ta varje brist ensamma\n- Nya fabriker, borrhål och gruvor producerar något\n- Företag slutar anställa samma arbetslösa flera gånger om\n- Gränserna är lika långa som i verkligheten, och det är murarna längs dem också\n- Krig mellan andra länder bromsar inte längre ditt spel\n- Texter som ingen har översatt än visas på engelska istället för inte alls",
+        "description": "Game Fixes lagar det som går fel i spelets egen kod. En del av det den fixar:\n\n- BNP hoppar inte längre varannan vecka, och sparfiler repareras när de laddas\n- Om spelet inte kan sparas säger ett meddelande varför, och en krasch under sparandet förstör inte längre din gamla sparfil\n- Världsmarknaden stabiliseras, så att de minsta länderna inte längre får ta varje brist ensamma\n- Nya fabriker, borrhål och gruvor producerar något\n- Företag slutar anställa samma arbetslösa flera gånger om\n- Gränserna är lika långa som i verkligheten, och det är murarna längs dem också\n- Krig mellan andra länder bromsar inte längre ditt spel\n- Texter som ingen har översatt än visas på engelska istället för inte alls",
         "fact": {
-          "value": "34 fixar",
+          "value": "35 fixar",
           "label": "för ekonomin, gränserna, krigen och mer"
+        },
+        "changelog": {
+          "1.18": "Första publika versionen."
         }
       },
       "text-fixes": {
@@ -1530,6 +1594,31 @@
         "fact": {
           "value": "9 språk",
           "label": "med rättade namn och etiketter"
+        },
+        "changelog": {
+          "1.3": "Första publika versionen."
+        }
+      },
+      "skip-intro": {
+        "summary": "Hoppar över videorna i början och går direkt till huvudmenyn.",
+        "description": "Tar bort videorna som spelet börjar med, så att du kommer till huvudmenyn snabbare.\n\nDet är allt den gör.",
+        "fact": {
+          "value": "0 videor",
+          "label": "före huvudmenyn"
+        },
+        "changelog": {
+          "1.1": "Första publika versionen."
+        }
+      },
+      "real-names": {
+        "summary": "Ger spelets personer, partier, företag och ämbeten deras riktiga namn, per den 1 januari 2024.",
+        "description": "Ledare, ministrar, partier och företag har påhittade namn i spelet. Real Names ger 13 800 personer i 220 länder, 1 660 partier och andra grupper och 2 195 företag de namn de hade den 1 januari 2024.\n\nDet fungerar på spelets alla nio språk. Namnen ändras också i sparfiler du redan har, utom dem du själv har gett i redigeraren. Om du tar bort modden senare behåller personerna i de sparfilerna sina riktiga namn. De tillagda partierna kommer bara med ett nytt spel.\n\n- Stats- och regeringschefer, ministrar, partiledare och företagschefer\n- 1 365 partier som spelet saknar och som ställer upp i val\n- Parlament och ämbeten under sina egna namn, till exempel Bundestag eller USA:s finansminister\n- Bara de mest kända parlamentsledamöterna är verkliga. De flesta domare och generaler, och personer som dyker upp efter ett val, har fortfarande påhittade namn\n\nNamnen kommer mest från Wikidata och Wikipedia. Det personerna gör i ditt spel är påhittat.",
+        "fact": {
+          "value": "13 800 personer",
+          "label": "i 220 länder med sina riktiga namn"
+        },
+        "changelog": {
+          "1.0": "Första publika versionen."
         }
       }
     },
@@ -1545,6 +1634,7 @@
     }
   },
   "releaseNotes": {
+    "manager-0-4-0": "Varje spel har nu en egen arbetsyta: Sons of the Forest, ROUNDS, Geo-Political Simulator 5 och dess utgåvor 2026 och 2027. Manager hittar dem via Steam. Geo-Political Simulator 5 har en butik som installerar och uppdaterar Modstoke Loader och dess mods, och bara laddar ner de filer du saknar. Du kan också sortera de här modsen, slå på och av dem, ändra deras inställningar, följa loaderns logg och hitta kraschrapporter. ROUNDS-mods för BepInEx 5 kan läggas till, slås på och av och tas bort. ”No Install” flyttar ett spels loader och mods till en egen mapp och tillbaka, så att spelmappen förblir som Steam installerade den. Från och med den här versionen erbjuder Manager själv sina uppdateringar, och inget uppdateras förrän du säger till. Det finns ingen loader för utgåvorna 2026 och 2027 än.",
     "manager-0-3-0": "Logga in på Nexus Mods via webbläsaren; personliga API-nycklar behövs inte längre. Manager följer Loaderns nya Modstoke-mapp, och dina OpenACAI-mods och inställningar flyttas över vid nästa spelstart. Ny webbläsare för communityservrar med modstoke://-länkar för att gå med, plus verktyg för dedikerade servrar: spelinställningar, behörigheter för personal, en live-konsol och säkrare stopp och omstart. En Loader-konsol för spel och servrar, och Loader-installationer reparerar eller uppgraderar nu bara, aldrig nedgraderar. Välj ett skal i Inställningar: spelets eget utseende, inläst från dina spelfiler, eller den enkla Modstoke-stilen. Snabbare start, en stabilare modkatalog och snävare gränser för vad Manager läser, laddar ner och installerar.",
     "loader-0-4-2-net11-preview": "Körs på Linux-värdar under Wine, så det fungerar nu på hostade dedikerade servrar. Rättar ett startfel på varje Wine-installation. Stöd för hostingpanelen: konsolkommandon med JSON-svar, en live-statusfil, ren sparning och stopp, listor över spelare, sparplatser och mods, en händelseström, kraschrapporter, utskick och tidsmätning per mod. Mods kan ange en beskrivning och lägsta Loader-version. Nya SDK-funktioner för mods: värdkommandon, ägare av inmatningsfokus och menysynlighet. Kommer du från en äldre Modstoke- eller OpenACAI-version? Kör Modstoke Legacy Cleanup 1.1.0 först.",
     "loader-0-4-1-net11-preview": "Rättar att Modstoke Manager 0.3.0 vägrade installera Loader. I övrigt samma som 0.4.0: Loader bor nu i en Modstoke-mapp. Dina mods och inställningar flyttas över från OpenACAI vid första starten, och inget skrivs över. Körs på .NET 11 RC3, som följer med i nedladdningen. Unitys baskodbibliotek laddas nu ner från modstoke.com vid första starten i stället för att ligga i arkivet. Ny Mods-meny i spelet som matchar spelets egna menyer, med rullningslist och mjuk rullning. Moddata som sparats via SDK återställs nu när du laddar en sparfil. Rättade ett fel på dedikerade servrar där gamla överföringsposter i världen kunde blockera varje plockning och lagringsöverföring. Startloggen anger exakt Loader-bygge och varnar om .NET-körmiljön inte stämmer. Kommer du från en äldre Modstoke- eller OpenACAI-version? Kör Modstoke Legacy Cleanup 1.1.0 först; den ingår i den här nedladdningen.",

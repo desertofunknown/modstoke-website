@@ -125,6 +125,19 @@ function details(mod, game, release, i) {
   <p class="aside-note">${i.t('mods.page.storeNote')}</p>`, i);
 }
 
+const bundleLink = (game, i, cls = 'button') => `<a class="${cls}" href="${i.href(gamePath(game))}#download">${i.t('games.bundle.download')}</a>`;
+
+const bundleDetails = (mod, game, release, i) => aside([
+  [i.t('store.game'), gameLink(game, i)],
+  [i.t('mods.label.version'), `<span class="mono">${e(release.version)}</span>`],
+  [i.t('mods.label.status'), i.t('mods.status.preview')],
+  [i.t('mods.label.updated'), e(shortDate(release.publishedUtc, i))],
+  [i.t('mods.label.needs'), `${e(game.name)} ${e(mod.bundle.gameVersion)}`],
+  [i.t('mods.label.madeBy'), 'OpenACAI'],
+  [i.t('mods.label.source'), i.t('mods.page.sourceNotPublic')],
+  [i.t('mods.label.aiAssistance'), i.t('games.bundle.ai')],
+], bundleLink(game, i, 'button button-block'), i);
+
 const upcomingDetails = (mod, game, i) => aside([
   [i.t('store.game'), gameLink(game, i)],
   [i.t('mods.label.status'), i.t('store.inDevelopment')],
@@ -149,13 +162,16 @@ function measured(mod, i) {
     </section>`;
 }
 
-function changesAndInstall(mod, release, i) {
+function changes(mod, release, i) {
   const changelog = own(i, mod, `changelog.${release.version}`);
   return `<section class="prose" id="v${e(release.version)}">
       <h2>${i.t('mods.page.whatsNew', { version: `<span class="mono">${e(release.version)}</span>` })}</h2>
       <ul>${(changelog ? changelog.split('\n') : release.changelog.split('\n').map(e)).map(line => `<li>${line}</li>`).join('')}</ul>
-    </section>
-    <section class="prose">
+    </section>`;
+}
+
+function install(mod, i) {
+  return `<section class="prose">
       <h2>${i.t('mods.page.install')}</h2>
       <ol>
         <li>${i.t('mods.page.installStep1', { loader: `<a href="${i.href('/tools/#loader')}">${i.t('mods.loaderLink')}</a>`, manager: `<a href="${i.href('/tools/#manager')}">${i.t('mods.page.managerLink')}</a>` })}</li>
@@ -165,6 +181,11 @@ function changesAndInstall(mod, release, i) {
       <p>${i.t('mods.page.installNote', { guide: `<a href="${i.href('/guides/sons-of-the-forest-mod-troubleshooting/')}">${i.t('mods.page.troubleshootingGuide')}</a>`, discord: `<a href="${discordUrl}">Discord</a>` })}</p>
     </section>`;
 }
+
+const bundleInstall = (game, i) => `<section class="prose">
+      <h2>${i.t('mods.page.install')}</h2>
+      <p>${i.t('games.bundle.install', { page: `<a href="${i.href(gamePath(game))}#download">${e(game.name)}</a>` })}</p>
+    </section>`;
 
 export function renderModPage(mod, game, present, files, i = translator('en')) {
   const release = mod.status === 'listed' ? latestRelease(mod) : null;
@@ -181,7 +202,7 @@ export function renderModPage(mod, game, present, files, i = translator('en')) {
     <p class="lede">${own(i, mod, 'summary') || e(mod.summary)}</p>
     <p class="mod-head-meta">${meta}</p>
     <div class="actions">
-      ${nexus ? `<a class="button" href="${nexus}">${i.t('mods.page.downloadOnNexus')} ${arrow}</a>` : ''}
+      ${nexus ? `<a class="button" href="${nexus}">${i.t('mods.page.downloadOnNexus')} ${arrow}</a>` : mod.bundle ? bundleLink(game, i) : ''}
       ${release ? `<a class="text-link" href="#v${e(release.version)}">${i.t('mods.page.whatsNew', { version: e(release.version) })}</a>` : `<a class="button" href="${discordUrl}">${i.t('store.follow')} ${arrow}</a>`}
     </div>
   </div>
@@ -196,9 +217,9 @@ export function renderModPage(mod, game, present, files, i = translator('en')) {
       ${description ? renderDescription(description, true) : renderDescription(mod.description)}
     </section>
     ${mod.inTesting ? `<section class="testing"><h2>${i.t('mods.page.inTesting')}</h2><p>${own(i, mod, 'inTesting') || e(mod.inTesting)}</p></section>` : ''}
-    ${release ? changesAndInstall(mod, release, i) : ''}
+    ${release ? changes(mod, release, i) + '\n    ' + (mod.bundle ? bundleInstall(game, i) : install(mod, i)) : ''}
   </div>
-  ${release ? details(mod, game, release, i) : upcomingDetails(mod, game, i)}
+  ${!release ? upcomingDetails(mod, game, i) : mod.bundle ? bundleDetails(mod, game, release, i) : details(mod, game, release, i)}
 </div>
 <p class="wrap legal-line">${i.t('games.notAffiliated', { game: e(game.name), maker: e(game.maker) })}</p>`;
 }

@@ -498,9 +498,9 @@
       "publisher": "openacai",
       "kind": "mod",
       "status": "upcoming",
-      "summary": "A new look for the whole game: bars over the map, new pages for laws, budget, people and foreign policy, and a new title screen.",
-      "brief": "A new look for the whole game, with new pages for laws, budget and foreign policy.",
-      "description": "Interface replaces the bars around the map and the pages you spend your time in. Your country, the date and four key figures sit at the top. Whoever wants to see you waits on the left, with a face and the time that's left.\n\nText and icons are drawn as shapes, so they're sharp from 1024x768 to 4K.\n\n- New pages for laws, the budget, the departments, foreign policy, parties, people and the news\n- Two countries compared side by side\n- A title screen with one list, and Continue at the top\n- It's off until you turn it on in its settings",
+      "summary": "A new look for the game: bars over the map, new pages for laws, budget, people and foreign policy, and a new title screen.",
+      "brief": "A new look for the game, with new pages for laws, budget and foreign policy.",
+      "description": "Interface replaces the bars around the map and the pages you spend your time in. Your country, the date and four key figures sit at the top. Whoever wants to see you waits on the left, with a face and the time that's left.\n\nText and icons are drawn as shapes, so they're sharp from 1024x768 to 4K.\n\n- New pages for laws, the budget, the departments, foreign policy, parties, people and the news\n- Two countries compared side by side\n- A title screen with one list, and Continue at the top\n- It covers playing as head of state. As the opposition or a company you keep the game's own interface\n- The phone, the saving bar and a few rare windows still look like the original\n- Not for you? Turn it off in its settings and the game looks as before",
       "category": "interface",
       "tags": [
         "interface",
@@ -582,6 +582,31 @@
       "releases": []
     },
     {
+      "id": "gps5.real-names",
+      "slug": "gps5.real-names",
+      "game": "gps5",
+      "package": "real_names",
+      "name": "Real Names",
+      "publisher": "openacai",
+      "kind": "mod",
+      "status": "upcoming",
+      "summary": "Gives the game's people, parties, companies and offices their real names, as of 1 January 2024.",
+      "brief": "Real names for the game's people, parties and companies, as of 1 January 2024.",
+      "description": "The leaders, ministers, parties and companies in the game have invented names. Real Names gives 13,800 people in 220 countries, 1,660 parties and other groups and 2,195 companies the names they had on 1 January 2024.\n\nIt works in all nine languages of the game. In saves you already have, the names change too, except those you gave in the editor. If you take the mod out later, the people in those saves keep their real names. The added parties only come with a new game.\n\n- Heads of state and government, ministers, party leaders and company bosses\n- 1,365 parties the game doesn't have, and they stand for election\n- Parliaments and offices under their own names, such as the Bundestag or the Secretary of the Treasury\n- Only the best-known members of parliament are real. Most judges and generals, and people who turn up after an election, still have invented names\n\nThe names come mostly from Wikidata and Wikipedia. What these people do in your game is made up.",
+      "category": "data",
+      "tags": [
+        "names",
+        "people",
+        "parties"
+      ],
+      "fact": {
+        "value": "13,800 people",
+        "label": "in 220 countries under their real names"
+      },
+      "media": [],
+      "releases": []
+    },
+    {
       "id": "gps5.vulkan",
       "slug": "gps5.vulkan",
       "game": "gps5",
@@ -644,7 +669,7 @@
       "status": "upcoming",
       "summary": "Repairs mistakes in the game's code: a world market that works, GDP that stops jumping, factories that make something and wars that don't hold up the day.",
       "brief": "Repairs the world market, GDP that jumps, idle factories and wars that hold up the day.",
-      "description": "Game Fixes repairs what goes wrong in the game's own code. Some of what it fixes:\n\n- GDP no longer jumps every two weeks, and saves are repaired when they load\n- The world market settles, so the smallest countries no longer take every shortage alone\n- New factories, wells and mines produce something\n- Companies stop hiring the same unemployed people several times over\n- Borders are as long as they really are, and so are the walls along them\n- Wars between other countries no longer hold up your game\n- Texts nobody has translated yet show in English instead of nothing",
+      "description": "Game Fixes repairs what goes wrong in the game's own code. Some of what it fixes:\n\n- GDP no longer jumps every two weeks, and saves are repaired when they load\n- If your game can't be saved, a message says why, and a crash while saving no longer destroys your old save\n- The world market settles, so the smallest countries no longer take every shortage alone\n- New factories, wells and mines produce something\n- Companies stop hiring the same unemployed people several times over\n- Borders are as long as they really are, and so are the walls along them\n- Wars between other countries no longer hold up your game\n- Texts nobody has translated yet show in English instead of nothing",
       "category": "fixes",
       "tags": [
         "fixes",
@@ -652,7 +677,7 @@
         "simulation"
       ],
       "fact": {
-        "value": "34 fixes",
+        "value": "35 fixes",
         "label": "to the economy, borders, wars and more"
       },
       "media": [],
@@ -678,6 +703,30 @@
       "fact": {
         "value": "9 languages",
         "label": "with names and labels put right"
+      },
+      "media": [],
+      "releases": []
+    },
+    {
+      "id": "gps5.skip-intro",
+      "slug": "gps5.skip-intro",
+      "game": "gps5",
+      "package": "skip_intro",
+      "name": "Skip Intro",
+      "publisher": "openacai",
+      "kind": "mod",
+      "status": "upcoming",
+      "summary": "Skips the opening videos and goes straight to the main menu.",
+      "brief": "Skips the opening videos and goes straight to the main menu.",
+      "description": "Leaves out the videos the game starts with, so you're in the main menu sooner.\n\nThat's all it does.",
+      "category": "interface",
+      "tags": [
+        "startup",
+        "videos"
+      ],
+      "fact": {
+        "value": "0 videos",
+        "label": "before the main menu"
       },
       "media": [],
       "releases": []

@@ -90,7 +90,7 @@ export function validateReleaseIndex(index) {
   return index;
 }
 
-async function regularFileBelow(root, local) {
+export async function regularFileBelow(root, local) {
   if (!safeRelativePath(local)) fail(`unsafe local artifact path: ${local}`);
   for (const directory of [dirname(root),root]) {
     const info = await lstat(directory);

@@ -9,12 +9,16 @@ import { projectKnowledgeSnapshot } from '../src/project-knowledge-view.mjs';
 import { sitemap, robots } from '../src/seo.mjs';
 import { validateReleaseIndex, verifiedArtifacts, verifyCopiedArtifact, loaderManifest, packageInventoryPath } from './releases.mjs';
 import { validateStoreCatalog, availableMedia, mediaVariants, managerCatalogs } from './store.mjs';
+import { validateBundles, withBundles, editionCatalog, bundleFiles } from './bundles.mjs';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const data = validate(JSON.parse(await readFile(resolve(root, 'data/site.json'), 'utf8')));
 const releaseIndex = validateReleaseIndex(JSON.parse(await readFile(resolve(root, 'data/releases.json'), 'utf8')));
 const projectKnowledge = projectKnowledgeSnapshot(JSON.parse(await readFile(resolve(root, 'data/project-knowledge.json'), 'utf8')), releaseIndex);
 const hostedArtifacts = await verifiedArtifacts(root, releaseIndex);
-const catalog = validateStoreCatalog(JSON.parse(await readFile(resolve(root, 'data/store/catalog.json'), 'utf8')));
+const reviewed = validateStoreCatalog(JSON.parse(await readFile(resolve(root, 'data/store/catalog.json'), 'utf8')));
+const bundles = validateBundles(JSON.parse(await readFile(resolve(root, 'data/bundles.json'), 'utf8')), data.games, reviewed);
+const catalog = withBundles(reviewed, bundles);
+const bundled = await bundleFiles(root, bundles);
 const media = await availableMedia(root, catalog);
 import { renderPages } from '../src/templates.mjs';
 import { languageScript } from '../src/layout.mjs';
@@ -34,7 +38,7 @@ for(const file of ['manager-overview.webp','manager-overview-800.webp','manager-
  catch(error) { if(error.code!=='ENOENT') throw error; }
 }
 const toolShots = mediaVariants('/assets/tools/loader-mods-menu-1600.webp').every(path=>screenshots[path.slice('/assets/'.length)]) ? ['loader-mods-menu'] : [];
-const pages = renderPages(data, assets, {screenshots:Object.keys(screenshots), releaseIndex, projectKnowledge, catalog, media, toolShots});
+const pages = renderPages(data, assets, {screenshots:Object.keys(screenshots), releaseIndex, projectKnowledge, catalog, bundles, media, toolShots});
 // Windows refuses to move a folder while a virus scan still has one of its files open.
 async function move(from, to, tries = 20) {
   try { await rename(from, to); }
@@ -56,7 +60,7 @@ for (const [path,html] of pages) {
 for(const name of ['style.css','app.js','servers.css','servers.js','guides.css','support.js','bans.css','bans.js','lang.js']) await writeFile(resolve(staging,assets[name]),assetBytes[name]);
 await writeFile(resolve(staging,'asset-manifest.json'),JSON.stringify(assets,null,2)+'\n');
 await writeFile(resolve(staging,'release-index.json'),JSON.stringify(releaseIndex,null,2)+'\n');
-for(const [game,list] of Object.entries(managerCatalogs(catalog,media))) { await mkdir(resolve(staging,'store',game),{recursive:true}); await writeFile(resolve(staging,'store',game,'catalog.json'),JSON.stringify(list,null,2)+'\n'); }
+for(const [game,list] of Object.entries({...managerCatalogs(catalog,media),...managerCatalogs(editionCatalog(reviewed,bundles),media)})) { await mkdir(resolve(staging,'store',game),{recursive:true}); await writeFile(resolve(staging,'store',game,'catalog.json'),JSON.stringify(list,null,2)+'\n'); }
 await mkdir(resolve(staging,'community'),{recursive:true});
 await writeFile(resolve(staging,'community/knowledge.json'),JSON.stringify(projectKnowledge,null,2)+'\n');
 await copyFile(resolve(root,'src/favicon.svg'),resolve(staging,'favicon.svg'));
@@ -67,7 +71,7 @@ for(const [file,bytes] of Object.entries(screenshots)) { await mkdir(dirname(res
 for(const path of media) for(const variant of mediaVariants(path)) { const target=resolve(staging,variant.slice(1)); await mkdir(dirname(target),{recursive:true}); await copyFile(resolve(root,'src',variant.slice(1)),target); }
 await mkdir(resolve(staging,'fonts'),{recursive:true});
 for(const file of await readdir(resolve(root,'src/fonts'))) if(/\.woff2$|^LICENSE\.txt$/.test(file)) await copyFile(resolve(root,'src/fonts',file),resolve(staging,'fonts',file));
-for (const {metadata,source} of hostedArtifacts) {
+for (const {metadata,source} of [...hostedArtifacts, ...bundled]) {
  const target=resolve(staging,'.'+metadata.sitePath);
  await mkdir(dirname(target),{recursive:true});
  await copyFile(source,target);
@@ -103,5 +107,5 @@ catch (error) {
   if (movedPrevious) await move(previous, resolve(root, 'dist'));
   throw error;
 }
-console.log(`Built ${pages.length} pages and ${hostedArtifacts.length} verified release artifacts from a fresh allowlisted staging tree. Previous output preserved outside dist.`);
+console.log(`Built ${pages.length} pages and ${hostedArtifacts.length + bundled.length} verified release artifacts from a fresh allowlisted staging tree. Previous output preserved outside dist.`);
 } finally { await rmdir(lock); }
