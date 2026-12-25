@@ -2,7 +2,7 @@
 
 Modstoke 收集什么、为什么收集、保留多久，以及您可以要求我们如何处理这些信息。
 
-Effective 17 December 2026
+Effective 24 December 2026
 
 ## 我们是谁，以及本政策涵盖什么 {#scope}
 
@@ -79,7 +79,7 @@ Modstoke 由 OpenACAI Inc（“OpenACAI”、“我们”）运营，这是一�
 
 ## 模组与工具 {#tools}
 
-Modstoke Manager 和 Loader 会从 modstoke.com 获取发布信息、目录和下载内容；当您使用这些商店时，也会从 Nexus Mods 或 sotf-mods.com 获取。与任何下载一样，这些请求会带有您的 IP 地址。如果您在 Manager 中登录 Nexus Mods，那是您与 Nexus 之间的事。
+Modstoke Manager 和 Loader 会从 modstoke.com 和 files.modstoke.com 获取发布信息、目录、更新和下载内容；当您使用这些商店时，也会从 Nexus Mods 或 sotf-mods.com 获取。Manager 的部分下载内容（例如其他作者的工具）来自 GitHub。与任何下载一样，这些请求会带有您的 IP 地址。如果您在 Manager 中登录 Nexus Mods，那是您与 Nexus 之间的事。
 
 ## 捐赠与付款 {#payments}
 
@@ -113,7 +113,7 @@ Modstoke Manager 和 Loader 会从 modstoke.com 获取发布信息、目录和�
 
 我们不出售个人信息。我们仅在以下情况下共享：
 
-- 与帮助我们运行 Modstoke 的服务共享，且仅为该目的：Cloudflare（传送、保护和访问计数）、InterServer（我们的机器所在的位于新泽西州的数据中心）、PayPal（付款）、Discord 和 Steam（登录和关联），以及在您使用其商店时的 Nexus Mods 和 sotf-mods.com；
+- 与帮助我们运行 Modstoke 的服务共享，且仅为该目的：Cloudflare（传送、保护、访问计数以及存放我们的模组下载文件）、Google（保存我们备份的一份副本，事先已用 Google 没有的密钥加密）、PayPal（付款）、Discord 和 Steam（登录和关联）、在您使用其商店时的 Nexus Mods 和 sotf-mods.com，以及 GitHub（当下载内容来自那里时）；
 - 与服务器的所有者和管理人员共享，涉及该服务器上的玩家和活动；
 - 在法律要求时，或为保护某人的安全或我们的权利所必需时；
 - 与接管 Modstoke 的组织共享，并适用同一份政策。
@@ -131,7 +131,8 @@ Modstoke Manager 和 Loader 会从 modstoke.com 获取发布信息、目录和�
 | 管理记录、白名单和管理人员备注 | 直到服务器的管理人员将其删除 |
 | 托管服务器保存的关于其玩家的一切 | 服务器被删除时删除 |
 | 服务器的活动日志 | 365 天 |
-| 备份 | 3 天、7 天或 30 天，视套餐而定 |
+| 托管服务器的备份 | 3 天、7 天或 30 天，视套餐而定 |
+| 我们自己对整个服务的加密备份 | 直到被更新的备份取代 |
 | 服务器上的回收站 | 7 天 |
 | 服务器终止后的服务器文件 | 14 天，然后删除 |
 | 服务器被删除后的试用世界 | 30 天 |
@@ -157,7 +158,7 @@ Modstoke Manager 和 Loader 会从 modstoke.com 获取发布信息、目录和�
 
 ## 保存在哪里 {#where}
 
-我们的机器位于美国的新泽西州，您的信息在那里处理。如果您从其他国家使用 Modstoke，您的信息会传送到美国。
+您的信息保存在我们位于美国的自有机器上，并在那里处理。2026 年 12 月 23 日之前，使用的是我们向 InterServer 租用的、位于新泽西州的机器。如果您从其他国家使用 Modstoke，您的信息会传送到美国。
 
 ## 儿童 {#children}
 

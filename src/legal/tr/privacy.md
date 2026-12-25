@@ -2,7 +2,7 @@
 
 Modstoke'un neleri topladığı, neden topladığı, ne kadar süre sakladığımız ve bunlarla ilgili bizden neler isteyebileceğiniz.
 
-Effective 17 December 2026
+Effective 24 December 2026
 
 ## Biz kimiz ve bu politika neleri kapsar {#scope}
 
@@ -79,7 +79,7 @@ Masaüstündeki yardımcı Ember, kendi makinemizde çalışan bir model kullana
 
 ## Modlar ve araçlar {#tools}
 
-Modstoke Manager ve Loader, sürüm bilgilerini, katalogları ve indirmeleri modstoke.com'dan ve bu mağazaları kullandığınızda Nexus Mods veya sotf-mods.com'dan alır. Bu istekler, her indirme gibi IP adresinizi taşır. Manager'da Nexus Mods'a giriş yaparsanız, bu sizinle Nexus arasındadır.
+Modstoke Manager ve Loader, sürüm bilgilerini, katalogları, güncellemeleri ve indirmeleri modstoke.com ile files.modstoke.com'dan ve bu mağazaları kullandığınızda Nexus Mods veya sotf-mods.com'dan alır. Manager'ın bazı indirmeleri, örneğin başka geliştiricilerin araçları, GitHub'dan gelir. Bu istekler, her indirme gibi IP adresinizi taşır. Manager'da Nexus Mods'a giriş yaparsanız, bu sizinle Nexus arasındadır.
 
 ## Bağışlar ve ödemeler {#payments}
 
@@ -113,7 +113,7 @@ Kanunun bir hukuki dayanak istediği durumlarda dayanaklarımız şunlardır: si
 
 Kişisel bilgileri satmayız. Yalnızca şunlarla paylaşırız:
 
-- Modstoke'u işletmemize yardımcı olan hizmetlerle, bu amaç için: Cloudflare (iletim, koruma ve ziyaret sayıları), InterServer (makinemizin bulunduğu New Jersey'deki veri merkezi), PayPal (ödemeler), Discord ve Steam (giriş ve bağlama) ve Nexus Mods ile sotf-mods.com (mağazalarını kullandığınızda);
+- Modstoke'u işletmemize yardımcı olan hizmetlerle, bu amaç için: Cloudflare (iletim, koruma, ziyaret sayıları ve mod indirmelerimizin depolanması), Google (yedeklerimizin, önceden Google'da olmayan bir anahtarla şifrelenmiş bir kopyasının saklanması), PayPal (ödemeler), Discord ve Steam (giriş ve bağlama), Nexus Mods ile sotf-mods.com (mağazalarını kullandığınızda) ve GitHub (bir indirme oradan geldiğinde);
 - bir sunucunun sahibi ve görevlileriyle, o sunucudaki oyuncular ve etkinlik için;
 - kanun gerektirdiğinde veya birinin güvenliğini ya da haklarımızı korumak için gerektiğinde;
 - Modstoke'u devralan bir kuruluşla, aynı bu politika kapsamında.
@@ -131,7 +131,8 @@ Kişisel bilgileri satmayız. Yalnızca şunlarla paylaşırız:
 | Moderasyon kayıtları, beyaz liste ve görevli notları | Sunucunun görevlileri kaldırana kadar |
 | Barındırılan bir sunucunun oyuncuları hakkında tuttuğu her şey | Sunucu silindiğinde silinir |
 | Bir sunucunun etkinlik günlüğü | 365 gün |
-| Yedekler | Plana göre 3, 7 veya 30 gün |
+| Barındırılan bir sunucunun yedekleri | Plana göre 3, 7 veya 30 gün |
+| Tüm hizmete ait kendi şifreli yedeklerimiz | Yerlerini yenileri alana kadar |
 | Bir sunucudaki Çöp Kutusu | 7 gün |
 | Bir sunucunun sona erdikten sonraki dosyaları | 14 gün, sonra silinir |
 | Bir denemenin dünyası, sunucu silindikten sonra | 30 gün |
@@ -157,7 +158,7 @@ legal@openacai.com adresine e-posta gönderin veya [Discord'umuzda](https://disc
 
 ## Nerede saklanır {#where}
 
-Makinemiz New Jersey'de, Amerika Birleşik Devletleri'ndedir ve bilgileriniz orada işlenir. Modstoke'u başka bir ülkeden kullanırsanız bilgileriniz Amerika Birleşik Devletleri'ne gelir.
+Bilgileriniz Amerika Birleşik Devletleri'nde, bize ait bir makinede tutulur ve orada işlenir. 23 Aralık 2026'ya kadar bu, InterServer'dan kiraladığımız, New Jersey'deki bir makineydi. Modstoke'u başka bir ülkeden kullanırsanız bilgileriniz Amerika Birleşik Devletleri'ne gelir.
 
 ## Çocuklar {#children}
 

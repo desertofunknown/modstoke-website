@@ -2,7 +2,7 @@
 
 What Modstoke keeps when a server reports cheating, when a moderator bans an account across the network, and when you appeal.
 
-Effective 17 December 2026
+Effective 24 December 2026
 
 ## Who is responsible {#who}
 
@@ -72,7 +72,7 @@ Depending on where you live, you may also complain to your data protection autho
 
 ## Where it's kept {#where}
 
-On our machine in New Jersey, United States.
+On a machine of our own in the United States.
 
 ## Young players {#minors}
 

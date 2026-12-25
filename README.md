@@ -39,10 +39,11 @@ The build writes `dist/`. Serve that directory through a web server rather than 
 - `src/guides-view.mjs`, `src/guides.css`: install and troubleshooting guides
 - `src/servers-view.mjs`, `src/servers.js`: the community server directory, read from `/api/community/v1`
 - `src/app-policies-view.mjs`: the `/apps/` privacy and terms pages
-- `src/bans-view.mjs`, `src/bans.js`, `src/bans.css`: network bans for players. `/bans/` explains them; `/bans/mine/` and `/bans/appeal/#b_…` show a player their own from `/api/bans/v1` after Steam sign-in. Unlisted until the text is approved (`UNLISTED` in `src/seo.mjs`)
+- `src/bans-view.mjs`, `src/bans.js`, `src/bans.css`: network bans for players. `/bans/` explains them; `/bans/mine/` and `/bans/appeal/#b_…` show a player their own from `/api/bans/v1` after Steam sign-in
 - `src/project-knowledge-view.mjs`, `data/project-knowledge.json`: dated project facts, published at `/community/knowledge.json` for Sentinel
 - `src/seo.mjs`: sitemap, robots and page metadata
 - `src/i18n.mjs`, `src/lang/`: the site's text in the game's sixteen languages (see below)
+- `src/legal/`: the terms, the privacy policy and the bans privacy notice. Terms that a newer version replaces stay in `terms-<their date>.md`
 - `src/legal/<code>/`: translations of the terms, the privacy policy and the bans privacy notice, shown under a note that the English applies
 - `data/store/catalog.json`: the mods of every game, in the store catalog format shared with the Manager
 - `data/site.json`: brand, and the games in the order they're shown

@@ -2,7 +2,7 @@
 
 Mitä Modstoke kerää, miksi, kuinka kauan säilytämme sitä ja mitä voit pyytää meitä tekemään sillä.
 
-Effective 17 December 2026
+Effective 24 December 2026
 
 ## Keitä me olemme ja mitä tämä kattaa {#scope}
 
@@ -79,7 +79,7 @@ Ember, työpöydän apulainen, vastaa käyttäen mallia, joka toimii omalla kone
 
 ## Modit ja työkalut {#tools}
 
-Modstoke Manager ja Loader hakevat julkaisutietoja, luetteloita ja latauksia osoitteesta modstoke.com sekä Nexus Modsista tai sotf-mods.comista, kun käytät niitä kauppoja. Nämä pyynnöt sisältävät IP-osoitteesi, kuten mikä tahansa lataus. Jos kirjaudut Nexus Modsiin Managerissa, se on sinun ja Nexuksen välinen asia.
+Modstoke Manager ja Loader hakevat julkaisutietoja, luetteloita, päivityksiä ja latauksia osoitteista modstoke.com ja files.modstoke.com sekä Nexus Modsista tai sotf-mods.comista, kun käytät niitä kauppoja. Osa Managerin latauksista, kuten muiden tekijöiden työkalut, tulee GitHubista. Nämä pyynnöt sisältävät IP-osoitteesi, kuten mikä tahansa lataus. Jos kirjaudut Nexus Modsiin Managerissa, se on sinun ja Nexuksen välinen asia.
 
 ## Lahjoitukset ja maksut {#payments}
 
@@ -113,7 +113,7 @@ Missä laki edellyttää oikeusperustetta, meidän perusteemme ovat: sopimuksemm
 
 Emme myy henkilötietoja. Jaamme niitä vain:
 
-- Modstoken pyörittämisessä auttavien palveluiden kanssa tätä tarkoitusta varten: Cloudflare (toimitus, suojaus ja kävijäluvut), InterServer (New Jerseyssä sijaitseva konesali, jossa koneemme on), PayPal (maksut), Discord ja Steam (kirjautuminen ja linkitys) sekä Nexus Mods ja sotf-mods.com (kun käytät niiden kauppoja);
+- Modstoken pyörittämisessä auttavien palveluiden kanssa tätä tarkoitusta varten: Cloudflare (toimitus, suojaus, kävijäluvut ja ladattavien modiemme säilytys), Google (varmuuskopioidemme kopion säilytys, etukäteen salattuna avaimella, jota Googlella ei ole), PayPal (maksut), Discord ja Steam (kirjautuminen ja linkitys), Nexus Mods ja sotf-mods.com (kun käytät niiden kauppoja) sekä GitHub (kun lataus tulee sieltä);
 - palvelimen omistajan ja henkilökunnan kanssa, kyseisen palvelimen pelaajista ja toiminnasta;
 - kun laki sitä edellyttää tai kun se on tarpeen jonkun turvallisuuden tai oikeuksiemme suojaamiseksi;
 - Modstoken haltuunsa ottavan organisaation kanssa tämän saman selosteen mukaisesti.
@@ -131,7 +131,8 @@ Emme myy henkilötietoja. Jaamme niitä vain:
 | Moderointitiedot, sallittujen lista ja henkilökunnan muistiinpanot | Kunnes palvelimen henkilökunta poistaa ne |
 | Kaikki, mitä isännöity palvelin säilyttää pelaajistaan | Poistetaan, kun palvelin poistetaan |
 | Palvelimen toimintaloki | 365 päivää |
-| Varmuuskopiot | 3, 7 tai 30 päivää paketin mukaan |
+| Isännöidyn palvelimen varmuuskopiot | 3, 7 tai 30 päivää paketin mukaan |
+| Omat salatut varmuuskopiomme koko palvelusta | Kunnes uudemmat korvaavat ne |
 | Palvelimen roskakori | 7 päivää |
 | Palvelimen tiedostot sen päätyttyä | 14 päivää, sitten ne poistetaan |
 | Kokeilun maailma palvelimen poistamisen jälkeen | 30 päivää |
@@ -157,7 +158,7 @@ Lähetä sähköpostia osoitteeseen legal@openacai.com tai kysy [Discordissamme]
 
 ## Missä tietoja säilytetään {#where}
 
-Koneemme sijaitsee New Jerseyssä Yhdysvalloissa, ja tietojasi käsitellään siellä. Jos käytät Modstokea toisesta maasta, tietosi siirtyvät Yhdysvaltoihin.
+Tietojasi säilytetään omalla koneellamme Yhdysvalloissa ja käsitellään siellä. 23. joulukuuta 2026 asti kone oli InterServeriltä vuokrattu ja sijaitsi New Jerseyssä. Jos käytät Modstokea toisesta maasta, tietosi siirtyvät Yhdysvaltoihin.
 
 ## Lapset {#children}
 

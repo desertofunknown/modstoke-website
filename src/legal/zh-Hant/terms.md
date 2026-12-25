@@ -2,7 +2,7 @@
 
 使用 modstoke.com、我們的模組與工具、我們的 Discord 社群，以及 Modstoke 伺服器代管服務所適用的規則。
 
-Effective 12 November 2026
+Effective 10 January 2027
 
 ## 我們是誰，以及本條款涵蓋的範圍 {#scope}
 
@@ -11,7 +11,7 @@ Modstoke 由 OpenACAI Inc（以下稱「OpenACAI」或「我們」）營運。Op
 本條款涵蓋：
 
 - 本網站 modstoke.com；
-- 我們發布的模組與工具，例如 Modstoke Manager、Loader 與 SDK，以及我們自己的模組；
+- 我們為任何遊戲發布的模組與工具，例如 Modstoke Manager、我們的各個 Loader 與 SDK，以及我們自己的模組；
 - 您的 Modstoke 帳號，以及 panel.modstoke.com 上的代管面板；
 - 您向我們租用或以試用方式執行的遊戲伺服器；
 - 透過本網站進行的捐款。
@@ -33,8 +33,8 @@ Modstoke 由 OpenACAI Inc（以下稱「OpenACAI」或「我們」）營運。Op
 我們的模組與工具均為免費。每個下載項目都附有其自己的授權條款，該軟體以該授權條款為準。就軟體本身而言，若授權條款與本條款不一致，以授權條款為準。
 
 - 模組會改變遊戲的執行方式。模組可能毀損存檔、彼此衝突，或在遊戲更新後無法使用。請備份您的存檔，並自行承擔使用模組的風險。
-- 您須自行擁有合法的 Sons of the Forest 遊戲副本，且在遊玩時仍受 Endnight 與 Steam 條款的拘束。
-- 來自其他地方的模組，例如 Nexus Mods 或 sotf-mods.com，屬於其作者所有。這些模組並非我們所撰寫，透過我們的工具列出或安裝某個模組，並不代表我們保證它安全或能正常運作。
+- 您須自行擁有模組所對應遊戲的合法副本，且在遊玩時仍受該遊戲開發商與 Steam 條款的拘束。開發商分別為：Sons of the Forest 為 Endnight Games，ROUNDS 為 Landfall，Geo-Political Simulator 5 為 Eversim。
+- 來自其他地方的模組，例如 Nexus Mods 或 sotf-mods.com，屬於其作者所有。這些模組並非我們所撰寫，透過我們的工具列出或安裝某個模組，並不代表我們保證它安全或能正常運作。Manager 為您取得的他人軟體亦同，例如用於 ROUNDS 的 BepInEx，它來自其作者的 GitHub 頁面，並適用其自身的授權條款。
 - 執行 Modstoke Admin 的伺服器可以封鎖某些操作，其管理人員可以對玩家禁言、關押、踢除或封鎖。這些決定屬於該伺服器自己的決定。
 
 ## 社群規則 {#rules}
@@ -44,7 +44,7 @@ Modstoke 由 OpenACAI Inc（以下稱「OpenACAI」或「我們」）營運。Op
 - 騷擾、威脅或貶低他人，或張貼涉及未成年人的仇恨內容或色情內容；
 - 分享任何違法的內容，或您無權分享的任何內容；
 - 上傳或散布惡意軟體，或試圖入侵、使超載或探測我們或任何其他人的系統；
-- 製作或分享用來對付他人伺服器的作弊程式；
+- 製作或分享用於他人伺服器，或用來對付未同意之玩家的作弊程式；
 - 冒充他人，或規避封鎖、限制或安全措施；
 - 發送垃圾訊息、大量爬取本網站，或販售我們免費提供給您的東西的使用權。
 
@@ -124,7 +124,7 @@ OpenACAI 是一個 501(c)(3) 非營利組織。您為代管方案所支付、不
 
 Modstoke 的名稱、標誌與網站屬於 OpenACAI 所有。我們的軟體依其附帶的授權條款提供。面板建立在 Pelican 之上，Pelican 是依 AGPL 授權的開放原始碼軟體，我們以相同的授權條款發布我們的面板外掛程式。
 
-Sons of the Forest 及其中的一切屬於 Endnight Games 所有。Steam 屬於 Valve 所有。Modstoke 與這兩者均無關聯，也未獲得它們的背書。
+Sons of the Forest 屬於 Endnight Games 所有，ROUNDS 屬於 Landfall 所有，Geo-Political Simulator 5 屬於 Eversim 所有，包括其中的一切。Steam 屬於 Valve 所有。Modstoke 與它們均無關聯，也未獲得它們的背書。
 
 ### 著作權侵權通知 {#copyright}
 
@@ -132,13 +132,13 @@ Sons of the Forest 及其中的一切屬於 Endnight Games 所有。Steam 屬於
 
 ## 我們所依賴的其他服務 {#third-parties}
 
-Modstoke 與一些並非由我們營運的服務搭配運作，其中包括 Discord、Steam、PayPal、Nexus Mods、sotf-mods.com 與 Cloudflare。您使用這些服務時，適用它們自己的條款，對於它們的作為或它們的服務中斷，我們概不負責。
+Modstoke 與一些並非由我們營運的服務搭配運作，其中包括 Discord、Steam、PayPal、Nexus Mods、sotf-mods.com、GitHub 與 Cloudflare。您使用這些服務時，適用它們自己的條款，對於它們的作為或它們的服務中斷，我們概不負責。
 
 ## 我們仍在建置的項目 {#planned}
 
 我們已公開表示，我們計畫推出付費方案與計費、支援更多玩家與語音的更大方案、模組、佈景主題與應用程式的商店、備份至您自己的雲端儲存空間、每個伺服器各自的 Discord 頻道，以及其他遊戲的代管。
 
-在其中任何一項上線之前，本條款中的任何內容都不是對它的承諾。當其中一項推出時，本條款即涵蓋之，以及您啟用它時我們向您顯示的任何額外內容。若將來在商店中販售任何東西，其價格與條款會在您購買前顯示。在推出會改變您所同意內容的功能之前，我們會先更新本頁面。
+網站上標為開發中的模組亦同：它們可能會改變、需要更長時間，或永遠不會推出。在任何內容上線之前，本條款中的任何內容都不是對它的承諾。當其中一項推出時，本條款即涵蓋之，以及您啟用它時我們向您顯示的任何額外內容。若將來在商店中販售任何東西，其價格與條款會在您購買前顯示。在推出會改變您所同意內容的功能之前，我們會先更新本頁面。
 
 ## 不提供擔保 {#warranty}
 

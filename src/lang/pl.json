@@ -325,8 +325,8 @@
         "body": "Twój serwer dostaje własne kanały ogłoszeń i rozmów, a twoja ekipa alerty moderacyjne."
       },
       "coast": {
-        "title": "Blisko Wschodniego Wybrzeża.",
-        "body": "Hostowany w New Jersey na łączu 1 Gbps."
+        "title": "Na naszej własnej maszynie.",
+        "body": "Sami prowadzimy serwer, w Stanach Zjednoczonych."
       }
     },
     "how": {
@@ -428,7 +428,7 @@
     },
     "where": {
       "title": "Na co idą pieniądze",
-      "body": "Najpierw serwer. Jedna maszyna w New Jersey obsługuje tę stronę, Sentinela (naszego bota na Discordzie) z jego lokalną AI oraz serwery gier, które hostujemy. Wszystko ponad to idzie na resztę GAMHON.",
+      "body": "Najpierw serwer. Jedna nasza własna maszyna obsługuje tę stronę, Sentinela (naszego bota na Discordzie) z jego lokalną AI oraz serwery gier, które hostujemy. Wszystko ponad to idzie na resztę GAMHON.",
       "ask": "Pytania? Zapytaj na Discordzie"
     }
   },
@@ -699,7 +699,6 @@
     "eyebrow": "APLIKACJE MODSTOKE DLA DISCORDA",
     "onThisPage": "Na tej stronie",
     "effective": "Obowiązuje od {date}",
-    "effectiveDate": "19 października 2026",
     "contactPage": "strona kontaktowa OpenACAI",
     "index": {
       "title": "Aplikacje Modstoke dla Discorda",
@@ -758,7 +757,7 @@
       },
       "hosting": {
         "heading": "Hosting i inne usługi",
-        "vps": "Boty działają na VPS-ie hostowanym przez InterServer. Lokalna konfiguracja JSON, preferencje i zapisy spraw Sentinela są szyfrowane AES-256-GCM, a klucz jest przechowywany osobno w chronionych poświadczeniach systemu. Tymczasowe media Radia używają prywatnego katalogu uruchomieniowego w pamięci. Swap jest wyłączony dla obu usług botów i usługi modelu lokalnego. Dzienniki operacyjne też są prowadzone w ramach działania usługi. Krótkie okresy przechowywania powyżej opisują określone zapisy botów, a nie każdy dziennik operacyjny ani każdą wiadomość na Discordzie.",
+        "vps": "Boty działają na naszym własnym serwerze w Stanach Zjednoczonych. Lokalna konfiguracja JSON, preferencje i zapisy spraw Sentinela są szyfrowane AES-256-GCM, a klucz jest przechowywany osobno w chronionych poświadczeniach systemu. Tymczasowe media Radia używają prywatnego katalogu uruchomieniowego w pamięci. Swap jest wyłączony dla obu usług botów i usługi modelu lokalnego. Dzienniki operacyjne też są prowadzone w ramach działania usługi. Krótkie okresy przechowywania powyżej opisują określone zapisy botów, a nie każdy dziennik operacyjny ani każdą wiadomość na Discordzie.",
         "discord": "Discord niezależnie przetwarza i przechowuje wiadomości, posty, interakcje i inne informacje platformy zgodnie z własnymi zasadami i ustawieniami serwera. Dostawcy mediów także przetwarzają żądania zgodnie z własnymi zasadami. Usunięcie lokalnego zapisu bota nie usuwa kopii przechowywanych przez Discorda ani tych dostawców."
       },
       "removal": {
@@ -1156,7 +1155,11 @@
     "onThisPage": "Na tej stronie",
     "translationNote": "To tłumaczenie dla wygody. Obowiązuje angielska wersja tego dokumentu.",
     "untranslated": "Ten dokument nie został jeszcze przetłumaczony, więc jest pokazany po angielsku.",
-    "draft": "Projekt. Jeszcze nie obowiązuje."
+    "draft": "Projekt. Jeszcze nie obowiązuje.",
+    "until": "Ten regulamin wchodzi w życie {date}. Do tego czasu obowiązuje {earlier}.",
+    "earlierLink": "regulamin z {date}",
+    "replaced": "Ten regulamin obowiązuje, dopóki {date} nie wejdzie w życie {terms}.",
+    "newLink": "nowy regulamin"
   },
   "client": {
     "app": {

@@ -325,8 +325,8 @@
         "body": "Tvůj server dostane vlastní kanály pro oznámení a chat a tvůj tým upozornění na moderaci."
       },
       "coast": {
-        "title": "Blízko východnímu pobřeží.",
-        "body": "Hostováno v New Jersey na lince 1 Gbps."
+        "title": "Na našem vlastním stroji.",
+        "body": "Server provozujeme sami, ve Spojených státech."
       }
     },
     "how": {
@@ -428,7 +428,7 @@
     },
     "where": {
       "title": "Kam jdou peníze",
-      "body": "Na prvním místě je server. Jeden stroj v New Jersey provozuje tento web, Sentinela (našeho bota na Discordu) s jeho lokální AI a herní servery, které hostujeme. Cokoli navíc jde na zbytek GAMHON.",
+      "body": "Na prvním místě je server. Jeden náš vlastní stroj provozuje tento web, Sentinela (našeho bota na Discordu) s jeho lokální AI a herní servery, které hostujeme. Cokoli navíc jde na zbytek GAMHON.",
       "ask": "Otázky? Zeptej se na Discordu"
     }
   },
@@ -699,7 +699,6 @@
     "eyebrow": "APLIKACE MODSTOKE PRO DISCORD",
     "onThisPage": "Na této stránce",
     "effective": "Platí od {date}",
-    "effectiveDate": "19. října 2026",
     "contactPage": "kontaktní stránka OpenACAI",
     "index": {
       "title": "Aplikace Modstoke pro Discord",
@@ -758,7 +757,7 @@
       },
       "hosting": {
         "heading": "Hosting a další služby",
-        "vps": "Boti běží na VPS hostovaném u InterServeru. Lokální konfigurace JSON, předvolby a záznamy případů Sentinela jsou šifrované pomocí AES-256-GCM a klíč je držený odděleně v chráněných systémových přihlašovacích údajích. Dočasná média Radia používají soukromý běhový adresář v paměti. Swap je vypnutý pro obě služby botů i pro službu lokálního modelu. Provozní logy se vedou také jako součást provozu služby. Krátké doby uchovávání výše popisují určené záznamy botů, ne každý provozní log ani každou zprávu na Discordu.",
+        "vps": "Boti běží na našem vlastním serveru ve Spojených státech. Lokální konfigurace JSON, předvolby a záznamy případů Sentinela jsou šifrované pomocí AES-256-GCM a klíč je držený odděleně v chráněných systémových přihlašovacích údajích. Dočasná média Radia používají soukromý běhový adresář v paměti. Swap je vypnutý pro obě služby botů i pro službu lokálního modelu. Provozní logy se vedou také jako součást provozu služby. Krátké doby uchovávání výše popisují určené záznamy botů, ne každý provozní log ani každou zprávu na Discordu.",
         "discord": "Discord nezávisle zpracovává a uchovává zprávy, příspěvky, interakce a další informace platformy podle svých vlastních zásad a nastavení serveru. Poskytovatelé médií také zpracovávají požadavky podle svých vlastních zásad. Smazání lokálního záznamu bota neodstraní kopie, které drží Discord nebo tito poskytovatelé."
       },
       "removal": {
@@ -1156,7 +1155,11 @@
     "onThisPage": "Na této stránce",
     "translationNote": "Toto je překlad pro tvoje pohodlí. Platí anglická verze tohoto dokumentu.",
     "untranslated": "Tento dokument zatím nebyl přeložen, proto je zobrazen anglicky.",
-    "draft": "Návrh. Zatím není účinný."
+    "draft": "Návrh. Zatím není účinný.",
+    "until": "Tyto podmínky začnou platit {date}. Do té doby platí {earlier}.",
+    "earlierLink": "podmínky z {date}",
+    "replaced": "Tyto podmínky platí, dokud {date} nezačnou platit {terms}.",
+    "newLink": "nové podmínky"
   },
   "client": {
     "app": {

@@ -321,8 +321,8 @@
         "body": "Palvelimesi saa omat tiedotus- ja keskustelukanavat, ja henkilökuntasi saa moderointihälytykset."
       },
       "coast": {
-        "title": "Lähellä itärannikkoa.",
-        "body": "Isännöity New Jerseyssä 1 Gbit/s -yhteydellä."
+        "title": "Omalla koneellamme.",
+        "body": "Pyöritämme palvelinta itse Yhdysvalloissa."
       }
     },
     "how": {
@@ -424,7 +424,7 @@
     },
     "where": {
       "title": "Mihin raha menee",
-      "body": "Palvelin tulee ensin. Yksi kone New Jerseyssä ajaa tätä sivustoa, Sentinelia (Discord-bottiamme) ja sen paikallista tekoälyä sekä isännöimiämme pelipalvelimia. Kaikki sen ylittävä menee muuhun GAMHON-toimintaan.",
+      "body": "Palvelin tulee ensin. Yksi oma koneemme ajaa tätä sivustoa, Sentinelia (Discord-bottiamme) ja sen paikallista tekoälyä sekä isännöimiämme pelipalvelimia. Kaikki sen ylittävä menee muuhun GAMHON-toimintaan.",
       "ask": "Kysyttävää? Kysy Discordissa"
     }
   },
@@ -695,7 +695,6 @@
     "eyebrow": "MODSTOKEN DISCORD-SOVELLUKSET",
     "onThisPage": "Tällä sivulla",
     "effective": "Voimassa {date} alkaen",
-    "effectiveDate": "19. lokakuuta 2026",
     "contactPage": "OpenACAI:n yhteystietosivu",
     "index": {
       "title": "Modstoken Discord-sovellukset",
@@ -754,7 +753,7 @@
       },
       "hosting": {
         "heading": "Hosting ja muut palvelut",
-        "vps": "Botit toimivat InterServerin isännöimällä VPS:llä. Sentinelin paikallinen JSON-määritys, asetukset ja tapaustiedot salataan AES-256-GCM:llä, ja avain säilytetään erikseen suojattujen järjestelmätunnistetietojen kautta. Radion tilapäinen media käyttää yksityistä, muistipohjaista ajohakemistoa. Swap on poistettu käytöstä molemmilta bottipalveluilta ja paikalliselta mallipalvelulta. Käyttölokeja säilytetään myös osana palvelun ylläpitoa. Edellä mainitut lyhyet säilytysajat koskevat määritettyjä bottitietoja, eivät kaikkia käyttölokeja tai Discord-viestejä.",
+        "vps": "Botit toimivat omalla palvelimellamme Yhdysvalloissa. Sentinelin paikallinen JSON-määritys, asetukset ja tapaustiedot salataan AES-256-GCM:llä, ja avain säilytetään erikseen suojattujen järjestelmätunnistetietojen kautta. Radion tilapäinen media käyttää yksityistä, muistipohjaista ajohakemistoa. Swap on poistettu käytöstä molemmilta bottipalveluilta ja paikalliselta mallipalvelulta. Käyttölokeja säilytetään myös osana palvelun ylläpitoa. Edellä mainitut lyhyet säilytysajat koskevat määritettyjä bottitietoja, eivät kaikkia käyttölokeja tai Discord-viestejä.",
         "discord": "Discord käsittelee ja säilyttää viestejä, julkaisuja, vuorovaikutuksia ja muita alustan tietoja itsenäisesti omien käytäntöjensä ja palvelinasetusten mukaan. Mediapalveluntarjoajat käsittelevät pyyntöjä myös omien käytäntöjensä mukaan. Paikallisen bottitiedon poistaminen ei poista kopioita, joita Discord tai kyseiset palveluntarjoajat pitävät."
       },
       "removal": {
@@ -1150,7 +1149,11 @@
     "onThisPage": "Tällä sivulla",
     "translationNote": "Tämä on käännös tiedoksesi. Sovellettava on tämän asiakirjan englanninkielinen versio.",
     "untranslated": "Tätä asiakirjaa ei ole vielä käännetty, joten se näytetään englanniksi.",
-    "draft": "Luonnos. Ei vielä voimassa."
+    "draft": "Luonnos. Ei vielä voimassa.",
+    "until": "Nämä ehdot tulevat voimaan {date}. Siihen asti sovelletaan {earlier}.",
+    "earlierLink": "{date} päivättyjä ehtoja",
+    "replaced": "Nämä ehdot ovat voimassa, kunnes {terms} tulevat voimaan {date}.",
+    "newLink": "uudet ehdot"
   },
   "client": {
     "app": {

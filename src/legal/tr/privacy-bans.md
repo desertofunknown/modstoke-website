@@ -2,7 +2,7 @@
 
 Bir sunucu hile bildirdiğinde, bir moderatör bir hesabı tüm ağda banladığında ve siz itiraz ettiğinizde Modstoke'un neleri sakladığı.
 
-Effective 17 December 2026
+Effective 24 December 2026
 
 ## Kim sorumlu {#who}
 
@@ -72,7 +72,7 @@ Yaşadığınız yere bağlı olarak, veri koruma kurumunuza da şikâyette bulu
 
 ## Nerede saklanır {#where}
 
-Amerika Birleşik Devletleri, New Jersey'deki makinemizde.
+Amerika Birleşik Devletleri'nde, bize ait bir makinede.
 
 ## Genç oyuncular {#minors}
 

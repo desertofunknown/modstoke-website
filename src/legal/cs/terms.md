@@ -2,7 +2,7 @@
 
 Pravidla používání webu modstoke.com, našich modů a nástrojů, naší komunity na Discordu a hostingu herních serverů Modstoke.
 
-Effective 12 November 2026
+Effective 10 January 2027
 
 ## Kdo jsme a co tyto podmínky upravují {#scope}
 
@@ -11,7 +11,7 @@ Modstoke provozuje OpenACAI Inc („OpenACAI“, „my“, „nás“), neziskov
 Tyto podmínky se vztahují na:
 
 - tento web, modstoke.com;
-- mody a nástroje, které zveřejňujeme, například Modstoke Manager, Loader a SDK a naše vlastní mody;
+- mody a nástroje, které zveřejňujeme pro jakoukoli hru, například Modstoke Manager, naše loadery a SDK a naše vlastní mody;
 - váš účet Modstoke a hostingový panel na panel.modstoke.com;
 - herní servery, které si u nás pronajmete nebo používáte na zkoušku;
 - dary poskytnuté prostřednictvím webu.
@@ -33,8 +33,8 @@ Přihlašujete se pomocí účtu na Discordu nebo na Steamu, případně uživat
 Naše mody a nástroje jsou zdarma. Ke každému souboru ke stažení patří vlastní licence a právě ta software upravuje. Pokud se licence a tyto podmínky v otázce samotného softwaru liší, má přednost licence.
 
 - Mody mění způsob, jakým hra běží. Mohou poškodit uloženou hru, kolidovat mezi sebou nebo přestat fungovat po aktualizaci hry. Zálohujte si uložené hry a mody používáte na vlastní riziko.
-- Potřebujete vlastní legitimní kopii hry Sons of the Forest a při hraní jste vázáni podmínkami společností Endnight a Steam.
-- Mody z jiných zdrojů, například z Nexus Mods nebo sotf-mods.com, patří jejich autorům. My je nevytváříme a to, že je naše nástroje zobrazují nebo instalují, není příslibem, že jsou bezpečné nebo že fungují.
+- Potřebujete vlastní legitimní kopii hry, pro kterou je mod určený, a při hraní jste vázáni podmínkami jejího tvůrce a služby Steam. Tvůrci jsou Endnight Games (Sons of the Forest), Landfall (ROUNDS) a Eversim (Geo-Political Simulator 5).
+- Mody z jiných zdrojů, například z Nexus Mods nebo sotf-mods.com, patří jejich autorům. My je nevytváříme a to, že je naše nástroje zobrazují nebo instalují, není příslibem, že jsou bezpečné nebo že fungují. Totéž platí pro software jiných autorů, který pro vás Manager stáhne, například BepInEx pro ROUNDS, který pochází ze stránky svých autorů na GitHubu a má vlastní licenci.
 - Server, na kterém běží Modstoke Admin, může blokovat akce a jeho personál může hráče umlčet, uvěznit, vyhodit nebo jim zakázat přístup. Tato rozhodnutí jsou věcí daného serveru.
 
 ## Pravidla komunity {#rules}
@@ -44,7 +44,7 @@ Platí na webu, v našem Discordu, v panelu i na každém serveru, který hostuj
 - obtěžovat, vyhrožovat nebo ponižovat lidi, nebo zveřejňovat nenávistný či sexuální obsah týkající se nezletilých;
 - sdílet cokoli nezákonného nebo cokoli, k čemu nemáte právo;
 - nahrávat či šířit malware nebo se pokoušet proniknout do našich systémů či systémů kohokoli jiného, přetěžovat je nebo je zkoumat;
-- vytvářet nebo sdílet cheaty určené k použití proti serverům jiných lidí;
+- vytvářet nebo sdílet cheaty určené k použití na serverech jiných lidí nebo proti hráčům, kteří s nimi nesouhlasili;
 - vydávat se za někoho jiného nebo obcházet zákaz, omezení či bezpečnostní opatření;
 - rozesílat spam, hromadně stahovat obsah webu nebo prodávat přístup k něčemu, co vám poskytujeme zdarma.
 
@@ -124,7 +124,7 @@ Pokud nám pošlete nápady nebo zpětnou vazbu, můžeme je použít, aniž byc
 
 Název Modstoke, logo a web patří OpenACAI. Náš software je nabízen na základě licence, která k němu patří. Panel je postaven na Pelican, což je open source software pod licencí AGPL, a naše pluginy pro panel zveřejňujeme pod toutéž licencí.
 
-Sons of the Forest a vše, co k němu patří, vlastní Endnight Games. Steam patří společnosti Valve. Modstoke není s žádnou z nich spojen ani jimi podporován.
+Sons of the Forest patří společnosti Endnight Games, ROUNDS společnosti Landfall a Geo-Political Simulator 5 společnosti Eversim, se vším, co obsahují. Steam patří společnosti Valve. Modstoke není s žádnou z nich spojen ani jimi podporován.
 
 ### Stížnosti na porušení autorských práv {#copyright}
 
@@ -132,13 +132,13 @@ Pokud něco na Modstoke nebo na serveru, který hostujeme, porušuje vaše autor
 
 ## Další služby, na které spoléháme {#third-parties}
 
-Modstoke funguje se službami, které neprovozujeme: mimo jiné Discord, Steam, PayPal, Nexus Mods, sotf-mods.com a Cloudflare. Při jejich používání platí jejich podmínky a neneseme odpovědnost za to, co tyto služby dělají, ani za jejich výpadky.
+Modstoke funguje se službami, které neprovozujeme: mimo jiné Discord, Steam, PayPal, Nexus Mods, sotf-mods.com, GitHub a Cloudflare. Při jejich používání platí jejich podmínky a neneseme odpovědnost za to, co tyto služby dělají, ani za jejich výpadky.
 
 ## Věci, které ještě budujeme {#planned}
 
 Veřejně jsme uvedli, že plánujeme placené tarify a fakturaci, větší tarify s více hráči a hlasem, obchod s mody, motivy a aplikacemi, zálohy do vašeho vlastního cloudového úložiště, kanály na Discordu pro každý server a hosting pro jiné hry.
 
-Dokud některá z těchto věcí není spuštěna, nic z tohoto textu ji neslibuje. Až se některá spustí, tyto podmínky se na ni vztahují spolu s vším dalším, co vám ukážeme, když ji zapnete. Pokud se něco někdy bude prodávat v obchodě, jeho cena a podmínky se zobrazí před nákupem. Tuto stránku aktualizujeme před spuštěním, které mění to, s čím souhlasíte.
+Totéž platí pro mody, které web označuje jako ve vývoji: mohou se změnit, trvat déle nebo nikdy nevyjít. Dokud něco není spuštěno, nic z tohoto textu to neslibuje. Až se něco spustí, tyto podmínky se na to vztahují spolu s vším dalším, co vám ukážeme, když to zapnete. Pokud se něco někdy bude prodávat v obchodě, jeho cena a podmínky se zobrazí před nákupem. Tuto stránku aktualizujeme před spuštěním, které mění to, s čím souhlasíte.
 
 ## Bez záruky {#warranty}
 

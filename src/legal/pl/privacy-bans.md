@@ -2,7 +2,7 @@
 
 Co Modstoke przechowuje, gdy serwer zgłasza oszukiwanie, gdy moderator banuje konto w całej sieci i gdy gracz składa odwołanie.
 
-Effective 17 December 2026
+Effective 24 December 2026
 
 ## Kto odpowiada {#who}
 
@@ -72,7 +72,7 @@ W zależności od miejsca zamieszkania gracz może też złożyć skargę do swo
 
 ## Gdzie są przechowywane {#where}
 
-Na naszej maszynie w New Jersey w Stanach Zjednoczonych.
+Na naszej własnej maszynie w Stanach Zjednoczonych.
 
 ## Młodzi gracze {#minors}
 

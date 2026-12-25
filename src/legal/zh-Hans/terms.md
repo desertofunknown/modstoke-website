@@ -2,7 +2,7 @@
 
 使用 modstoke.com、我们的模组和工具、我们的 Discord 社区以及 Modstoke 服务器托管所适用的规则。
 
-Effective 12 November 2026
+Effective 10 January 2027
 
 ## 我们是谁，以及本条款涵盖什么 {#scope}
 
@@ -11,7 +11,7 @@ Modstoke 由 OpenACAI Inc（“OpenACAI”、“我们”）运营。OpenACAI In
 本条款涵盖：
 
 - 本网站 modstoke.com；
-- 我们发布的模组和工具，例如 Modstoke Manager、Loader 和 SDK，以及我们自己的模组；
+- 我们为任何游戏发布的模组和工具，例如 Modstoke Manager、我们的各个 Loader 和 SDK，以及我们自己的模组；
 - 您的 Modstoke 账户，以及 panel.modstoke.com 上的托管面板；
 - 您向我们租用或以试用方式运行的游戏服务器；
 - 通过本网站进行的捐赠。
@@ -33,8 +33,8 @@ Modstoke 由 OpenACAI Inc（“OpenACAI”、“我们”）运营。OpenACAI In
 我们的模组和工具是免费的。每个下载都附带其自己的许可，该许可决定该软件适用的规则。就软件本身而言，如果许可与本条款不一致，以许可为准。
 
 - 模组会改变游戏的运行方式。它们可能损坏存档、彼此冲突，或在游戏更新后失效。请备份您的存档，并自行承担使用模组的风险。
-- 您需要拥有自己的合法游戏副本 Sons of the Forest，并且在游玩时仍受 Endnight 和 Steam 条款的约束。
-- 来自其他地方的模组，例如 Nexus Mods 或 sotf-mods.com，归其作者所有。这些模组不是我们编写的，通过我们的工具列出或安装某个模组，并不代表我们保证它是安全的或能够正常运行。
+- 您需要拥有模组所对应游戏的合法副本，并且在游玩时仍受该游戏开发商和 Steam 条款的约束。开发商分别是：Sons of the Forest 为 Endnight Games，ROUNDS 为 Landfall，Geo-Political Simulator 5 为 Eversim。
+- 来自其他地方的模组，例如 Nexus Mods 或 sotf-mods.com，归其作者所有。这些模组不是我们编写的，通过我们的工具列出或安装某个模组，并不代表我们保证它是安全的或能够正常运行。Manager 为您获取的他人软件也是如此，例如用于 ROUNDS 的 BepInEx，它来自其作者的 GitHub 页面，并适用其自身的许可证。
 - 运行 Modstoke Admin 的服务器可以拦截某些操作，其管理人员可以对玩家禁言、关押、踢出或封禁。这些决定属于该服务器自己的决定。
 
 ## 社区规则 {#rules}
@@ -44,7 +44,7 @@ Modstoke 由 OpenACAI Inc（“OpenACAI”、“我们”）运营。OpenACAI In
 - 骚扰、威胁或贬低他人，或发布涉及未成年人的仇恨内容或色情内容；
 - 分享任何违法的内容，或您无权分享的任何内容；
 - 上传或传播恶意软件，或试图入侵、使过载或探测我们或任何其他人的系统；
-- 制作或分享用于对付他人服务器的作弊程序；
+- 制作或分享用于他人服务器，或用于对付未同意的玩家的作弊程序；
 - 冒充他人，或绕过封禁、限制或安全措施；
 - 发送垃圾信息、批量抓取本网站，或出售我们免费提供给您的东西的使用权。
 
@@ -124,7 +124,7 @@ OpenACAI 是一家 501(c)(3) 非营利组织。您为托管套餐支付的、不
 
 Modstoke 的名称、标志和网站归 OpenACAI 所有。我们的软件按其附带的许可提供。面板建立在 Pelican 之上，Pelican 是依据 AGPL 的开源软件，我们以相同的许可发布我们的面板插件。
 
-Sons of the Forest 及其中的一切归 Endnight Games 所有。Steam 归 Valve 所有。Modstoke 与这两者均无关联，也未获得它们的认可。
+Sons of the Forest 归 Endnight Games 所有，ROUNDS 归 Landfall 所有，Geo-Political Simulator 5 归 Eversim 所有，包括其中的一切。Steam 归 Valve 所有。Modstoke 与它们均无关联，也未获得它们的认可。
 
 ### 版权投诉 {#copyright}
 
@@ -132,13 +132,13 @@ Sons of the Forest 及其中的一切归 Endnight Games 所有。Steam 归 Valve
 
 ## 我们所依赖的其他服务 {#third-parties}
 
-Modstoke 与一些不由我们运营的服务配合使用，其中包括 Discord、Steam、PayPal、Nexus Mods、sotf-mods.com 和 Cloudflare。您使用这些服务时，适用它们自己的条款，对于它们的所作所为或它们的故障，我们概不负责。
+Modstoke 与一些不由我们运营的服务配合使用，其中包括 Discord、Steam、PayPal、Nexus Mods、sotf-mods.com、GitHub 和 Cloudflare。您使用这些服务时，适用它们自己的条款，对于它们的所作所为或它们的故障，我们概不负责。
 
 ## 我们仍在建设的内容 {#planned}
 
 我们已公开说过，我们计划推出付费套餐和计费、支持更多玩家和语音的更大套餐、模组、主题和应用的商店、备份到您自己的云存储、每个服务器各自的 Discord 频道，以及其他游戏的托管。
 
-在其中任何一项上线之前，本条款中的任何内容都不是对它的承诺。当其中一项推出时，本条款将涵盖它，以及您启用它时我们向您显示的任何额外内容。如果将来在商店中出售任何东西，其价格和条款会在您购买前显示。在推出会改变您所同意内容的功能之前，我们会先更新本页面。
+网站上标为开发中的模组也是如此：它们可能会改变、需要更长时间，或者永远不会推出。在任何内容上线之前，本条款中的任何内容都不是对它的承诺。当其中一项推出时，本条款将涵盖它，以及您启用它时我们向您显示的任何额外内容。如果将来在商店中出售任何东西，其价格和条款会在您购买前显示。在推出会改变您所同意内容的功能之前，我们会先更新本页面。
 
 ## 不提供保证 {#warranty}
 

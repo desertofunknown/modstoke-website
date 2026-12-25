@@ -321,8 +321,8 @@
         "body": "Din server får egna kanaler för meddelanden och chatt, och din personal får moderationsaviseringar."
       },
       "coast": {
-        "title": "Nära ostkusten.",
-        "body": "Hostad i New Jersey på en 1 Gbit/s-linje."
+        "title": "På vår egen maskin.",
+        "body": "Vi driver servern själva, i USA."
       }
     },
     "how": {
@@ -424,7 +424,7 @@
     },
     "where": {
       "title": "Vart pengarna går",
-      "body": "Servern kommer först. En maskin i New Jersey kör den här sajten, Sentinel (vår Discord-bot) och dess lokala AI, och de spelservrar vi hostar. Allt utöver det går till resten av GAMHON.",
+      "body": "Servern kommer först. En egen maskin kör den här sajten, Sentinel (vår Discord-bot) och dess lokala AI, och de spelservrar vi hostar. Allt utöver det går till resten av GAMHON.",
       "ask": "Frågor? Fråga på Discord"
     }
   },
@@ -695,7 +695,6 @@
     "eyebrow": "MODSTOKE DISCORD-APPAR",
     "onThisPage": "På den här sidan",
     "effective": "Gäller från {date}",
-    "effectiveDate": "19 oktober 2026",
     "contactPage": "OpenACAI:s kontaktsida",
     "index": {
       "title": "Modstoke Discord-appar",
@@ -754,7 +753,7 @@
       },
       "hosting": {
         "heading": "Hosting och andra tjänster",
-        "vps": "Botarna körs på en VPS som hostas av InterServer. Sentinels lokala JSON-konfiguration, inställningar och ärendeposter är krypterade med AES-256-GCM, med nyckeln förvarad separat via skyddade systemuppgifter. Radios tillfälliga media använder en privat, minnesbaserad körkatalog. Swap är avstängt för båda bottjänsterna och den lokala modelltjänsten. Driftloggar sparas också som en del av driften av tjänsten. De korta lagringstiderna ovan beskriver de angivna botposterna, inte varje driftlogg eller varje Discord-meddelande.",
+        "vps": "Botarna körs på en egen server i USA. Sentinels lokala JSON-konfiguration, inställningar och ärendeposter är krypterade med AES-256-GCM, med nyckeln förvarad separat via skyddade systemuppgifter. Radios tillfälliga media använder en privat, minnesbaserad körkatalog. Swap är avstängt för båda bottjänsterna och den lokala modelltjänsten. Driftloggar sparas också som en del av driften av tjänsten. De korta lagringstiderna ovan beskriver de angivna botposterna, inte varje driftlogg eller varje Discord-meddelande.",
         "discord": "Discord behandlar och lagrar självständigt meddelanden, inlägg, interaktioner och annan plattformsinformation enligt sina egna policyer och serverinställningar. Medialeverantörer behandlar också förfrågningar enligt sina egna policyer. Att radera en lokal botpost tar inte bort kopior som Discord eller de leverantörerna har."
       },
       "removal": {
@@ -1150,7 +1149,11 @@
     "onThisPage": "På den här sidan",
     "translationNote": "Det här är en översättning för din bekvämlighet. Den engelska versionen av dokumentet är den som gäller.",
     "untranslated": "Det här dokumentet har inte översatts än, så det visas på engelska.",
-    "draft": "Utkast. Gäller inte ännu."
+    "draft": "Utkast. Gäller inte ännu.",
+    "until": "De här villkoren börjar gälla den {date}. Till dess gäller {earlier}.",
+    "earlierLink": "villkoren från den {date}",
+    "replaced": "De här villkoren gäller tills de {terms} börjar gälla den {date}.",
+    "newLink": "nya villkoren"
   },
   "client": {
     "app": {

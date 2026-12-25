@@ -84,7 +84,7 @@ export function createLayout({ assets, releaseIndex, games = [] }) {
     const account = path === '/bans/mine/' || path === '/bans/appeal/';
     const extra = path === '/servers/'
       ? `<link rel="stylesheet" href="/${e(assets['servers.css'])}"><script src="/${e(assets['servers.js'])}" defer></script>`
-      : (path.startsWith('/guides/') || path.startsWith('/apps/') || path === '/terms/' || path.startsWith('/privacy/') || path.startsWith('/bans/')) ? `<link rel="stylesheet" href="/${e(assets['guides.css'])}">${account ? `<link rel="stylesheet" href="/${e(assets['bans.css'])}"><script src="/${e(assets['bans.js'])}" defer></script>` : ''}`
+      : (path.startsWith('/guides/') || path.startsWith('/apps/') || path.startsWith('/terms/') || path.startsWith('/privacy/') || path.startsWith('/bans/')) ? `<link rel="stylesheet" href="/${e(assets['guides.css'])}">${account ? `<link rel="stylesheet" href="/${e(assets['bans.css'])}"><script src="/${e(assets['bans.js'])}" defer></script>` : ''}`
       : path === '/support/' ? `<script src="/${e(assets['support.js'])}" defer></script>` : '';
     return `<!doctype html>
 <html lang="${i.code}">

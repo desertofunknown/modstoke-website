@@ -2,7 +2,7 @@
 
 Qué recoge Modstoke, por qué, cuánto tiempo lo conservamos y qué puede pedirnos que hagamos con ello.
 
-Effective 17 December 2026
+Effective 24 December 2026
 
 ## Quiénes somos y qué cubre esto {#scope}
 
@@ -79,7 +79,7 @@ Ember, el ayudante del escritorio, responde usando un modelo que se ejecuta en n
 
 ## Mods y herramientas {#tools}
 
-El Modstoke Manager y el Loader obtienen información de versiones, catálogos y descargas de modstoke.com, y de Nexus Mods o sotf-mods.com cuando usa esas tiendas. Esas solicitudes llevan su dirección IP, como cualquier descarga. Si inicia sesión en Nexus Mods en el Manager, eso es entre usted y Nexus.
+El Modstoke Manager y el Loader obtienen información de versiones, catálogos, actualizaciones y descargas de modstoke.com y files.modstoke.com, y de Nexus Mods o sotf-mods.com cuando usa esas tiendas. Algunas descargas del Manager, como las herramientas de otros autores, vienen de GitHub. Esas solicitudes llevan su dirección IP, como cualquier descarga. Si inicia sesión en Nexus Mods en el Manager, eso es entre usted y Nexus.
 
 ## Donaciones y pagos {#payments}
 
@@ -113,7 +113,7 @@ Cuando la ley pide una base jurídica, las nuestras son: la ejecución de nuestr
 
 No vendemos información personal. La compartimos únicamente:
 
-- con los servicios que nos ayudan a gestionar Modstoke, para ese fin: Cloudflare (entrega, protección y recuentos de visitas), InterServer (el centro de datos de Nueva Jersey donde está nuestra máquina), PayPal (pagos), Discord y Steam (inicio de sesión y vinculación), y Nexus Mods y sotf-mods.com (cuando usa sus tiendas);
+- con los servicios que nos ayudan a gestionar Modstoke, para ese fin: Cloudflare (entrega, protección, recuentos de visitas y almacenamiento de nuestras descargas de mods), Google (conservación de una copia de nuestras copias de seguridad, cifrada de antemano con una clave que Google no tiene), PayPal (pagos), Discord y Steam (inicio de sesión y vinculación), Nexus Mods y sotf-mods.com (cuando usa sus tiendas), y GitHub (cuando una descarga viene de allí);
 - con el propietario y el personal de un servidor, respecto a los jugadores y la actividad de ese servidor;
 - cuando la ley lo exige, o cuando es necesario para proteger la seguridad de alguien o nuestros derechos;
 - con una organización que se haga cargo de Modstoke, bajo esta misma política.
@@ -131,7 +131,8 @@ No vendemos información personal. La compartimos únicamente:
 | Registros de moderación, la lista blanca y las notas del personal | Hasta que el personal del servidor los elimine |
 | Todo lo que un servidor alojado guarda sobre sus jugadores | Se elimina cuando se elimina el servidor |
 | El registro de actividad de un servidor | 365 días |
-| Copias de seguridad | 3, 7 o 30 días, según el plan |
+| Copias de seguridad de un servidor alojado | 3, 7 o 30 días, según el plan |
+| Nuestras propias copias de seguridad cifradas de todo el servicio | Hasta que otras más recientes las sustituyan |
 | Papelera de un servidor | 7 días |
 | Los archivos de un servidor tras su terminación | 14 días, luego se eliminan |
 | El mundo de una prueba tras eliminar el servidor | 30 días |
@@ -157,7 +158,7 @@ Escriba a legal@openacai.com o pregunte en [nuestro Discord](https://discord.gg/
 
 ## Dónde se conserva {#where}
 
-Nuestra máquina está en Nueva Jersey, en Estados Unidos, y su información se trata allí. Si usa Modstoke desde otro país, su información llega a Estados Unidos.
+Su información se guarda en una máquina propia en Estados Unidos y se trata allí. Hasta el 23 de diciembre de 2026 era una máquina que alquilábamos a InterServer en Nueva Jersey. Si usa Modstoke desde otro país, su información llega a Estados Unidos.
 
 ## Menores {#children}
 

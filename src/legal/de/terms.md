@@ -2,7 +2,7 @@
 
 Die Regeln für die Nutzung von modstoke.com, unserer Mods und Tools, unserer Discord-Community und des Modstoke-Server-Hostings.
 
-Effective 12 November 2026
+Effective 10 January 2027
 
 ## Wer wir sind und was diese Bedingungen abdecken {#scope}
 
@@ -11,7 +11,7 @@ Modstoke wird betrieben von OpenACAI Inc („OpenACAI“, „wir“, „uns“),
 Diese Bedingungen gelten für:
 
 - diese Website, modstoke.com;
-- die Mods und Tools, die wir veröffentlichen, etwa den Modstoke Manager, den Loader und das SDK sowie unsere eigenen Mods;
+- die Mods und Tools, die wir für beliebige Spiele veröffentlichen, etwa den Modstoke Manager, unsere Loader und das SDK sowie unsere eigenen Mods;
 - Ihr Modstoke-Konto und das Hosting-Panel unter panel.modstoke.com;
 - Gameserver, die Sie bei uns mieten oder im Rahmen einer Testphase betreiben;
 - Spenden, die über die Website getätigt werden.
@@ -33,8 +33,8 @@ Sie melden sich mit Ihrem Discord- oder Steam-Konto oder mit Benutzername und Pa
 Unsere Mods und Tools sind kostenlos. Jeder Download hat seine eigene Lizenz, und diese Lizenz regelt die Software. Wo sich eine Lizenz und diese Bedingungen in Bezug auf die Software selbst unterscheiden, hat die Lizenz Vorrang.
 
 - Mods verändern, wie das Spiel läuft. Sie können einen Spielstand beschädigen, miteinander in Konflikt geraten oder nach einem Spiel-Update nicht mehr funktionieren. Sichern Sie Ihre Spielstände und nutzen Sie Mods auf eigenes Risiko.
-- Sie benötigen Ihre eigene legale Kopie von Sons of the Forest und bleiben beim Spielen an die Bedingungen von Endnight und Steam gebunden.
-- Mods von anderen Quellen, etwa Nexus Mods oder sotf-mods.com, gehören ihren Autoren. Wir schreiben sie nicht, und die Auflistung oder Installation über unsere Tools ist kein Versprechen, dass sie sicher sind oder funktionieren.
+- Sie benötigen Ihre eigene legale Kopie des Spiels, für das ein Mod gedacht ist, und bleiben beim Spielen an die Bedingungen seines Herstellers und von Steam gebunden. Die Hersteller sind Endnight Games für Sons of the Forest, Landfall für ROUNDS und Eversim für Geo-Political Simulator 5.
+- Mods von anderen Quellen, etwa Nexus Mods oder sotf-mods.com, gehören ihren Autoren. Wir schreiben sie nicht, und die Auflistung oder Installation über unsere Tools ist kein Versprechen, dass sie sicher sind oder funktionieren. Dasselbe gilt für Software anderer, die der Manager für Sie holt, etwa BepInEx für ROUNDS, das von der GitHub-Seite seiner Autoren kommt und unter einer eigenen Lizenz steht.
 - Ein Server, auf dem Modstoke Admin läuft, kann Aktionen blockieren, und sein Personal kann Spieler stummschalten, einsperren, kicken oder bannen. Diese Entscheidungen trifft allein der jeweilige Server.
 
 ## Community-Regeln {#rules}
@@ -44,7 +44,7 @@ Diese gelten auf der Website, in unserem Discord, im Panel und auf jedem Server,
 - Menschen zu belästigen, zu bedrohen oder herabzuwürdigen oder hasserfüllte oder sexuelle Inhalte mit Minderjährigen zu veröffentlichen;
 - etwas Illegales zu teilen oder etwas, wozu Sie kein Recht haben;
 - Schadsoftware hochzuladen oder zu verbreiten oder zu versuchen, in unsere Systeme oder die anderer einzudringen, sie zu überlasten oder auszuspähen;
-- Cheats herzustellen oder zu teilen, die gegen die Server anderer eingesetzt werden sollen;
+- Cheats herzustellen oder zu teilen, die auf den Servern anderer oder gegen Spieler eingesetzt werden sollen, die dem nicht zugestimmt haben;
 - sich als jemand anderes auszugeben oder eine Sperre, eine Beschränkung oder eine Sicherheitsmaßnahme zu umgehen;
 - zu spammen, die Website massenhaft auszulesen oder den Zugang zu etwas zu verkaufen, das wir Ihnen kostenlos geben.
 
@@ -124,7 +124,7 @@ Wenn Sie uns Ideen oder Feedback schicken, dürfen wir sie nutzen, ohne Ihnen et
 
 Der Name Modstoke, das Logo und die Website gehören OpenACAI. Unsere Software wird unter der Lizenz angeboten, die ihr beiliegt. Das Panel basiert auf Pelican, das als Open Source unter der AGPL steht, und wir veröffentlichen unsere Panel-Plugins unter derselben Lizenz.
 
-Sons of the Forest und alles darin gehören Endnight Games. Steam gehört Valve. Modstoke ist mit keinem von beiden verbunden und wird von keinem von beiden unterstützt.
+Sons of the Forest gehört Endnight Games, ROUNDS gehört Landfall und Geo-Political Simulator 5 gehört Eversim, jeweils mit allem darin. Steam gehört Valve. Modstoke ist mit keinem von ihnen verbunden und wird von keinem von ihnen unterstützt.
 
 ### Urheberrechtsbeschwerden {#copyright}
 
@@ -132,13 +132,13 @@ Wenn etwas auf Modstoke oder auf einem von uns gehosteten Server Ihr Urheberrech
 
 ## Andere Dienste, auf die wir uns stützen {#third-parties}
 
-Modstoke arbeitet mit Diensten, die wir nicht betreiben: unter anderem Discord, Steam, PayPal, Nexus Mods, sotf-mods.com und Cloudflare. Deren Bedingungen gelten, wenn Sie sie nutzen, und wir sind weder für das verantwortlich, was sie tun, noch für ihre Ausfälle.
+Modstoke arbeitet mit Diensten, die wir nicht betreiben: unter anderem Discord, Steam, PayPal, Nexus Mods, sotf-mods.com, GitHub und Cloudflare. Deren Bedingungen gelten, wenn Sie sie nutzen, und wir sind weder für das verantwortlich, was sie tun, noch für ihre Ausfälle.
 
 ## Was wir noch aufbauen {#planned}
 
 Wir haben öffentlich gesagt, dass wir bezahlte Tarife und Abrechnung planen, größere Tarife mit mehr Spielern und Sprachchat, einen Store für Mods, Themes und Apps, Backups in Ihren eigenen Cloud-Speicher, Discord-Kanäle für jeden Server und Hosting für andere Spiele.
 
-Solange nichts davon live ist, wird hier nichts davon versprochen. Wenn eines startet, gelten diese Bedingungen dafür, zusammen mit allem Zusätzlichen, das wir Ihnen beim Aktivieren zeigen. Falls je etwas in einem Store verkauft wird, werden Preis und Bedingungen vor dem Kauf angezeigt. Wir aktualisieren diese Seite vor einem Start, der verändert, womit Sie einverstanden sind.
+Dasselbe gilt für Mods, die auf der Website als „In Arbeit“ gekennzeichnet sind: Sie können sich ändern, länger dauern oder nie erscheinen. Solange etwas nicht live ist, wird es hier nicht versprochen. Wenn etwas startet, gelten diese Bedingungen dafür, zusammen mit allem Zusätzlichen, das wir Ihnen beim Aktivieren zeigen. Falls je etwas in einem Store verkauft wird, werden Preis und Bedingungen vor dem Kauf angezeigt. Wir aktualisieren diese Seite vor einem Start, der verändert, womit Sie einverstanden sind.
 
 ## Keine Gewährleistung {#warranty}
 

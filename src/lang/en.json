@@ -321,8 +321,8 @@
         "body": "Your server gets its own announcements and chat channels, and your staff get moderation alerts."
       },
       "coast": {
-        "title": "Close to the East Coast.",
-        "body": "Hosted in New Jersey on a 1 Gbps line."
+        "title": "On our own machine.",
+        "body": "We run the server ourselves, in the United States."
       }
     },
     "how": {
@@ -424,7 +424,7 @@
     },
     "where": {
       "title": "Where the money goes",
-      "body": "The server comes first. One machine in New Jersey runs this site, Sentinel (our Discord bot) and its local AI, and the game servers we host. Anything beyond that goes to the rest of GAMHON.",
+      "body": "The server comes first. One machine of our own runs this site, Sentinel (our Discord bot) and its local AI, and the game servers we host. Anything beyond that goes to the rest of GAMHON.",
       "ask": "Questions? Ask in Discord"
     }
   },
@@ -695,7 +695,6 @@
     "eyebrow": "MODSTOKE DISCORD APPS",
     "onThisPage": "On this page",
     "effective": "Effective {date}",
-    "effectiveDate": "19 October 2026",
     "contactPage": "OpenACAI contact page",
     "index": {
       "title": "Modstoke Discord apps",
@@ -754,7 +753,7 @@
       },
       "hosting": {
         "heading": "Hosting and other services",
-        "vps": "The bots run on a VPS hosted by InterServer. Sentinel's local JSON configuration, preferences and case records are encrypted with AES-256-GCM, with the key held separately through protected system credentials. Radio's temporary media uses a private memory-backed runtime directory. Swap is disabled for both bot services and the local model service. Operational logs are also kept as part of running the service. The short retention periods above describe the specified bot records, not every operational log or Discord message.",
+        "vps": "The bots run on a server of our own in the United States. Sentinel's local JSON configuration, preferences and case records are encrypted with AES-256-GCM, with the key held separately through protected system credentials. Radio's temporary media uses a private memory-backed runtime directory. Swap is disabled for both bot services and the local model service. Operational logs are also kept as part of running the service. The short retention periods above describe the specified bot records, not every operational log or Discord message.",
         "discord": "Discord independently processes and retains messages, posts, interactions and other platform information under its own policies and server settings. Media providers also process requests under their own policies. Deleting a local bot record does not remove copies held by Discord or those providers."
       },
       "removal": {
@@ -1133,7 +1132,11 @@
     "onThisPage": "On this page",
     "translationNote": "This is a translation for your convenience. The English version of this document is the one that applies.",
     "untranslated": "This document hasn't been translated yet, so it is shown in English.",
-    "draft": "Draft. Not in effect yet."
+    "draft": "Draft. Not in effect yet.",
+    "until": "These terms take effect on {date}. Until then, the {earlier} apply.",
+    "earlierLink": "terms of {date}",
+    "replaced": "These terms apply until the {terms} take effect on {date}.",
+    "newLink": "new terms"
   },
   "client": {
     "app": {

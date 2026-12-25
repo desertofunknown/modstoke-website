@@ -2,7 +2,7 @@
 
 Säännöt, joita noudatetaan käytettäessä modstoke.comia, modejamme ja työkalujamme, Discord-yhteisöämme ja Modstoken palvelinhostingia.
 
-Effective 12 November 2026
+Effective 10 January 2027
 
 ## Keitä me olemme ja mitä nämä ehdot kattavat {#scope}
 
@@ -11,7 +11,7 @@ Modstokea ylläpitää OpenACAI Inc ("OpenACAI", "me", "meille"), Farmingtonissa
 Nämä ehdot kattavat:
 
 - tämän verkkosivuston, modstoke.comin;
-- julkaisemamme modit ja työkalut, kuten Modstoke Managerin, Loaderin ja SDK:n sekä omat modimme;
+- mille tahansa pelille julkaisemamme modit ja työkalut, kuten Modstoke Managerin, loaderimme ja SDK:n sekä omat modimme;
 - Modstoke-tilisi ja hostingpaneelin osoitteessa panel.modstoke.com;
 - pelipalvelimet, jotka vuokraat meiltä tai joita käytät kokeilujaksolla;
 - sivuston kautta tehdyt lahjoitukset.
@@ -33,8 +33,8 @@ Kirjaudut sisään Discord- tai Steam-tililläsi tai käyttäjätunnuksella ja s
 Modimme ja työkalumme ovat ilmaisia. Jokaisella latauksella on oma lisenssinsä, ja ohjelmistoa koskee nimenomaan se lisenssi. Jos lisenssi ja nämä ehdot poikkeavat toisistaan itse ohjelmiston osalta, lisenssi on ensisijainen.
 
 - Modit muuttavat sitä, miten peli toimii. Ne voivat rikkoa tallennuksen, olla ristiriidassa keskenään tai lakata toimimasta pelipäivityksen jälkeen. Varmuuskopioi tallennuksesi ja käytä modeja omalla vastuullasi.
-- Tarvitset oman laillisen kopion Sons of the Forestista, ja Endnightin ja Steamin ehdot sitovat sinua edelleen pelatessasi.
-- Muualta, kuten Nexus Modsista tai sotf-mods.comista, tulevat modit kuuluvat tekijöilleen. Emme kirjoita niitä, eikä modin listaaminen tai asentaminen työkalujemme kautta ole lupaus siitä, että se on turvallinen tai toimii.
+- Tarvitset oman laillisen kopion pelistä, jolle modi on tarkoitettu, ja pelin tekijän ja Steamin ehdot sitovat sinua edelleen pelatessasi. Tekijät ovat Endnight Games (Sons of the Forest), Landfall (ROUNDS) ja Eversim (Geo-Political Simulator 5).
+- Muualta, kuten Nexus Modsista tai sotf-mods.comista, tulevat modit kuuluvat tekijöilleen. Emme kirjoita niitä, eikä modin listaaminen tai asentaminen työkalujemme kautta ole lupaus siitä, että se on turvallinen tai toimii. Sama koskee muiden ohjelmistoja, jotka Manager hakee puolestasi, kuten ROUNDSin käyttämää BepInExiä, joka tulee tekijöidensä GitHub-sivulta ja jolla on oma lisenssinsä.
 - Palvelin, jolla Modstoke Admin on käytössä, voi estää toimintoja, ja sen henkilökunta voi mykistää, vangita, potkia tai bannata pelaajia. Nämä päätökset ovat palvelimen omia.
 
 ## Yhteisön säännöt {#rules}
@@ -44,7 +44,7 @@ Näitä sovelletaan sivustolla, Discordissamme, paneelissa ja kaikilla isännöi
 - ahdistele, uhkaa tai halvenna ihmisiä äläkä julkaise vihamielistä tai seksuaalista sisältöä, joka koskee alaikäisiä;
 - jaa mitään laitonta tai mitään, mitä sinulla ei ole oikeutta jakaa;
 - lataa tai levitä haittaohjelmia äläkä yritä murtautua, ylikuormittaa tai luotaa meidän tai kenenkään muun järjestelmiä;
-- tee tai jaa huijauksia, jotka on tarkoitettu käytettäväksi muiden palvelimia vastaan;
+- tee tai jaa huijauksia, jotka on tarkoitettu käytettäväksi muiden palvelimilla tai sellaisia pelaajia vastaan, jotka eivät ole suostuneet siihen;
 - esiinny jonakin toisena äläkä kierrä porttikieltoa, rajoitusta tai tietoturvatoimenpidettä;
 - lähetä roskapostia, kaavi sivustoa massoittain tai myy pääsyä johonkin, minkä annamme sinulle ilmaiseksi.
 
@@ -124,7 +124,7 @@ Jos lähetät meille ideoita tai palautetta, voimme käyttää niitä olematta s
 
 Modstoke-nimi, logo ja sivusto kuuluvat OpenACAI:lle. Ohjelmistoamme tarjotaan sen mukana tulevan lisenssin mukaisesti. Paneeli on rakennettu Pelicanin päälle, joka on avointa lähdekoodia AGPL-lisenssillä, ja julkaisemme paneelin lisäosamme samalla lisenssillä.
 
-Sons of the Forest ja kaikki siinä kuuluu Endnight Gamesille. Steam kuuluu Valvelle. Modstoke ei ole sidoksissa kumpaankaan eikä kumpikaan tue sitä.
+Sons of the Forest kuuluu Endnight Gamesille, ROUNDS Landfallille ja Geo-Political Simulator 5 Eversimille kaikkine sisältöineen. Steam kuuluu Valvelle. Modstoke ei ole sidoksissa mihinkään niistä eikä mikään niistä tue sitä.
 
 ### Tekijänoikeusvalitukset {#copyright}
 
@@ -132,13 +132,13 @@ Jos jokin Modstokessa tai isännöimällämme palvelimella loukkaa tekijänoikeu
 
 ## Muut palvelut, joihin luotamme {#third-parties}
 
-Modstoke toimii yhdessä palveluiden kanssa, joita emme ylläpidä: muun muassa Discord, Steam, PayPal, Nexus Mods, sotf-mods.com ja Cloudflare. Niiden ehdot pätevät, kun käytät niitä, emmekä vastaa siitä, mitä ne tekevät, tai niiden katkoksista.
+Modstoke toimii yhdessä palveluiden kanssa, joita emme ylläpidä: muun muassa Discord, Steam, PayPal, Nexus Mods, sotf-mods.com, GitHub ja Cloudflare. Niiden ehdot pätevät, kun käytät niitä, emmekä vastaa siitä, mitä ne tekevät, tai niiden katkoksista.
 
 ## Asiat, joita vielä rakennamme {#planned}
 
 Olemme sanoneet julkisesti, että suunnittelemme maksullisia paketteja ja laskutusta, isompia paketteja, joissa on enemmän pelaajia ja ääni, kauppaa modeille, teemoille ja sovelluksille, varmuuskopioita omaan pilvitallennustilaasi, Discord-kanavia jokaiselle palvelimelle sekä hostingia muille peleille.
 
-Kunnes jokin näistä on käytössä, mikään tässä ei lupaa sitä. Kun jokin julkaistaan, nämä ehdot kattavat sen yhdessä kaiken sen kanssa, minkä näytämme sinulle, kun otat sen käyttöön. Jos jotain joskus myydään kaupassa, sen hinta ja ehdot näytetään ennen ostoa. Päivitämme tämän sivun ennen julkaisua, joka muuttaa sitä, mihin sitoudut.
+Sama koskee modeja, jotka on sivustolla merkitty työn alla oleviksi: ne voivat muuttua, viivästyä tai jäädä kokonaan julkaisematta. Kunnes jokin on käytössä, mikään tässä ei lupaa sitä. Kun jokin julkaistaan, nämä ehdot kattavat sen yhdessä kaiken sen kanssa, minkä näytämme sinulle, kun otat sen käyttöön. Jos jotain joskus myydään kaupassa, sen hinta ja ehdot näytetään ennen ostoa. Päivitämme tämän sivun ennen julkaisua, joka muuttaa sitä, mihin sitoudut.
 
 ## Ei takuuta {#warranty}
 

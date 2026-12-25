@@ -2,7 +2,7 @@
 
 Ce que Modstoke conserve lorsqu'un serveur signale de la triche, lorsqu'un modérateur bannit un compte sur tout le réseau et lorsque vous faites un recours.
 
-Effective 17 December 2026
+Effective 24 December 2026
 
 ## Qui est responsable {#who}
 
@@ -72,7 +72,7 @@ Selon votre lieu de résidence, vous pouvez aussi déposer une réclamation aupr
 
 ## Où c'est conservé {#where}
 
-Sur notre machine dans le New Jersey, aux États-Unis.
+Sur une machine qui nous appartient, aux États-Unis.
 
 ## Jeunes joueurs {#minors}
 

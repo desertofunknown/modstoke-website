@@ -2,7 +2,7 @@
 
 Ce que Modstoke collecte, pourquoi, combien de temps nous le conservons et ce que vous pouvez nous demander d'en faire.
 
-Effective 17 December 2026
+Effective 24 December 2026
 
 ## Qui nous sommes et ce que couvre cette politique {#scope}
 
@@ -79,7 +79,7 @@ Ember, l'assistant du bureau, répond à l'aide d'un modèle qui tourne sur notr
 
 ## Mods et outils {#tools}
 
-Le Modstoke Manager et le Loader récupèrent des informations de version, des catalogues et des téléchargements sur modstoke.com, et sur Nexus Mods ou sotf-mods.com lorsque vous utilisez ces boutiques. Ces requêtes transportent votre adresse IP, comme tout téléchargement. Si vous vous connectez à Nexus Mods dans le Manager, cela se passe entre vous et Nexus.
+Le Modstoke Manager et le Loader récupèrent des informations de version, des catalogues, des mises à jour et des téléchargements sur modstoke.com et files.modstoke.com, et sur Nexus Mods ou sotf-mods.com lorsque vous utilisez ces boutiques. Certains téléchargements du Manager, comme les outils d'autres auteurs, viennent de GitHub. Ces requêtes transportent votre adresse IP, comme tout téléchargement. Si vous vous connectez à Nexus Mods dans le Manager, cela se passe entre vous et Nexus.
 
 ## Dons et paiements {#payments}
 
@@ -113,7 +113,7 @@ Lorsque la loi demande une base juridique, les nôtres sont : l'exécution de no
 
 Nous ne vendons pas de données personnelles. Nous les partageons uniquement :
 
-- avec les services qui nous aident à faire fonctionner Modstoke, à cette fin : Cloudflare (diffusion, protection et totaux de visites), InterServer (le centre de données du New Jersey où se trouve notre machine), PayPal (paiements), Discord et Steam (connexion et liaison), et Nexus Mods et sotf-mods.com (lorsque vous utilisez leurs boutiques) ;
+- avec les services qui nous aident à faire fonctionner Modstoke, à cette fin : Cloudflare (diffusion, protection, totaux de visites et stockage de nos téléchargements de mods), Google (conservation d'une copie de nos sauvegardes, chiffrée au préalable avec une clé que Google n'a pas), PayPal (paiements), Discord et Steam (connexion et liaison), Nexus Mods et sotf-mods.com (lorsque vous utilisez leurs boutiques), et GitHub (lorsqu'un téléchargement en provient) ;
 - avec le propriétaire et l'équipe d'un serveur, pour les joueurs et l'activité sur ce serveur ;
 - lorsque la loi l'exige, ou lorsque c'est nécessaire pour protéger la sécurité de quelqu'un ou nos droits ;
 - avec une organisation qui reprend Modstoke, dans le cadre de cette même politique.
@@ -131,7 +131,8 @@ Nous ne vendons pas de données personnelles. Nous les partageons uniquement :
 | Dossiers de modération, liste blanche et notes de l'équipe | Jusqu'à ce que l'équipe du serveur les supprime |
 | Tout ce qu'un serveur hébergé détient sur ses joueurs | Supprimé lorsque le serveur est supprimé |
 | Le journal d'activité d'un serveur | 365 jours |
-| Sauvegardes | 3, 7 ou 30 jours, selon la formule |
+| Sauvegardes d'un serveur hébergé | 3, 7 ou 30 jours, selon la formule |
+| Nos propres sauvegardes chiffrées de l'ensemble du service | Jusqu'à ce que de plus récentes les remplacent |
 | Corbeille d'un serveur | 7 jours |
 | Les fichiers d'un serveur après sa fin | 14 jours, puis supprimés |
 | Le monde d'un essai après la suppression du serveur | 30 jours |
@@ -157,7 +158,7 @@ Vous pouvez faire les choses suivantes vous-même lorsque le panneau le permet, 
 
 ## Où elles sont conservées {#where}
 
-Notre machine se trouve dans le New Jersey, aux États-Unis, et vos informations y sont traitées. Si vous utilisez Modstoke depuis un autre pays, vos informations sont transférées aux États-Unis.
+Vos informations sont conservées sur une machine qui nous appartient, aux États-Unis, et y sont traitées. Jusqu'au 23 décembre 2026, c'était une machine que nous louions à InterServer dans le New Jersey. Si vous utilisez Modstoke depuis un autre pays, vos informations sont transférées aux États-Unis.
 
 ## Enfants {#children}
 

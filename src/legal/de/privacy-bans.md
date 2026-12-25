@@ -2,7 +2,7 @@
 
 Was Modstoke speichert, wenn ein Server Cheaten meldet, wenn ein Moderator ein Konto im gesamten Netzwerk sperrt und wenn Sie Einspruch einlegen.
 
-Effective 17 December 2026
+Effective 24 December 2026
 
 ## Wer verantwortlich ist {#who}
 
@@ -72,7 +72,7 @@ Je nachdem, wo Sie leben, können Sie sich auch bei Ihrer Datenschutzbehörde be
 
 ## Wo es gespeichert wird {#where}
 
-Auf unserem Rechner in New Jersey, USA.
+Auf einem eigenen Rechner in den USA.
 
 ## Junge Spieler {#minors}
 

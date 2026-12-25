@@ -2,7 +2,7 @@
 
 The rules for using modstoke.com, our mods and tools, our Discord community and Modstoke server hosting.
 
-Effective 12 November 2026
+Effective 10 January 2027
 
 ## Who we are and what these terms cover {#scope}
 
@@ -11,7 +11,7 @@ Modstoke is run by OpenACAI Inc ("OpenACAI", "we", "us"), a 501(c)(3) nonprofit 
 These terms cover:
 
 - this website, modstoke.com;
-- the mods and tools we publish, such as the Modstoke Manager, Loader and SDK and our own mods;
+- the mods and tools we publish for any game, such as the Modstoke Manager, our loaders and SDK, and our own mods;
 - your Modstoke account and the hosting panel at panel.modstoke.com;
 - game servers you rent from us or run on a trial;
 - donations made through the site.
@@ -33,8 +33,8 @@ You sign in with your Discord or Steam account, or with a username and password.
 Our mods and tools are free. Each download comes with its own licence, and that licence is what governs the software. Where a licence and these terms differ about the software itself, the licence wins.
 
 - Mods change how the game runs. They can break a save, conflict with each other, or stop working after a game update. Back up your saves, and use mods at your own risk.
-- You need your own legitimate copy of Sons of the Forest, and you stay bound by Endnight's and Steam's terms when you play.
-- Mods from other places, such as Nexus Mods or sotf-mods.com, belong to their authors. We don't write them, and listing or installing one through our tools isn't a promise that it is safe or works.
+- You need your own legitimate copy of the game a mod is for, and you stay bound by its maker's terms and Steam's when you play. The makers are Endnight Games for Sons of the Forest, Landfall for ROUNDS and Eversim for Geo-Political Simulator 5.
+- Mods from other places, such as Nexus Mods or sotf-mods.com, belong to their authors. We don't write them, and listing or installing one through our tools isn't a promise that it is safe or works. The same goes for other people's software that the Manager gets for you, such as BepInEx for ROUNDS, which comes from its authors' page on GitHub under its own licence.
 - A server that runs Modstoke Admin can block actions, and its staff can mute, jail, kick or ban players. Those decisions are the server's own.
 
 ## Community rules {#rules}
@@ -44,7 +44,7 @@ These apply on the site, in our Discord, on the panel and on any server we host.
 - harass, threaten or demean people, or post hateful or sexual content involving minors;
 - share anything illegal, or anything you have no right to share;
 - upload or spread malware, or try to break into, overload or probe our systems or anyone else's;
-- make or share cheats meant for use against other people's servers;
+- make or share cheats meant for use on other people's servers, or against players who haven't agreed to them;
 - pretend to be someone else, or get around a ban, a limit or a security measure;
 - spam, scrape the site in bulk, or sell access to something we give you for free.
 
@@ -124,7 +124,7 @@ If you send us ideas or feedback, we may use them without owing you anything.
 
 The Modstoke name, logo and site are OpenACAI's. Our software is offered under the licence that comes with it. The panel is built on Pelican, which is open source under the AGPL, and we publish our panel plugins under the same licence.
 
-Sons of the Forest and everything in it belong to Endnight Games. Steam belongs to Valve. Modstoke is not affiliated with or endorsed by either.
+Sons of the Forest belongs to Endnight Games, ROUNDS to Landfall and Geo-Political Simulator 5 to Eversim, with everything in them. Steam belongs to Valve. Modstoke is not affiliated with or endorsed by any of them.
 
 ### Copyright complaints {#copyright}
 
@@ -132,13 +132,13 @@ If something on Modstoke or on a server we host infringes your copyright, email 
 
 ## Other services we rely on {#third-parties}
 
-Modstoke works with services we don't run: Discord, Steam, PayPal, Nexus Mods, sotf-mods.com and Cloudflare among them. Their terms apply when you use them, and we aren't responsible for what they do or for their outages.
+Modstoke works with services we don't run: Discord, Steam, PayPal, Nexus Mods, sotf-mods.com, GitHub and Cloudflare among them. Their terms apply when you use them, and we aren't responsible for what they do or for their outages.
 
 ## Things we're still building {#planned}
 
 We've said publicly that we plan paid plans and billing, larger plans with more players and voice, a store for mods, themes and apps, backups to your own cloud storage, Discord channels for each server, and hosting for other games.
 
-Until one of these is live, nothing here promises it. When one launches, these terms cover it, along with anything extra we show you when you turn it on. If something is ever sold in a store, its price and terms are shown before you buy. We'll update this page before a launch that changes what you're agreeing to.
+The same goes for mods the site marks as in development: they may change, take longer or never come out. Until something is live, nothing here promises it. When one launches, these terms cover it, along with anything extra we show you when you turn it on. If something is ever sold in a store, its price and terms are shown before you buy. We'll update this page before a launch that changes what you're agreeing to.
 
 ## No warranty {#warranty}
 

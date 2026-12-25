@@ -2,7 +2,7 @@
 
 Mitä Modstoke säilyttää, kun palvelin ilmoittaa huijaamisesta, kun moderaattori antaa tilille koko verkostoa koskevan porttikiellon ja kun valitat.
 
-Effective 17 December 2026
+Effective 24 December 2026
 
 ## Kuka vastaa {#who}
 
@@ -72,7 +72,7 @@ Asuinpaikastasi riippuen voit myös tehdä valituksen tietosuojaviranomaisellesi
 
 ## Missä tiedot säilytetään {#where}
 
-Koneellamme New Jerseyssä Yhdysvalloissa.
+Omalla koneellamme Yhdysvalloissa.
 
 ## Nuoret pelaajat {#minors}
 

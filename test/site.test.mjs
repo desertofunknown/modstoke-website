@@ -67,6 +67,16 @@ test('ban pages are built in every language, in its own words, and only the pers
   if(code!=='en') assert.ok((await readFile(new URL('../dist/'+folder+'privacy/bans/index.html',import.meta.url),'utf8')).includes(translator(code).t('legal.translationNote')),code);
  }
 });
+test('new terms say when they start, and the ones they replace stay up until then',async()=>{
+ for(const [folder,code] of languages){
+  const [now,before]=await Promise.all(['terms/','terms/2026-11-12/'].map(page=>readFile(new URL('../dist/'+folder+page+'index.html',import.meta.url),'utf8')));
+  assert.deepEqual([...now.matchAll(/<time datetime="([^"]+)"/g)].map(m=>m[1]),['2027-01-10','2027-01-10','2026-11-12'],code);
+  assert.deepEqual([...before.matchAll(/<time datetime="([^"]+)"/g)].map(m=>m[1]),['2026-11-12','2027-01-10'],code);
+  assert.ok(now.includes(`href="/${folder}terms/2026-11-12/"`)&&before.includes(`href="/${folder}terms/"`),code);
+  const text=html=>html.slice(html.indexOf('<article'),html.indexOf('</article>'));
+  for(const maker of ['Landfall','Eversim']) assert.ok(text(now).includes(maker)&&!text(before).includes(maker),code);
+ }
+});
 test('no fake downloads, external scripts, or trackers',async()=>{
  const index=JSON.parse(await readFile(new URL('../data/releases.json',import.meta.url),'utf8'));
  for(const page of pages){

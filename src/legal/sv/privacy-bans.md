@@ -2,7 +2,7 @@
 
 Vad Modstoke sparar när en server rapporterar fusk, när en moderator stänger av ett konto i hela nätverket och när du överklagar.
 
-Effective 17 December 2026
+Effective 24 December 2026
 
 ## Vem som ansvarar {#who}
 
@@ -72,7 +72,7 @@ Beroende på var du bor kan du också klaga hos din dataskyddsmyndighet.
 
 ## Var det sparas {#where}
 
-På vår maskin i New Jersey, USA.
+På en egen maskin i USA.
 
 ## Unga spelare {#minors}
 

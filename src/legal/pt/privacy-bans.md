@@ -2,7 +2,7 @@
 
 O que o Modstoke guarda quando um servidor denuncia trapaça, quando um moderador bane uma conta em toda a rede e quando você recorre.
 
-Effective 17 December 2026
+Effective 24 December 2026
 
 ## Quem é responsável {#who}
 
@@ -72,7 +72,7 @@ Dependendo de onde você mora, você também pode reclamar à sua autoridade de 
 
 ## Onde fica guardado {#where}
 
-Na nossa máquina em Nova Jersey, Estados Unidos.
+Em uma máquina própria nos Estados Unidos.
 
 ## Jogadores jovens {#minors}
 

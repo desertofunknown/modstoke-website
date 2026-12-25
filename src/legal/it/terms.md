@@ -2,7 +2,7 @@
 
 Le regole per usare modstoke.com, le nostre mod e i nostri strumenti, la nostra community su Discord e l'hosting di server Modstoke.
 
-Effective 12 November 2026
+Effective 10 January 2027
 
 ## Chi siamo e cosa coprono questi termini {#scope}
 
@@ -11,7 +11,7 @@ Modstoke è gestito da OpenACAI Inc ("OpenACAI", "noi"), un'organizzazione senza
 Questi termini riguardano:
 
 - questo sito web, modstoke.com;
-- le mod e gli strumenti che pubblichiamo, come Modstoke Manager, Loader e SDK e le nostre mod;
+- le mod e gli strumenti che pubblichiamo per qualsiasi gioco, come Modstoke Manager, i nostri loader e l'SDK, e le nostre mod;
 - il Suo account Modstoke e il pannello di hosting su panel.modstoke.com;
 - i server di gioco che Lei noleggia da noi o usa in prova;
 - le donazioni effettuate tramite il sito.
@@ -33,8 +33,8 @@ Accede con il Suo account Discord o Steam, oppure con nome utente e password. Te
 Le nostre mod e i nostri strumenti sono gratuiti. Ogni download è accompagnato da una propria licenza, ed è quella licenza a disciplinare il software. Se una licenza e questi termini differiscono riguardo al software stesso, prevale la licenza.
 
 - Le mod cambiano il funzionamento del gioco. Possono rovinare un salvataggio, entrare in conflitto tra loro o smettere di funzionare dopo un aggiornamento del gioco. Faccia una copia di backup dei Suoi salvataggi e usi le mod a Suo rischio.
-- Le serve una copia legittima di Sons of the Forest di Sua proprietà, e quando gioca resta vincolato ai termini di Endnight e di Steam.
-- Le mod provenienti da altre fonti, come Nexus Mods o sotf-mods.com, appartengono ai loro autori. Non le scriviamo noi, e il fatto di elencarne o installarne una tramite i nostri strumenti non è una promessa che sia sicura o che funzioni.
+- Le serve una copia legittima, di Sua proprietà, del gioco a cui una mod è destinata, e quando gioca resta vincolato ai termini del suo creatore e di Steam. I creatori sono Endnight Games per Sons of the Forest, Landfall per ROUNDS ed Eversim per Geo-Political Simulator 5.
+- Le mod provenienti da altre fonti, come Nexus Mods o sotf-mods.com, appartengono ai loro autori. Non le scriviamo noi, e il fatto di elencarne o installarne una tramite i nostri strumenti non è una promessa che sia sicura o che funzioni. Lo stesso vale per il software di altri che il Manager recupera per Lei, come BepInEx per ROUNDS, che proviene dalla pagina GitHub dei suoi autori e ha una propria licenza.
 - Un server che esegue Modstoke Admin può bloccare azioni, e il suo staff può silenziare, mettere in prigione, espellere o bannare i giocatori. Quelle decisioni spettano al server.
 
 ## Regole della community {#rules}
@@ -44,7 +44,7 @@ Si applicano sul sito, nel nostro Discord, sul pannello e su qualsiasi server ch
 - molestare, minacciare o denigrare le persone, oppure pubblicare contenuti d'odio o sessuali che coinvolgano minori;
 - condividere qualcosa di illegale, o qualcosa che non ha il diritto di condividere;
 - caricare o diffondere malware, o cercare di introdursi, sovraccaricare o sondare i nostri sistemi o quelli di chiunque altro;
-- creare o condividere cheat destinati a essere usati contro i server di altri;
+- creare o condividere cheat destinati a essere usati sui server di altri, o contro giocatori che non li hanno accettati;
 - fingersi qualcun altro, o aggirare un ban, un limite o una misura di sicurezza;
 - fare spam, estrarre dati dal sito in massa (scraping) o vendere l'accesso a qualcosa che offriamo gratuitamente.
 
@@ -124,7 +124,7 @@ Se ci invia idee o commenti, possiamo usarli senza doverLe nulla.
 
 Il nome Modstoke, il logo e il sito appartengono a OpenACAI. Il nostro software è offerto con la licenza che lo accompagna. Il pannello è basato su Pelican, che è open source con licenza AGPL, e pubblichiamo i nostri plugin per il pannello con la stessa licenza.
 
-Sons of the Forest e tutto ciò che contiene appartengono a Endnight Games. Steam appartiene a Valve. Modstoke non è affiliato né sponsorizzato da nessuna delle due.
+Sons of the Forest appartiene a Endnight Games, ROUNDS a Landfall e Geo-Political Simulator 5 a Eversim, con tutto ciò che contengono. Steam appartiene a Valve. Modstoke non è affiliato a nessuna di queste aziende né sponsorizzato da loro.
 
 ### Segnalazioni di violazione del copyright {#copyright}
 
@@ -132,13 +132,13 @@ Se qualcosa su Modstoke o su un server che ospitiamo viola il Suo copyright, scr
 
 ## Altri servizi su cui ci appoggiamo {#third-parties}
 
-Modstoke funziona con servizi che non gestiamo noi: tra gli altri Discord, Steam, PayPal, Nexus Mods, sotf-mods.com e Cloudflare. Quando li usa si applicano i loro termini, e non siamo responsabili di ciò che fanno né delle loro interruzioni.
+Modstoke funziona con servizi che non gestiamo noi: tra gli altri Discord, Steam, PayPal, Nexus Mods, sotf-mods.com, GitHub e Cloudflare. Quando li usa si applicano i loro termini, e non siamo responsabili di ciò che fanno né delle loro interruzioni.
 
 ## Cose che stiamo ancora costruendo {#planned}
 
 Abbiamo dichiarato pubblicamente che prevediamo piani a pagamento e fatturazione, piani più grandi con più giocatori e voce, un negozio di mod, temi e app, backup sul Suo spazio cloud personale, canali Discord per ciascun server e hosting per altri giochi.
 
-Finché una di queste cose non è attiva, nulla qui la promette. Quando una verrà lanciata, questi termini la copriranno, insieme a qualsiasi condizione aggiuntiva che Le mostreremo quando la attiva. Se qualcosa verrà venduto in un negozio, il suo prezzo e le sue condizioni saranno mostrati prima dell'acquisto. Aggiorneremo questa pagina prima di un lancio che modifichi ciò che Lei sta accettando.
+Lo stesso vale per le mod che il sito indica come in sviluppo: possono cambiare, richiedere più tempo o non uscire mai. Finché qualcosa non è attivo, nulla qui lo promette. Quando qualcosa verrà lanciato, questi termini lo copriranno, insieme a qualsiasi condizione aggiuntiva che Le mostreremo quando lo attiva. Se qualcosa verrà venduto in un negozio, il suo prezzo e le sue condizioni saranno mostrati prima dell'acquisto. Aggiorneremo questa pagina prima di un lancio che modifichi ciò che Lei sta accettando.
 
 ## Nessuna garanzia {#warranty}
 

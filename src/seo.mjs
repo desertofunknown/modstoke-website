@@ -6,9 +6,8 @@ export const origin = 'https://modstoke.com';
 const PAGES = { '/': 'front', '/mods/': 'store', '/tools/': 'tools', '/docs/': 'docs', '/releases/': 'releases', '/hosting/': 'hosting', '/support/': 'support', '/servers/': 'servers', '/404/': 'notFound' };
 const LOCALES = { en: 'en_US', de: 'de_DE', fr: 'fr_FR', es: 'es_ES', it: 'it_IT', pt: 'pt_BR', pl: 'pl_PL', cs: 'cs_CZ', ru: 'ru_RU', tr: 'tr_TR', sv: 'sv_SE', fi: 'fi_FI', ja: 'ja_JP', ko: 'ko_KR', 'zh-Hans': 'zh_CN', 'zh-Hant': 'zh_TW' };
 
-// Pages kept out of search results and the sitemap. The two account pages always are. The fair play
-// page and its privacy notice are until their text is approved: take them off this list to publish them.
-const UNLISTED = ['/404/', '/bans/mine/', '/bans/appeal/'];
+// Pages kept out of search results and the sitemap: the two account pages, and terms that newer ones replace.
+const UNLISTED = ['/404/', '/bans/mine/', '/bans/appeal/', '/terms/2026-11-12/'];
 const slugs = LANGUAGES.map(l => l.slug).filter(Boolean);
 const english = path => (slugs.includes(path.split('/')[1]) ? path.slice(path.indexOf('/', 1)) : path);
 

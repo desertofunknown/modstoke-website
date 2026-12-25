@@ -2,7 +2,7 @@
 
 Cosa conserva Modstoke quando un server segnala dei cheat, quando un moderatore banna un account su tutta la rete e quando Lei presenta ricorso.
 
-Effective 17 December 2026
+Effective 24 December 2026
 
 ## Chi è responsabile {#who}
 
@@ -72,7 +72,7 @@ A seconda di dove vive, Lei può anche presentare reclamo alla Sua autorità per
 
 ## Dove viene conservato {#where}
 
-Sulla nostra macchina in New Jersey, Stati Uniti.
+Su una macchina di nostra proprietà negli Stati Uniti.
 
 ## Giocatori giovani {#minors}
 

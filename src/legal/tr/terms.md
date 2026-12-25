@@ -2,7 +2,7 @@
 
 modstoke.com'un, modlarımızın ve araçlarımızın, Discord topluluğumuzun ve Modstoke sunucu barındırmanın kullanım kuralları.
 
-Effective 12 November 2026
+Effective 10 January 2027
 
 ## Biz kimiz ve bu şartlar neleri kapsar {#scope}
 
@@ -11,7 +11,7 @@ Modstoke, Farmington, Missouri merkezli, 501(c)(3) statüsünde kâr amacı güt
 Bu şartlar şunları kapsar:
 
 - bu web sitesi, modstoke.com;
-- yayımladığımız modlar ve araçlar, örneğin Modstoke Manager, Loader ve SDK ile kendi modlarımız;
+- herhangi bir oyun için yayımladığımız modlar ve araçlar, örneğin Modstoke Manager, loader'larımız ve SDK ile kendi modlarımız;
 - Modstoke hesabınız ve panel.modstoke.com adresindeki barındırma paneli;
 - bizden kiraladığınız veya deneme olarak çalıştırdığınız oyun sunucuları;
 - site üzerinden yapılan bağışlar.
@@ -33,8 +33,8 @@ Discord veya Steam hesabınızla ya da bir kullanıcı adı ve parolayla giriş 
 Modlarımız ve araçlarımız ücretsizdir. Her indirmenin kendi lisansı vardır ve yazılımı yöneten o lisanstır. Yazılımın kendisi konusunda bir lisans ile bu şartlar farklıysa lisans geçerlidir.
 
 - Modlar oyunun çalışma biçimini değiştirir. Bir kaydı bozabilir, birbiriyle çakışabilir veya oyun güncellemesinden sonra çalışmayı bırakabilir. Kayıtlarınızı yedekleyin ve modları kendi sorumluluğunuzda kullanın.
-- Sons of the Forest'ın kendinize ait yasal bir kopyasına ihtiyacınız var ve oynarken Endnight'ın ve Steam'in şartlarıyla bağlı kalırsınız.
-- Nexus Mods veya sotf-mods.com gibi başka yerlerden gelen modlar yazarlarına aittir. Onları biz yazmıyoruz; araçlarımız aracılığıyla listelenmeleri veya kurulmaları, güvenli olduklarının ya da çalıştıklarının bir vaadi değildir.
+- Modun ait olduğu oyunun kendinize ait yasal bir kopyasına ihtiyacınız var ve oynarken oyunun yapımcısının ve Steam'in şartlarıyla bağlı kalırsınız. Yapımcılar: Sons of the Forest için Endnight Games, ROUNDS için Landfall ve Geo-Political Simulator 5 için Eversim.
+- Nexus Mods veya sotf-mods.com gibi başka yerlerden gelen modlar yazarlarına aittir. Onları biz yazmıyoruz; araçlarımız aracılığıyla listelenmeleri veya kurulmaları, güvenli olduklarının ya da çalıştıklarının bir vaadi değildir. Aynısı, Manager'ın sizin için indirdiği, başkalarına ait yazılımlar için de geçerlidir; örneğin ROUNDS için BepInEx, yazarlarının GitHub sayfasından gelir ve kendi lisansına tabidir.
 - Modstoke Admin çalıştıran bir sunucu eylemleri engelleyebilir ve görevlileri oyuncuları susturabilir, hapse atabilir, atabilir veya yasaklayabilir. Bu kararlar sunucunun kendisine aittir.
 
 ## Topluluk kuralları {#rules}
@@ -44,7 +44,7 @@ Bunlar sitede, Discord'umuzda, panelde ve barındırdığımız her sunucuda ge�
 - insanları taciz etmek, tehdit etmek veya aşağılamak, ya da reşit olmayanları içeren nefret dolu veya cinsel içerik paylaşmak;
 - yasa dışı bir şey ya da paylaşma hakkınız olmayan bir şey paylaşmak;
 - kötü amaçlı yazılım yüklemek veya yaymak, ya da bizim veya başkasının sistemlerine girmeye, onları aşırı yüklemeye veya yoklamaya çalışmak;
-- başkalarının sunucularına karşı kullanılmak üzere hile yapmak veya paylaşmak;
+- başkalarının sunucularında veya bunu kabul etmemiş oyunculara karşı kullanılmak üzere hile yapmak veya paylaşmak;
 - başkası gibi davranmak ya da bir yasağı, sınırı veya güvenlik önlemini aşmak;
 - spam yapmak, siteyi toplu olarak kazımak veya size ücretsiz verdiğimiz bir şeye erişimi satmak.
 
@@ -124,7 +124,7 @@ Bize fikir veya geri bildirim gönderirseniz, size herhangi bir borcumuz olmadan
 
 Modstoke adı, logosu ve sitesi OpenACAI'ye aittir. Yazılımımız, beraberinde gelen lisans kapsamında sunulur. Panel, AGPL altında açık kaynaklı olan Pelican üzerine kuruludur ve panel eklentilerimizi aynı lisans altında yayımlarız.
 
-Sons of the Forest ve içindeki her şey Endnight Games'e aittir. Steam, Valve'e aittir. Modstoke, ikisiyle de bağlantılı değildir ve ikisi tarafından onaylanmamıştır.
+Sons of the Forest Endnight Games'e, ROUNDS Landfall'a, Geo-Political Simulator 5 ise Eversim'e aittir; içlerindeki her şey de buna dahildir. Steam, Valve'e aittir. Modstoke bunların hiçbiriyle bağlantılı değildir ve hiçbiri tarafından onaylanmamıştır.
 
 ### Telif hakkı şikâyetleri {#copyright}
 
@@ -132,13 +132,13 @@ Modstoke'ta veya barındırdığımız bir sunucuda bir şey telif hakkınızı 
 
 ## Güvendiğimiz diğer hizmetler {#third-parties}
 
-Modstoke, bizim işletmediğimiz hizmetlerle çalışır: Discord, Steam, PayPal, Nexus Mods, sotf-mods.com ve Cloudflare bunlar arasındadır. Bunları kullandığınızda onların şartları geçerlidir ve onların yaptıklarından veya kesintilerinden sorumlu değiliz.
+Modstoke, bizim işletmediğimiz hizmetlerle çalışır: Discord, Steam, PayPal, Nexus Mods, sotf-mods.com, GitHub ve Cloudflare bunlar arasındadır. Bunları kullandığınızda onların şartları geçerlidir ve onların yaptıklarından veya kesintilerinden sorumlu değiliz.
 
 ## Hâlâ geliştirdiğimiz şeyler {#planned}
 
 Ücretli planlar ve faturalandırma, daha fazla oyunculu ve sesli daha büyük planlar, modlar, temalar ve uygulamalar için bir mağaza, kendi bulut depolamanıza yedekler, her sunucu için Discord kanalları ve diğer oyunlar için barındırma planladığımızı herkese açık olarak söyledik.
 
-Bunlardan biri yayına girene kadar buradaki hiçbir şey onu taahhüt etmez. Biri başladığında, bunu açtığınızda size göstereceğimiz ek şeylerle birlikte bu şartlar onu da kapsar. Bir şey bir mağazada satılırsa, fiyatı ve şartları satın almadan önce gösterilir. Neyi kabul ettiğinizi değiştiren bir lansmandan önce bu sayfayı güncelleriz.
+Aynısı, sitede geliştirildiği belirtilen modlar için de geçerlidir: değişebilir, daha uzun sürebilir veya hiç çıkmayabilirler. Bir şey yayına girene kadar buradaki hiçbir şey onu taahhüt etmez. Bir şey başladığında, bunu açtığınızda size göstereceğimiz ek şeylerle birlikte bu şartlar onu da kapsar. Bir şey bir mağazada satılırsa, fiyatı ve şartları satın almadan önce gösterilir. Neyi kabul ettiğinizi değiştiren bir lansmandan önce bu sayfayı güncelleriz.
 
 ## Garanti yok {#warranty}
 

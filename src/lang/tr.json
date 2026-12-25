@@ -321,8 +321,8 @@
         "body": "Sunucuna kendi duyuru ve sohbet kanalların açılır, ekibin de moderasyon uyarıları alır."
       },
       "coast": {
-        "title": "Doğu Yakası'na yakın.",
-        "body": "New Jersey'de, 1 Gbps hatla barındırılıyor."
+        "title": "Kendi makinemizde.",
+        "body": "Sunucuyu Amerika Birleşik Devletleri'nde kendimiz işletiyoruz."
       }
     },
     "how": {
@@ -424,7 +424,7 @@
     },
     "where": {
       "title": "Para nereye gidiyor",
-      "body": "Önce sunucu gelir. New Jersey'deki tek bir makine bu siteyi, Sentinel'i (Discord botumuz) ve yerel yapay zekâsını, bir de barındırdığımız oyun sunucularını çalıştırıyor. Bunun ötesindeki her şey GAMHON'un geri kalanına gider.",
+      "body": "Önce sunucu gelir. Bize ait tek bir makine bu siteyi, Sentinel'i (Discord botumuz) ve yerel yapay zekâsını, bir de barındırdığımız oyun sunucularını çalıştırıyor. Bunun ötesindeki her şey GAMHON'un geri kalanına gider.",
       "ask": "Sorun mu var? Discord'da sor"
     }
   },
@@ -695,7 +695,6 @@
     "eyebrow": "MODSTOKE DISCORD UYGULAMALARI",
     "onThisPage": "Bu sayfada",
     "effective": "Yürürlük tarihi {date}",
-    "effectiveDate": "19 Ekim 2026",
     "contactPage": "OpenACAI iletişim sayfası",
     "index": {
       "title": "Modstoke Discord uygulamaları",
@@ -754,7 +753,7 @@
       },
       "hosting": {
         "heading": "Hosting ve diğer hizmetler",
-        "vps": "Botlar InterServer'ın barındırdığı bir VPS üzerinde çalışır. Sentinel'in yerel JSON yapılandırması, tercihleri ve vaka kayıtları AES-256-GCM ile şifrelenir; anahtar korumalı sistem kimlik bilgileri aracılığıyla ayrı tutulur. Radio'nun geçici medyası, bellek destekli özel bir çalışma dizinini kullanır. İki bot hizmeti ve yerel model hizmeti için takas devre dışıdır. Hizmetin işletilmesi kapsamında operasyonel günlükler de tutulur. Yukarıdaki kısa saklama süreleri belirtilen bot kayıtlarını anlatır; her operasyonel günlüğü ya da Discord mesajını değil.",
+        "vps": "Botlar Amerika Birleşik Devletleri'nde, bize ait bir sunucuda çalışır. Sentinel'in yerel JSON yapılandırması, tercihleri ve vaka kayıtları AES-256-GCM ile şifrelenir; anahtar korumalı sistem kimlik bilgileri aracılığıyla ayrı tutulur. Radio'nun geçici medyası, bellek destekli özel bir çalışma dizinini kullanır. İki bot hizmeti ve yerel model hizmeti için takas devre dışıdır. Hizmetin işletilmesi kapsamında operasyonel günlükler de tutulur. Yukarıdaki kısa saklama süreleri belirtilen bot kayıtlarını anlatır; her operasyonel günlüğü ya da Discord mesajını değil.",
         "discord": "Discord; mesajları, gönderileri, etkileşimleri ve diğer platform bilgilerini kendi politikalarına ve sunucu ayarlarına göre bağımsız olarak işler ve saklar. Medya sağlayıcıları da istekleri kendi politikalarına göre işler. Yerel bir bot kaydını silmek, Discord'da ya da bu sağlayıcılarda duran kopyaları kaldırmaz."
       },
       "removal": {
@@ -1150,7 +1149,11 @@
     "onThisPage": "Bu sayfada",
     "translationNote": "Bu, kolaylık olsun diye yapılmış bir çeviridir. Bu belgenin geçerli olan sürümü İngilizcesidir.",
     "untranslated": "Bu belge henüz çevrilmedi, bu yüzden İngilizce gösteriliyor.",
-    "draft": "Taslak. Henüz yürürlükte değil."
+    "draft": "Taslak. Henüz yürürlükte değil.",
+    "until": "Bu şartlar {date} tarihinde yürürlüğe girer. O zamana kadar {earlier} geçerlidir.",
+    "earlierLink": "{date} tarihli şartlar",
+    "replaced": "Bu şartlar, {terms} {date} tarihinde yürürlüğe girene kadar geçerlidir.",
+    "newLink": "yeni şartlar"
   },
   "client": {
     "app": {

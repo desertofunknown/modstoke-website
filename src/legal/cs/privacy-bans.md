@@ -2,7 +2,7 @@
 
 Co Modstoke uchovává, když server nahlásí podvádění, když moderátor zabanuje účet v celé síti a když se odvoláte.
 
-Effective 17 December 2026
+Effective 24 December 2026
 
 ## Kdo je odpovědný {#who}
 
@@ -72,7 +72,7 @@ Podle toho, kde žijete, můžete také podat stížnost u svého úřadu pro oc
 
 ## Kde je to uloženo {#where}
 
-Na našem stroji v New Jersey ve Spojených státech.
+Na našem vlastním stroji ve Spojených státech.
 
 ## Mladí hráči {#minors}
 

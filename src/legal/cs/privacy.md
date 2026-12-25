@@ -2,7 +2,7 @@
 
 Jaké údaje Modstoke shromažďuje, proč, jak dlouho je uchováváme a co můžete požadovat, abychom s nimi udělali.
 
-Effective 17 December 2026
+Effective 24 December 2026
 
 ## Kdo jsme a co tyto zásady zahrnují {#scope}
 
@@ -79,7 +79,7 @@ Ember, pomocník na ploše, odpovídá pomocí modelu, který běží na našem 
 
 ## Mody a nástroje {#tools}
 
-Modstoke Manager a Loader stahují informace o vydáních, katalogy a soubory ke stažení z modstoke.com a z Nexus Mods nebo sotf-mods.com, když používáte tyto obchody. Tyto požadavky nesou vaši IP adresu, jako každé stahování. Pokud se v Manageru přihlásíte do Nexus Mods, je to záležitost mezi vámi a Nexus.
+Modstoke Manager a Loader stahují informace o vydáních, katalogy, aktualizace a soubory ke stažení z modstoke.com a files.modstoke.com a z Nexus Mods nebo sotf-mods.com, když používáte tyto obchody. Některé soubory, které Manager stahuje, například nástroje jiných autorů, pocházejí z GitHubu. Tyto požadavky nesou vaši IP adresu, jako každé stahování. Pokud se v Manageru přihlásíte do Nexus Mods, je to záležitost mezi vámi a Nexus.
 
 ## Dary a platby {#payments}
 
@@ -113,7 +113,7 @@ Pokud zákon požaduje právní základ, naším základem jsou: plnění naší
 
 Osobní údaje neprodáváme. Sdílíme je pouze:
 
-- se službami, které nám pomáhají Modstoke provozovat, a to k tomuto účelu: Cloudflare (doručování, ochrana a počty návštěv), InterServer (datové centrum v New Jersey, kde je náš stroj), PayPal (platby), Discord a Steam (přihlášení a propojení) a Nexus Mods a sotf-mods.com (když používáte jejich obchody);
+- se službami, které nám pomáhají Modstoke provozovat, a to k tomuto účelu: Cloudflare (doručování, ochrana, počty návštěv a ukládání našich modů ke stažení), Google (uchovávání kopie našich záloh, předem zašifrované klíčem, který Google nemá), PayPal (platby), Discord a Steam (přihlášení a propojení), Nexus Mods a sotf-mods.com (když používáte jejich obchody) a GitHub (když se odtamtud něco stahuje);
 - s vlastníkem a personálem serveru, pokud jde o hráče a aktivitu na tomto serveru;
 - když to vyžaduje zákon nebo když je to potřeba k ochraně něčí bezpečnosti nebo našich práv;
 - s organizací, která Modstoke převezme, podle týchž zásad.
@@ -131,7 +131,8 @@ Osobní údaje neprodáváme. Sdílíme je pouze:
 | Záznamy o moderování, whitelist a poznámky personálu | Dokud je personál serveru neodstraní |
 | Vše, co hostovaný server uchovává o svých hráčích | Smaže se, když je server smazán |
 | Protokol aktivity serveru | 365 dní |
-| Zálohy | 3, 7 nebo 30 dní podle tarifu |
+| Zálohy hostovaného serveru | 3, 7 nebo 30 dní podle tarifu |
+| Naše vlastní šifrované zálohy celé služby | Dokud je nenahradí novější |
 | Koš na serveru | 7 dní |
 | Soubory serveru po jeho ukončení | 14 dní, poté smazány |
 | Svět zkušebního serveru po smazání serveru | 30 dní |
@@ -157,7 +158,7 @@ Napište na legal@openacai.com nebo se zeptejte na [našem Discordu](https://dis
 
 ## Kde jsou údaje uloženy {#where}
 
-Náš stroj je v New Jersey ve Spojených státech a vaše údaje se zpracovávají tam. Pokud používáte Modstoke z jiné země, vaše údaje putují do Spojených států.
+Vaše údaje jsou uložené na našem vlastním stroji ve Spojených státech a tam se také zpracovávají. Do 23. prosince 2026 to byl stroj, který jsme si pronajímali od InterServeru v New Jersey. Pokud používáte Modstoke z jiné země, vaše údaje putují do Spojených států.
 
 ## Děti {#children}
 

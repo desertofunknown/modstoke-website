@@ -321,8 +321,8 @@
         "body": "Il tuo server ha i suoi canali per annunci e chat, e il tuo staff riceve avvisi di moderazione."
       },
       "coast": {
-        "title": "Vicino alla costa orientale.",
-        "body": "Ospitato nel New Jersey su una linea da 1 Gbps."
+        "title": "Sulla nostra macchina.",
+        "body": "Gestiamo noi il server, negli Stati Uniti."
       }
     },
     "how": {
@@ -424,7 +424,7 @@
     },
     "where": {
       "title": "Dove vanno i soldi",
-      "body": "Prima di tutto il server. Una macchina nel New Jersey fa girare questo sito, Sentinel (il nostro bot Discord) e la sua IA locale, e i server di gioco che ospitiamo. Quello che avanza va al resto di GAMHON.",
+      "body": "Prima di tutto il server. Una macchina di nostra proprietà fa girare questo sito, Sentinel (il nostro bot Discord) e la sua IA locale, e i server di gioco che ospitiamo. Quello che avanza va al resto di GAMHON.",
       "ask": "Domande? Chiedi su Discord"
     }
   },
@@ -695,7 +695,6 @@
     "eyebrow": "APP DISCORD DI MODSTOKE",
     "onThisPage": "In questa pagina",
     "effective": "In vigore dal {date}",
-    "effectiveDate": "19 ottobre 2026",
     "contactPage": "pagina dei contatti di OpenACAI",
     "index": {
       "title": "App Discord di Modstoke",
@@ -754,7 +753,7 @@
       },
       "hosting": {
         "heading": "Hosting e altri servizi",
-        "vps": "I bot girano su un VPS ospitato da InterServer. La configurazione JSON locale, le preferenze e i registri dei casi di Sentinel sono cifrati con AES-256-GCM, con la chiave conservata separatamente tramite credenziali di sistema protette. I contenuti temporanei di Radio usano una directory di runtime privata in memoria. Lo swap è disattivato per entrambi i servizi dei bot e per il servizio del modello locale. Vengono conservati anche log operativi come parte del funzionamento del servizio. I brevi periodi di conservazione sopra descrivono i record dei bot specificati, non tutti i log operativi né tutti i messaggi di Discord.",
+        "vps": "I bot girano su un server di nostra proprietà negli Stati Uniti. La configurazione JSON locale, le preferenze e i registri dei casi di Sentinel sono cifrati con AES-256-GCM, con la chiave conservata separatamente tramite credenziali di sistema protette. I contenuti temporanei di Radio usano una directory di runtime privata in memoria. Lo swap è disattivato per entrambi i servizi dei bot e per il servizio del modello locale. Vengono conservati anche log operativi come parte del funzionamento del servizio. I brevi periodi di conservazione sopra descrivono i record dei bot specificati, non tutti i log operativi né tutti i messaggi di Discord.",
         "discord": "Discord tratta e conserva in modo indipendente messaggi, post, interazioni e altre informazioni della piattaforma secondo le proprie politiche e le impostazioni del server. Anche i fornitori di contenuti trattano le richieste secondo le proprie politiche. Eliminare un record locale di un bot non rimuove le copie detenute da Discord o da quei fornitori."
       },
       "removal": {
@@ -1150,7 +1149,11 @@
     "onThisPage": "In questa pagina",
     "translationNote": "Questa è una traduzione fornita per comodità. Vale la versione inglese di questo documento.",
     "untranslated": "Questo documento non è ancora stato tradotto, quindi viene mostrato in inglese.",
-    "draft": "Bozza. Non ancora in vigore."
+    "draft": "Bozza. Non ancora in vigore.",
+    "until": "Questi termini entrano in vigore il {date}. Fino ad allora valgono i {earlier}.",
+    "earlierLink": "termini del {date}",
+    "replaced": "Questi termini valgono fino all'entrata in vigore dei {terms}, il {date}.",
+    "newLink": "nuovi termini"
   },
   "client": {
     "app": {
