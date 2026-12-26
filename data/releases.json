@@ -1,10 +1,51 @@
 {
   "schema": 1,
   "latest": {
-    "manager": "manager-0-4-0",
+    "manager": "manager-0-5-0",
     "loader": "loader-0-4-2-net11-preview"
   },
   "releases": [
+    {
+      "releaseId": "manager-0-5-0",
+      "product": "manager",
+      "version": "0.5.0",
+      "channel": "stable",
+      "publishedUtc": "2026-12-26T09:06:00Z",
+      "sourceCommit": "e1df96b953f612714748b786f6dc2459bad2bb6a",
+      "defaultLoaderReleaseId": null,
+      "notesPath": "/releases/#manager-0-5-0",
+      "changelog": "The Manager tells you when the Modstoke store has updates for your mods: in its title bar, and with a Windows notification while it runs behind other windows. One click gets them, and nothing updates on its own. You can turn the notifications off in Settings. In Geo-Political Simulator 5 and ROUNDS it also checks what your mods need, gets what's missing if the store has it, and says which mods need the one you're turning off. You can save your mods as a pack with their settings, switch between packs, and share one as a small file. Mods that Vortex installed are marked and left alone. Manager 0.4.0 offers you this version itself. If you have an older one, run the installer once.",
+      "validation": {
+        "cleanSource": "passed",
+        "licenses": "passed",
+        "build": "passed",
+        "install": "passed",
+        "game": "not-applicable",
+        "multiplayer": "not-applicable",
+        "hostedFetch": "passed"
+      },
+      "artifacts": [
+        {
+          "kind": "manager-windows",
+          "sitePath": "/downloads/manager/0.5.0/Modstoke-Manager-0.5.0-x64-setup.exe",
+          "fileName": "Modstoke-Manager-0.5.0-x64-setup.exe",
+          "size": 6555080,
+          "sha256": "41161BC750645EF783BF5898F7586052E2B66614E045D212F893ED5B6B399A12",
+          "signatureStatus": "verified",
+          "signingEvidence": {
+            "publisher": "OpenACAI Inc",
+            "verifiedUtc": "2026-12-26T08:55:28Z",
+            "files": [
+              {
+                "path": "Modstoke-Manager-0.5.0-x64-setup.exe",
+                "sha256": "41161BC750645EF783BF5898F7586052E2B66614E045D212F893ED5B6B399A12",
+                "certificateThumbprint": "4D460F74A2A7EDDAFFC8A40B057DC512BF5AF6AC"
+              }
+            ]
+          }
+        }
+      ]
+    },
     {
       "releaseId": "manager-0-4-0",
       "product": "manager",

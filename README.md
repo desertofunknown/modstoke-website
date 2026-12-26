@@ -64,7 +64,7 @@ To fix a translation, edit its file and rebuild. To add a language, add it to `L
 
 ## Publication state
 
-Product downloads use the validated `data/releases.json` adapter; it currently selects Manager 0.4.0 and Loader 0.4.2-net11-preview. Mods are listed from `data/store/catalog.json` and download from Nexus Mods until the store can host signed packages. A mod with the status `upcoming` is shown as in development, without a version or a download. The legacy `mods` and `releases` arrays in `data/site.json` stay empty. A screenshot of a desktop catalog is not an approval to copy those entries or distribute their files.
+Product downloads use the validated `data/releases.json` adapter; it currently selects Manager 0.5.0 and Loader 0.4.2-net11-preview. Mods are listed from `data/store/catalog.json` and download from Nexus Mods until the store can host signed packages. A mod with the status `upcoming` is shown as in development, without a version or a download. The legacy `mods` and `releases` arrays in `data/site.json` stay empty. A screenshot of a desktop catalog is not an approval to copy those entries or distribute their files.
 
 The SDK interfaces live with the Loader. A Loader release is selected only when one ZIP contains the Loader and SDK (and the client companion, if one is bundled), with its per-file manifest and package inventory. Admin has a public repository with project documentation; its source import is pending, and there is no downloadable Admin package here. See [release publication](docs/release-publication.md) for the exact file, index and verification gates.
 
