@@ -3,6 +3,7 @@ import { seoHead } from './seo.mjs';
 import { selectedRelease } from './release-view.mjs';
 import { emblem, gamePath } from './game-art.mjs';
 import { LANGUAGES, translator } from './i18n.mjs';
+import { ASSEMBLY, clientText } from './assembly-view.mjs';
 
 export const discordUrl = 'https://discord.gg/T2Tjh5ECS';
 // Where a rented server is run from, and where a beta code is used.
@@ -85,6 +86,7 @@ export function createLayout({ assets, releaseIndex, games = [] }) {
     const extra = path === '/servers/'
       ? `<link rel="stylesheet" href="/${e(assets['servers.css'])}"><script src="/${e(assets['servers.js'])}" defer></script>`
       : (path.startsWith('/guides/') || path.startsWith('/apps/') || path.startsWith('/terms/') || path.startsWith('/privacy/') || path.startsWith('/bans/')) ? `<link rel="stylesheet" href="/${e(assets['guides.css'])}">${account ? `<link rel="stylesheet" href="/${e(assets['bans.css'])}"><script src="/${e(assets['bans.js'])}" defer></script>` : ''}`
+      : path.startsWith('/gps5/') ? `<link rel="stylesheet" href="/${e(assets['guides.css'])}"><link rel="stylesheet" href="/${e(assets['assembly.css'])}">${path.startsWith(ASSEMBLY) ? `<script src="/${e(assets['assembly.js'])}" defer></script>` : ''}`
       : path === '/support/' ? `<script src="/${e(assets['support.js'])}" defer></script>` : '';
     return `<!doctype html>
 <html lang="${i.code}">
@@ -100,7 +102,7 @@ ${path === '/404/' ? '' : `<script src="/${e(assets['lang.js'])}"></script>\n`}<
 <link rel="stylesheet" href="/${e(assets['style.css'])}">
 <script src="/${e(assets['app.js'])}" defer></script>
 ${extra}
-<script type="application/json" id="site-text">${i.client(['client.'])}</script>
+<script type="application/json" id="site-text">${i.client(['client.', ...clientText(path)])}</script>
 </head>
 <body${game ? ` class="game-${e(game.id)}"` : ''}>
 <a class="skip" href="#main">${i.t('layout.skip')}</a>

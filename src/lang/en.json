@@ -53,7 +53,11 @@
     },
     "pageTitle": "{page} | Modstoke",
     "familyImageAlt": "Modstoke: free mods for Sons of the Forest, ROUNDS and Geo-Political Simulator 5",
-    "family": "Free mods and modding tools for Sons of the Forest, ROUNDS and Geo-Political Simulator 5, by OpenACAI."
+    "family": "Free mods and modding tools for Sons of the Forest, ROUNDS and Geo-Political Simulator 5, by OpenACAI.",
+    "assembly": {
+      "title": "The Assembly: Geo-Political Simulator 5 Records | Modstoke",
+      "description": "A seat for every country in Geo-Political Simulator 5. Compare what players made of the country they led, by what matters to you. Only for players who choose to take part."
+    }
   },
   "nav": {
     "games": "Games",
@@ -1181,6 +1185,307 @@
       "signOut": "Sign out",
       "allBans": "See all your bans",
       "about": "How bans and appeals work"
+    }
+  },
+  "assembly": {
+    "page": {
+      "eyebrow": "In development",
+      "title": "The Assembly",
+      "lede": "A seat for each of the game's {seats} countries, placed the way they lie on the map. Lead one, and see how far you took it from where you found it.",
+      "chamber": "The chamber: every country's seat, west to the left and north at the back",
+      "find": "Find a country",
+      "pick": "Pick a country",
+      "better": "Better than it was found",
+      "worse": "Worse",
+      "empty": "Nobody has led it yet",
+      "soon": "The seats are ready and still empty. Records start with an update of our GPS5 mods. Until then the game sends nothing.",
+      "example": "This is what a seal looks like. The numbers are made up.",
+      "noscript": "The chamber fills up with JavaScript switched on. How it works is explained without it."
+    },
+    "measure": {
+      "title": "What makes a good leader?",
+      "body": "You decide. Answer four questions, and the chamber and the list below follow you.",
+      "between": "{first} or {second}?",
+      "only": "Only {field}",
+      "more": "More {field}",
+      "both": "Both the same",
+      "reset": "Count everything the same",
+      "skip": "Doesn't matter to me"
+    },
+    "list": {
+      "title": "Who leads by your measure",
+      "body": "Every leader is measured at the same moment, so a short term and a long one can be compared. Each player is listed once.",
+      "country": "Country",
+      "all": "All countries",
+      "mark": "Measured",
+      "play": "Way of playing",
+      "from": "Order",
+      "best": "Best first",
+      "worst": "Worst first"
+    },
+    "choice": {
+      "title": "Only if you want to",
+      "body": "Nothing is sent until you switch it on in the game, and the game plays the same either way: same mods, same features, same help from us. Change your mind whenever you like.",
+      "off": "The game has three switches for it. All of them start switched off:",
+      "keep": {
+        "title": "Keep my record",
+        "body": "Your terms are measured and kept. Only you see them."
+      },
+      "show": {
+        "title": "Show it in the Assembly",
+        "body": "Others see your terms, under a name you pick. It doesn't have to be yours."
+      },
+      "count": {
+        "title": "Count me in the totals",
+        "body": "Your terms are part of sums such as years in office. No name, and nothing is shown for a handful of players."
+      },
+      "how": "How it's measured and what is sent",
+      "mine": "Open my record"
+    },
+    "how": {
+      "title": "How the Assembly works",
+      "description": "How a term in office is measured, what the game sends, what it never sends, and how to switch it on or off.",
+      "seal": {
+        "title": "Every term leaves a seal",
+        "text": "A term is measured in eight fields. Each starts at 50, the country as you found it: that is the dashed circle. Where you made it better the line moves outside, where it got worse it moves inside. Every notch on the edge is a year in office.",
+        "pairs": "Fields that pull against each other lie opposite: economy and planet, people and treasury, freedom and order, power and peace. It is hard to be good at both, and the seal shows what you chose.",
+        "try": "Move the sliders to try it.",
+        "years": "Years in office"
+      },
+      "measured": {
+        "title": "What is measured",
+        "text": "Each figure is compared with the day your record starts, not with other countries, so Tuvalu has the same chances as the United States. The table says how much a figure has to change to move from 50 to 75. The same change the wrong way gives 25. The next steps count for less and less, so there is no highest score to reach.",
+        "field": "Field",
+        "figure": "Figure",
+        "step": "Counts 75 at",
+        "text2": "A field is the average of its figures. One that couldn't be measured counts as unchanged. These steps are our first guess. We'll adjust them once we have seen real games, and then every term is worked out again with the new ones, old and new alike."
+      },
+      "compare": {
+        "title": "How terms are compared",
+        "text": "There is no single score. You say on the Assembly's page what counts, and the list is sorted by that. Terms are compared at the same moment: after 100 days, 1 year, 4 years, 10 years and 25 years, or as they stand now."
+      },
+      "play": {
+        "title": "Ways of playing",
+        "text": "Any way of playing is fine, and each term says how it was played:",
+        "straight": "{name}: realistic settings, and never back to an earlier save.",
+        "open": "{name}: your own settings, or a return to an earlier save.",
+        "sandbox": "{name}: God'n Spy mode or a console command changed something. These have a list of their own."
+      },
+      "sent": {
+        "title": "What the game sends",
+        "text": "Once a game month, only while your record is switched on:",
+        "figures": "the figures in the table above, for the country you lead",
+        "events": "a few events with their date: elections, referendums, wars, alliances, summits, land won or lost, revolts, disasters and how a term ended",
+        "world": "which edition you play, the date in the game, whether the settings are realistic, and which Modstoke mods are on",
+        "never": "It never sends your name, email, Steam account, saves, chat or files, and nothing about your PC or other programs.",
+        "yours": "You can see and download everything we have on your own page. The {notice} has the details.",
+        "noticeLink": "Privacy notice",
+        "notice": "privacy notice"
+      },
+      "switch": {
+        "title": "On, off, or gone",
+        "on": "{lead} The game asks once. No is as good an answer as yes, and it doesn't ask again.",
+        "onLead": "Switching it on.",
+        "off": "{lead} In the game or on your page. Nothing more is sent from that moment, and what you hide disappears from the Assembly right away.",
+        "offLead": "Switching it off.",
+        "gone": "{lead} One button deletes your whole record for good. The game then stops by itself.",
+        "goneLead": "Deleting it.",
+        "age": "Records are for players aged 13 or older. If you are under 18, ask a parent first.",
+        "same": "On or off, the game plays the same. Nothing is locked, slower or missing without a record."
+      },
+      "trust": {
+        "title": "Can people cheat?",
+        "text": "Yes. The game runs on your own PC, so nobody can prove how a single-player game went. We check that figures are possible, and show when someone went back to an earlier save. That's why there are no prizes: it is for comparing and for fun.",
+        "separate": "The Assembly is separate from the game's own world ranking. It sends nothing there and takes nothing from it."
+      },
+      "account": {
+        "title": "No account",
+        "text": "There is no email and no password. The game shows a code that opens your page here. A recovery key, which you can make on your page, brings your record back on a new PC."
+      }
+    },
+    "mine": {
+      "title": "Your record",
+      "description": "Your terms in office, who can see them, and everything we keep about you."
+    },
+    "term": {
+      "title": "A term in office",
+      "description": "One term in office from the first day to the last: its seal, its figures and what happened."
+    },
+    "teaser": {
+      "title": "How will your term be remembered?",
+      "body": "The Assembly has a seat for every country. Keep your terms if you like, see what you changed from the day you took over, and compare it with others by what matters to you. It is optional and still in development.",
+      "link": "Look around the Assembly"
+    },
+    "fields": {
+      "economy": "Economy",
+      "people": "People",
+      "freedom": "Freedom",
+      "power": "Power",
+      "planet": "Planet",
+      "treasury": "Treasury",
+      "order": "Order",
+      "peace": "Peace"
+    },
+    "figures": {
+      "gdp_head": "GDP per person",
+      "unemployment": "Unemployment",
+      "inflation": "Inflation",
+      "popularity": "Popularity",
+      "poverty": "People in poverty",
+      "life_expectancy": "Life expectancy",
+      "democracy": "Democracy",
+      "press": "Freedom of the press",
+      "territory": "Territory",
+      "army": "Armed forces",
+      "co2_head": "CO₂ per person",
+      "renewables": "Renewable energy",
+      "deficit": "Budget deficit, of GDP",
+      "debt": "Public debt, of GDP",
+      "crime": "Murders per 100,000 people",
+      "unrest": "Days with unrest",
+      "relations": "Relations with other countries",
+      "killed": "Killed in wars and attacks, per million"
+    },
+    "steps": {
+      "yearly": "{change} a year",
+      "points": "{change} points",
+      "closer": "{change} points closer to {target}",
+      "plain": "{change}"
+    },
+    "names": {
+      "XJ": "Channel Islands"
+    },
+    "app": {
+      "loading": "Loading…",
+      "failed": "The records can't be reached right now. Try again in a moment.",
+      "retry": "Try again",
+      "vote": {
+        "better": {
+          "one": "{count} country better off",
+          "other": "{count} countries better off"
+        },
+        "worse": {
+          "one": "{count} worse off",
+          "other": "{count} worse off"
+        },
+        "empty": {
+          "one": "{count} empty seat",
+          "other": "{count} empty seats"
+        }
+      },
+      "totals": "{terms} terms, {years} years in office",
+      "led": "{name}, {time} in office",
+      "seat": {
+        "empty": "Nobody has led it yet. The seat is yours to take.",
+        "terms": {
+          "one": "{count} term",
+          "other": "{count} terms"
+        },
+        "open": "See the term",
+        "list": "All terms here"
+      },
+      "none": "No terms here yet.",
+      "mark": {
+        "0": "As they stand now",
+        "days": "After {count} days",
+        "years": {
+          "one": "After {count} year",
+          "other": "After {count} years"
+        }
+      },
+      "play": {
+        "all": "All but sandbox",
+        "straight": "Straight through",
+        "open": "Open",
+        "sandbox": "Sandbox"
+      },
+      "ended": {
+        "left_office": "Left office",
+        "coup": "Ended by a coup",
+        "killed_in_office": "Killed in office",
+        "resigned": "Resigned",
+        "removed": "Removed from office",
+        "election_lost": "Voted out",
+        "none": "Still in office"
+      },
+      "events": {
+        "election_won": "Election won",
+        "election_lost": "Election lost",
+        "referendum_won": "Referendum won",
+        "referendum_lost": "Referendum lost",
+        "war_began": "War began",
+        "war_ended": "War ended",
+        "alliance": "Alliance made",
+        "annexed": "Land gained",
+        "lost_land": "Land lost",
+        "revolt": "Revolt",
+        "disaster": "Disaster",
+        "summit": "Summit held",
+        "with": "{event}: {country}"
+      },
+      "term": {
+        "wrong": "This link doesn't lead to a term.",
+        "missing": "This term isn't here. Its player may have hidden or deleted it.",
+        "leader": "Led by {name}",
+        "mine": "Only you see this page as long as you don't show your record.",
+        "scrub": "Move through the term",
+        "play": "Play the term",
+        "pause": "Pause",
+        "day": "Day {day}",
+        "start": "at the start",
+        "events": "What happened",
+        "others": "In the same world",
+        "rewinds": {
+          "one": "Went back to an earlier save once",
+          "other": "Went back to an earlier save {count} times"
+        },
+        "edition": "Edition {edition}",
+        "mods": "Mods",
+        "unmeasured": "Not measured in this term"
+      },
+      "mine": {
+        "signIn": "Open the game, go to your record and choose “Open on the website”. It shows a code for this page.",
+        "code": "Code from the game, or your recovery key",
+        "open": "Open my record",
+        "wrongCode": "That code is wrong or has run out. Get a new one in the game.",
+        "tooMany": "Too many tries. Wait ten minutes and try again.",
+        "terms": "Your terms",
+        "noTerms": "No terms yet. The first one appears after a month in the game.",
+        "choices": "Your choices",
+        "keep": "Keep my record",
+        "keepNote": "Off: the game sends nothing more. What is here stays until you delete it.",
+        "public": "Show it in the Assembly",
+        "publicNote": "On: anyone can see your terms and the name below.",
+        "counted": "Count me in the totals",
+        "countedNote": "On: your terms are part of the sums. Without your name.",
+        "saved": "Saved.",
+        "same": "None of these changes anything in the game.",
+        "name": "Name in the Assembly",
+        "nameNote": "2 to 24 letters or numbers. Pick any name, it doesn't have to be yours.",
+        "save": "Save the name",
+        "nameTaken": "That name is taken.",
+        "nameWrong": "That name has too few letters, too many, or signs that don't work here.",
+        "hidden": "Your name broke the rules, so your record is hidden. Pick another one and it shows again.",
+        "devices": "Another PC",
+        "devicesNote": "Type this code into the game on the other PC within {minutes} minutes.",
+        "getCode": "Get a code",
+        "recovery": "Recovery key",
+        "recoveryNote": "Brings your record back if you lose this PC. Write it down: it is shown only once, and a new one replaces the old.",
+        "recoveryMade": "You have one.",
+        "makeKey": "Make a key",
+        "data": "Your data",
+        "export": "Download everything",
+        "signOut": "Sign out",
+        "erase": "Delete my record",
+        "eraseAsk": "This deletes your terms, your name and your choices for good. The game stops sending by itself.",
+        "eraseYes": "Delete everything",
+        "eraseNo": "Keep it",
+        "erased": "Your record is deleted. Nothing is left here.",
+        "deleteTerm": "Delete this term",
+        "deleteTermAsk": "Delete it for good?",
+        "deleteTermYes": "Delete it",
+        "other": "Something went wrong and nothing was changed. Try again in a moment."
+      }
     }
   },
   "legal": {

@@ -5,6 +5,7 @@ import { arrow, discordUrl, megabytes } from './layout.mjs';
 import { emblem, scene } from './game-art.mjs';
 import { amount, figure, modCard, modPath, shown } from './mods-view.mjs';
 import { translator } from './i18n.mjs';
+import { assemblyTeaser } from './assembly-view.mjs';
 
 export function managerButton(releaseIndex, i) {
   const manager = releaseIndex && selectedRelease(releaseIndex, 'manager');
@@ -152,6 +153,6 @@ ${measured ? `<section class="wrap figures" aria-label="${i.t('store.measured')}
 ${mods.map(mod => modCard(mod, game, present, i, { showGame: false })).join('\n')}
   </div>
 </section>
-${released ? setup(files, releaseIndex, i) + '\n' + world(i) : (bundle ? bundleSetup(game, bundle, editions, mods, releaseIndex, i) + '\n' : '') + points(game, releaseIndex, i)}
+${released ? setup(files, releaseIndex, i) + '\n' + world(i) : (bundle ? bundleSetup(game, bundle, editions, mods, releaseIndex, i) + '\n' : '') + (game.id === 'gps5' ? assemblyTeaser(i) + '\n' : '') + points(game, releaseIndex, i)}
 <p class="wrap legal-line">${i.t('games.notAffiliated', { game: e(game.name), maker: e(game.maker) })}</p>`;
 }

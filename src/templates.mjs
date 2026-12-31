@@ -13,6 +13,7 @@ import { renderHosting } from './hosting-view.mjs';
 import { renderSupport } from './support-view.mjs';
 import { renderLegal } from './legal-view.mjs';
 import { renderBans } from './bans-view.mjs';
+import { renderAssembly } from './assembly-view.mjs';
 import { LANGUAGES, translator } from './i18n.mjs';
 import { escapeHtml as e } from '../scripts/model.mjs';
 
@@ -58,6 +59,7 @@ function renderLanguage(data, assets, options, i) {
   return [
     page('/', i.t('pages.overview'), renderHome({ games, catalog, bundles, present, releaseIndex, files }, i)),
     ...gamePages,
+    ...renderAssembly(i).map(([path, title, description, body]) => page(path, title, body, description, games.find(game => game.id === 'gps5'))),
     page('/mods/', i.t('pages.mods'), renderModList({ catalog, games }, present, i)),
     ...modPages,
     page('/tools/', i.t('pages.tools'), renderTools({ releaseIndex, files, loaderShot: options.toolShots?.includes('loader-mods-menu') }, i)),

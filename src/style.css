@@ -71,7 +71,7 @@ code { font-family: var(--mono); font-size: 0.9em; background: var(--deep); bord
 .release-strip .wrap { display: flex; align-items: center; gap: 10px; min-height: 34px; white-space: nowrap; overflow: hidden; }
 .release-strip a:hover { color: var(--text); }
 .release-strip .mono { color: var(--text); }
-.strip-label { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #6f7888; margin-right: 4px; }
+.strip-label { font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #7b8494; margin-right: 4px; }
 .strip-sep { color: #4a515d; }
 .strip-discord { margin-left: auto; }
 .strip-discord.strip-tight { margin-left: 18px; }
@@ -470,6 +470,7 @@ select { width: auto; }
   .game-hero h1 { display: block; }
   .game-hero h1 .emblem { display: block; margin-bottom: 12px; font-size: 56px; }
   .game-hero-text { padding-bottom: 32px; }
+  .game-hero .eyebrow { width: fit-content; margin-left: -8px; padding: 3px 8px; background: rgba(10, 11, 14, 0.78); }
   .mod-grid, .mod-grid.four { grid-template-columns: 1fr; }
   .game-tabs { gap: 8px; }
   .game-tabs a { min-height: 56px; padding: 8px 12px; gap: 10px; font-size: 14px; }

@@ -27,8 +27,10 @@ import { languageScript } from '../src/layout.mjs';
 import { sceneFiles } from '../src/game-art.mjs';
 const assetBytes = {};
 const assets = {};
-for(const name of ['style.css','app.js','servers.css','servers.js','guides.css','support.js','bans.css','bans.js']) {
+for(const name of ['style.css','app.js','servers.css','servers.js','guides.css','support.js','bans.css','bans.js','assembly.css','assembly.js']) {
  assetBytes[name]=await readFile(resolve(root,'src',name));
+ // The pages and the script draw a term's seal with the same code.
+ if(name==='assembly.js') assetBytes[name]=Buffer.concat([Buffer.from((await readFile(resolve(root,'src/seal.mjs'),'utf8')).replace('export function','function')),assetBytes[name]]);
  assets[name]=assetName(name,assetBytes[name]);
 }
 // Written from the site's list of languages, so it never disagrees with the pages.
@@ -59,7 +61,7 @@ const staging = await mkdtemp(resolve(root, '.build-stage-'));
 for (const [path,html] of pages) {
  const out=resolve(staging,path.slice(1)); await mkdir(out,{recursive:true}); await writeFile(resolve(out,'index.html'),html);
 }
-for(const name of ['style.css','app.js','servers.css','servers.js','guides.css','support.js','bans.css','bans.js','lang.js']) await writeFile(resolve(staging,assets[name]),assetBytes[name]);
+for(const name of ['style.css','app.js','servers.css','servers.js','guides.css','support.js','bans.css','bans.js','assembly.css','assembly.js','lang.js']) await writeFile(resolve(staging,assets[name]),assetBytes[name]);
 await writeFile(resolve(staging,'asset-manifest.json'),JSON.stringify(assets,null,2)+'\n');
 await writeFile(resolve(staging,'release-index.json'),JSON.stringify(releaseIndex,null,2)+'\n');
 for(const [game,list] of Object.entries({...managerCatalogs(catalog,media),...managerCatalogs(editionCatalog(reviewed,bundles),media)})) { await mkdir(resolve(staging,'store',game),{recursive:true}); await writeFile(resolve(staging,'store',game,'catalog.json'),JSON.stringify(list,null,2)+'\n'); }

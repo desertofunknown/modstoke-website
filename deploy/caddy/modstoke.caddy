@@ -40,6 +40,14 @@ modstoke.com {
 		reverse_proxy 127.0.0.1:12451
 	}
 
+	# The Assembly's records: services/records/records.py there.
+	handle /api/records/v1/* {
+		request_body {
+			max_size 256KB
+		}
+		reverse_proxy 127.0.0.1:12461
+	}
+
 	# Release files live outside the site builds, so a deploy or rollback never copies or swaps them.
 	# Modstoke store: the Manager reads a channel index, then fetches each file by its SHA-256.
 	@storeBlob path_regexp ^/store/blobs/[0-9a-f]{64}$
@@ -74,7 +82,7 @@ modstoke.com {
 	}
 
 	# Fingerprinted CSS/JS and fonts change name when their bytes change.
-	@immutable path_regexp ^/(?:(?:style|app|servers|guides|support|bans|lang)\.[0-9a-f]{16}\.(?:css|js)|fonts/[a-z0-9-]+\.woff2)$
+	@immutable path_regexp ^/(?:(?:style|app|servers|guides|support|bans|assembly|lang)\.[0-9a-f]{16}\.(?:css|js)|fonts/[a-z0-9-]+\.woff2)$
 	handle @immutable {
 		root * /srv/www/modstoke/current
 		header Cache-Control "public, max-age=31536000, immutable"

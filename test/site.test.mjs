@@ -5,6 +5,7 @@ import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { LANGUAGES, translator } from '../src/i18n.mjs';
+import { sealShapes } from '../src/seal.mjs';
 const root = new URL('../',import.meta.url);
 const build = spawnSync(process.execPath,['scripts/build.mjs'],{cwd:root,encoding:'utf8'});
 assert.equal(build.status,0,build.stderr);
@@ -12,7 +13,7 @@ const catalog=JSON.parse(await readFile(new URL('../data/store/catalog.json',imp
 const site=JSON.parse(await readFile(new URL('../data/site.json',import.meta.url),'utf8'));
 // A pages-only build has no Manager or Loader files, so links to those that are on the server count.
 const onServer=new Set(process.env.PAGES_ONLY==='1'?JSON.parse(await readFile(new URL('../data/releases.json',import.meta.url),'utf8')).releases.filter(record=>!record.offline).flatMap(record=>(record.artifacts||[record]).map(file=>file.sitePath)):[]);
-const english=['index.html',...site.games.map(game=>`${game.id}/index.html`),'mods/index.html',...catalog.mods.map(mod=>`mods/${mod.slug}/index.html`),'tools/index.html','docs/index.html','releases/index.html','servers/index.html','hosting/index.html','support/index.html','404/index.html'];
+const english=['index.html',...site.games.map(game=>`${game.id}/index.html`),'mods/index.html',...catalog.mods.map(mod=>`mods/${mod.slug}/index.html`),'tools/index.html','docs/index.html','releases/index.html','servers/index.html','hosting/index.html','support/index.html',...['','how/','mine/','term/'].map(page=>`gps5/assembly/${page}index.html`),'privacy/assembly/index.html','404/index.html'];
 // Every page is built once per language, English at the root and the others in a folder each.
 const languages=[['','en'],...LANGUAGES.filter(l=>l.slug).map(l=>[l.slug+'/',l.code])];
 const pages=languages.flatMap(([folder])=>english.map(page=>folder+page));
@@ -26,7 +27,7 @@ test('all pages contain accessible navigation and unique main heading',async()=>
    assert.match(html,/<main id="main"/);
    assert.match(html,/name="viewport"/);
    assert.ok(html.includes(`>${i.t('layout.skip')}</a>`),folder+page);
-   assert.ok(html.includes('hreflang="x-default"')||page==='404/index.html',folder+page);
+   assert.ok(html.includes('hreflang="x-default"')||page==='404/index.html'||html.includes('content="noindex,follow"'),folder+page);
   }
  }
 });
@@ -69,6 +70,32 @@ test('ban pages are built in every language, in its own words, and only the pers
   assert.doesNotMatch(home,/href="[^"]*\/bans\//,folder);
   if(code!=='en') assert.ok((await readFile(new URL('../dist/'+folder+'privacy/bans/index.html',import.meta.url),'utf8')).includes(translator(code).t('legal.translationNote')),code);
  }
+});
+test('the Assembly has one seat for each country, and only its personal pages are unlisted',async()=>{
+ const sitemap=await readFile(new URL('../dist/sitemap.xml',import.meta.url),'utf8');
+ assert.doesNotMatch(sitemap,/\/assembly\/(mine|term)\//);
+ for(const [folder] of languages){
+  assert.ok(sitemap.includes(`<loc>https://modstoke.com/${folder}gps5/assembly/</loc>`)&&sitemap.includes(`<loc>https://modstoke.com/${folder}gps5/assembly/how/</loc>`),folder);
+  const read=page=>readFile(new URL('../dist/'+folder+page+'index.html',import.meta.url),'utf8');
+  const chamber=await read('gps5/assembly/');
+  const seats=[...chamber.matchAll(/data-seat="(\w\w)" cx="(\d+)" cy="(\d+)"/g)];
+  assert.equal(new Set(seats.map(seat=>seat[1])).size,221,folder);
+  assert.equal(new Set(seats.map(seat=>seat[2]+','+seat[3])).size,221,folder);
+  for(const [,code] of seats) assert.match(chamber,new RegExp(`<option value="${code}">(?!${code}<)[^<]+</option>`),folder+code);
+  for(const page of ['','how/','mine/','term/']){
+   const html=await read('gps5/assembly/'+page);
+   assert.equal(html.includes('<meta name="robots" content="noindex,follow">'),page==='mine/'||page==='term/',folder+page);
+   assert.match(html,/<script src="\/assembly\.[a-f0-9]{16}\.js" defer>/,folder+page);
+  }
+  assert.ok(!(await read('gps5/')).includes('src="/assembly.'),folder);
+ }
+});
+test('a seal is a circle for a country left as it was found, and takes nothing but numbers',()=>{
+ const rim=shapes=>[...shapes.match(/class="seal-rim" d="([^"]+)"/)[1].matchAll(/(-?[\d.]+) (-?[\d.]+)/g)].map(([,x,y])=>Math.hypot(x,y));
+ assert.ok(rim(sealShapes(Array(8).fill(50))).every(radius=>Math.abs(radius-56)<.1));
+ assert.ok(Math.max(...rim(sealShapes([100,50,50,50,50,50,50,50])))>90);
+ const odd=sealShapes(['"><script>',null,undefined,NaN,1e9,-5,{},50],{years:'"><b>',fine:true});
+ assert.doesNotMatch(odd,/script|<b>|NaN|undefined|Infinity/);
 });
 test('new terms say when they start, and the ones they replace stay up until then',async()=>{
  for(const [folder,code] of languages){

@@ -93,5 +93,6 @@ export function renderLegal(i = translator('en')) {
     legalPage(earlier, `terms-${terms.earlier}.md`, i, { dated: terms.earlier, version: i.t('legal.replaced', { date, terms: `<a href="${i.href('/terms/')}">${i.t('legal.newLink')}</a>` }) }),
     legalPage('/privacy/', 'privacy.md', i),
     legalPage('/privacy/bans/', 'privacy-bans.md', i),
+    legalPage('/privacy/assembly/', 'privacy-assembly.md', i),
   ];
 }

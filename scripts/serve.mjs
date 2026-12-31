@@ -13,6 +13,8 @@ const csp = "default-src 'self'; connect-src 'self' https://modstoke.com; img-sr
 const paypalCsp = "default-src 'self'; connect-src 'self' https://*.paypal.com; img-src 'self' data: https://*.paypal.com https://*.paypalobjects.com; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-xiaD0XEAtT7Da8WrcQjkQbhOx0ZR6pjMSRZNsqZuFdA=' https://*.paypal.com https://*.paypalobjects.com; frame-src https://*.paypal.com; object-src 'none'; base-uri 'none'; frame-ancestors 'none'";
 // SUPPORT_API=http://127.0.0.1:12436 forwards /api/support/v1/ to a locally running support.py.
 const supportApi = process.env.SUPPORT_API;
+// RECORDS_API=http://127.0.0.1:12461 does the same for /api/records/v1/ and the hosting repository's dev_records.py.
+const recordsApi = process.env.RECORDS_API;
 createServer(async (req,res)=>{
   res.setHeader('X-Content-Type-Options','nosniff');
   res.setHeader('Referrer-Policy','no-referrer');
@@ -22,6 +24,14 @@ createServer(async (req,res)=>{
     const upstream=await fetch(supportApi+req.url,{method:req.method,headers:{'Content-Type':'application/json'},body:['GET','HEAD'].includes(req.method)?undefined:Buffer.concat(chunks)}).catch(()=>null);
     if(!upstream) {res.writeHead(502);res.end();return;}
     res.writeHead(upstream.status,{'Content-Type':'application/json','Cache-Control':'no-store'});res.end(Buffer.from(await upstream.arrayBuffer()));return;
+  }
+  if (recordsApi && req.url.startsWith('/api/records/v1/')) {
+    const chunks=[]; for await (const chunk of req) chunks.push(chunk);
+    const headers=Object.fromEntries(['content-type','cookie','origin'].filter(name=>req.headers[name]).map(name=>[name,req.headers[name]]));
+    const upstream=await fetch(recordsApi+req.url,{method:req.method,headers,body:['GET','HEAD'].includes(req.method)?undefined:Buffer.concat(chunks)}).catch(()=>null);
+    if(!upstream) {res.writeHead(502);res.end();return;}
+    const cookies=upstream.headers.getSetCookie();
+    res.writeHead(upstream.status,{'Content-Type':'application/json','Cache-Control':'no-store',...(cookies.length?{'Set-Cookie':cookies}:{})});res.end(Buffer.from(await upstream.arrayBuffer()));return;
   }
   if (!['GET','HEAD'].includes(req.method)) {res.writeHead(405, {'Allow':'GET, HEAD'}); res.end(); return;}
   try {
@@ -36,7 +46,7 @@ createServer(async (req,res)=>{
     try { ({body,file}=await readPublicFile(root,'.'+path));res.statusCode=200; }
     catch { ({body,file}=await readPublicFile(root,'404/index.html'));res.statusCode=404; }
     res.setHeader('Content-Type',mime[extname(file)]||'application/octet-stream');
-    const fingerprinted = dirname(file)===root && /^(?:style|app|servers|guides|support|bans|lang)\.[a-f0-9]{16}\.(?:css|js)$/.test(basename(file));
+    const fingerprinted = dirname(file)===root && /^(?:style|app|servers|guides|support|bans|assembly|lang)\.[a-f0-9]{16}\.(?:css|js)$/.test(basename(file));
     // Font files are renamed rather than replaced, so they can be cached like fingerprinted assets.
     const font = path.startsWith('/fonts/') && extname(file)==='.woff2';
     const download=path.startsWith('/downloads/') && res.statusCode===200;
