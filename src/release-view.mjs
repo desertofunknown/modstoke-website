@@ -11,6 +11,11 @@ export function managerForAllGames(index) {
   return Boolean(manager) && !/^0\.[0-3]\./.test(manager.version);
 }
 
+// A release whose file was taken off the server for now says why instead of linking to it.
+export function offlineNotice(record, i) {
+  return record?.offline ? i.t(`release.offline.${record.offline}`, { version: e(record.version) }) : '';
+}
+
 function releaseEvidence(record, i) {
   const artifact=record.artifacts[0];
   const signing=artifact.signatureStatus==='verified'
@@ -48,7 +53,7 @@ function releaseNotes(record, i) {
 
 function artifactCard(record, label, i) {
   const artifact = record.artifacts[0];
-  return `<article class="release-download-card"><p class="eyebrow">${e(record.product.toUpperCase())} / ${i.t(`mods.status.${record.channel}`).toLocaleUpperCase(i.code)}</p><h2>${e(label)} ${e(record.version)}</h2><p>${record.product === 'loader' ? (record.bundled.client ? i.t('release.loaderWithClient') : i.t('release.loaderOnly')) : i.t('release.managerPackage')}</p>${previewWarning(record, i)}<a class="button button-light" href="${e(artifact.sitePath)}" download="${e(artifact.fileName)}">${i.t('release.download', { file: e(artifact.fileName) })}</a><dl class="release-file-details"><div><dt>${i.t('release.size')}</dt><dd>${i.t('release.bytes', { size: artifact.size })}</dd></div><div><dt>SHA-256</dt><dd><code>${e(artifact.sha256)}</code></dd></div><div><dt>${i.t('release.published')}</dt><dd><time datetime="${e(record.publishedUtc)}">${e(record.publishedUtc.slice(0,10))}</time></dd></div></dl>${releaseEvidence(record, i)}<p><a class="inline-link" href="${e(record.notesPath)}">${i.t('release.details')}</a></p></article>`;
+  return `<article class="release-download-card"><p class="eyebrow">${e(record.product.toUpperCase())} / ${i.t(`mods.status.${record.channel}`).toLocaleUpperCase(i.code)}</p><h2>${e(label)} ${e(record.version)}</h2><p>${record.product === 'loader' ? (record.bundled.client ? i.t('release.loaderWithClient') : i.t('release.loaderOnly')) : i.t('release.managerPackage')}</p>${previewWarning(record, i)}${record.offline ? `<p class="release-warning">${offlineNotice(record, i)}</p>` : `<a class="button button-light" href="${e(artifact.sitePath)}" download="${e(artifact.fileName)}">${i.t('release.download', { file: e(artifact.fileName) })}</a>`}<dl class="release-file-details"><div><dt>${i.t('release.size')}</dt><dd>${i.t('release.bytes', { size: artifact.size })}</dd></div><div><dt>SHA-256</dt><dd><code>${e(artifact.sha256)}</code></dd></div><div><dt>${i.t('release.published')}</dt><dd><time datetime="${e(record.publishedUtc)}">${e(record.publishedUtc.slice(0,10))}</time></dd></div></dl>${releaseEvidence(record, i)}<p><a class="inline-link" href="${e(record.notesPath)}">${i.t('release.details')}</a></p></article>`;
 }
 
 export function renderReleasePage(index, game, i = translator('en')) {
@@ -67,7 +72,7 @@ export function renderReleasePage(index, game, i = translator('en')) {
     const compatibility = record.product === 'loader'
       ? `<p>${gameBuilds} ${i.t('release.requiresManager', { version: e(record.compatibility.minManagerVersion) })}</p>`
       : `<p>${record.defaultLoaderReleaseId ? i.t('release.guidedLoader', { id: e(record.defaultLoaderReleaseId) }) : i.t('release.noGuidedLoader')}</p>`;
-    return `<article class="release-record" id="${e(record.releaseId)}"><div><p class="eyebrow">${e(record.product.toUpperCase())} / ${i.t(`mods.status.${record.channel}`).toLocaleUpperCase(i.code)} / ${i.t(selected ? 'release.current' : 'release.previous')}</p><h3>${e(record.version)}</h3>${releaseNotes(record, i)}<p>${i.t('release.publishedCommit', { date: e(record.publishedUtc.slice(0,10)), commit: `<code>${e(record.sourceCommit)}</code>` })}</p>${previewWarning(record, i)}${compatibility}<p>${i.t('release.packageLine', { file: `<a href="${e(artifact.sitePath)}" download="${e(artifact.fileName)}">${e(artifact.fileName)}</a>`, size: artifact.size, hash: `<code>${e(artifact.sha256)}</code>` })}</p></div></article>`;
+    return `<article class="release-record" id="${e(record.releaseId)}"><div><p class="eyebrow">${e(record.product.toUpperCase())} / ${i.t(`mods.status.${record.channel}`).toLocaleUpperCase(i.code)} / ${i.t(selected ? 'release.current' : 'release.previous')}</p><h3>${e(record.version)}</h3>${record.offline ? `<p class="release-warning">${offlineNotice(record, i)}</p>` : ''}${releaseNotes(record, i)}<p>${i.t('release.publishedCommit', { date: e(record.publishedUtc.slice(0,10)), commit: `<code>${e(record.sourceCommit)}</code>` })}</p>${previewWarning(record, i)}${compatibility}<p>${i.t('release.packageLine', { file: record.offline ? e(artifact.fileName) : `<a href="${e(artifact.sitePath)}" download="${e(artifact.fileName)}">${e(artifact.fileName)}</a>`, size: artifact.size, hash: `<code>${e(artifact.sha256)}</code>` })}</p></div></article>`;
   }).join('');
   return `<section class="page-hero compact"><p class="eyebrow">${i.t('release.eyebrow')}</p><h1>${heading}</h1><p class="page-lede">${i.t('release.lede')}</p></section><section class="releases-body light-section">${hasPreview ? `<p class="release-warning">${i.t('release.previewDownloads')}</p>` : ''}<div class="release-download-grid">${cards}</div>${manager && !loader ? `<p class="release-warning">${i.t('release.managerOnly')}</p>` : ''}<div class="release-note release-history"><h2>${i.t('release.historyTitle')}</h2><p>${i.t('release.historyNote')}</p>${rows}</div></section>`;
 }

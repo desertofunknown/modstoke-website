@@ -51,6 +51,9 @@ test('unsigned Loader preview discloses pending checks and unknown game compatib
  assert.match(html,/Multiplayer: pending/);
  assert.match(html,/No game builds have been tested yet\. Game compatibility is unknown/);
  assert.ok(html.indexOf('Preview test build.') < html.indexOf('Download Loader.zip'));
+ const held=renderReleasePage({latest:{manager:null,loader:record.releaseId},releases:[{...record,offline:'defender'}]},'Sons of the Forest');
+ assert.doesNotMatch(held,/href="\/downloads\/|Download Loader\.zip/);
+ assert.equal([...held.matchAll(/The download of Loader 0\.5\.0-preview is offline for now\./g)].length,2);
 });
 
 test('retained preview stays labeled when the current download is verified', () => {

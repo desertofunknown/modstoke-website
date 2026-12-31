@@ -1,6 +1,6 @@
 import { escapeHtml as e } from '../scripts/model.mjs';
 import { bundleAnchor, bundlePath } from '../scripts/bundles.mjs';
-import { managerForAllGames, selectedRelease } from './release-view.mjs';
+import { managerForAllGames, offlineNotice, selectedRelease } from './release-view.mjs';
 import { arrow, discordUrl, megabytes } from './layout.mjs';
 import { emblem, scene } from './game-art.mjs';
 import { amount, figure, modCard, modPath, shown } from './mods-view.mjs';
@@ -17,7 +17,8 @@ export function managerFile(releaseIndex, i) {
 }
 
 // The steps for a game whose loader and mods are out.
-function setup(files, i) {
+function setup(files, releaseIndex, i) {
+  const loader = releaseIndex && selectedRelease(releaseIndex, 'loader');
   return `<section class="wrap block setup">
   <div>
     <h2>${i.t('home.setup.title')}</h2>
@@ -26,6 +27,7 @@ function setup(files, i) {
       <li><strong>${i.t('home.setup.loader.title')}</strong> ${i.t('home.setup.loader.body')}</li>
       <li><strong>${i.t('home.setup.mods.title')}</strong> ${i.t('home.setup.mods.body')}</li>
     </ol>
+    ${loader?.offline ? `<p class="release-warning">${offlineNotice(loader, i)}</p>` : ''}
     <p>${i.t('home.setup.backup', { guide: `<a href="${i.href('/guides/install-modstoke-manager/')}">${i.t('home.setup.guideLink')}</a>` })}</p>
   </div>
   ${managerShot(files, i)}
@@ -77,10 +79,12 @@ function editionSetup(edition, first, mods, i) {
 function bundleSetup(game, bundle, editions, mods, releaseIndex, i) {
   const key = `games.${game.id}`;
   const code = text => `<code>${text}</code>`;
-  const names = { version: e(bundle.gameVersion), exe: code('_start.exe'), dll: code('avicap32.dll'), folder: code('gps5_mods'), setting: code('renderer = opengl'), file: code('gps5_mods/_config/vulkan.cfg'), on: code('new_interface = true'), off: code('new_interface = false'), cfg: code('gps5_mods/_config/interface.cfg') };
+  const names = { version: e(bundle.gameVersion), exe: code('_start.exe'), dll: code('avicap32.dll'), folder: code('gps5_mods'), setting: code('renderer = opengl'), file: code('gps5_mods/_config/vulkan.cfg'), on: code('new_interface = true'), off: code('new_interface = false'), cfg: code('gps5_mods/_config/interface.cfg'), record: code('.country_ai'), config: code('_config'), loader: code('_loader') };
+  const has = id => bundle.mods.some(own => own.package === id);
   const missing = editionsOf[game.id]?.filter(name => !editions.some(entry => entry.edition === name)) || [];
-  // The second known problem is about the editions that aren't out yet, the tenth about Interface.
-  const known = [1, 2, 3, 10, 8, 4, 5, 6, 9].filter(n => i.has(`${key}.known.${n}`) && (n !== 2 || missing.length) && (n !== 10 || bundle.mods.some(own => own.package === 'interface')))
+  // The second known problem is about the editions that aren't out yet.
+  const about = { 2: missing.length, 10: has('interface'), 11: has('country_ai'), 12: bundle.mods.some(own => own.earlier), 14: has('real_places') };
+  const known = [1, 2, 12, 3, 14, 11, 10, 8, 4, 5, 6, 13, 9].filter(n => i.has(`${key}.known.${n}`) && (about[n] ?? true))
     .map(n => n === 2 && editions.length ? i.t('games.bundle.notYet', { edition: e(missing[0]) }) : i.t(`${key}.known.${n}`, names));
   return `<section class="wrap block setup bundle" id="download">
   <div>
@@ -148,6 +152,6 @@ ${measured ? `<section class="wrap figures" aria-label="${i.t('store.measured')}
 ${mods.map(mod => modCard(mod, game, present, i, { showGame: false })).join('\n')}
   </div>
 </section>
-${released ? setup(files, i) + '\n' + world(i) : (bundle ? bundleSetup(game, bundle, editions, mods, releaseIndex, i) + '\n' : '') + points(game, releaseIndex, i)}
+${released ? setup(files, releaseIndex, i) + '\n' + world(i) : (bundle ? bundleSetup(game, bundle, editions, mods, releaseIndex, i) + '\n' : '') + points(game, releaseIndex, i)}
 <p class="wrap legal-line">${i.t('games.notAffiliated', { game: e(game.name), maker: e(game.maker) })}</p>`;
 }

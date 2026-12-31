@@ -228,7 +228,7 @@
     },
     "gps5": {
       "alt": "Země z vesmíru za soumraku s linkami mezi hlavními městy",
-      "lede": "Uložené hry, které se načtou za pár sekund, nové rozhraní, skutečný svět z ledna 2024 se skutečnými jmény a desítky oprav. Náš vlastní loader to všechno přidá, aniž by změnil jediný soubor hry.",
+      "lede": "Uložené hry, které se načtou za pár sekund, ostatní země, které opravdu vládnou, nové rozhraní, skutečný svět z ledna 2024 se skutečnými jmény a desítky oprav. Náš vlastní loader to všechno přidá, aniž by změnil jediný soubor hry.",
       "points": {
         "title": "Loader dělaný přímo pro tuhle hru",
         "1": {
@@ -265,13 +265,17 @@
       "known": {
         "1": "Potřebuješ vlastní kopii hry ve verzi {version}. Po aktualizaci hry můžou některé části přestat fungovat, než je doženeme.",
         "2": "S edicemi 2026 a 2027 to zatím nefunguje. Jsou to samostatné hry a na obou jsme už začali pracovat.",
-        "3": "Nech si kopii uložených her. Fungují s mody i bez nich, ale tohle je první verze.",
+        "3": "Nech si kopii uložených her. Fungují s mody i bez nich, ale tohle jsou pořád rané verze.",
         "4": "World Data mění jen nové hry, které začínají 1. ledna 2024.",
         "5": "Vulkan se zatím hrál jen na jedné kartě NVIDIA, nikdy na AMD ani Intelu. Když obraz vypadá špatně, dej do {file} řádek {setting} a hra se vrátí k OpenGL.",
         "6": "Některé dny pořád trvají několik sekund.",
         "8": "Game Fixes funguje i v uložených hrách, které už máš, takže se jejich rozpočty a čísla můžou změnit.",
         "9": "Log a hlášení o pádech můžou obsahovat názvy složek z tvého počítače a části paměti hry. Sdílej je jen s lidmi, kterým věříš.",
-        "10": "Nové rozhraní je připravené pro hru za hlavu státu. Pokud se chceš vrátit k původnímu, zavři hru a nastav {off} v {cfg}."
+        "10": "Nové rozhraní platí, když vedeš zemi, její opozici nebo firmu. Pokud se chceš vrátit k rozhraní hry, zavři hru a nastav {off} v {cfg}.",
+        "11": "Country AI má vedle každé uložené hry soubor s koncovkou {record}. Kopíruj oba společně, jinak země zapomenou, co se stalo. S ním trvá den na našem PC asi o 0,12 sekundy déle.",
+        "12": "Aktualizuješ bez Manageru? Zavři hru a smaž složky našich modů v {folder}, ale ne {config} a {loader}. Potom rozbal nový ZIP přes zbytek. Tvoje nastavení zůstane.",
+        "13": "Soubor README v ZIPu vypisuje, co ještě nefunguje správně.",
+        "14": "Jestli budeš chtít Real Places později odebrat, nech si uloženou hru z doby před ním. Hry uložené s ním se otevřou i bez něj, ale jeho základny pak mají divné názvy. Dny s ním trvají o 10 až 15 % déle, a celá sada přesto není pomalejší než ta minulá."
       },
       "wrong": "Číslo najdeš vlevo dole na titulní obrazovce. V edici 2026 a 2027 loader nenačte žádné mody. Pokud ho máš rozbalený tam, smaž {dll} a složku {folder}."
     },
@@ -284,6 +288,7 @@
       "known": "Dobré vědět",
       "help": "Něco nefunguje, nebo nám chceš říct, jak to šlo? Jsme na {discord}.",
       "ledger": "Loader a mody, první veřejná verze",
+      "ledgerUpdate": "Nové verze modů",
       "ai": "Ano",
       "install": "Je v jednom ZIPu s loaderem a našimi dalšími mody. Stažení i postup najdeš na stránce {page}.",
       "manager": "Nechceš nic rozbalovat? {manager} nainstaluje loader i tyhle mody za tebe.",
@@ -912,6 +917,7 @@
     "page": {
       "breadcrumb": "Drobečková navigace",
       "gallery": "Snímky obrazovky a video",
+      "picturesFrom": "Obrázky ukazují verzi {version}.",
       "watchTrailer": "Podívej se na trailer na YouTube",
       "openFullSize": "Otevřít v plné velikosti",
       "trailerCaption": "Trailer, přehrává se na YouTube",
@@ -948,6 +954,9 @@
     "loaderOnly": "Balíček pro kořen hry s Loaderem a jeho přibaleným SDK. Mody jako Client mají vlastní stažení.",
     "managerPackage": "Desktopový balíček Modstoke Manageru pro Windows.",
     "download": "Stáhnout {file}",
+    "offline": {
+      "defender": "Stažení Loaderu {version} je zatím nedostupné. Microsoft Defender označuje ZIP za malware. Myslíme si, že jde o falešný poplach, a zjišťujeme proč. Pokud už verzi {version} máš, můžeš ji dál používat. Manager ji mezitím nemůže nainstalovat ani opravit."
+    },
     "size": "Velikost",
     "bytes": "{size} bajtů",
     "published": "Zveřejněno",
@@ -1519,7 +1528,7 @@
         "measured": {
           "without": "Bez modu",
           "with": "S modem",
-          "note": "Měřeno na jednom PC (Ryzen 7 9850X3D) v nové hře za USA, v obou případech s našimi ostatními mody.",
+          "note": "Měřeno na jednom PC (Ryzen 7 9850X3D) v nové hře za USA, v obou případech s našimi ostatními mody, ale bez Country AI a Real Places. S Country AI trvá den asi o 0,12 sekundy déle, s Real Places o 10 až 15 %.",
           "rows": {
             "0": "Od spuštění do hlavní nabídky",
             "1": "Načtení uložené hry",
@@ -1530,12 +1539,26 @@
           }
         },
         "changelog": {
-          "1.10": "První veřejná verze."
+          "1.10": "První veřejná verze.",
+          "1.11": "Přeskočené dny utíkají ještě rychleji: běžný den trvá na našem testovacím PC 0,5 sekundy. V první verzi to bylo 0,6.",
+          "1.12": "Přeskočené dny jsou zase o něco rychlejší, nejvíc na procesorech se čtyřmi jádry."
+        }
+      },
+      "country-ai": {
+        "summary": "Teď vládnou i ostatní země. Asi 170 vlád rozhoduje o rozpočtu, daních, zákonech a stavbách, každá z nějakého důvodu. Pamatují si, co jim ostatní udělali, a odpovídají na to.",
+        "description": "V samotné hře se mění jen tvoje země. Ostatní dostanou slovo jednou týdně a nedělají skoro nic. S Country AI rozhoduje asi 170 vlád o rozpočtu, daních, zákonech, dávkách, personálu, armádě a stavbách.\n\nFunguje v uložených hrách, které už máš. Asi po šesti týdnech ve hře pracují všechny vlády a každý den trvá na našem PC asi o 0,12 sekundy déle.\n\n- Každé opatření má důvod: rozpočet, něco, v čem si země vede špatně, program vládní strany nebo její oblibu\n- Země si pamatují. Embargo, válka nebo porušená smlouva se počítá ještě po letech a pomoc taky\n- Všimnou si toho i spojenci a přátelé oběti\n- EU a NATO varují člena, který zajde příliš daleko ve svobodách nebo v politice, a po třech měsících o tom hlasují\n- Uval na zemi sankce, zastav obchod s ní, zavři hranice jejím občanům nebo odvolej velvyslance a ona se do dvou týdnů rozhodne, co s tím. Obvykle ti udělá totéž a můžou se přidat její nejbližší přátelé. Země, která žije z obchodu s tebou, to neriskne\n- Když svá opatření odvoláš, ostatní udělají totéž o jeden až tři týdny později\n- Ostatní země zatím takové kroky mezi sebou zahajují jen zřídka\n- Napiš do konzole „measures FR“ a uvidíš, co Francie v poslední době udělala a proč, nebo „opinions GR TR“ a uvidíš, co si Řecko pamatuje o Turecku\n- Stávek je víc než bez modu\n- Vedle každé uložené hry leží soubor s koncovkou .country_ai. Nech je pohromadě, jinak země začnou bez vzpomínek\n- Vypneš ho tak, že v gps5_mods/_config/country_ai.cfg nastavíš enabled = false",
+        "fact": {
+          "value": "Asi 170",
+          "label": "vlád, které samy rozhodují"
+        },
+        "changelog": {
+          "0.2": "První verze.",
+          "0.3.2": "Země reagují na sankce, embarga, zákazy vstupu a odvolané velvyslance. O každé reakci ti napíše tvůj ministr zahraničí i s důvodem.\nPo válce už si dvě země nepamatují přerušené vztahy navždy.\nZemě, která napadla jinou, už své oběti nevyčítá porušenou smlouvu a ta, která byla napadena a hned udeřila zpátky, se už nepočítá za útočníka."
         }
       },
       "interface": {
         "summary": "Nový vzhled hry: lišty nad mapou, nové stránky pro zákony, rozpočet, lidi a zahraniční politiku a nová úvodní obrazovka.",
-        "description": "Interface nahrazuje lišty kolem mapy a stránky, na kterých trávíš čas. Tvoje země, datum a čtyři klíčová čísla jsou nahoře. Kdo tě chce vidět, čeká vlevo, s obličejem a zbývajícím časem.\n\nText a ikony se kreslí jako tvary, takže jsou ostré od 1024x768 po 4K.\n\n- Nové stránky pro zákony, rozpočet, resorty, zahraniční politiku, strany, lidi a zprávy\n- Dvě země porovnané vedle sebe\n- Úvodní obrazovka s jedním seznamem a volbou Pokračovat nahoře\n- Je připravené pro hru za hlavu státu. V opozici nebo jako firma ti zůstane rozhraní hry\n- Telefon, ukazatel ukládání a pár vzácných oken vypadají ještě jako v originálu\n- Není to nic pro tebe? Vypni ho v jeho nastavení a hra bude vypadat jako dřív",
+        "description": "Interface nahrazuje lišty kolem mapy a stránky, na kterých trávíš čas. Tvoje země, datum a čtyři klíčová čísla jsou nahoře. Kdo tě chce vidět, čeká vlevo, s obličejem a zbývajícím časem.\n\nText a ikony se kreslí jako tvary, takže jsou ostré od 1024x768 po 4K.\n\n- Nové stránky pro země, zákony, rozpočet, resorty, koalice, války, mezinárodní organizace, zprávy, TweeX a další\n- Vesmírný program s mapou skutečné sluneční soustavy a misemi všech zemí na ní. Kosmické lodě jsou zatím jen jednoduché náhražky\n- Dvě země porovnané vedle sebe\n- Úvodní obrazovka s jedním seznamem a volbou Pokračovat nahoře\n- Platí, když vedeš zemi, její opozici nebo firmu\n- Některá okna ještě vypadají jako v originálu, například založení organizace nebo výběr firmy před začátkem hry\n- Není to nic pro tebe? Vypni ho v jeho nastavení a hra bude vypadat jako dřív",
         "media": {
           "compare-countries": {
             "alt": "Mexiko a Spojené státy porovnané vedle sebe v novém rozhraní",
@@ -1559,7 +1582,20 @@
           }
         },
         "changelog": {
-          "0.14.1": "První veřejná verze."
+          "0.14.1": "První veřejná verze.",
+          "0.16.4": "Když stavíš základnu nebo elektrárnu nebo vybíráš na mapě základnu ke zrušení, stránka uhne, abys mohl(a) kliknout na mapu.\nKliknutí na úroveň v resortu nebo v seznamu rozpočtu nastaví právě tu úroveň. Když myš přijela ze strany, mohla se nastavit jiná.\nNové stránky pro sestavení vlády a pro TweeX.\nNové lišty a stránky, když vedeš opozici.\nMůžeš jmenovat generálního tajemníka vlastní organizace.\nJména psaná velkými písmeny jdou vybrat v seznamu.\nStránka ukládání ukazuje, jak je daleko, a příkazy, které ještě nemůžeš dát, jsou šedé.\nU zákonů s podobnými možnostmi se jako platná ukazuje ta správná a „Projednávané zákony“ vypisují návrhy, na kterých parlament pracuje.\nHDP v horní liště se už nevzdaluje od hodnoty ve hře.",
+          "0.26": "Nabídky od jiných zemí se otevírají jako smlouva s tlačítky pro přijetí a odmítnutí. Dřív se otevíraly jako prázdný dopis.\nU příkazů, jako jsou sankce, ambasády a zákazy vstupu, jsou v seznamu správné země. Některé chyběly, mimo jiné Spojené státy a Ukrajina.\nVesmírný program má mapu skutečné sluneční soustavy s misemi všech zemí a stránky pro programy a strom objevů. Kosmické lodě jsou zatím jen jednoduché náhražky.\nNové lišty a stránky dostaly i firmy, s financemi, obchodem, zaměstnanci, klíčovými čísly a žebříčkem všech firem na světě.\nKliknutí na město, základnu, továrnu nebo jinou budovu firmy otevře vedle něj malou kartu.\nVálky mají stránku s oběma stranami a s tím, kdo vyhrává.\nSrovnávací mapa má jeden panel místo čtyř nabídek a asi sto ukazatelů má teď správné barvy a legendu.\nNové stránky pro mezinárodní organizace, globální hrozby, Evropskou unii, televizní debatu, stavění, příkazy opozice a konec hry.\nPříkaz, na kterém pracuješ, zůstane otevřený, i když přijdou zprávy.\nRoční náklady plánovaných změn v resortu jsou správně. U Německa byly o třetinu nižší, než měly být."
+        }
+      },
+      "real-places": {
+        "summary": "Přidává 2 878 měst, 3 849 skutečných regionů, skutečné dálnice asi 95 zemí a 1 776 vojenských základen a letišť.",
+        "description": "Hra má 3 174 měst na celý svět. Real Places přidává dalších 2 878, skutečné dálnice asi 95 zemí a 1 776 vojenských základen a letišť. V nových městech může dojít k nepokojům, povstáním a bitvám jako v těch ostatních.\n\nZná také 3 849 skutečných regionů podle stavu k 1. lednu 2024, s počtem obyvatel, rozlohou, hlavním městem a městy. S naším rozhraním je najdeš na stránce každé země a mapa ukáže název regionu pod myší.\n\n- Funguje v nových hrách i v uložených hrách, které už máš\n- Dny s ním trvají o 10 až 15 % déle\n- 261 regionů je pro mapu hry moc malých, takže jsou jen v seznamech\n- Jestli budeš chtít mod později odebrat, nech si uloženou hru z doby před ním. Hry uložené s ním se otevřou i bez něj, ale jeho základny pak mají názvy jako AIRF-268439327 a dokončení dálnice do velkého australského města by mohlo hru shodit\n\nMísta pocházejí z GeoNames (https://www.geonames.org), použitých pod licencí CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) a upravených pro hru, a z Wikidat (CC0), OurAirports a Natural Earth.",
+        "fact": {
+          "value": "2 878 měst",
+          "label": "navíc k 3 174, které má hra"
+        },
+        "changelog": {
+          "0.2": "První verze."
         }
       },
       "world-data": {
@@ -1592,18 +1628,21 @@
           }
         },
         "changelog": {
-          "0.10": "První veřejná verze."
+          "0.10": "První veřejná verze.",
+          "0.11": "Se zapnutým nastavením „globe“ už glóbus na úvodní obrazovce po odchodu ze hry neskončí u spodního okraje."
         }
       },
       "game-fixes": {
         "summary": "Opravuje chyby v kódu hry: světový trh, který funguje, HDP, které přestane skákat, továrny, které něco vyrábějí, a války, které nezdržují den.",
-        "description": "Game Fixes opravuje, co se kazí v samotném kódu hry. Něco z toho, co opravuje:\n\n- HDP už neskáče každé dva týdny a uložené hry se při načtení opraví\n- Když hru nejde uložit, zpráva řekne proč, a pád při ukládání už nezničí starou uloženou hru\n- Světový trh se ustálí, takže nejmenší země už každý nedostatek neodnášejí samy\n- Nové továrny, vrty a doly něco produkují\n- Firmy přestanou najímat stejné nezaměstnané několikrát po sobě\n- Hranice jsou tak dlouhé, jak opravdu jsou, a zdi podél nich taky\n- Války mezi jinými zeměmi už nezdržují tvoji hru\n- Texty, které ještě nikdo nepřeložil, se zobrazí anglicky místo ničeho",
+        "description": "Game Fixes opravuje, co se kazí v samotném kódu hry. Něco z toho, co opravuje:\n\n- HDP už neskáče každé dva týdny a uložené hry se při načtení opraví\n- Daně z uhlíku, konopí a plastových obalů se dostanou do rozpočtu\n- Nezaměstnanost, nelegální imigrace a úmrtí se drží uvěřitelných čísel\n- Průzkum k zákonu už ten zákon nezavede\n- Když hru nejde uložit, zpráva řekne proč, a pád při ukládání už nezničí starou uloženou hru\n- Odchod ze hry a načtení jiné už hru neshodí\n- Světový trh se ustálí, takže nejmenší země už každý nedostatek neodnášejí samy\n- Nové továrny, vrty a doly něco produkují\n- Firmy přestanou najímat stejné nezaměstnané několikrát po sobě\n- Hranice jsou tak dlouhé, jak opravdu jsou, a zdi podél nich taky\n- Války mezi jinými zeměmi už nezdržují tvoji hru\n- Město, které dobudeš na společném nepříteli, už nespustí válku se spojencem\n- Pokud hraješ v mílích, silnice a železnice už nestojí o 61 % víc, než mají\n- Texty, které ještě nikdo nepřeložil, se zobrazí anglicky místo ničeho",
         "fact": {
           "value": "35 oprav",
           "label": "v ekonomice, hranicích, válkách a dalších věcech"
         },
         "changelog": {
-          "1.18": "První veřejná verze."
+          "1.18": "První veřejná verze.",
+          "1.19.1": "Odchod ze hry a načtení jiné už hru neshodí ani nezasekne, a to ani při běžícím čase.\nDen už netrvá věčně kvůli tomu, že hra zahodila špatné návrhy zákonů. Uložené hry s touto chybou se při načtení opraví.\nHra se už nezasekne, když je sekta zakázána nebo se chopí zbraní.\nUkládání přerušené v půlce už nenahradí starou uloženou hru a hra nejdřív zkontroluje, že je na disku místo.\nTexty, které v ruštině, japonštině, čínštině a dalších jazycích ukazovaly jen datum, jsou teď anglicky.",
+          "1.24": "Město, které dobudeš na společném nepříteli, už nespustí válku se spojencem, kterému patřilo. Když spojenci vyhlásíš válku nebo na něj nařídíš útok, válka pořád začne.\nV rozpočtu Evropské unie jde nová částka na položku, kterou měníš. Když byl seznam posunutý dolů, hra změnila jinou položku a o té nechala hlasovat.\nNezaměstnanost už v prvních lednových týdnech neklesne, například v Německu z 5,8 na 4,4 %. Způsobovala to naše vlastní oprava důchodů.\nSchodek rozpočtu už v dubnu 2024 a každý čtvrtý rok potom na dva týdny nevyskočí. Hra počítala o den víc a ukazovala příliš nízké DPH.\nPokud hraješ v mílích, silnice a železnice už nestojí o 61 % víc, než mají. Okna, ve kterých je zadáváš, teď ukazují kilometry, zbytek hry dál ukazuje míle.\nNová státní hymna už po načtení hry nevrátí starou vlajku tvé země. Pokud se to v uložené hře už stalo, vyber vlajku ještě jednou."
         }
       },
       "text-fixes": {
@@ -1614,7 +1653,8 @@
           "label": "s opravenými názvy a popisky"
         },
         "changelog": {
-          "1.3": "První veřejná verze."
+          "1.3": "První veřejná verze.",
+          "1.5": "Když hraješ za firmu, je opraveno asi 70 špatných slov. Záložka s tvými kroky se jmenovala „Shares“ (akcie) a v roční účetní závěrce mělo několik řádků špatný název."
         }
       },
       "skip-intro": {
@@ -1630,13 +1670,15 @@
       },
       "real-names": {
         "summary": "Dává lidem, stranám, firmám a úřadům ve hře jejich skutečná jména, podle stavu k 1. lednu 2024.",
-        "description": "Vůdci, ministři, strany a firmy mají ve hře vymyšlená jména. Real Names dává 13 800 lidem ve 220 zemích, 1 660 stranám a dalším skupinám a 2 195 firmám jména, která měli 1. ledna 2024.\n\nFunguje ve všech devíti jazycích hry. Jména se změní i v uložených hrách, které už máš, kromě těch, která jsi zadal v editoru. Když mod později odebereš, lidem v těchto uložených hrách skutečná jména zůstanou. Přidané strany přijdou jen s novou hrou.\n\n- Hlavy států a vlád, ministři, předsedové stran a šéfové firem\n- 1 365 stran, které hra nemá a které kandidují ve volbách\n- Parlamenty a úřady pod vlastním jménem, třeba Bundestag nebo ministr financí USA\n- Skuteční jsou jen nejznámější poslanci. Většina soudců a generálů a lidé, kteří se objeví po volbách, mají pořád vymyšlená jména\n\nJména pocházejí většinou z Wikidat a Wikipedie. Co tito lidé dělají ve tvé hře, je vymyšlené.",
+        "description": "Vůdci, ministři, strany a firmy mají ve hře vymyšlená jména. Real Names dává 13 800 lidem ve 220 zemích, 1 660 stranám a dalším skupinám a 6 455 firmám jména, která měli 1. ledna 2024.\n\nFunguje ve všech devíti jazycích hry. Jména se změní i v uložených hrách, které už máš, kromě těch, která jsi zadal v editoru. Když mod později odebereš, lidem v těchto uložených hrách skutečná jména zůstanou. Přidané strany přijdou jen s novou hrou.\n\n- Hlavy států a vlád, ministři, předsedové stran a šéfové firem\n- 1 365 stran, které hra nemá a které kandidují ve volbách\n- Parlamenty a úřady pod vlastním jménem, třeba Bundestag nebo ministr financí USA\n- Skuteční jsou jen nejznámější poslanci. Většina soudců a generálů a lidé, kteří se objeví po volbách, mají pořád vymyšlená jména\n\nJména pocházejí většinou z Wikidat a Wikipedie. Co tito lidé dělají ve tvé hře, je vymyšlené.",
         "fact": {
           "value": "13 800 lidí",
           "label": "ve 220 zemích pod skutečným jménem"
         },
         "changelog": {
-          "1.0": "První veřejná verze."
+          "1.0": "První veřejná verze.",
+          "1.1": "Asi 77 lidí ve verzi 1.0 bylo vybráno automaticky a nikdy pořádně zkontrolováno. Někteří z nich neměli ve hře co dělat. Jsou pryč, i z uložených her, které už máš.\nTexty používají slova země, o které jsou: Congress a Secretary ve Spojených státech, Parliament a Minister v Kanadě, Bundestag v Německu.",
+          "1.3": "Okno, kde si pro novou hru vybíráš firmu, ukazuje skutečná jména ve všech jazycích. Dřív to dělalo jen ve francouzštině.\n2 360 menších firem s vymyšleným jménem se jmenuje po skutečné firmě ze stejné země a oboru. Pro 261 jsme žádnou nenašli.\n130 názvů firem, které k 1. lednu 2024 už neplatily, je opraveno.\nSkupiny v Evropském parlamentu mají skutečné názvy.\nV ruštině mělo asi 45 jmen špatné písmeno místo písmene s přízvukem."
         }
       }
     },

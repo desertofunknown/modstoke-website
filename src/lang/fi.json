@@ -226,7 +226,7 @@
     },
     "gps5": {
       "alt": "Maapallo avaruudesta iltahämärässä, pääkaupunkien välillä viivoja",
-      "lede": "Tallennukset latautuvat sekunneissa, käyttöliittymä on uusi, mukana on tammikuun 2024 oikea maailma oikeine nimineen ja kymmeniä korjauksia. Oma lataajamme tuo kaiken peliin muuttamatta yhtäkään pelin tiedostoa.",
+      "lede": "Tallennukset latautuvat sekunneissa, muut maat hallitsevat oikeasti, käyttöliittymä on uusi, mukana on tammikuun 2024 oikea maailma oikeine nimineen ja kymmeniä korjauksia. Oma lataajamme tuo kaiken peliin muuttamatta yhtäkään pelin tiedostoa.",
       "points": {
         "title": "Tätä peliä varten tehty lataaja",
         "1": {
@@ -263,13 +263,17 @@
       "known": {
         "1": "Tarvitset oman kappaleen pelistä, version {version}. Pelin päivityksen jälkeen osa voi lakata toimimasta, kunnes ehdimme perässä.",
         "2": "Se ei vielä toimi 2026- eikä 2027-version kanssa. Ne ovat omia pelejään, ja olemme aloittaneet molempien parissa.",
-        "3": "Pidä kopio tallennuksistasi. Ne toimivat modeilla ja ilman, mutta tämä on ensimmäinen versio.",
+        "3": "Pidä kopio tallennuksistasi. Ne toimivat modeilla ja ilman, mutta nämä ovat varhaisia versioita.",
         "4": "World Data muuttaa vain uusia pelejä, jotka alkavat 1. tammikuuta 2024.",
         "5": "Vulkania on toistaiseksi kokeiltu vain yhdellä NVIDIA-kortilla, ei koskaan AMD:llä tai Intelillä. Jos kuva näyttää väärältä, laita {setting} tiedostoon {file}, niin peli palaa OpenGL:ään.",
         "6": "Jotkin päivät kestävät yhä useita sekunteja.",
         "8": "Game Fixes toimii myös tallennuksissa, jotka sinulla jo on, joten niiden budjetit ja luvut voivat muuttua.",
         "9": "Loki ja kaatumisraportit voivat sisältää kansioiden nimiä tietokoneeltasi ja osia pelin muistista. Jaa ne vain ihmisille, joihin luotat.",
-        "10": "Uusi käyttöliittymä on tehty valtionpäämiehenä pelaamiseen. Jos haluat palata pelin omaan, sulje peli ja aseta {off} tiedostoon {cfg}."
+        "10": "Uusi käyttöliittymä on käytössä, kun johdat maata, sen oppositiota tai yritystä. Jos haluat palata pelin omaan, sulje peli ja aseta {off} tiedostoon {cfg}.",
+        "11": "Country AI pitää jokaisen tallennuksen vieressä tiedostoa, jonka loppu on {record}. Kopioi molemmat yhdessä, tai maat unohtavat, mitä on tapahtunut. Sen kanssa päivä kestää meidän PC:llämme noin 0,12 sekuntia kauemmin.",
+        "12": "Päivitätkö ilman Manageria? Sulje peli ja poista kansiosta {folder} modiemme kansiot, mutta älä kohteita {config} ja {loader}. Pura sitten uusi ZIP lopun päälle. Asetuksesi säilyvät.",
+        "13": "ZIPin README kertoo, mikä ei vielä toimi oikein.",
+        "14": "Jos haluat myöhemmin poistaa Real Placesin, säilytä tallennus ajalta ennen sitä. Sen kanssa tehdyt tallennukset avautuvat ilman sitä, mutta sen tukikohdilla on silloin outoja nimiä. Sen kanssa päivät kestävät 10–15 % kauemmin, ja silti koko paketti ei ole edellistä hitaampi."
       },
       "wrong": "Numero näkyy aloitusruudun vasemmassa alakulmassa. 2026- ja 2027-versiossa lataaja ei lataa yhtään modia. Jos purit sen sinne, poista {dll} ja kansio {folder}."
     },
@@ -282,6 +286,7 @@
       "known": "Hyvä tietää",
       "help": "Menikö jokin rikki, tai haluatko vain kertoa, miten sujui? Olemme {discord}issa.",
       "ledger": "Lataaja ja modit, ensimmäinen julkinen versio",
+      "ledgerUpdate": "Modien uudet versiot",
       "ai": "Kyllä",
       "install": "Se tulee samassa ZIP-paketissa lataajan ja muiden modiemme kanssa. Lataus ja ohjeet ovat sivulla {page}.",
       "manager": "Etkö halua purkaa mitään itse? {manager} asentaa lataajan ja nämä modit puolestasi.",
@@ -906,6 +911,7 @@
     "page": {
       "breadcrumb": "Polku",
       "gallery": "Kuvakaappaukset ja video",
+      "picturesFrom": "Kuvissa on versio {version}.",
       "watchTrailer": "Katso traileri YouTubessa",
       "openFullSize": "Avaa täysikokoisena",
       "trailerCaption": "Traileri, toistetaan YouTubessa",
@@ -942,6 +948,9 @@
     "loaderOnly": "Pelin juurikansion paketti, jossa on Loader ja sen mukana tuleva SDK. Modeilla, kuten Clientilla, on omat latauksensa.",
     "managerPackage": "Windows-työpöytäpaketti Modstoke Managerille.",
     "download": "Lataa {file}",
+    "offline": {
+      "defender": "Loader {version} ei ole toistaiseksi ladattavissa. Microsoft Defender merkitsee ZIP-tiedoston haittaohjelmaksi. Uskomme sen olevan väärä hälytys ja selvitämme asiaa. Jos sinulla on jo {version}, voit jatkaa sen käyttöä. Sillä välin Manager ei voi asentaa eikä korjata sitä."
+    },
     "size": "Koko",
     "bytes": "{size} tavua",
     "published": "Julkaistu",
@@ -1501,7 +1510,7 @@
         "measured": {
           "without": "Ilman",
           "with": "Modilla",
-          "note": "Mitattu yhdellä PC:llä (Ryzen 7 9850X3D) uudessa pelissä Yhdysvaltoina, molemmat muiden modiemme kanssa.",
+          "note": "Mitattu yhdellä PC:llä (Ryzen 7 9850X3D) uudessa pelissä Yhdysvaltoina, molemmat muiden modiemme kanssa mutta ilman Country AI:ta ja Real Placesia. Country AI pidentää päivää noin 0,12 sekuntia, Real Places 10–15 %.",
           "rows": {
             "0": "Käynnistyksestä päävalikkoon",
             "1": "Tallennuksen lataus",
@@ -1512,12 +1521,26 @@
           }
         },
         "changelog": {
-          "1.10": "Ensimmäinen julkinen versio."
+          "1.10": "Ensimmäinen julkinen versio.",
+          "1.11": "Ohitetut päivät kuluvat vielä nopeammin: tavallinen päivä kestää testi-PC:llämme 0,5 sekuntia. Ensimmäisessä versiossa se oli 0,6.",
+          "1.12": "Ohitetut päivät ovat taas vähän nopeampia, eniten neliytimisillä suorittimilla."
+        }
+      },
+      "country-ai": {
+        "summary": "Nyt muutkin maat hallitsevat. Noin 170 hallitusta päättää budjetistaan, veroistaan, laeistaan ja rakennuksistaan, jokainen jostain syystä. Ne muistavat, mitä muut ovat niille tehneet, ja vastaavat siihen.",
+        "description": "Itse pelissä vain oma maasi muuttuu. Muilta kysytään kerran viikossa, eivätkä ne tee juuri mitään. Country AI:n kanssa noin 170 hallitusta päättää budjetistaan, veroistaan, laeistaan, tuistaan, henkilöstöstään, armeijastaan ja rakennuksistaan.\n\nSe toimii tallennuksissa, jotka sinulla jo on. Noin kuuden peliviikon jälkeen kaikki hallitukset ovat työssä, ja jokainen päivä kestää meidän PC:llämme noin 0,12 sekuntia kauemmin.\n\n- Jokaisella toimella on syy: budjetti, jokin, missä maa pärjää huonosti, hallituspuolueen ohjelma tai sen suosio\n- Maat muistavat. Kauppasaarto, sota tai rikottu sopimus vaikuttaa vielä vuosien päästä, ja niin vaikuttaa apukin\n- Myös uhrin liittolaiset ja ystävät huomaavat sen\n- EU ja NATO varoittavat jäsentä, joka menee vapauksissa tai politiikassa liian pitkälle, ja äänestävät kolmen kuukauden päästä\n- Aseta maalle pakotteita, lopeta kauppa sen kanssa, sulje rajasi sen kansalaisilta tai kutsu suurlähettiläsi kotiin, niin se päättää kahden viikon sisällä, mitä asialle tekee. Yleensä se tekee sinulle saman, ja sen läheisimmät ystävät voivat lähteä mukaan. Maa, joka elää kaupasta kanssasi, ei ota sitä riskiä\n- Jos perut toimesi, muut tekevät samoin yhdestä kolmeen viikkoa myöhemmin\n- Muut maat ryhtyvät vielä harvoin tällaisiin toimiin keskenään\n- Kirjoita konsoliin ”measures FR”, niin näet, mitä Ranska on viime aikoina tehnyt ja miksi, tai ”opinions GR TR”, niin näet, mitä Kreikka muistaa Turkista\n- Lakkoja on enemmän kuin ilman modia\n- Jokaisen tallennuksen vieressä on tiedosto, jonka loppu on .country_ai. Pidä ne yhdessä, tai maat aloittavat ilman muistoja\n- Kytke se pois asettamalla enabled = false tiedostoon gps5_mods/_config/country_ai.cfg",
+        "fact": {
+          "value": "Noin 170",
+          "label": "hallitusta, jotka päättävät itse"
+        },
+        "changelog": {
+          "0.2": "Ensimmäinen versio.",
+          "0.3.2": "Maat vastaavat pakotteisiin, kauppasaartoihin, maahantulokieltoihin ja kotiin kutsuttuihin suurlähettiläisiin. Ulkoministerisi kirjoittaa sinulle jokaisesta vastauksesta ja kertoo syyn.\nSodan jälkeen kaksi maata ei enää muista katkenneita suhteita ikuisesti.\nToisen kimppuun hyökännyt maa ei enää kanna uhrilleen kaunaa rikotusta sopimuksesta, eikä maata, johon hyökättiin ja joka iski heti takaisin, enää pidetä hyökkääjänä."
         }
       },
       "interface": {
         "summary": "Uusi ilme peliin: palkit kartan päällä, uudet sivut laeille, budjetille, ihmisille ja ulkopolitiikalle sekä uusi aloitusnäyttö.",
-        "description": "Interface korvaa kartan ympärillä olevat palkit ja sivut, joilla vietät aikaasi. Maasi, päivämäärä ja neljä tärkeää lukua ovat ylhäällä. Ne, jotka haluavat tavata sinut, odottavat vasemmalla, kasvojen ja jäljellä olevan ajan kanssa.\n\nTeksti ja kuvakkeet piirretään muotoina, joten ne ovat teräviä resoluutiosta 1024x768 aina 4K:hon.\n\n- Uudet sivut laeille, budjetille, ministeriöille, ulkopolitiikalle, puolueille, ihmisille ja uutisille\n- Kaksi maata vertailussa vierekkäin\n- Aloitusnäyttö, jossa on yksi lista ja ”Jatka” ylimpänä\n- Tehty valtionpäämiehenä pelaamiseen. Oppositiossa tai yrityksenä käytössä on pelin oma käyttöliittymä\n- Puhelin, tallennuspalkki ja muutama harvinainen ikkuna näyttävät vielä alkuperäisiltä\n- Eikö sovi sinulle? Kytke se pois sen asetuksista, niin peli näyttää samalta kuin ennen",
+        "description": "Interface korvaa kartan ympärillä olevat palkit ja sivut, joilla vietät aikaasi. Maasi, päivämäärä ja neljä tärkeää lukua ovat ylhäällä. Ne, jotka haluavat tavata sinut, odottavat vasemmalla, kasvojen ja jäljellä olevan ajan kanssa.\n\nTeksti ja kuvakkeet piirretään muotoina, joten ne ovat teräviä resoluutiosta 1024x768 aina 4K:hon.\n\n- Uudet sivut maille, laeille, budjetille, ministeriöille, liittoumille, sodille, kansainvälisille järjestöille, uutisille, TweeXille ja muulle\n- Avaruusohjelma, jossa on oikean aurinkokunnan kartta ja kaikkien maiden lennot sillä. Avaruusalukset ovat toistaiseksi yksinkertaisia sijaismalleja\n- Kaksi maata vertailussa vierekkäin\n- Aloitusnäyttö, jossa on yksi lista ja ”Jatka” ylimpänä\n- Käytössä, kun johdat maata, sen oppositiota tai yritystä\n- Jotkin ikkunat näyttävät vielä alkuperäisiltä, kuten järjestön perustaminen tai yrityksen valinta ennen aloitusta\n- Eikö sovi sinulle? Kytke se pois sen asetuksista, niin peli näyttää samalta kuin ennen",
         "media": {
           "compare-countries": {
             "alt": "Meksiko ja Yhdysvallat vierekkäin vertailussa uudessa käyttöliittymässä",
@@ -1541,7 +1564,20 @@
           }
         },
         "changelog": {
-          "0.14.1": "Ensimmäinen julkinen versio."
+          "0.14.1": "Ensimmäinen julkinen versio.",
+          "0.16.4": "Kun rakennat tukikohdan tai voimalan tai valitset kartalta purettavan tukikohdan, sivu väistyy, jotta voit napsauttaa karttaa.\nTason napsauttaminen ministeriössä tai budjettiluettelossa asettaa juuri sen tason. Jos hiiri tuli sivulta, se saattoi asettaa toisen.\nUudet sivut hallituksen muodostamiselle ja TweeXille.\nUudet palkit ja sivut, kun johdat oppositiota.\nVoit nimittää oman järjestösi pääsihteerin.\nIsoilla kirjaimilla kirjoitetut nimet voi valita luettelosta.\nTallennussivu näyttää, miten pitkällä se on, ja käskyt, joita et vielä voi antaa, ovat harmaina.\nKun lain vaihtoehdot näyttävät samalta, voimassa olevaksi merkitään oikea, ja ”Käsiteltävät lait” luettelee esitykset, joita parlamentti käsittelee.\nYläpalkin BKT ei enää karkaa pelin omasta luvusta.",
+          "0.26": "Muiden maiden tarjoukset avautuvat sopimuksena, jossa on napit hyväksymiseen ja hylkäämiseen. Ennen ne avautuivat tyhjänä kirjeenä.\nPakotteiden, suurlähetystöjen ja maahantulokieltojen kaltaisissa käskyissä luetellaan oikeat maat. Joitakin puuttui, muun muassa Yhdysvallat ja Ukraina.\nAvaruusohjelmassa on oikean aurinkokunnan kartta, jolla näkyvät kaikkien maiden lennot, sekä sivut ohjelmille ja keksintöpuulle. Avaruusalukset ovat toistaiseksi yksinkertaisia sijaismalleja.\nMyös yritykset saivat uudet palkit ja sivut: talous, kauppa, henkilöstö, tärkeät luvut ja kaikkien maailman yritysten sijoitukset.\nKaupungin, tukikohdan, tehtaan tai muun yrityksen rakennuksen napsautus avaa pienen kortin sen viereen.\nSodilla on sivu, jolla näkyvät molemmat osapuolet ja se, kumpi on voitolla.\nVertailukartassa on neljän valikon sijaan yksi paneeli, ja noin sadalla mittarilla on nyt oikeat värit ja selite.\nUudet sivut kansainvälisille järjestöille, maailmanlaajuisille uhille, Euroopan unionille, televisioväittelylle, rakentamiselle, opposition käskyille ja pelin lopulle.\nKäsky, jota olet tekemässä, pysyy auki, kun uutisia tulee.\nMinisteriön suunniteltujen muutosten vuosikustannus on oikein. Saksalla se oli kolmanneksen liian pieni."
+        }
+      },
+      "real-places": {
+        "summary": "Lisää 2 878 kaupunkia, 3 849 oikeaa aluetta, noin 95 maan oikeat moottoritiet sekä 1 776 sotilastukikohtaa ja lentoasemaa.",
+        "description": "Pelissä on koko maailmassa 3 174 kaupunkia. Real Places lisää 2 878, noin 95 maan oikeat moottoritiet sekä 1 776 sotilastukikohtaa ja lentoasemaa. Mellakoita, kansannousuja ja taisteluja voi olla uusissa kaupungeissa kuten muissakin.\n\nSe tuntee myös 3 849 oikeaa aluetta 1. tammikuuta 2024 mukaan, väkilukuineen, pinta-aloineen, pääkaupunkeineen ja kaupunkeineen. Meidän käyttöliittymällämme ne löytyvät kunkin maan sivulta, ja kartta nimeää hiiren alla olevan alueen.\n\n- Se toimii uusissa peleissä ja tallennuksissa, jotka sinulla jo on\n- Sen kanssa päivät kestävät 10–15 % kauemmin\n- 261 aluetta on liian pieniä pelin kartalle, joten ne ovat vain luetteloissa\n- Jos haluat myöhemmin poistaa modin, säilytä tallennus ajalta ennen sitä. Sen kanssa tehdyt tallennukset avautuvat ilman sitä, mutta sen tukikohdilla on silloin AIRF-268439327 -tyyppisiä nimiä, ja moottoritien valmistuminen suureen australialaiseen kaupunkiin saattaa kaataa pelin\n\nPaikat ovat peräisin GeoNamesista (https://www.geonames.org), käytetty lisenssillä CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) ja muokattu peliä varten, sekä Wikidatasta (CC0), OurAirportsista ja Natural Earthista.",
+        "fact": {
+          "value": "2 878 kaupunkia",
+          "label": "pelin omien 3 174 kaupungin lisäksi"
+        },
+        "changelog": {
+          "0.2": "Ensimmäinen versio."
         }
       },
       "world-data": {
@@ -1574,18 +1610,21 @@
           }
         },
         "changelog": {
-          "0.10": "Ensimmäinen julkinen versio."
+          "0.10": "Ensimmäinen julkinen versio.",
+          "0.11": "Kun asetus ”globe” on päällä, aloitusnäytön karttapallo ei enää päädy alareunaan, kun poistut pelistä."
         }
       },
       "game-fixes": {
         "summary": "Korjaa pelin koodin virheitä: toimivat maailmanmarkkinat, BKT joka ei enää pompi, tehtaat jotka tuottavat jotain ja sodat jotka eivät jumita päivää.",
-        "description": "Game Fixes korjaa sen, mikä menee pieleen pelin omassa koodissa. Muun muassa nämä:\n\n- BKT ei enää pompi kahden viikon välein, ja tallennukset korjataan ladattaessa\n- Jos peliä ei voi tallentaa, viesti kertoo syyn, eikä kaatuminen tallennuksen aikana enää tuhoa vanhaa tallennustasi\n- Maailmanmarkkinat tasaantuvat, joten pienimmät maat eivät enää kärsi jokaista pulaa yksin\n- Uudet tehtaat, porakaivot ja kaivokset tuottavat jotain\n- Yritykset eivät enää palkkaa samoja työttömiä moneen kertaan\n- Rajat ovat yhtä pitkiä kuin oikeasti, ja niin ovat niiden vieressä kulkevat muuritkin\n- Muiden maiden väliset sodat eivät enää jumita peliäsi\n- Tekstit, joita kukaan ei ole vielä kääntänyt, näkyvät englanniksi eivätkä jää tyhjiksi",
+        "description": "Game Fixes korjaa sen, mikä menee pieleen pelin omassa koodissa. Muun muassa nämä:\n\n- BKT ei enää pompi kahden viikon välein, ja tallennukset korjataan ladattaessa\n- Hiilen, kannabiksen ja muovipakkausten verot näkyvät budjetissa\n- Työttömyys, laiton maahanmuutto ja kuolemat pysyvät uskottavissa luvuissa\n- Laista tehty mielipidemittaus ei enää saata lakia voimaan\n- Jos peliä ei voi tallentaa, viesti kertoo syyn, eikä kaatuminen tallennuksen aikana enää tuhoa vanhaa tallennustasi\n- Pelistä poistuminen ja toisen lataaminen ei enää kaada peliä\n- Maailmanmarkkinat tasaantuvat, joten pienimmät maat eivät enää kärsi jokaista pulaa yksin\n- Uudet tehtaat, porakaivot ja kaivokset tuottavat jotain\n- Yritykset eivät enää palkkaa samoja työttömiä moneen kertaan\n- Rajat ovat yhtä pitkiä kuin oikeasti, ja niin ovat niiden vieressä kulkevat muuritkin\n- Muiden maiden väliset sodat eivät enää jumita peliäsi\n- Yhteiseltä viholliselta valtaamasi kaupunki ei enää aloita sotaa liittolaisesi kanssa\n- Jos pelaat maileilla, tiet ja rautatiet eivät enää maksa 61 % liikaa\n- Tekstit, joita kukaan ei ole vielä kääntänyt, näkyvät englanniksi eivätkä jää tyhjiksi",
         "fact": {
           "value": "35 korjausta",
           "label": "talouteen, rajoihin, sotiin ja muuhun"
         },
         "changelog": {
-          "1.18": "Ensimmäinen julkinen versio."
+          "1.18": "Ensimmäinen julkinen versio.",
+          "1.19.1": "Pelistä poistuminen ja toisen lataaminen ei enää kaada tai jumita peliä, ei edes ajan kuluessa.\nPäivä ei enää jatku loputtomiin siksi, että peli heitti pois väärät lakiesitykset. Tallennukset, joissa on tämä vika, korjataan ladattaessa.\nPeli ei enää jumitu, kun lahko kielletään tai se tarttuu aseisiin.\nKesken katkennut tallennus ei enää korvaa vanhaa, ja peli tarkistaa ensin, että levyllä on tilaa.\nTekstit, jotka näyttivät venäjäksi, japaniksi, kiinaksi ja muilla kielillä vain päivämäärän, ovat nyt englanniksi.",
+          "1.24": "Yhteiseltä viholliselta valtaamasi kaupunki ei enää aloita sotaa liittolaisen kanssa, jolle se kuului. Jos julistat liittolaiselle sodan tai käsket hyökätä sen kimppuun, sota alkaa yhä.\nEuroopan unionin budjetissa uusi summa menee riville, jota muutit. Jos olit vierittänyt luetteloa alaspäin, peli muutti toista riviä ja vei sen äänestykseen.\nTyöttömyys ei enää laske tammikuun ensimmäisinä viikkoina, esimerkiksi Saksassa 5,8 prosentista 4,4 %:iin. Se johtui omasta eläköitymisen korjauksestamme.\nBudjetin alijäämä ei enää hyppää kahdeksi viikoksi huhtikuussa 2024 eikä joka neljäs vuosi sen jälkeen. Peli laski yhden päivän liikaa ja näytti liian vähän arvonlisäveroa.\nJos pelaat maileilla, tiet ja rautatiet eivät enää maksa 61 % liikaa. Ikkunat, joissa niitä tilataan, näyttävät nyt kilometrit, muu peli näyttää yhä mailit.\nUusi kansallislaulu ei enää tuo maasi vanhaa lippua takaisin, kun lataat pelin. Jos niin on jo käynyt jossakin tallennuksessa, valitse lippu vielä kerran."
         }
       },
       "text-fixes": {
@@ -1596,7 +1635,8 @@
           "label": "joiden nimet ja otsikot on korjattu"
         },
         "changelog": {
-          "1.3": "Ensimmäinen julkinen versio."
+          "1.3": "Ensimmäinen julkinen versio.",
+          "1.5": "Kun pelaat yrityksenä, noin 70 väärää sanaa on korjattu. Toimiesi välilehden nimi oli ”Shares” (osakkeet), ja tilinpäätöksessä usealla rivillä oli väärä nimi."
         }
       },
       "skip-intro": {
@@ -1612,13 +1652,15 @@
       },
       "real-names": {
         "summary": "Antaa pelin ihmisille, puolueille, yrityksille ja viroille oikeat nimet 1. tammikuuta 2024 mukaan.",
-        "description": "Pelissä johtajilla, ministereillä, puolueilla ja yrityksillä on keksityt nimet. Real Names antaa 13 800 ihmiselle 220 maassa, 1 660 puolueelle ja muulle ryhmälle ja 2 195 yritykselle nimet, jotka niillä oli 1. tammikuuta 2024.\n\nSe toimii pelin kaikilla yhdeksällä kielellä. Nimet vaihtuvat myös tallennuksissa, jotka sinulla jo on, paitsi ne, jotka olet antanut muokkaimessa. Jos poistat modin myöhemmin, näiden tallennusten ihmiset pitävät oikeat nimensä. Lisätyt puolueet tulevat vain uuden pelin mukana.\n\n- Valtionpäämiehet ja hallitusten johtajat, ministerit, puoluejohtajat ja yritysjohtajat\n- 1 365 puoluetta, joita pelissä ei ole ja jotka ovat mukana vaaleissa\n- Parlamentit ja virat omilla nimillään, kuten Bundestag tai Yhdysvaltain valtiovarainministeri\n- Vain tunnetuimmat kansanedustajat ovat oikeita. Useimmilla tuomareilla ja kenraaleilla sekä vaalien jälkeen tulevilla ihmisillä on yhä keksityt nimet\n\nNimet ovat enimmäkseen Wikidatasta ja Wikipediasta. Se, mitä nämä ihmiset pelissäsi tekevät, on keksittyä.",
+        "description": "Pelissä johtajilla, ministereillä, puolueilla ja yrityksillä on keksityt nimet. Real Names antaa 13 800 ihmiselle 220 maassa, 1 660 puolueelle ja muulle ryhmälle ja 6 455 yritykselle nimet, jotka niillä oli 1. tammikuuta 2024.\n\nSe toimii pelin kaikilla yhdeksällä kielellä. Nimet vaihtuvat myös tallennuksissa, jotka sinulla jo on, paitsi ne, jotka olet antanut muokkaimessa. Jos poistat modin myöhemmin, näiden tallennusten ihmiset pitävät oikeat nimensä. Lisätyt puolueet tulevat vain uuden pelin mukana.\n\n- Valtionpäämiehet ja hallitusten johtajat, ministerit, puoluejohtajat ja yritysjohtajat\n- 1 365 puoluetta, joita pelissä ei ole ja jotka ovat mukana vaaleissa\n- Parlamentit ja virat omilla nimillään, kuten Bundestag tai Yhdysvaltain valtiovarainministeri\n- Vain tunnetuimmat kansanedustajat ovat oikeita. Useimmilla tuomareilla ja kenraaleilla sekä vaalien jälkeen tulevilla ihmisillä on yhä keksityt nimet\n\nNimet ovat enimmäkseen Wikidatasta ja Wikipediasta. Se, mitä nämä ihmiset pelissäsi tekevät, on keksittyä.",
         "fact": {
           "value": "13 800 ihmistä",
           "label": "220 maassa oikealla nimellään"
         },
         "changelog": {
-          "1.0": "Ensimmäinen julkinen versio."
+          "1.0": "Ensimmäinen julkinen versio.",
+          "1.1": "Noin 77 version 1.0 henkilöä oli valittu automaattisesti eikä koskaan tarkistettu kunnolla. Osalla heistä ei ollut mitään asiaa peliin. He ovat poissa, myös tallennuksista, jotka sinulla jo on.\nTekstit käyttävät sen maan sanoja, josta ne kertovat: Congress ja Secretary Yhdysvalloissa, Parliament ja Minister Kanadassa, Bundestag Saksassa.",
+          "1.3": "Ikkuna, jossa valitset yrityksen uuteen peliin, näyttää oikeat nimet kaikilla kielillä. Ennen se näytti ne vain ranskaksi.\n2 360 pienempää keksityn nimen yritystä on nimetty saman maan ja alan oikean yrityksen mukaan. 261 yritykselle emme löytäneet sellaista.\n130 yritysten nimeä, jotka olivat vanhentuneita 1. tammikuuta 2024, on korjattu.\nEuroopan parlamentin ryhmillä on oikeat nimensä.\nVenäjäksi noin 45 nimessä oli väärä kirjain aksentillisen kirjaimen paikalla."
         }
       }
     },

@@ -10,6 +10,8 @@ const build = spawnSync(process.execPath,['scripts/build.mjs'],{cwd:root,encodin
 assert.equal(build.status,0,build.stderr);
 const catalog=JSON.parse(await readFile(new URL('../data/store/catalog.json',import.meta.url),'utf8'));
 const site=JSON.parse(await readFile(new URL('../data/site.json',import.meta.url),'utf8'));
+// A pages-only build has no Manager or Loader files, so links to those that are on the server count.
+const onServer=new Set(process.env.PAGES_ONLY==='1'?JSON.parse(await readFile(new URL('../data/releases.json',import.meta.url),'utf8')).releases.filter(record=>!record.offline).flatMap(record=>(record.artifacts||[record]).map(file=>file.sitePath)):[]);
 const english=['index.html',...site.games.map(game=>`${game.id}/index.html`),'mods/index.html',...catalog.mods.map(mod=>`mods/${mod.slug}/index.html`),'tools/index.html','docs/index.html','releases/index.html','servers/index.html','hosting/index.html','support/index.html','404/index.html'];
 // Every page is built once per language, English at the root and the others in a folder each.
 const languages=[['','en'],...LANGUAGES.filter(l=>l.slug).map(l=>[l.slug+'/',l.code])];
@@ -39,6 +41,7 @@ test('all local links and fragments resolve',async()=>{
    if(url.origin==='https://modstoke.com') url.host='example.invalid';
    else if(url.origin!=='https://example.invalid') continue;
    const target=url.pathname.endsWith('/')?url.pathname+'index.html':url.pathname;
+   if(onServer.has(target)) continue;
    const contents=await read(target);
    if(url.hash) assert.ok(contents.includes(`id="${url.hash.slice(1)}"`),`${page}: ${href}`);
   }

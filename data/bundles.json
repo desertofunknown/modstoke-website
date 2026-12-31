@@ -3,22 +3,70 @@
   "bundles": [
     {
       "game": "gps5",
-      "version": "0.12.1",
+      "version": "0.12.2",
       "gameVersion": "1.18",
-      "publishedUtc": "2026-12-25T07:20:00Z",
-      "fileName": "Modstoke-GPS5-0.12.1.zip",
-      "size": 30135824,
-      "sha256": "645181bd851d891a444123d3451fa226455fe1ee1466814467ca1f744066b990",
+      "publishedUtc": "2026-12-28T03:03:00Z",
+      "fileName": "Modstoke-GPS5-0.12.2-update2.zip",
+      "size": 77576436,
+      "sha256": "9cebd33df73cc9b8ce3dcb0d39b747ef02ce0a54969ace414910fc41f8f6caed",
       "signed": true,
       "mods": [
-        { "package": "performance", "version": "1.10", "changelog": "First public release." },
-        { "package": "interface", "version": "0.14.1", "changelog": "First public release." },
-        { "package": "game_fixes", "version": "1.18", "changelog": "First public release." },
-        { "package": "world_data", "version": "1.1", "changelog": "First public release." },
-        { "package": "real_names", "version": "1.0", "changelog": "First public release." },
-        { "package": "text_fixes", "version": "1.3", "changelog": "First public release." },
-        { "package": "vulkan", "version": "0.10", "changelog": "First public release." },
-        { "package": "skip_intro", "version": "1.1", "changelog": "First public release." }
+        {
+          "package": "performance", "version": "1.12",
+          "changelog": "Skipped days are a little faster again, most of all on processors with four cores.",
+          "earlier": [
+            { "version": "1.11", "publishedUtc": "2026-12-27T20:13:00Z", "changelog": "Skipped days are faster again: an ordinary day takes 0.5 seconds on our test PC. It was 0.6 with the first version." },
+            { "version": "1.10", "publishedUtc": "2026-12-25T07:20:00Z", "changelog": "First public release." }
+          ]
+        },
+        {
+          "package": "country_ai", "version": "0.3.2",
+          "changelog": "Countries answer sanctions, embargoes, entry bans and recalled ambassadors. Your foreign minister writes to you about each answer, with the reason.\nAfter a war, two countries no longer remember broken relations for good.\nA country that attacked another no longer holds the broken treaty against its victim, and one that was invaded and struck back at once no longer counts as the attacker.",
+          "earlier": [
+            { "version": "0.2", "publishedUtc": "2026-12-27T20:13:00Z", "changelog": "First version." }
+          ]
+        },
+        {
+          "package": "interface", "version": "0.26",
+          "changelog": "Offers from other countries open as the contract, with Accept and Refuse. Before, they opened as an empty letter.\nOrders such as sanctions, embassies and entry bans list the right countries. Some were missing, the United States and Ukraine among them.\nThe space programme has a map of the real solar system with every country's missions, and pages for programmes and the discovery tree. The spacecraft are simple stand-ins for now.\nCompanies get the new bars and pages too, with finances, trade, staff, key figures and a ranking of every company in the world.\nA click on a city, a base, a factory or another company building opens a small card beside it.\nWars have a page with both sides and who is winning.\nThe comparison map has one panel instead of four menus, and about a hundred measures have the right colours and legend now.\nNew pages for international organisations, global threats, the European Union, the television debate, building, the opposition's orders and the end of a game.\nAn order you're working on stays open when news comes in.\nThe yearly cost of planned changes in a department is right. For Germany it was a third too low.",
+          "earlier": [
+            { "version": "0.16.4", "publishedUtc": "2026-12-27T20:13:00Z", "changelog": "When you build a base or a power plant, or pick a base on the map to dismantle it, the page steps aside so you can click on the map.\nClicking a level in a department or a budget list sets the level you clicked. It could set another one if the mouse came from the side.\nNew pages for forming a government and for TweeX.\nNew bars and pages if you lead the opposition.\nYou can name the secretary general of your own organisation.\nNames written in capitals can be chosen in a list.\nThe save page shows how far it is, and orders you can't give yet are grey.\nLaws whose choices look alike show the right one as in force, and \"Laws in progress\" lists the bills parliament is working on.\nGDP in the top bar no longer drifts away from the game's own figure." },
+            { "version": "0.14.1", "publishedUtc": "2026-12-25T07:20:00Z", "changelog": "First public release." }
+          ]
+        },
+        { "package": "real_places", "version": "0.2", "changelog": "First version." },
+        {
+          "package": "game_fixes", "version": "1.24",
+          "changelog": "A city you take from the common enemy no longer starts a war with your ally who held it. If you declare war on an ally or order an attack on them, it still starts.\nIn the European Union's budget, a new amount goes to the line you changed. If you had scrolled down the list, the game changed another line and put that to the vote.\nUnemployment no longer drops in the first weeks of January, in Germany from 5.8 to 4.4 % for example. That came from our own fix for retirement.\nThe budget deficit no longer jumps for two weeks in April 2024 and every fourth year after it. The game counted a day too many and showed too little VAT.\nIf you play with miles, roads and railways no longer cost 61 % too much. The windows where you order them show kilometres now, the rest of the game still shows miles.\nA new national anthem no longer brings your country's old flag back when you load the game. If that has already happened in a save, choose the flag once more.",
+          "earlier": [
+            { "version": "1.19.1", "publishedUtc": "2026-12-27T20:13:00Z", "changelog": "Leaving a game and loading another one no longer crashes or freezes the game, not even while time is running.\nA day no longer goes on for ever because the game threw out the wrong bills. Saves with that fault are put in order when you load them.\nThe game no longer freezes when a sect is banned or takes up arms.\nA save that breaks off halfway no longer replaces your old one, and the game checks first that there's room on the disk.\nTexts that showed only a date in Russian, Japanese, Chinese and other languages are in English now." },
+            { "version": "1.18", "publishedUtc": "2026-12-25T07:20:00Z", "changelog": "First public release." }
+          ]
+        },
+        { "package": "world_data", "version": "1.1", "publishedUtc": "2026-12-25T07:20:00Z", "changelog": "First public release." },
+        {
+          "package": "real_names", "version": "1.3",
+          "changelog": "The window where you choose a company for a new game shows the real names in every language. Before, it only did in French.\n2,360 smaller companies with an invented name are called after a real one from the same country and business. For 261 we found none.\n130 company names that were out of date on 1 January 2024 are right.\nThe groups of the European Parliament have their real names.\nIn Russian, about 45 names had a wrong letter in place of an accented one.",
+          "earlier": [
+            { "version": "1.1", "publishedUtc": "2026-12-27T20:13:00Z", "changelog": "About 77 people in 1.0 were picked automatically and never checked properly. Some of them had no place in a game. They're gone, also from saves you already have.\nTexts use the words of the country they're about: Congress and Secretary in the United States, Parliament and Minister in Canada, Bundestag in Germany." },
+            { "version": "1.0", "publishedUtc": "2026-12-25T07:20:00Z", "changelog": "First public release." }
+          ]
+        },
+        {
+          "package": "text_fixes", "version": "1.5",
+          "changelog": "When you play as a company, about 70 wrong words are right. The tab for your actions was called Shares, and the annual accounts had several lines under the wrong name.",
+          "earlier": [
+            { "version": "1.3", "publishedUtc": "2026-12-25T07:20:00Z", "changelog": "First public release." }
+          ]
+        },
+        {
+          "package": "vulkan", "version": "0.11",
+          "changelog": "With the setting \"globe\" on, the globe on the title screen no longer ends up at the lower edge after you leave a game.",
+          "earlier": [
+            { "version": "0.10", "publishedUtc": "2026-12-25T07:20:00Z", "changelog": "First public release." }
+          ]
+        },
+        { "package": "skip_intro", "version": "1.1", "publishedUtc": "2026-12-25T07:20:00Z", "changelog": "First public release." }
       ]
     }
   ]

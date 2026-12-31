@@ -48,7 +48,7 @@ test('a bundle opens the download on its game page and its mods, and nowhere els
     const beside = html.slice(html.indexOf('class="bundle-only"'), html.indexOf(file));
     assert.ok(beside.length < 900 && ['1.18', '2026', '2027', '<code>avicap32.dll</code>', '<code>gps5_mods</code>'].every(text => beside.includes(text)), slug);
     assert.ok(html.includes('a'.repeat(64)) && html.includes('<code>avicap32.dll</code>'), slug);
-    assert.doesNotMatch(html.slice(html.indexOf('<main')), /\{(?:version|size|dll|exe|folder|file|setting|on|off|cfg|discord|page)\}/, slug);
+    assert.doesNotMatch(html.slice(html.indexOf('<main')), /\{(?:version|size|dll|exe|folder|file|setting|on|off|cfg|config|loader|record|discord|page)\}/, slug);
     assert.ok(pages[`${base}/mods/gps5.performance/`].includes(`href="${base}/gps5/#download"`), slug);
   }
   assert.match(pages['/mods/gps5.performance/'], /id="v1\.10"/);
@@ -101,6 +101,33 @@ test('the pages only say the Manager covers every game once that version is out'
     assert.equal(all['/gps5/'].includes('installs the loader and these mods for you'), covered, version);
     assert.equal(all['/rounds/'].includes('That comes with its next version'), !covered, version);
   }
+});
+
+test('a later ZIP keeps the versions and dates of its mods apart', () => {
+  const first = '2026-12-25T06:00:00Z';
+  const data = sample();
+  Object.assign(data.bundles[0], { version: '0.12.2', publishedUtc: '2026-12-27T21:00:00Z' });
+  data.bundles[0].mods = [
+    { package: 'performance', version: '1.11', changelog: 'Faster.', earlier: [{ version: '1.10', publishedUtc: first, changelog: 'First public release.' }] },
+    { package: 'skip_intro', version: '1.1', publishedUtc: first, changelog: 'First public release.' },
+    { package: 'country_ai', version: '0.2', changelog: 'First version.' },
+  ];
+  const later = validateBundles(data, site.games, catalog);
+  const changes = id => managerCatalogs(withBundles(catalog, later), new Set()).gps5.mods.find(mod => mod.id === id).changes;
+  assert.deepEqual(changes('performance').map(entry => [entry.version, entry.date]), [['1.11', '2026-12-27'], ['1.10', '2026-12-25']]);
+  assert.deepEqual(changes('skip_intro').map(entry => entry.date), ['2026-12-25']);
+  const pages = render(later);
+  for (const { slug } of LANGUAGES) {
+    const html = pages[`${slug ? `/${slug}` : ''}/gps5/`];
+    const update = html.split('<li>').find(line => line.includes('<code>_config</code>'));
+    assert.ok(update?.includes('<code>gps5_mods</code>') && update.includes('<code>_loader</code>'), slug);
+    assert.ok(html.includes('<code>.country_ai</code>'), slug);
+  }
+  assert.match(pages['/mods/gps5.performance/'], /id="v1\.11"/);
+  assert.ok(!render(bundles)['/gps5/'].includes('<code>_config</code>'));
+  const broken = structuredClone(data);
+  broken.bundles[0].mods[0].earlier[0].publishedUtc = '2026-12-28T06:00:00Z';
+  assert.throws(() => validateBundles(broken, site.games, catalog), /earlier versions/);
 });
 
 test('without a bundle there is nothing to download for the game', () => {

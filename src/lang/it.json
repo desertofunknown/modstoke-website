@@ -226,7 +226,7 @@
     },
     "gps5": {
       "alt": "La Terra vista dallo spazio al crepuscolo, con linee che collegano le capitali",
-      "lede": "Salvataggi che si caricano in pochi secondi, una nuova interfaccia, il mondo reale di gennaio 2024 con i nomi veri e decine di correzioni. Il nostro caricatore aggiunge tutto senza modificare neanche un file del gioco.",
+      "lede": "Salvataggi che si caricano in pochi secondi, altri paesi che governano davvero, una nuova interfaccia, il mondo reale di gennaio 2024 con i nomi veri e decine di correzioni. Il nostro caricatore aggiunge tutto senza modificare neanche un file del gioco.",
       "points": {
         "title": "Un caricatore fatto per questo gioco",
         "1": {
@@ -263,13 +263,17 @@
       "known": {
         "1": "Ti serve la tua copia del gioco, versione {version}. Dopo un aggiornamento del gioco, alcune parti potrebbero smettere di funzionare finché non ci mettiamo in pari.",
         "2": "Non funziona ancora con le edizioni 2026 e 2027. Sono giochi a sé, e abbiamo iniziato a lavorare su entrambe.",
-        "3": "Tieni una copia dei tuoi salvataggi. Funzionano con e senza le mod, ma questa è una prima versione.",
+        "3": "Tieni una copia dei tuoi salvataggi. Funzionano con e senza le mod, ma queste sono versioni ancora giovani.",
         "4": "World Data cambia solo le nuove partite che iniziano il 1° gennaio 2024.",
         "5": "Vulkan è stato provato solo su una scheda NVIDIA, mai su AMD o Intel. Se l'immagine è sbagliata, metti {setting} in {file} e il gioco torna a OpenGL.",
         "6": "Alcuni giorni richiedono ancora diversi secondi.",
         "8": "Game Fixes agisce anche sui salvataggi che hai già, quindi i loro bilanci e le loro cifre possono cambiare.",
         "9": "Il log e i rapporti sugli arresti anomali possono contenere nomi di cartelle del tuo PC e parti della memoria del gioco. Condividili solo con persone di cui ti fidi.",
-        "10": "La nuova interfaccia è pensata per giocare come capo di Stato. Per tornare a quella del gioco, chiudilo e metti {off} in {cfg}."
+        "10": "La nuova interfaccia c'è quando guidi un paese, la sua opposizione o un'azienda. Per tornare a quella del gioco, chiudi il gioco e metti {off} in {cfg}.",
+        "11": "Country AI tiene accanto a ogni salvataggio un file che finisce in {record}. Copiali insieme, altrimenti i paesi dimenticano cos'è successo. Con questa mod un giorno dura circa 0,12 secondi in più sul nostro PC.",
+        "12": "Aggiorni senza il Manager? Chiudi il gioco ed elimina le cartelle delle nostre mod in {folder}, ma non {config} e {loader}. Poi estrai il nuovo ZIP sopra il resto. Le tue impostazioni restano.",
+        "13": "Il README nello ZIP elenca cosa non funziona ancora bene.",
+        "14": "Se vuoi togliere Real Places in seguito, tieni un salvataggio fatto prima. I salvataggi fatti con la mod si aprono anche senza, ma le loro basi hanno poi nomi strani. Con la mod i giorni durano dal 10 al 15 % in più, eppure l'insieme non è più lento del precedente."
       },
       "wrong": "Il numero è in basso a sinistra nella schermata del titolo. Nell'edizione 2026 o 2027 il caricatore non carica nessuna mod. Se l'hai estratto lì, elimina {dll} e la cartella {folder}."
     },
@@ -282,6 +286,7 @@
       "known": "Buono a sapersi",
       "help": "Qualcosa non va, o vuoi raccontarci com'è andata? Siamo su {discord}.",
       "ledger": "Caricatore e mod, prima versione pubblica",
+      "ledgerUpdate": "Nuove versioni delle mod",
       "ai": "Sì",
       "install": "È in un unico ZIP con il caricatore e le altre nostre mod. Il download e i passaggi sono sulla pagina di {page}.",
       "manager": "Preferisci non estrarre niente? Il {manager} installa il caricatore e queste mod al posto tuo.",
@@ -906,6 +911,7 @@
     "page": {
       "breadcrumb": "Percorso di navigazione",
       "gallery": "Screenshot e video",
+      "picturesFrom": "Le immagini mostrano la versione {version}.",
       "watchTrailer": "Guarda il trailer su YouTube",
       "openFullSize": "Apri a dimensione intera",
       "trailerCaption": "Trailer, parte su YouTube",
@@ -942,6 +948,9 @@
     "loaderOnly": "Pacchetto per la radice del gioco con il Loader e il suo SDK incluso. Mod come Client hanno i loro download.",
     "managerPackage": "Pacchetto desktop per Windows di Modstoke Manager.",
     "download": "Scarica {file}",
+    "offline": {
+      "defender": "Per ora il download del Loader {version} non è disponibile. Microsoft Defender segnala lo ZIP come malware. Pensiamo che sia un falso allarme e stiamo cercando di capire perché. Se hai già la {version}, puoi continuare a usarla. Nel frattempo il Manager non può installarla né ripararla."
+    },
     "size": "Dimensione",
     "bytes": "{size} byte",
     "published": "Pubblicato",
@@ -1501,7 +1510,7 @@
         "measured": {
           "without": "Senza",
           "with": "Con",
-          "note": "Misurato su un PC (Ryzen 7 9850X3D), in una nuova partita con gli Stati Uniti, in entrambi i casi con le altre nostre mod.",
+          "note": "Misurato su un PC (Ryzen 7 9850X3D), in una nuova partita con gli Stati Uniti, in entrambi i casi con le altre nostre mod ma senza Country AI e Real Places. Country AI allunga un giorno di circa 0,12 secondi, Real Places dal 10 al 15 %.",
           "rows": {
             "0": "Dall'avvio al menu principale",
             "1": "Caricare un salvataggio",
@@ -1512,12 +1521,26 @@
           }
         },
         "changelog": {
-          "1.10": "Prima versione pubblica."
+          "1.10": "Prima versione pubblica.",
+          "1.11": "I giorni saltati passano ancora più in fretta: un giorno normale richiede 0,5 secondi sul nostro PC di prova. Con la prima versione erano 0,6.",
+          "1.12": "I giorni saltati sono di nuovo un po' più veloci, soprattutto sui processori a quattro core."
+        }
+      },
+      "country-ai": {
+        "summary": "Ora governano anche gli altri paesi. Circa 170 governi decidono su bilancio, tasse, leggi ed edifici, ognuno per un motivo. Ricordano quello che gli altri hanno fatto loro, e rispondono.",
+        "description": "Nel gioco originale cambia solo il tuo paese. Agli altri viene chiesto una volta alla settimana e non fanno quasi nulla. Con Country AI circa 170 governi decidono su bilancio, tasse, leggi, sussidi, personale, esercito ed edifici.\n\nFunziona nei salvataggi che hai già. Dopo circa sei settimane di gioco tutti i governi sono al lavoro, e ogni giorno dura circa 0,12 secondi in più sul nostro PC.\n\n- Ogni misura ha un motivo: il bilancio, qualcosa in cui il paese va male, il programma del partito al governo o la sua popolarità\n- I paesi ricordano. Un embargo, una guerra o un trattato violato conta ancora dopo anni, e anche un aiuto\n- Se ne accorgono anche gli alleati e gli amici della vittima\n- UE e NATO avvertono un membro che si spinge troppo oltre sulle libertà o con la sua politica, e votano dopo tre mesi\n- Sanziona un paese, ferma il commercio con lui, chiudi le frontiere ai suoi cittadini o richiama il tuo ambasciatore, e lui entro due settimane decide cosa fare. Di solito fa lo stesso a te, e i suoi amici più stretti possono unirsi. Chi vive del commercio con te non correrà il rischio\n- Se ritiri le tue misure, gli altri fanno lo stesso da una a tre settimane dopo\n- Per ora gli altri paesi prendono di rado misure del genere tra loro\n- Scrivi «measures FR» nella console per vedere cosa ha fatto la Francia di recente e perché, oppure «opinions GR TR» per vedere cosa ricorda la Grecia della Turchia\n- Ci sono più scioperi che senza la mod\n- Accanto a ogni salvataggio c'è un file che finisce in .country_ai. Tienili insieme, altrimenti i paesi ripartono senza ricordi\n- Per disattivarla, metti enabled = false in gps5_mods/_config/country_ai.cfg",
+        "fact": {
+          "value": "Circa 170",
+          "label": "governi che decidono da soli"
+        },
+        "changelog": {
+          "0.2": "Prima versione.",
+          "0.3.2": "I paesi rispondono a sanzioni, embarghi, divieti d'ingresso e ambasciatori richiamati. Il tuo ministro degli Esteri ti scrive per ogni risposta, con il motivo.\nDopo una guerra, due paesi non ricordano più per sempre i rapporti interrotti.\nUn paese che ne ha attaccato un altro non rinfaccia più alla vittima il trattato violato, e chi è stato invaso e ha reagito subito non conta più come aggressore."
         }
       },
       "interface": {
         "summary": "Un nuovo look per il gioco: barre sopra la mappa, nuove pagine per leggi, bilancio, popolazione e politica estera, e una nuova schermata del titolo.",
-        "description": "Interface sostituisce le barre intorno alla mappa e le pagine in cui passi il tempo. Il tuo paese, la data e quattro dati chiave stanno in alto. Chi vuole vederti aspetta a sinistra, con il volto e il tempo che resta.\n\nTesti e icone sono disegnati come forme, quindi restano nitidi da 1024x768 al 4K.\n\n- Nuove pagine per leggi, bilancio, ministeri, politica estera, partiti, popolazione e notizie\n- Due paesi a confronto fianco a fianco\n- Una schermata del titolo con un solo elenco e Continua in cima\n- È pensata per giocare come capo di Stato. All'opposizione o con un'azienda resta l'interfaccia del gioco\n- Il telefono, la barra di salvataggio e alcune finestre rare hanno ancora l'aspetto originale\n- Non fa per te? Disattivala nelle sue impostazioni e il gioco torna com'era",
+        "description": "Interface sostituisce le barre intorno alla mappa e le pagine in cui passi il tempo. Il tuo paese, la data e quattro dati chiave stanno in alto. Chi vuole vederti aspetta a sinistra, con il volto e il tempo che resta.\n\nTesti e icone sono disegnati come forme, quindi restano nitidi da 1024x768 al 4K.\n\n- Nuove pagine per paesi, leggi, bilancio, ministeri, coalizioni, guerre, organizzazioni internazionali, notizie, TweeX e altro\n- Un programma spaziale con una mappa del vero sistema solare e le missioni di tutti i paesi. Le astronavi per ora sono semplici sagome provvisorie\n- Due paesi a confronto fianco a fianco\n- Una schermata del titolo con un solo elenco e Continua in cima\n- È fatta per guidare un paese, la sua opposizione o un'azienda\n- Alcune finestre hanno ancora l'aspetto originale, come quella per fondare un'organizzazione o per scegliere la tua azienda prima dell'inizio\n- Non fa per te? Disattivala nelle sue impostazioni e il gioco torna com'era",
         "media": {
           "compare-countries": {
             "alt": "Messico e Stati Uniti a confronto fianco a fianco nella nuova interfaccia",
@@ -1541,7 +1564,20 @@
           }
         },
         "changelog": {
-          "0.14.1": "Prima versione pubblica."
+          "0.14.1": "Prima versione pubblica.",
+          "0.16.4": "Quando costruisci una base o una centrale elettrica, o scegli sulla mappa una base da smantellare, la pagina si fa da parte così puoi cliccare sulla mappa.\nCliccando un livello in un ministero o in una lista del bilancio si imposta proprio quel livello. Se il mouse arrivava di lato, poteva impostarne un altro.\nNuove pagine per formare un governo e per TweeX.\nNuove barre e pagine se guidi l'opposizione.\nPuoi nominare il segretario generale della tua organizzazione.\nI nomi scritti in maiuscolo si possono scegliere in un elenco.\nLa pagina di salvataggio mostra a che punto è, e gli ordini che non puoi ancora dare sono in grigio.\nNelle leggi con opzioni simili viene indicata come in vigore quella giusta, e «Leggi in corso» elenca i disegni di legge su cui lavora il parlamento.\nIl PIL nella barra in alto non si allontana più dal valore del gioco.",
+          "0.26": "Le offerte di altri paesi si aprono come il contratto, con «Accetta» e «Rifiuta». Prima si aprivano come una lettera vuota.\nGli ordini come sanzioni, ambasciate e divieti d'ingresso elencano i paesi giusti. Ne mancavano alcuni, tra cui Stati Uniti e Ucraina.\nIl programma spaziale ha una mappa del vero sistema solare con le missioni di tutti i paesi, e pagine per i programmi e l'albero delle scoperte. Le astronavi per ora sono semplici sagome provvisorie.\nAnche le aziende hanno le nuove barre e pagine, con finanze, commercio, personale, dati chiave e una classifica di tutte le aziende del mondo.\nUn clic su una città, una base, una fabbrica o un altro edificio aziendale apre una piccola scheda accanto.\nLe guerre hanno una pagina con le due parti e chi sta vincendo.\nLa mappa di confronto ha un solo pannello invece di quattro menu, e circa cento indicatori ora hanno i colori e la legenda giusti.\nNuove pagine per le organizzazioni internazionali, le minacce globali, l'Unione europea, il dibattito televisivo, le costruzioni, gli ordini dell'opposizione e la fine di una partita.\nUn ordine a cui stai lavorando resta aperto quando arrivano le notizie.\nIl costo annuo delle modifiche previste in un ministero è giusto. Per la Germania era più basso di un terzo."
+        }
+      },
+      "real-places": {
+        "summary": "Aggiunge 2.878 città, 3.849 regioni reali, le autostrade vere di circa 95 paesi e 1.776 basi militari e aeroporti.",
+        "description": "Il gioco ha 3.174 città per tutto il mondo. Real Places ne aggiunge altre 2.878, le autostrade vere di circa 95 paesi e 1.776 basi militari e aeroporti. Nelle nuove città possono scoppiare disordini, rivolte e battaglie come nelle altre.\n\nConosce anche 3.849 regioni reali al 1º gennaio 2024, con popolazione, superficie, capoluogo e città. Con la nostra interfaccia le trovi nella pagina di ogni paese, e la mappa indica il nome della regione sotto il mouse.\n\n- Funziona nelle nuove partite e nei salvataggi che hai già\n- Con la mod i giorni durano dal 10 al 15 % in più\n- 261 regioni sono troppo piccole per la mappa del gioco, quindi sono solo negli elenchi\n- Se vuoi togliere la mod in seguito, tieni un salvataggio fatto prima. I salvataggi fatti con la mod si aprono anche senza, ma le loro basi hanno poi nomi come AIRF-268439327, e completare un'autostrada verso una grande città australiana potrebbe far crashare il gioco\n\nI luoghi provengono da GeoNames (https://www.geonames.org), usato con licenza CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) e modificato per il gioco, e da Wikidata (CC0), OurAirports e Natural Earth.",
+        "fact": {
+          "value": "2.878 città",
+          "label": "oltre alle 3.174 del gioco"
+        },
+        "changelog": {
+          "0.2": "Prima versione."
         }
       },
       "world-data": {
@@ -1574,18 +1610,21 @@
           }
         },
         "changelog": {
-          "0.10": "Prima versione pubblica."
+          "0.10": "Prima versione pubblica.",
+          "0.11": "Con l'impostazione «globe» attiva, il globo nella schermata del titolo non finisce più sul bordo inferiore dopo essere usciti da una partita."
         }
       },
       "game-fixes": {
         "summary": "Ripara errori nel codice del gioco: un mercato mondiale che funziona, un PIL che smette di fare salti, fabbriche che producono qualcosa e guerre che non bloccano la giornata.",
-        "description": "Game Fixes ripara quello che va storto nel codice del gioco. Alcune delle cose che corregge:\n\n- Il PIL non fa più salti ogni due settimane, e i salvataggi vengono riparati quando li carichi\n- Se la partita non può essere salvata, un messaggio dice perché, e un crash durante il salvataggio non distrugge più quello vecchio\n- Il mercato mondiale si assesta, e i paesi più piccoli non si beccano più da soli ogni carenza\n- Le nuove fabbriche, i nuovi pozzi e le nuove miniere producono qualcosa\n- Le aziende smettono di assumere più volte gli stessi disoccupati\n- I confini sono lunghi quanto lo sono davvero, e così i muri che li seguono\n- Le guerre tra altri paesi non bloccano più la tua partita\n- I testi che nessuno ha ancora tradotto compaiono in inglese invece di non comparire",
+        "description": "Game Fixes ripara quello che va storto nel codice del gioco. Alcune delle cose che corregge:\n\n- Il PIL non fa più salti ogni due settimane, e i salvataggi vengono riparati quando li carichi\n- Le tasse su carbonio, cannabis e imballaggi di plastica arrivano nel bilancio\n- Disoccupazione, immigrazione illegale e decessi seguono numeri credibili\n- Un sondaggio su una legge non presenta più la legge\n- Se la partita non può essere salvata, un messaggio dice perché, e un crash durante il salvataggio non distrugge più quello vecchio\n- Uscire da una partita e caricarne un'altra non fa più crashare il gioco\n- Il mercato mondiale si assesta, e i paesi più piccoli non si beccano più da soli ogni carenza\n- Le nuove fabbriche, i nuovi pozzi e le nuove miniere producono qualcosa\n- Le aziende smettono di assumere più volte gli stessi disoccupati\n- I confini sono lunghi quanto lo sono davvero, e così i muri che li seguono\n- Le guerre tra altri paesi non bloccano più la tua partita\n- Una città che togli al nemico comune non fa più scoppiare una guerra con il tuo alleato\n- Se giochi con le miglia, strade e ferrovie non costano più il 61 % di troppo\n- I testi che nessuno ha ancora tradotto compaiono in inglese invece di non comparire",
         "fact": {
           "value": "35 correzioni",
           "label": "a economia, confini, guerre e altro"
         },
         "changelog": {
-          "1.18": "Prima versione pubblica."
+          "1.18": "Prima versione pubblica.",
+          "1.19.1": "Uscire da una partita e caricarne un'altra non fa più crashare o bloccare il gioco, nemmeno mentre il tempo scorre.\nUn giorno non dura più all'infinito perché il gioco ha scartato i disegni di legge sbagliati. I salvataggi con quel difetto vengono sistemati al caricamento.\nIl gioco non si blocca più quando una setta viene vietata o prende le armi.\nUn salvataggio interrotto a metà non sostituisce più quello vecchio, e prima il gioco controlla che ci sia spazio sul disco.\nI testi che in russo, giapponese, cinese e altre lingue mostravano solo una data ora sono in inglese.",
+          "1.24": "Una città che togli al nemico comune non fa più scoppiare una guerra con il tuo alleato che la teneva. Se dichiari guerra a un alleato o ordini un attacco contro di lui, la guerra scoppia comunque.\nNel bilancio dell'Unione europea, un nuovo importo va alla voce che hai modificato. Se avevi fatto scorrere l'elenco, il gioco modificava un'altra voce e metteva quella ai voti.\nLa disoccupazione non cala più nelle prime settimane di gennaio, in Germania per esempio dal 5,8 al 4,4 %. Dipendeva dalla nostra stessa correzione per le pensioni.\nIl deficit di bilancio non schizza più in alto per due settimane nell'aprile 2024 e poi ogni quattro anni. Il gioco contava un giorno di troppo e mostrava troppo poca IVA.\nSe giochi con le miglia, strade e ferrovie non costano più il 61 % di troppo. Le finestre in cui le ordini ora mostrano i chilometri, il resto del gioco mostra ancora le miglia.\nUn nuovo inno nazionale non fa più tornare la vecchia bandiera del tuo paese quando carichi la partita. Se in un salvataggio è già successo, scegli di nuovo la bandiera."
         }
       },
       "text-fixes": {
@@ -1596,7 +1635,8 @@
           "label": "con nomi ed etichette sistemati"
         },
         "changelog": {
-          "1.3": "Prima versione pubblica."
+          "1.3": "Prima versione pubblica.",
+          "1.5": "Quando giochi come azienda, circa 70 parole sbagliate ora sono giuste. La scheda delle tue azioni si chiamava «Shares» (le azioni in borsa), e il bilancio annuale aveva diverse righe con il nome sbagliato."
         }
       },
       "skip-intro": {
@@ -1612,13 +1652,15 @@
       },
       "real-names": {
         "summary": "Dà a persone, partiti, aziende e cariche del gioco i loro nomi veri, al 1º gennaio 2024.",
-        "description": "Nel gioco i leader, i ministri, i partiti e le aziende hanno nomi inventati. Real Names dà a 13.800 persone di 220 paesi, a 1.660 partiti e altri gruppi e a 2.195 aziende il nome che avevano il 1º gennaio 2024.\n\nFunziona in tutte e nove le lingue del gioco. I nomi cambiano anche nei salvataggi che hai già, tranne quelli che hai dato nell'editor. Se in seguito togli la mod, le persone in quei salvataggi mantengono i loro nomi veri. I partiti aggiunti arrivano solo con una nuova partita.\n\n- Capi di Stato e di governo, ministri, leader di partito e capi d'azienda\n- 1.365 partiti che il gioco non ha e che si presentano alle elezioni\n- Parlamenti e cariche con il loro nome, come il Bundestag o il segretario al Tesoro\n- Solo i parlamentari più noti sono reali. Quasi tutti i giudici e i generali, e chi arriva dopo un'elezione, hanno ancora nomi inventati\n\nI nomi vengono soprattutto da Wikidata e Wikipedia. Quello che queste persone fanno nella tua partita è inventato.",
+        "description": "Nel gioco i leader, i ministri, i partiti e le aziende hanno nomi inventati. Real Names dà a 13.800 persone di 220 paesi, a 1.660 partiti e altri gruppi e a 6.455 aziende il nome che avevano il 1º gennaio 2024.\n\nFunziona in tutte e nove le lingue del gioco. I nomi cambiano anche nei salvataggi che hai già, tranne quelli che hai dato nell'editor. Se in seguito togli la mod, le persone in quei salvataggi mantengono i loro nomi veri. I partiti aggiunti arrivano solo con una nuova partita.\n\n- Capi di Stato e di governo, ministri, leader di partito e capi d'azienda\n- 1.365 partiti che il gioco non ha e che si presentano alle elezioni\n- Parlamenti e cariche con il loro nome, come il Bundestag o il segretario al Tesoro\n- Solo i parlamentari più noti sono reali. Quasi tutti i giudici e i generali, e chi arriva dopo un'elezione, hanno ancora nomi inventati\n\nI nomi vengono soprattutto da Wikidata e Wikipedia. Quello che queste persone fanno nella tua partita è inventato.",
         "fact": {
           "value": "13.800 persone",
           "label": "di 220 paesi con il loro vero nome"
         },
         "changelog": {
-          "1.0": "Prima versione pubblica."
+          "1.0": "Prima versione pubblica.",
+          "1.1": "Circa 77 persone della 1.0 erano state scelte in automatico e mai controllate davvero. Alcune non c'entravano nulla con un gioco. Sono sparite, anche dai salvataggi che hai già.\nI testi usano le parole del paese di cui parlano: Congress e Secretary negli Stati Uniti, Parliament e Minister in Canada, Bundestag in Germania.",
+          "1.3": "La finestra in cui scegli un'azienda per una nuova partita mostra i nomi veri in tutte le lingue. Prima lo faceva solo in francese.\n2.360 aziende più piccole con un nome inventato hanno il nome di una vera dello stesso paese e settore. Per 261 non ne abbiamo trovata nessuna.\n130 nomi di aziende non più attuali al 1º gennaio 2024 sono ora giusti.\nI gruppi del Parlamento europeo hanno i loro nomi veri.\nIn russo, circa 45 nomi avevano una lettera sbagliata al posto di una lettera accentata."
         }
       }
     },

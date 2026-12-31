@@ -452,7 +452,7 @@
       "measured": {
         "without": "Without",
         "with": "With",
-        "note": "Measured on one PC (Ryzen 7 9850X3D) in a new game as the US, both with our other mods.",
+        "note": "Measured on one PC (Ryzen 7 9850X3D) in a new game as the US, both with our other mods but without Country AI and Real Places. Country AI makes a day about 0.12 seconds longer, Real Places 10 to 15 %.",
         "rows": [
           {
             "label": "Start to the main menu",
@@ -490,8 +490,34 @@
       "releases": []
     },
     {
+      "id": "gps5.country-ai",
+      "slug": "gps5.country-ai",
+      "game": "gps5",
+      "package": "country_ai",
+      "name": "Country AI",
+      "publisher": "openacai",
+      "kind": "mod",
+      "status": "upcoming",
+      "summary": "The other countries govern now. About 170 governments decide about their budgets, taxes, laws and buildings, each for a reason. They remember what others did to them, and answer it.",
+      "brief": "The other countries govern, remember what others did to them, and answer it.",
+      "description": "In the game itself only your own country changes. The others are asked once a week and do next to nothing. With Country AI about 170 governments decide about their budgets, taxes, laws, benefits, staff, army and buildings.\n\nIt works in saves you already have. After about six weeks in the game all governments are at work, and each day takes about 0.12 seconds longer on our PC.\n\n- Each measure has a reason: the budget, something the country does badly in, the program of the governing party, or its popularity\n- Countries remember. An embargo, a war or a broken treaty still counts years later, and so does help\n- Allies and friends of the victim notice too\n- The EU and NATO warn a member whose freedoms or policies go too far, and vote on it after three months\n- Put sanctions on a country, stop its trade, close your borders to its people or recall your ambassador, and it decides within two weeks what to do about it. Usually it does the same to you, and its closest friends can join in. One that lives from the trade with you won't risk it\n- If you take your measures back, the others do the same one to three weeks later\n- Other countries rarely start such measures among themselves yet\n- Type \"measures FR\" in the console to see what France has done lately, and why, or \"opinions GR TR\" to see what Greece remembers of Türkiye\n- There are more strikes than without the mod\n- A file that ends in .country_ai sits next to each save. Keep the two together, or the countries start with an empty record\n- To switch it off, set enabled = false in gps5_mods/_config/country_ai.cfg",
+      "category": "simulation",
+      "tags": [
+        "countries",
+        "politics",
+        "simulation"
+      ],
+      "fact": {
+        "value": "About 170",
+        "label": "governments that make decisions of their own"
+      },
+      "media": [],
+      "releases": []
+    },
+    {
       "id": "gps5.interface",
       "slug": "gps5.interface",
+      "picturesFrom": "0.14",
       "game": "gps5",
       "package": "interface",
       "name": "Interface",
@@ -500,7 +526,7 @@
       "status": "upcoming",
       "summary": "A new look for the game: bars over the map, new pages for laws, budget, people and foreign policy, and a new title screen.",
       "brief": "A new look for the game, with new pages for laws, budget and foreign policy.",
-      "description": "Interface replaces the bars around the map and the pages you spend your time in. Your country, the date and four key figures sit at the top. Whoever wants to see you waits on the left, with a face and the time that's left.\n\nText and icons are drawn as shapes, so they're sharp from 1024x768 to 4K.\n\n- New pages for laws, the budget, the departments, foreign policy, parties, people and the news\n- Two countries compared side by side\n- A title screen with one list, and Continue at the top\n- It covers playing as head of state. As the opposition or a company you keep the game's own interface\n- The phone, the saving bar and a few rare windows still look like the original\n- Not for you? Turn it off in its settings and the game looks as before",
+      "description": "Interface replaces the bars around the map and the pages you spend your time in. Your country, the date and four key figures sit at the top. Whoever wants to see you waits on the left, with a face and the time that's left.\n\nText and icons are drawn as shapes, so they're sharp from 1024x768 to 4K.\n\n- New pages for countries, laws, the budget, the departments, coalitions, wars, international organisations, the news, TweeX and more\n- A space programme with a map of the real solar system and every country's missions on it. The spacecraft are simple stand-ins for now\n- Two countries compared side by side\n- A title screen with one list, and Continue at the top\n- It covers leading a country, its opposition or a company\n- Some windows still look like the original, such as founding an organisation or choosing your company before the start\n- Not for you? Turn it off in its settings and the game looks as before",
       "category": "interface",
       "tags": [
         "interface",
@@ -557,6 +583,31 @@
       "releases": []
     },
     {
+      "id": "gps5.real-places",
+      "slug": "gps5.real-places",
+      "game": "gps5",
+      "package": "real_places",
+      "name": "Real Places",
+      "publisher": "openacai",
+      "kind": "mod",
+      "status": "upcoming",
+      "summary": "Adds 2,878 cities, 3,849 real regions, the real motorways of about 95 countries, and 1,776 military bases and airports.",
+      "brief": "Real regions, more cities, real motorways and military bases.",
+      "description": "The game has 3,174 cities for the whole world. Real Places adds 2,878 more, the real motorways of about 95 countries, and 1,776 military bases and airports. Riots, uprisings and battles can happen in the new cities like in the others.\n\nIt also knows 3,849 real regions as of 1 January 2024, with their people, area, capital and cities. With our interface you find them on the page of each country, and the map names the region under the mouse.\n\n- It works in new games and in saves you already have\n- Days take 10 to 15 % longer with it\n- 261 regions are too small for the game's map, so they're only in the lists\n- If you want to take the mod out later, keep a save from before it. Saves made with it open without it, but its bases then have names like AIRF-268439327, and finishing a highway to a large Australian city could crash the game\n\nThe places come from GeoNames (https://www.geonames.org), used under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) and changed for the game, and from Wikidata (CC0), OurAirports and Natural Earth.",
+      "category": "data",
+      "tags": [
+        "cities",
+        "regions",
+        "map"
+      ],
+      "fact": {
+        "value": "2,878 cities",
+        "label": "on top of the 3,174 the game has"
+      },
+      "media": [],
+      "releases": []
+    },
+    {
       "id": "gps5.world-data",
       "slug": "gps5.world-data",
       "game": "gps5",
@@ -592,7 +643,7 @@
       "status": "upcoming",
       "summary": "Gives the game's people, parties, companies and offices their real names, as of 1 January 2024.",
       "brief": "Real names for the game's people, parties and companies, as of 1 January 2024.",
-      "description": "The leaders, ministers, parties and companies in the game have invented names. Real Names gives 13,800 people in 220 countries, 1,660 parties and other groups and 2,195 companies the names they had on 1 January 2024.\n\nIt works in all nine languages of the game. In saves you already have, the names change too, except those you gave in the editor. If you take the mod out later, the people in those saves keep their real names. The added parties only come with a new game.\n\n- Heads of state and government, ministers, party leaders and company bosses\n- 1,365 parties the game doesn't have, and they stand for election\n- Parliaments and offices under their own names, such as the Bundestag or the Secretary of the Treasury\n- Only the best-known members of parliament are real. Most judges and generals, and people who turn up after an election, still have invented names\n\nThe names come mostly from Wikidata and Wikipedia. What these people do in your game is made up.",
+      "description": "The leaders, ministers, parties and companies in the game have invented names. Real Names gives 13,800 people in 220 countries, 1,660 parties and other groups and 6,455 companies the names they had on 1 January 2024.\n\nIt works in all nine languages of the game. In saves you already have, the names change too, except those you gave in the editor. If you take the mod out later, the people in those saves keep their real names. The added parties only come with a new game.\n\n- Heads of state and government, ministers, party leaders and company bosses\n- 1,365 parties the game doesn't have, and they stand for election\n- Parliaments and offices under their own names, such as the Bundestag or the Secretary of the Treasury\n- Only the best-known members of parliament are real. Most judges and generals, and people who turn up after an election, still have invented names\n\nThe names come mostly from Wikidata and Wikipedia. What these people do in your game is made up.",
       "category": "data",
       "tags": [
         "names",
@@ -669,7 +720,7 @@
       "status": "upcoming",
       "summary": "Repairs mistakes in the game's code: a world market that works, GDP that stops jumping, factories that make something and wars that don't hold up the day.",
       "brief": "Repairs the world market, GDP that jumps, idle factories and wars that hold up the day.",
-      "description": "Game Fixes repairs what goes wrong in the game's own code. Some of what it fixes:\n\n- GDP no longer jumps every two weeks, and saves are repaired when they load\n- If your game can't be saved, a message says why, and a crash while saving no longer destroys your old save\n- The world market settles, so the smallest countries no longer take every shortage alone\n- New factories, wells and mines produce something\n- Companies stop hiring the same unemployed people several times over\n- Borders are as long as they really are, and so are the walls along them\n- Wars between other countries no longer hold up your game\n- Texts nobody has translated yet show in English instead of nothing",
+      "description": "Game Fixes repairs what goes wrong in the game's own code. Some of what it fixes:\n\n- GDP no longer jumps every two weeks, and saves are repaired when they load\n- Taxes on carbon, cannabis and plastic packaging reach the budget\n- Unemployment, illegal immigration and deaths follow believable numbers\n- A poll on a law no longer introduces the law\n- If your game can't be saved, a message says why, and a crash while saving no longer destroys your old save\n- Leaving a game and loading another one no longer crashes it\n- The world market settles, so the smallest countries no longer take every shortage alone\n- New factories, wells and mines produce something\n- Companies stop hiring the same unemployed people several times over\n- Borders are as long as they really are, and so are the walls along them\n- Wars between other countries no longer hold up your game\n- A city you take from the common enemy no longer starts a war with your ally\n- If you play with miles, roads and railways no longer cost 61 % too much\n- Texts nobody has translated yet show in English instead of nothing",
       "category": "fixes",
       "tags": [
         "fixes",

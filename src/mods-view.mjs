@@ -26,7 +26,7 @@ const loaderNeed = (release, i) => {
 // Plain-text description: blank lines split blocks, a block whose every line starts with "- " is a list.
 // Text that is already escaped (a translation from i.own) is passed with escaped set.
 export function renderDescription(text, escaped = false) {
-  const esc = escaped ? line => line : e;
+  const esc = line => (escaped ? line : e(line)).replace(/https:\/\/[^\s<>()]*[^\s<>().,;:]/g, url => `<a href="${url}">${url.replace(/^https:\/\/|\/$/g, '')}</a>`);
   return text.split(/\n{2,}/).map(block => {
     const lines = block.split('\n');
     if (lines.every(line => line.startsWith('- '))) return `<ul>${lines.map(line => `<li>${esc(line.slice(2))}</li>`).join('')}</ul>`;
@@ -94,7 +94,8 @@ ${items.map(item => {
   const label = item.kind === 'video' ? i.t('mods.page.watchTrailer') : i.t('mods.page.openFullSize');
   return `<figure class="${item.kind === 'video' ? 'shot video' : 'shot'}"><a href="${e(href)}" aria-label="${label}: ${alt}">${img}${item.kind === 'video' ? '<span class="play" aria-hidden="true"></span>' : ''}</a>${item.caption ? `<figcaption>${mediaText(i, mod, item, 'caption')}</figcaption>` : item.kind === 'video' ? `<figcaption>${i.t('mods.page.trailerCaption')}</figcaption>` : ''}</figure>`;
 }).join('\n')}
-</section>`;
+</section>${mod.picturesFrom ? `
+    <p class="gallery-note">${i.t('mods.page.picturesFrom', { version: e(mod.picturesFrom) })}</p>` : ''}`;
 }
 
 const aside = (rows, foot, i) => `<aside class="mod-details" aria-label="${i.t('mods.page.details')}">

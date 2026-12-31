@@ -16,7 +16,7 @@ function ledger({ games, catalog, bundles, releaseIndex }, i) {
   }
   for (const bundle of bundles) {
     const game = games.find(entry => entry.id === bundle.game);
-    rows.push({ date: bundle.publishedUtc, name: bundle.edition || game.name, version: bundle.version, href: i.href(`${gamePath(game)}#${bundleAnchor(bundle)}`), note: i.t('games.bundle.ledger') });
+    rows.push({ date: bundle.publishedUtc, name: bundle.edition || game.name, version: bundle.version, href: i.href(`${gamePath(game)}#${bundleAnchor(bundle)}`), note: i.t(bundle.mods.some(own => own.earlier) ? 'games.bundle.ledgerUpdate' : 'games.bundle.ledger') });
   }
   for (const mod of catalog.mods.filter(mod => mod.status === 'listed' && !mod.bundle)) {
     const release = latestRelease(mod);

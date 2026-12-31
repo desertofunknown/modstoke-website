@@ -37,6 +37,7 @@ export function validateReleaseIndex(index) {
     if (!object(record) || !slug.test(record.releaseId || '') || byId.has(record.releaseId)) fail('releaseId must be unique and URL-safe');
     if (!products.includes(record.product) || !versionText.test(record.version || '') || !['stable', 'preview'].includes(record.channel)) fail(`${record.releaseId}: invalid product, version, or channel`);
     if (!date(record.publishedUtc) || !commit.test(record.sourceCommit || '')) fail(`${record.releaseId}: missing publication date or source commit`);
+    if (record.offline !== undefined && record.offline !== 'defender') fail(`${record.releaseId}: unknown reason for an offline download`);
     if (record.notesPath !== `/releases/#${record.releaseId}`) fail(`${record.releaseId}: notesPath must point to its release section`);
     const allowedCheck = record.channel === 'preview' ? ['passed', 'pending', 'not-applicable'] : ['passed', 'not-applicable'];
     if (!object(record.validation) || requiredChecks.some(key => !allowedCheck.includes(record.validation[key]))) fail(`${record.releaseId}: incomplete release validation`);
@@ -116,7 +117,7 @@ async function sha256(file) {
 export async function verifiedArtifacts(root, index) {
   validateReleaseIndex(index);
   const results = [];
-  for (const record of index.releases) {
+  for (const record of index.releases.filter(entry => !entry.offline)) {
     const metadata = record.artifacts[0];
     const local = metadata.sitePath.slice('/downloads/'.length);
     const found = await regularFileBelow(resolve(root, 'artifacts/hosted'), local);

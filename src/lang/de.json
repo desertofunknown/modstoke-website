@@ -226,7 +226,7 @@
     },
     "gps5": {
       "alt": "Die Erde aus dem All in der Dämmerung, mit Linien zwischen Hauptstädten",
-      "lede": "Spielstände, die in Sekunden laden, eine neue Oberfläche, die echte Welt vom Januar 2024 mit echten Namen und Dutzende Fixes. Unser eigener Loader bringt das alles rein, ohne eine einzige Spieldatei zu ändern.",
+      "lede": "Spielstände, die in Sekunden laden, andere Länder, die wirklich regieren, eine neue Oberfläche, die echte Welt vom Januar 2024 mit echten Namen und Dutzende Fixes. Unser eigener Loader bringt das alles rein, ohne eine einzige Spieldatei zu ändern.",
       "points": {
         "title": "Ein Loader nur für dieses Spiel",
         "1": {
@@ -263,13 +263,17 @@
       "known": {
         "1": "Du brauchst dein eigenes Exemplar des Spiels in Version {version}. Nach einem Spiel-Update funktionieren Teile davon vielleicht nicht, bis wir nachgezogen haben.",
         "2": "Mit der 2026 oder 2027 Edition läuft es noch nicht. Das sind eigene Spiele, und wir haben mit beiden angefangen.",
-        "3": "Mach eine Kopie deiner Spielstände. Sie funktionieren mit und ohne Mods, aber das hier ist eine erste Version.",
+        "3": "Mach eine Kopie deiner Spielstände. Sie funktionieren mit und ohne Mods, aber das hier sind frühe Versionen.",
         "4": "World Data ändert nur neue Spiele, die am 1. Januar 2024 beginnen.",
         "5": "Vulkan wurde bisher nur auf einer einzigen NVIDIA-Karte gespielt, nie auf AMD oder Intel. Wenn das Bild falsch aussieht, setz {setting} in {file}, dann läuft das Spiel wieder mit OpenGL.",
         "6": "Manche Tage dauern immer noch mehrere Sekunden.",
         "8": "Game Fixes wirkt auch in Spielständen, die du schon hast. Ihre Haushalte und Zahlen können sich also ändern.",
         "9": "Das Log und die Absturzberichte können Ordnernamen von deinem PC und Teile des Spielspeichers enthalten. Gib sie nur Leuten, denen du vertraust.",
-        "10": "Die neue Oberfläche ist für das Spiel als Staatsoberhaupt gemacht. Zurück zur alten geht es so: Schließ das Spiel und setz {off} in {cfg}."
+        "10": "Die neue Oberfläche ist da, wenn du ein Land, seine Opposition oder eine Firma führst. Um zu der des Spiels zurückzukehren, schließ das Spiel und setz {off} in {cfg}.",
+        "11": "Country AI legt neben jeden Spielstand eine Datei, die auf {record} endet. Kopier beide zusammen, sonst vergessen die Länder, was passiert ist. Mit dem Mod dauert ein Tag auf unserem PC etwa 0,12 Sekunden länger.",
+        "12": "Du aktualisierst ohne den Manager? Schließ das Spiel und lösch die Ordner unserer Mods in {folder}, aber nicht {config} und {loader}. Entpack dann die neue ZIP über den Rest. Deine Einstellungen bleiben.",
+        "13": "In der README in der ZIP steht, was noch nicht richtig funktioniert.",
+        "14": "Falls du Real Places später entfernen willst, behalte einen Spielstand von davor. Spielstände, die damit gespeichert wurden, öffnen sich ohne den Mod, aber ihre Basen haben dann seltsame Namen. Die Tage dauern damit 10 bis 15 % länger, und trotzdem ist das ganze Paket nicht langsamer als das letzte."
       },
       "wrong": "Die Nummer steht unten links auf dem Titelbildschirm. In der Edition 2026 oder 2027 lädt der Loader keine Mods. Falls du es dort entpackt hast, lösch {dll} und den Ordner {folder}."
     },
@@ -282,6 +286,7 @@
       "known": "Gut zu wissen",
       "help": "Etwas kaputt, oder willst du einfach erzählen, wie es lief? Wir sind auf {discord}.",
       "ledger": "Loader und Mods, erste öffentliche Version",
+      "ledgerUpdate": "Neue Versionen der Mods",
       "ai": "Ja",
       "install": "Sie steckt in einer ZIP mit dem Loader und unseren anderen Mods. Download und Anleitung findest du auf der Seite {page}.",
       "manager": "Du willst nichts selbst entpacken? Der {manager} installiert dir den Loader und diese Mods.",
@@ -906,6 +911,7 @@
     "page": {
       "breadcrumb": "Brotkrumennavigation",
       "gallery": "Screenshots und Video",
+      "picturesFrom": "Die Bilder zeigen Version {version}.",
       "watchTrailer": "Den Trailer auf YouTube ansehen",
       "openFullSize": "In voller Größe öffnen",
       "trailerCaption": "Trailer, wird auf YouTube abgespielt",
@@ -942,6 +948,9 @@
     "loaderOnly": "Paket für das Spielverzeichnis mit Loader und dem mitgelieferten SDK. Mods wie Client haben ihre eigenen Downloads.",
     "managerPackage": "Windows-Desktop-Paket für den Modstoke Manager.",
     "download": "{file} herunterladen",
+    "offline": {
+      "defender": "Der Download von Loader {version} ist vorerst offline. Microsoft Defender meldet die ZIP als Schadsoftware. Wir halten das für einen Fehlalarm und gehen der Sache nach. Wenn du {version} schon hast, kannst du ihn weiter benutzen. Der Manager kann ihn in der Zwischenzeit weder installieren noch reparieren."
+    },
     "size": "Größe",
     "bytes": "{size} Bytes",
     "published": "Veröffentlicht",
@@ -1501,7 +1510,7 @@
         "measured": {
           "without": "Ohne",
           "with": "Mit",
-          "note": "Gemessen auf einem PC (Ryzen 7 9850X3D) in einem neuen Spiel als USA, beide Male mit unseren anderen Mods.",
+          "note": "Gemessen auf einem PC (Ryzen 7 9850X3D) in einem neuen Spiel als USA, beide Male mit unseren anderen Mods, aber ohne Country AI und Real Places. Mit Country AI dauert ein Tag etwa 0,12 Sekunden länger, mit Real Places 10 bis 15 %.",
           "rows": {
             "0": "Start bis Hauptmenü",
             "1": "Spielstand laden",
@@ -1512,12 +1521,26 @@
           }
         },
         "changelog": {
-          "1.10": "Erste öffentliche Version."
+          "1.10": "Erste öffentliche Version.",
+          "1.11": "Übersprungene Tage gehen noch schneller: Ein gewöhnlicher Tag dauert auf unserem Test-PC 0,5 Sekunden. In der ersten Version waren es 0,6.",
+          "1.12": "Übersprungene Tage sind wieder etwas schneller, vor allem auf Prozessoren mit vier Kernen."
+        }
+      },
+      "country-ai": {
+        "summary": "Jetzt regieren auch die anderen Länder. Rund 170 Regierungen entscheiden über Haushalt, Steuern, Gesetze und Bauten, jede mit einem Grund. Sie merken sich, was andere ihnen angetan haben, und antworten darauf.",
+        "description": "Im Spiel selbst verändert sich nur dein eigenes Land. Die anderen werden einmal pro Woche gefragt und tun so gut wie nichts. Mit Country AI entscheiden rund 170 Regierungen über Haushalt, Steuern, Gesetze, Sozialleistungen, Personal, Armee und Bauten.\n\nDer Mod funktioniert auch in Spielständen, die du schon hast. Nach etwa sechs Wochen im Spiel arbeiten alle Regierungen, und jeder Tag dauert auf unserem PC etwa 0,12 Sekunden länger.\n\n- Jede Maßnahme hat einen Grund: den Haushalt, etwas, worin das Land schlecht dasteht, das Programm der Regierungspartei oder ihre Beliebtheit\n- Länder erinnern sich. Ein Embargo, ein Krieg oder ein gebrochener Vertrag zählt noch Jahre später, Hilfe aber auch\n- Verbündete und Freunde des Opfers bekommen es ebenfalls mit\n- EU und NATO warnen ein Mitglied, das bei Freiheiten oder Politik zu weit geht, und stimmen nach drei Monaten darüber ab\n- Verhängst du Sanktionen gegen ein Land, stoppst den Handel mit ihm, schließt deine Grenzen für seine Bürger oder rufst deinen Botschafter zurück, entscheidet es innerhalb von zwei Wochen, was es dagegen tut. Meistens macht es mit dir dasselbe, und seine engsten Freunde können sich anschließen. Wer vom Handel mit dir lebt, riskiert das nicht\n- Nimmst du deine Maßnahmen zurück, tun die anderen ein bis drei Wochen später dasselbe\n- Untereinander greifen andere Länder bisher nur selten zu solchen Maßnahmen\n- Gib in der Konsole „measures FR“ ein, um zu sehen, was Frankreich zuletzt getan hat und warum, oder „opinions GR TR“, um zu sehen, was Griechenland von der Türkei in Erinnerung hat\n- Es gibt mehr Streiks als ohne den Mod\n- Neben jedem Spielstand liegt eine Datei, die auf .country_ai endet. Lass beide zusammen, sonst fangen die Länder ohne Erinnerungen an\n- Zum Ausschalten setz enabled = false in gps5_mods/_config/country_ai.cfg",
+        "fact": {
+          "value": "Rund 170",
+          "label": "Regierungen, die selbst entscheiden"
+        },
+        "changelog": {
+          "0.2": "Erste Version.",
+          "0.3.2": "Länder reagieren auf Sanktionen, Embargos, Einreiseverbote und abberufene Botschafter. Dein Außenminister schreibt dir zu jeder Reaktion, mit dem Grund.\nNach einem Krieg erinnern sich zwei Länder nicht mehr für immer an abgebrochene Beziehungen.\nEin Land, das ein anderes angegriffen hat, hält seinem Opfer den gebrochenen Vertrag nicht mehr vor, und wer überfallen wurde und sofort zurückgeschlagen hat, gilt nicht mehr als Angreifer."
         }
       },
       "interface": {
         "summary": "Ein neuer Look fürs Spiel: Leisten über der Karte, neue Seiten für Gesetze, Haushalt, Personen und Außenpolitik und ein neuer Titelbildschirm.",
-        "description": "Interface ersetzt die Leisten rund um die Karte und die Seiten, auf denen du die meiste Zeit verbringst. Dein Land, das Datum und vier wichtige Zahlen stehen oben. Wer dich sprechen will, wartet links, mit Gesicht und verbleibender Zeit.\n\nText und Symbole werden als Formen gezeichnet und sind deshalb von 1024x768 bis 4K scharf.\n\n- Neue Seiten für Gesetze, Haushalt, Ministerien, Außenpolitik, Parteien, Personen und Nachrichten\n- Zwei Länder direkt nebeneinander vergleichen\n- Ein Titelbildschirm mit nur einer Liste und „Weiter“ ganz oben\n- Gemacht für das Spiel als Staatsoberhaupt. Als Opposition oder Firma behältst du die Oberfläche des Spiels\n- Das Telefon, der Balken beim Speichern und ein paar seltene Fenster sehen noch aus wie im Original\n- Nichts für dich? Schalt den Mod in seinen Einstellungen aus, und das Spiel sieht aus wie vorher",
+        "description": "Interface ersetzt die Leisten rund um die Karte und die Seiten, auf denen du die meiste Zeit verbringst. Dein Land, das Datum und vier wichtige Zahlen stehen oben. Wer dich sprechen will, wartet links, mit Gesicht und verbleibender Zeit.\n\nText und Symbole werden als Formen gezeichnet und sind deshalb von 1024x768 bis 4K scharf.\n\n- Neue Seiten für Länder, Gesetze, den Haushalt, die Ministerien, Koalitionen, Kriege, internationale Organisationen, die Nachrichten, TweeX und mehr\n- Ein Raumfahrtprogramm mit einer Karte des echten Sonnensystems und den Missionen aller Länder darauf. Die Raumschiffe sind vorerst einfache Platzhalter\n- Zwei Länder direkt nebeneinander vergleichen\n- Ein Titelbildschirm mit nur einer Liste und „Weiter“ ganz oben\n- Für das Spiel an der Spitze eines Landes, seiner Opposition oder einer Firma\n- Einige Fenster sehen noch aus wie im Original, etwa das Gründen einer Organisation oder die Wahl deiner Firma vor dem Start\n- Nichts für dich? Schalt den Mod in seinen Einstellungen aus, und das Spiel sieht aus wie vorher",
         "media": {
           "compare-countries": {
             "alt": "Mexiko und die USA nebeneinander im Vergleich in der neuen Oberfläche",
@@ -1541,7 +1564,20 @@
           }
         },
         "changelog": {
-          "0.14.1": "Erste öffentliche Version."
+          "0.14.1": "Erste öffentliche Version.",
+          "0.16.4": "Wenn du eine Basis oder ein Kraftwerk baust oder eine Basis auf der Karte zum Abbauen auswählst, macht die Seite Platz, damit du auf die Karte klicken kannst.\nEin Klick auf eine Stufe in einem Ministerium oder einer Haushaltsliste stellt genau diese Stufe ein. Kam die Maus von der Seite, konnte es eine andere sein.\nNeue Seiten für die Regierungsbildung und für TweeX.\nNeue Leisten und Seiten, wenn du die Opposition führst.\nDu kannst den Generalsekretär deiner eigenen Organisation ernennen.\nNamen in Großbuchstaben lassen sich in Listen auswählen.\nDie Seite zum Speichern zeigt, wie weit sie ist, und Befehle, die du noch nicht geben kannst, sind grau.\nBei Gesetzen mit ähnlich aussehenden Optionen wird die richtige als geltend angezeigt, und „Laufende Gesetze“ listet auf, woran das Parlament arbeitet.\nDas BIP in der oberen Leiste läuft nicht mehr vom Wert des Spiels weg.",
+          "0.26": "Angebote anderer Länder öffnen sich als Vertrag, mit „Annehmen“ und „Ablehnen“. Vorher öffneten sie sich als leerer Brief.\nBefehle wie Sanktionen, Botschaften und Einreiseverbote listen die richtigen Länder auf. Einige fehlten, darunter die USA und die Ukraine.\nDas Raumfahrtprogramm hat eine Karte des echten Sonnensystems mit den Missionen aller Länder und Seiten für Programme und den Entdeckungsbaum. Die Raumschiffe sind vorerst einfache Platzhalter.\nAuch Firmen bekommen die neuen Leisten und Seiten, mit Finanzen, Handel, Personal, Kennzahlen und einer Rangliste aller Firmen der Welt.\nEin Klick auf eine Stadt, eine Basis, eine Fabrik oder ein anderes Firmengebäude öffnet daneben eine kleine Karte.\nKriege haben eine Seite mit beiden Parteien und wer gerade gewinnt.\nDie Vergleichskarte hat ein Feld statt vier Menüs, und rund hundert Messgrößen haben jetzt die richtigen Farben und die richtige Legende.\nNeue Seiten für internationale Organisationen, globale Bedrohungen, die Europäische Union, das Fernsehduell, das Bauen, die Befehle der Opposition und das Ende eines Spiels.\nEin Befehl, an dem du gerade arbeitest, bleibt offen, wenn Nachrichten eintreffen.\nDie jährlichen Kosten geplanter Änderungen in einem Ministerium stimmen. Für Deutschland waren sie um ein Drittel zu niedrig."
+        }
+      },
+      "real-places": {
+        "summary": "Fügt 2.878 Städte, 3.849 echte Regionen, die echten Autobahnen von rund 95 Ländern sowie 1.776 Militärbasen und Flughäfen hinzu.",
+        "description": "Das Spiel hat 3.174 Städte für die ganze Welt. Real Places bringt 2.878 weitere, die echten Autobahnen von rund 95 Ländern sowie 1.776 Militärbasen und Flughäfen. In den neuen Städten kann es zu Unruhen, Aufständen und Schlachten kommen wie in den anderen.\n\nDer Mod kennt außerdem 3.849 echte Regionen mit Stand 1. Januar 2024, mit Bevölkerung, Fläche, Hauptstadt und Städten. Mit unserer Oberfläche findest du sie auf der Seite jedes Landes, und die Karte nennt die Region unter der Maus.\n\n- Er funktioniert in neuen Spielen und in Spielständen, die du schon hast\n- Die Tage dauern damit 10 bis 15 % länger\n- 261 Regionen sind zu klein für die Karte des Spiels und stehen deshalb nur in den Listen\n- Falls du den Mod später entfernen willst, behalte einen Spielstand von davor. Spielstände, die damit gespeichert wurden, öffnen sich ohne ihn, aber ihre Basen haben dann Namen wie AIRF-268439327, und die Fertigstellung einer Autobahn zu einer großen australischen Stadt könnte das Spiel zum Absturz bringen\n\nDie Orte stammen von GeoNames (https://www.geonames.org), genutzt unter CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) und für das Spiel angepasst, sowie von Wikidata (CC0), OurAirports und Natural Earth.",
+        "fact": {
+          "value": "2.878 Städte",
+          "label": "zusätzlich zu den 3.174 aus dem Spiel"
+        },
+        "changelog": {
+          "0.2": "Erste Version."
         }
       },
       "world-data": {
@@ -1574,18 +1610,21 @@
           }
         },
         "changelog": {
-          "0.10": "Erste öffentliche Version."
+          "0.10": "Erste öffentliche Version.",
+          "0.11": "Mit der Einstellung „globe“ landet der Globus auf dem Titelbildschirm nach dem Verlassen eines Spiels nicht mehr am unteren Rand."
         }
       },
       "game-fixes": {
         "summary": "Behebt Fehler im Code des Spiels: ein Weltmarkt, der funktioniert, ein BIP, das nicht mehr springt, Fabriken, die etwas herstellen, und Kriege, die den Tag nicht aufhalten.",
-        "description": "Game Fixes repariert, was im Code des Spiels selbst schiefläuft. Einiges davon:\n\n- Das BIP springt nicht mehr alle zwei Wochen, und Spielstände werden beim Laden repariert\n- Kann dein Spiel nicht gespeichert werden, sagt dir eine Meldung, warum, und ein Absturz beim Speichern zerstört nicht mehr deinen alten Spielstand\n- Der Weltmarkt pendelt sich ein, sodass die kleinsten Länder nicht mehr jeden Mangel allein abbekommen\n- Neue Fabriken, Bohrlöcher und Minen produzieren auch was\n- Firmen stellen nicht mehr dieselben Arbeitslosen mehrfach ein\n- Grenzen sind so lang wie in echt, und die Mauern daran auch\n- Kriege zwischen anderen Ländern bremsen dein Spiel nicht mehr aus\n- Noch nicht übersetzte Texte erscheinen auf Englisch statt gar nicht",
+        "description": "Game Fixes repariert, was im Code des Spiels selbst schiefläuft. Einiges davon:\n\n- Das BIP springt nicht mehr alle zwei Wochen, und Spielstände werden beim Laden repariert\n- Steuern auf CO2, Cannabis und Plastikverpackungen kommen im Haushalt an\n- Arbeitslosigkeit, illegale Einwanderung und Todesfälle folgen glaubwürdigen Zahlen\n- Eine Umfrage zu einem Gesetz bringt das Gesetz nicht mehr ins Parlament ein\n- Kann dein Spiel nicht gespeichert werden, sagt dir eine Meldung, warum, und ein Absturz beim Speichern zerstört nicht mehr deinen alten Spielstand\n- Ein Spiel verlassen und ein anderes laden führt nicht mehr zum Absturz\n- Der Weltmarkt pendelt sich ein, sodass die kleinsten Länder nicht mehr jeden Mangel allein abbekommen\n- Neue Fabriken, Bohrlöcher und Minen produzieren auch was\n- Firmen stellen nicht mehr dieselben Arbeitslosen mehrfach ein\n- Grenzen sind so lang wie in echt, und die Mauern daran auch\n- Kriege zwischen anderen Ländern bremsen dein Spiel nicht mehr aus\n- Eine Stadt, die du dem gemeinsamen Feind abnimmst, löst keinen Krieg mehr mit deinem Verbündeten aus\n- Wenn du mit Meilen spielst, kosten Straßen und Bahnstrecken nicht mehr 61 % zu viel\n- Noch nicht übersetzte Texte erscheinen auf Englisch statt gar nicht",
         "fact": {
           "value": "35 Fixes",
           "label": "für Wirtschaft, Grenzen, Kriege und mehr"
         },
         "changelog": {
-          "1.18": "Erste öffentliche Version."
+          "1.18": "Erste öffentliche Version.",
+          "1.19.1": "Ein Spiel verlassen und ein anderes laden führt nicht mehr zu Absturz oder Stillstand, auch nicht bei laufender Zeit.\nEin Tag hört nicht mehr nie auf, weil das Spiel die falschen Gesetzentwürfe verworfen hat. Betroffene Spielstände werden beim Laden repariert.\nDas Spiel bleibt nicht mehr stehen, wenn eine Sekte verboten wird oder zu den Waffen greift.\nBricht das Speichern mittendrin ab, wird dein alter Spielstand nicht mehr ersetzt. Vorher prüft das Spiel, ob auf der Festplatte Platz ist.\nTexte, die auf Russisch, Japanisch, Chinesisch und in anderen Sprachen nur ein Datum zeigten, sind jetzt auf Englisch.",
+          "1.24": "Eine Stadt, die du dem gemeinsamen Feind abnimmst, löst keinen Krieg mehr mit deinem Verbündeten aus, der sie hielt. Erklärst du einem Verbündeten den Krieg oder befiehlst einen Angriff auf ihn, beginnt er trotzdem.\nIm Haushalt der Europäischen Union geht ein neuer Betrag an den Posten, den du geändert hast. Wenn du in der Liste nach unten gescrollt hattest, änderte das Spiel einen anderen Posten und stellte den zur Abstimmung.\nDie Arbeitslosigkeit sinkt nicht mehr in den ersten Januarwochen, in Deutschland zum Beispiel von 5,8 auf 4,4 %. Das kam von unserem eigenen Fix für die Rente.\nDas Haushaltsdefizit springt nicht mehr im April 2024 und in jedem vierten Jahr danach für zwei Wochen nach oben. Das Spiel zählte einen Tag zu viel und zeigte zu wenig Mehrwertsteuer an.\nWenn du mit Meilen spielst, kosten Straßen und Bahnstrecken nicht mehr 61 % zu viel. Die Fenster, in denen du sie in Auftrag gibst, zeigen jetzt Kilometer, der Rest des Spiels zeigt weiter Meilen.\nEine neue Nationalhymne bringt beim Laden nicht mehr die alte Flagge deines Landes zurück. Ist das in einem Spielstand schon passiert, wähl die Flagge noch einmal aus."
         }
       },
       "text-fixes": {
@@ -1596,7 +1635,8 @@
           "label": "mit korrigierten Namen und Beschriftungen"
         },
         "changelog": {
-          "1.3": "Erste öffentliche Version."
+          "1.3": "Erste öffentliche Version.",
+          "1.5": "Wenn du als Firma spielst, stimmen jetzt rund 70 falsche Wörter. Der Reiter für deine Aktionen hieß „Shares“ (Aktien), und im Jahresabschluss standen mehrere Zeilen unter dem falschen Namen."
         }
       },
       "skip-intro": {
@@ -1612,13 +1652,15 @@
       },
       "real-names": {
         "summary": "Gibt den Personen, Parteien, Firmen und Ämtern im Spiel ihre echten Namen, Stand 1. Januar 2024.",
-        "description": "Regierungschefs, Minister, Parteien und Firmen haben im Spiel erfundene Namen. Real Names gibt 13.800 Personen in 220 Ländern, 1.660 Parteien und anderen Gruppen und 2.195 Firmen die Namen, die sie am 1. Januar 2024 hatten.\n\nDer Mod funktioniert in allen neun Sprachen des Spiels. Auch in Spielständen, die du schon hast, ändern sich die Namen, außer denen, die du im Editor vergeben hast. Wenn du den Mod später entfernst, behalten die Personen in diesen Spielständen ihre echten Namen. Die zusätzlichen Parteien gibt es nur in einem neuen Spiel.\n\n- Staats- und Regierungschefs, Minister, Parteivorsitzende und Firmenchefs\n- 1.365 Parteien, die das Spiel nicht hat und die zu Wahlen antreten\n- Parlamente und Ämter unter ihrem eigenen Namen, etwa der Bundestag oder der Secretary of the Treasury\n- Nur die bekanntesten Abgeordneten sind echt. Die meisten Richter und Generäle und alle, die nach einer Wahl dazukommen, haben weiter erfundene Namen\n\nDie Namen stammen größtenteils von Wikidata und Wikipedia. Was diese Personen in deinem Spiel tun, ist erfunden.",
+        "description": "Regierungschefs, Minister, Parteien und Firmen haben im Spiel erfundene Namen. Real Names gibt 13.800 Personen in 220 Ländern, 1.660 Parteien und anderen Gruppen und 6.455 Firmen die Namen, die sie am 1. Januar 2024 hatten.\n\nDer Mod funktioniert in allen neun Sprachen des Spiels. Auch in Spielständen, die du schon hast, ändern sich die Namen, außer denen, die du im Editor vergeben hast. Wenn du den Mod später entfernst, behalten die Personen in diesen Spielständen ihre echten Namen. Die zusätzlichen Parteien gibt es nur in einem neuen Spiel.\n\n- Staats- und Regierungschefs, Minister, Parteivorsitzende und Firmenchefs\n- 1.365 Parteien, die das Spiel nicht hat und die zu Wahlen antreten\n- Parlamente und Ämter unter ihrem eigenen Namen, etwa der Bundestag oder der Secretary of the Treasury\n- Nur die bekanntesten Abgeordneten sind echt. Die meisten Richter und Generäle und alle, die nach einer Wahl dazukommen, haben weiter erfundene Namen\n\nDie Namen stammen größtenteils von Wikidata und Wikipedia. Was diese Personen in deinem Spiel tun, ist erfunden.",
         "fact": {
           "value": "13.800 Personen",
           "label": "in 220 Ländern mit ihrem echten Namen"
         },
         "changelog": {
-          "1.0": "Erste öffentliche Version."
+          "1.0": "Erste öffentliche Version.",
+          "1.1": "Rund 77 Personen in 1.0 waren automatisch ausgewählt und nie richtig geprüft worden. Einige davon hatten in einem Spiel nichts verloren. Sie sind weg, auch aus Spielständen, die du schon hast.\nTexte benutzen die Wörter des Landes, um das es geht: Congress und Secretary in den USA, Parliament und Minister in Kanada, Bundestag in Deutschland.",
+          "1.3": "Das Fenster, in dem du für ein neues Spiel eine Firma wählst, zeigt die echten Namen in allen Sprachen. Vorher tat es das nur auf Französisch.\n2.360 kleinere Firmen mit erfundenem Namen heißen jetzt wie eine echte aus demselben Land und derselben Branche. Für 261 haben wir keine gefunden.\n130 Firmennamen, die am 1. Januar 2024 veraltet waren, stimmen jetzt.\nDie Fraktionen des Europäischen Parlaments haben ihre echten Namen.\nAuf Russisch hatten rund 45 Namen einen falschen Buchstaben anstelle eines Buchstabens mit Akzent."
         }
       }
     },

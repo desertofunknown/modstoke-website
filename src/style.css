@@ -201,6 +201,7 @@ code { font-family: var(--mono); font-size: 0.9em; background: var(--deep); bord
 .setup .bundle-manager { margin-top: 20px; }
 .bundle .measured, .prose.bundle-known { margin-top: 0; }
 .shot figcaption { margin-top: 8px; font-size: 13px; color: var(--muted); }
+.gallery-note { margin: 12px 0 0; font-size: 13px; color: var(--muted); }
 
 .ledger { list-style: none; padding: 0; border-top: 1px solid var(--line); }
 .ledger li { display: grid; grid-template-columns: 130px minmax(180px, 260px) 1fr; gap: 16px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
@@ -341,6 +342,7 @@ select { width: auto; }
 .release-file-details dd { overflow-wrap: anywhere; }
 .release-download-card code, .release-record code { font-size: 13px; }
 .release-warning { padding: 14px 16px; background: var(--panel-alt); border: 1px solid #5c4a2e; color: #e6d3b4; font-size: 15px; }
+.release-warning + .actions { margin-top: 18px; }
 .release-history > h2 { margin-bottom: 8px; }
 .release-history > p { margin-bottom: 16px; }
 .release-record { border-top: 1px solid var(--line); padding: 20px 0; }

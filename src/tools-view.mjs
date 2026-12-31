@@ -1,5 +1,5 @@
 import { escapeHtml as e } from '../scripts/model.mjs';
-import { managerForAllGames, selectedRelease } from './release-view.mjs';
+import { managerForAllGames, offlineNotice, selectedRelease } from './release-view.mjs';
 import { arrow, megabytes, picture, shortDate } from './layout.mjs';
 import { emblem } from './game-art.mjs';
 import { translator } from './i18n.mjs';
@@ -49,6 +49,7 @@ export function renderTools({ releaseIndex, files, loaderShot }, i = translator(
     <p>${i.t('tools.loader.what')}</p>
     <p>${i.t('tools.loader.legacy')}</p>
     ${fileLine(loader, i)}
+    ${loader?.offline ? `<p class="release-warning">${offlineNotice(loader, i)}</p>` : ''}
     <div class="actions">${loader ? `<a class="button button-quiet" href="${i.href(`/releases/#${loader.releaseId}`)}">${i.t('tools.loader.onReleases')}</a>` : ''}<a class="text-link" href="https://www.nexusmods.com/sonsoftheforest/mods/438">${i.t('tools.loader.nexus')} ${arrow}</a></div>
   </div>
   <div class="tool-media">${trailer('loader', 'Loader', files, i)}${loaderShot ? `<figure class="shot wide">${shot}<figcaption>${i.t('tools.loader.shotCaption')}</figcaption></figure>` : ''}</div>

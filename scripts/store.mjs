@@ -63,7 +63,7 @@ export function validateStoreCatalog(catalog) {
     if (mod.slug !== mod.id.toLowerCase()) fail(`${mod.id}: slug must be the lowercase id`);
     if (!publishers.has(mod.publisher) || !['mod', 'library'].includes(mod.kind) || !['listed', 'upcoming', 'yanked'].includes(mod.status)) fail(`${mod.id}: publisher, kind or status`);
     if (!games.has(mod.game)) fail(`${mod.id}: unknown game ${mod.game}`);
-    if (!text(mod.name, 80) || !text(mod.summary, 300) || !text(mod.description, 8000) || !optionalText(mod.inTesting, 600)) fail(`${mod.id}: name, summary and description are required`);
+    if (!text(mod.name, 80) || !text(mod.summary, 300) || !text(mod.description, 8000) || !optionalText(mod.inTesting, 600) || !optionalText(mod.picturesFrom, 16)) fail(`${mod.id}: name, summary and description are required`);
     if (mod.package !== undefined) {
       const known = `${mod.game}/${mod.package}`.toLowerCase();
       if (!packageId.test(mod.package) || packages.has(known)) fail(`${mod.id}: invalid or repeated package id`);

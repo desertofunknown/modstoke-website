@@ -226,7 +226,7 @@
     },
     "gps5": {
       "alt": "Alacakaranlıkta uzaydan Dünya, başkentler arasında uzanan çizgiler",
-      "lede": "Saniyeler içinde yüklenen kayıtlar, yeni bir arayüz, gerçek adlarıyla Ocak 2024'ün gerçek dünyası ve onlarca düzeltme. Hepsini kendi yükleyicimiz, oyunun tek bir dosyasını bile değiştirmeden getiriyor.",
+      "lede": "Saniyeler içinde yüklenen kayıtlar, gerçekten yöneten diğer ülkeler, yeni bir arayüz, gerçek adlarıyla Ocak 2024'ün gerçek dünyası ve onlarca düzeltme. Hepsini kendi yükleyicimiz, oyunun tek bir dosyasını bile değiştirmeden getiriyor.",
       "points": {
         "title": "Bu oyuna özel bir yükleyici",
         "1": {
@@ -263,13 +263,17 @@
       "known": {
         "1": "Oyunun {version} sürümünün sana ait bir kopyası gerekir. Oyun güncellenirse, biz yetişene kadar bazı kısımlar çalışmayabilir.",
         "2": "2026 ve 2027 sürümleriyle henüz çalışmıyor. Onlar ayrı oyunlar ve ikisi üzerinde de çalışmaya başladık.",
-        "3": "Kayıtlarının bir kopyasını sakla. Modlarla da modsuz da çalışırlar, ama bu bir ilk sürüm.",
+        "3": "Kayıtlarının bir kopyasını sakla. Modlarla da modsuz da çalışırlar, ama bunlar henüz erken sürümler.",
         "4": "World Data yalnızca 1 Ocak 2024'te başlayan yeni oyunları değiştirir.",
         "5": "Vulkan şimdiye kadar yalnızca tek bir NVIDIA kartında oynandı, AMD veya Intel'de hiç denenmedi. Görüntü bozuksa {file} dosyasına {setting} yaz, oyun OpenGL'e döner.",
         "6": "Bazı günler hâlâ birkaç saniye sürüyor.",
         "8": "Game Fixes elindeki kayıtlarda da çalışır; bu yüzden bütçeleri ve rakamları değişebilir.",
         "9": "Günlük ve çökme raporları bilgisayarındaki klasör adlarını ve oyun belleğinin parçalarını içerebilir. Onları yalnızca güvendiğin kişilerle paylaş.",
-        "10": "Yeni arayüz devlet başkanı olarak oynamak için yapıldı. Oyunun kendi arayüzüne dönmek için oyunu kapat ve {cfg} dosyasına {off} yaz."
+        "10": "Yeni arayüz bir ülkeyi, onun muhalefetini ya da bir şirketi yönetirken çalışır. Oyunun kendi arayüzüne dönmek için oyunu kapat ve {cfg} dosyasına {off} yaz.",
+        "11": "Country AI her kaydın yanında {record} ile biten bir dosya tutar. İkisini birlikte kopyala, yoksa ülkeler olanları unutur. Bu modla bir gün bizim bilgisayarda yaklaşık 0,12 saniye daha uzun sürüyor.",
+        "12": "Manager olmadan mı güncelliyorsun? Oyunu kapat ve {folder} içinde modlarımızın klasörlerini sil, ama {config} ve {loader} kalsın. Sonra yeni ZIP'i kalanların üstüne aç. Ayarların kalır.",
+        "13": "ZIP'teki README dosyasında henüz düzgün çalışmayanlar yazıyor.",
+        "14": "Real Places'i sonradan çıkarmak isteyebilirsen, ondan önceki bir kaydı sakla. Onunla yapılan kayıtlar onsuz da açılır, ama o zaman üslerinin adları tuhaf olur. Günleri %10 ila 15 uzatıyor, yine de tüm mod seti bir öncekinden yavaş değil."
       },
       "wrong": "Numara, başlık ekranının sol altında yazar. 2026 ve 2027 sürümlerinde yükleyici hiçbir modu yüklemez. Oraya çıkardıysan {dll} dosyasını ve {folder} klasörünü sil."
     },
@@ -282,6 +286,7 @@
       "known": "Bilmekte fayda var",
       "help": "Bir şey mi bozuldu, yoksa nasıl gittiğini mi anlatmak istiyorsun? {discord} üzerindeyiz.",
       "ledger": "Yükleyici ve modlar, herkese açık ilk sürüm",
+      "ledgerUpdate": "Modların yeni sürümleri",
       "ai": "Evet",
       "install": "Yükleyici ve diğer modlarımızla birlikte tek bir ZIP içinde gelir. İndirme ve adımlar {page} sayfasında.",
       "manager": "Hiçbir şeyi kendin açmak istemiyor musun? {manager} yükleyiciyi ve bu modları senin için kurar.",
@@ -906,6 +911,7 @@
     "page": {
       "breadcrumb": "Gezinme yolu",
       "gallery": "Ekran görüntüleri ve video",
+      "picturesFrom": "Resimler {version} sürümünü gösteriyor.",
       "watchTrailer": "Fragmanı YouTube'da izle",
       "openFullSize": "Tam boyutta aç",
       "trailerCaption": "Fragman, YouTube'da oynatılır",
@@ -942,6 +948,9 @@
     "loaderOnly": "Loader ve birlikte gelen SDK'sı içeren oyun kök dizini paketi. Client gibi modların kendi indirmeleri var.",
     "managerPackage": "Modstoke Manager için Windows masaüstü paketi.",
     "download": "{file} indir",
+    "offline": {
+      "defender": "Loader {version} indirmesi şimdilik kapalı. Microsoft Defender ZIP dosyasını kötü amaçlı yazılım olarak işaretliyor. Bunun yanlış alarm olduğunu düşünüyoruz ve nedenini araştırıyoruz. {version} sende zaten varsa kullanmaya devam edebilirsin. Bu sırada Manager bu sürümü kuramaz ve onaramaz."
+    },
     "size": "Boyut",
     "bytes": "{size} bayt",
     "published": "Yayım tarihi",
@@ -1501,7 +1510,7 @@
         "measured": {
           "without": "Modsuz",
           "with": "Modlu",
-          "note": "Tek bir bilgisayarda (Ryzen 7 9850X3D), ABD ile yeni bir oyunda, ikisinde de diğer modlarımız açıkken ölçüldü.",
+          "note": "Tek bir bilgisayarda (Ryzen 7 9850X3D), ABD ile yeni bir oyunda, ikisinde de diğer modlarımız açıkken ama Country AI ve Real Places olmadan ölçüldü. Country AI bir günü yaklaşık 0,12 saniye, Real Places %10 ila 15 uzatıyor.",
           "rows": {
             "0": "Açılıştan ana menüye",
             "1": "Kayıt yükleme",
@@ -1512,12 +1521,26 @@
           }
         },
         "changelog": {
-          "1.10": "Herkese açık ilk sürüm."
+          "1.10": "Herkese açık ilk sürüm.",
+          "1.11": "Atlanan günler daha da hızlı: sıradan bir gün test bilgisayarımızda 0,5 saniye sürüyor. İlk sürümde 0,6 idi.",
+          "1.12": "Atlanan günler yine biraz daha hızlı, en çok da dört çekirdekli işlemcilerde."
+        }
+      },
+      "country-ai": {
+        "summary": "Artık diğer ülkeler de yönetiyor. Yaklaşık 170 hükûmet bütçe, vergi, yasa ve yapılar hakkında karar veriyor, her biri bir nedenle. Başkalarının onlara yaptıklarını hatırlıyor ve karşılık veriyorlar.",
+        "description": "Oyunun kendisinde yalnızca senin ülken değişir. Diğerlerine haftada bir sorulur ve neredeyse hiçbir şey yapmazlar. Country AI ile yaklaşık 170 hükûmet bütçe, vergi, yasa, sosyal yardım, personel, ordu ve yapılar hakkında karar veriyor.\n\nElindeki kayıtlarda da çalışır. Oyunda yaklaşık altı hafta sonra bütün hükûmetler iş başında olur ve her gün bizim bilgisayarda yaklaşık 0,12 saniye daha uzun sürer.\n\n- Her önlemin bir nedeni var: bütçe, ülkenin kötü olduğu bir alan, iktidar partisinin programı ya da popülerliği\n- Ülkeler hatırlar. Bir ambargo, savaş ya da bozulan bir antlaşma yıllar sonra bile sayılır, yardım da öyle\n- Mağdurun müttefikleri ve dostları da fark eder\n- AB ve NATO, özgürlüklerde ya da politikada fazla ileri giden bir üyeyi uyarır ve üç ay sonra oylama yapar\n- Bir ülkeye yaptırım uygula, ticaretini kes, sınırlarını halkına kapat ya da büyükelçini geri çağır; iki hafta içinde ne yapacağına karar verir. Genellikle aynısını sana yapar, en yakın dostları da katılabilir. Seninle ticaretten geçinen bir ülke bunu göze almaz\n- Önlemlerini geri alırsan karşı taraf da bir ila üç hafta sonra aynısını yapar\n- Diğer ülkeler henüz kendi aralarında böyle önlemleri nadiren başlatıyor\n- Fransa'nın son zamanlarda ne yaptığını ve nedenini görmek için konsola \"measures FR\", Yunanistan'ın Türkiye hakkında ne hatırladığını görmek için \"opinions GR TR\" yaz\n- Modsuz oyuna göre daha çok grev olur\n- Her kaydın yanında .country_ai ile biten bir dosya durur. İkisini bir arada tut, yoksa ülkeler anısız başlar\n- Kapatmak için gps5_mods/_config/country_ai.cfg dosyasına enabled = false yaz",
+        "fact": {
+          "value": "Yaklaşık 170",
+          "label": "hükûmet kendi kararını veriyor"
+        },
+        "changelog": {
+          "0.2": "İlk sürüm.",
+          "0.3.2": "Ülkeler yaptırımlara, ambargolara, giriş yasaklarına ve geri çağrılan büyükelçilere karşılık veriyor. Dışişleri bakanın her cevabı nedeniyle birlikte sana yazıyor.\nBir savaştan sonra iki ülke kesilen ilişkileri artık sonsuza dek hatırlamıyor.\nBaşka bir ülkeye saldıran ülke, bozulan antlaşma yüzünden artık kurbanına kin tutmuyor; işgal edilip hemen karşılık veren ülke de artık saldırgan sayılmıyor."
         }
       },
       "interface": {
         "summary": "Oyuna yeni bir görünüm: haritanın üstünde çubuklar, yasalar, bütçe, kişiler ve dış politika için yeni sayfalar ve yeni bir başlık ekranı.",
-        "description": "Interface, haritanın çevresindeki çubukları ve vaktini geçirdiğin sayfaları değiştirir. Ülken, tarih ve dört temel rakam en üstte durur. Seni görmek isteyenler solda bekler; yüzleri ve kalan süre görünür.\n\nYazılar ve simgeler şekil olarak çizilir, bu yüzden 1024x768'den 4K'ya kadar nettir.\n\n- Yasalar, bütçe, bakanlıklar, dış politika, partiler, kişiler ve haberler için yeni sayfalar\n- İki ülkeyi yan yana karşılaştırma\n- Tek listeli ve en üstte Devam Et olan bir başlık ekranı\n- Devlet başkanı olarak oynamak için yapıldı. Muhalefette veya şirket olarak oyunun kendi arayüzü kalır\n- Telefon, kayıt çubuğu ve nadir çıkan birkaç pencere hâlâ orijinali gibi görünüyor\n- Sana göre değil mi? Ayarlarından kapat, oyun eskisi gibi görünsün",
+        "description": "Interface, haritanın çevresindeki çubukları ve vaktini geçirdiğin sayfaları değiştirir. Ülken, tarih ve dört temel rakam en üstte durur. Seni görmek isteyenler solda bekler; yüzleri ve kalan süre görünür.\n\nYazılar ve simgeler şekil olarak çizilir, bu yüzden 1024x768'den 4K'ya kadar nettir.\n\n- Ülkeler, yasalar, bütçe, bakanlıklar, koalisyonlar, savaşlar, uluslararası örgütler, haberler, TweeX ve daha fazlası için yeni sayfalar\n- Gerçek güneş sisteminin haritası ve her ülkenin görevleriyle bir uzay programı. Uzay araçları şimdilik basit geçici modeller\n- İki ülkeyi yan yana karşılaştırma\n- Tek listeli ve en üstte Devam Et olan bir başlık ekranı\n- Bir ülkeyi, onun muhalefetini ya da bir şirketi yönetmeyi kapsar\n- Bir örgüt kurmak ya da oyun başlamadan şirketini seçmek gibi bazı pencereler hâlâ orijinali gibi görünüyor\n- Sana göre değil mi? Ayarlarından kapat, oyun eskisi gibi görünsün",
         "media": {
           "compare-countries": {
             "alt": "Yeni arayüzde yan yana karşılaştırılan Meksika ve ABD",
@@ -1541,7 +1564,20 @@
           }
         },
         "changelog": {
-          "0.14.1": "Herkese açık ilk sürüm."
+          "0.14.1": "Herkese açık ilk sürüm.",
+          "0.16.4": "Üs ya da santral kurarken veya haritada sökülecek bir üs seçerken sayfa kenara çekiliyor, böylece haritaya tıklayabiliyorsun.\nBir bakanlıkta ya da bütçe listesinde bir seviyeye tıklamak tam o seviyeyi ayarlıyor. Fare yandan gelince başka bir seviye ayarlanabiliyordu.\nHükûmet kurma ve TweeX için yeni sayfalar.\nMuhalefeti yönetirken yeni çubuklar ve sayfalar.\nKendi örgütünün genel sekreterini atayabiliyorsun.\nBüyük harfle yazılmış adlar listeden seçilebiliyor.\nKayıt sayfası ne kadar ilerlediğini gösteriyor, henüz veremeyeceğin emirler gri görünüyor.\nSeçenekleri birbirine benzeyen yasalarda yürürlükte olan doğru gösteriliyor ve \"Süren yasalar\" meclisin üzerinde çalıştığı tasarıları listeliyor.\nÜst çubuktaki GSYH artık oyunun kendi değerinden uzaklaşmıyor.",
+          "0.26": "Diğer ülkelerin teklifleri, Kabul ve Ret düğmeleriyle sözleşme olarak açılıyor. Önceden boş bir mektup olarak açılıyordu.\nYaptırım, büyükelçilik ve giriş yasağı gibi emirler doğru ülkeleri listeliyor. ABD ve Ukrayna'nın da aralarında olduğu bazıları eksikti.\nUzay programında gerçek güneş sisteminin haritası ve her ülkenin görevleri, ayrıca programlar ve keşif ağacı için sayfalar var. Uzay araçları şimdilik basit geçici modeller.\nŞirketlerde de yeni çubuklar ve sayfalar var: maliye, ticaret, personel, temel rakamlar ve dünyadaki tüm şirketlerin sıralaması.\nBir şehre, üsse, fabrikaya ya da başka bir şirket binasına tıklayınca yanında küçük bir kart açılıyor.\nSavaşların, iki tarafı ve kimin kazandığını gösteren bir sayfası var.\nKarşılaştırma haritasında dört menü yerine tek panel var ve yaklaşık yüz ölçütün renkleri ve açıklamaları artık doğru.\nUluslararası örgütler, küresel tehditler, Avrupa Birliği, televizyon tartışması, inşaat, muhalefetin emirleri ve oyun sonu için yeni sayfalar.\nÜzerinde çalıştığın emir, haber geldiğinde açık kalıyor.\nBir bakanlıkta planlanan değişikliklerin yıllık maliyeti doğru. Almanya için üçte bir düşük çıkıyordu."
+        }
+      },
+      "real-places": {
+        "summary": "2.878 şehir, 3.849 gerçek bölge, yaklaşık 95 ülkenin gerçek otoyolları ile 1.776 askeri üs ve havalimanı ekler.",
+        "description": "Oyunda tüm dünya için 3.174 şehir var. Real Places 2.878 şehir daha, yaklaşık 95 ülkenin gerçek otoyollarını ve 1.776 askeri üs ve havalimanı ekliyor. Yeni şehirlerde de diğerlerindeki gibi isyanlar, ayaklanmalar ve çatışmalar çıkabilir.\n\nAyrıca 1 Ocak 2024 itibarıyla 3.849 gerçek bölgeyi nüfusu, yüzölçümü, merkezi ve şehirleriyle tanır. Arayüzümüzle bunları her ülkenin sayfasında bulursun, harita da farenin altındaki bölgenin adını gösterir.\n\n- Yeni oyunlarda ve elindeki kayıtlarda çalışır\n- Onunla günler %10 ila 15 daha uzun sürer\n- 261 bölge oyunun haritası için fazla küçük, bu yüzden yalnızca listelerde yer alıyor\n- Modu sonradan çıkarmak isteyebilirsen, ondan önceki bir kaydı sakla. Onunla yapılan kayıtlar onsuz da açılır, ama o zaman üslerin adları AIRF-268439327 gibi olur ve Avustralya'daki büyük bir şehre giden bir otoyolun tamamlanması oyunu çökertebilir\n\nYerler, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) lisansıyla kullanılıp oyun için değiştirilen GeoNames'ten (https://www.geonames.org) ve Wikidata (CC0), OurAirports ile Natural Earth'ten geliyor.",
+        "fact": {
+          "value": "2.878 şehir",
+          "label": "oyundaki 3.174 şehre ek olarak"
+        },
+        "changelog": {
+          "0.2": "İlk sürüm."
         }
       },
       "world-data": {
@@ -1574,18 +1610,21 @@
           }
         },
         "changelog": {
-          "0.10": "Herkese açık ilk sürüm."
+          "0.10": "Herkese açık ilk sürüm.",
+          "0.11": "\"globe\" ayarı açıkken, bir oyundan çıktıktan sonra başlık ekranındaki küre artık alt kenara kaymıyor."
         }
       },
       "game-fixes": {
         "summary": "Oyunun kodundaki hataları giderir: çalışan bir dünya pazarı, zıplamayı bırakan GSYH, bir şeyler üreten fabrikalar ve günü bekletmeyen savaşlar.",
-        "description": "Game Fixes, oyunun kendi kodunda ters giden şeyleri onarır. Düzelttiklerinden bazıları:\n\n- GSYH artık iki haftada bir zıplamıyor, kayıtlar da yüklenirken onarılıyor\n- Oyunun kaydedilemezse bir mesaj nedenini söyler ve kayıt sırasındaki bir çökme artık eski kaydını yok etmez\n- Dünya pazarı dengeye oturuyor, her kıtlığı artık yalnızca en küçük ülkeler çekmiyor\n- Yeni fabrikalar, kuyular ve madenler bir şeyler üretiyor\n- Şirketler aynı işsizleri tekrar tekrar işe almayı bırakıyor\n- Sınırlar gerçekteki uzunluğunda, boylarındaki duvarlar da öyle\n- Diğer ülkeler arasındaki savaşlar artık oyununu bekletmiyor\n- Henüz kimsenin çevirmediği metinler boş kalmak yerine İngilizce görünüyor",
+        "description": "Game Fixes, oyunun kendi kodunda ters giden şeyleri onarır. Düzelttiklerinden bazıları:\n\n- GSYH artık iki haftada bir zıplamıyor, kayıtlar da yüklenirken onarılıyor\n- Karbon, esrar ve plastik ambalaj vergileri bütçeye giriyor\n- İşsizlik, yasa dışı göç ve ölümler inandırıcı rakamlarla ilerliyor\n- Bir yasa hakkında anket yaptırmak artık o yasayı gündeme getirmiyor\n- Oyunun kaydedilemezse bir mesaj nedenini söyler ve kayıt sırasındaki bir çökme artık eski kaydını yok etmez\n- Bir oyundan çıkıp başka birini yüklemek artık oyunu çökertmiyor\n- Dünya pazarı dengeye oturuyor, her kıtlığı artık yalnızca en küçük ülkeler çekmiyor\n- Yeni fabrikalar, kuyular ve madenler bir şeyler üretiyor\n- Şirketler aynı işsizleri tekrar tekrar işe almayı bırakıyor\n- Sınırlar gerçekteki uzunluğunda, boylarındaki duvarlar da öyle\n- Diğer ülkeler arasındaki savaşlar artık oyununu bekletmiyor\n- Ortak düşmandan aldığın bir şehir artık müttefikinle savaş başlatmıyor\n- Mil ile oynuyorsan yollar ve demiryolları artık %61 fazla pahalı değil\n- Henüz kimsenin çevirmediği metinler boş kalmak yerine İngilizce görünüyor",
         "fact": {
           "value": "35 düzeltme",
           "label": "ekonomi, sınırlar, savaşlar ve fazlası"
         },
         "changelog": {
-          "1.18": "Herkese açık ilk sürüm."
+          "1.18": "Herkese açık ilk sürüm.",
+          "1.19.1": "Bir oyundan çıkıp başka birini yüklemek artık oyunu çökertmiyor ya da dondurmuyor, zaman akarken bile.\nOyun yanlış tasarıları attığı için bir günün hiç bitmemesi sorunu giderildi. Bu hatayı taşıyan kayıtlar yüklenirken düzeltiliyor.\nBir tarikat yasaklandığında ya da silaha sarıldığında oyun artık donmuyor.\nYarıda kesilen bir kayıt artık eskisinin yerine geçmiyor ve oyun önce diskte yer olup olmadığına bakıyor.\nRusça, Japonca, Çince ve başka dillerde yalnızca tarih gösteren metinler artık İngilizce.",
+          "1.24": "Ortak düşmandan aldığın bir şehir, onu elinde tutmuş olan müttefikinle artık savaş başlatmıyor. Bir müttefike savaş ilan edersen ya da ona saldırı emri verirsen savaş yine başlar.\nAvrupa Birliği bütçesinde yeni tutar, değiştirdiğin kaleme gidiyor. Listeyi aşağı kaydırmışsan oyun başka bir kalemi değiştirip onu oylamaya sunuyordu.\nOcak ayının ilk haftalarında işsizlik artık düşmüyor; örneğin Almanya'da %5,8'den %4,4'e iniyordu. Bunun nedeni emeklilik için yaptığımız kendi düzeltmemizdi.\nBütçe açığı, Nisan 2024'te ve sonrasındaki her dördüncü yılda artık iki hafta boyunca sıçramıyor. Oyun bir gün fazla sayıyor ve KDV'yi az gösteriyordu.\nMil ile oynuyorsan yollar ve demiryolları artık %61 fazla pahalı değil. Bunları sipariş ettiğin pencereler artık kilometre gösteriyor, oyunun geri kalanı yine mil gösteriyor.\nYeni bir milli marş, oyunu yüklediğinde artık ülkenin eski bayrağını geri getirmiyor. Bu bir kayıtta zaten olduysa bayrağı bir kez daha seç."
         }
       },
       "text-fixes": {
@@ -1596,7 +1635,8 @@
           "label": "düzeltilmiş ad ve etiketlerle"
         },
         "changelog": {
-          "1.3": "Herkese açık ilk sürüm."
+          "1.3": "Herkese açık ilk sürüm.",
+          "1.5": "Şirket olarak oynarken yaklaşık 70 yanlış kelime düzeltildi. Eylemlerinin bulunduğu sekmenin adı \"Shares\" (hisseler) idi ve yıllık hesaplarda birkaç satır yanlış adla yazıyordu."
         }
       },
       "skip-intro": {
@@ -1612,13 +1652,15 @@
       },
       "real-names": {
         "summary": "Oyundaki kişilere, partilere, şirketlere ve makamlara 1 Ocak 2024 itibarıyla gerçek adlarını verir.",
-        "description": "Oyunda liderlerin, bakanların, partilerin ve şirketlerin adları uydurmadır. Real Names, 220 ülkede 13.800 kişiye, 1.660 parti ve başka gruba ve 2.195 şirkete 1 Ocak 2024'teki adlarını verir.\n\nOyunun dokuz dilinin hepsinde çalışır. Elindeki kayıtlarda da adlar değişir, düzenleyicide senin verdiklerin hariç. Modu sonradan kaldırırsan o kayıtlardaki kişiler gerçek adlarını korur. Eklenen partiler yalnızca yeni bir oyunla gelir.\n\n- Devlet ve hükümet başkanları, bakanlar, parti liderleri ve şirket yöneticileri\n- Oyunda olmayan ve seçimlere giren 1.365 parti\n- Kendi adlarıyla parlamentolar ve makamlar, örneğin Bundestag ya da ABD Hazine Bakanı\n- Yalnızca en tanınmış milletvekilleri gerçek. Yargıçların ve generallerin çoğu ile bir seçimden sonra gelen kişilerin adları hâlâ uydurma\n\nAdların çoğu Vikiveri ve Vikipedi'den geliyor. Bu kişilerin oyununda yaptıkları tamamen kurgudur.",
+        "description": "Oyunda liderlerin, bakanların, partilerin ve şirketlerin adları uydurmadır. Real Names, 220 ülkede 13.800 kişiye, 1.660 parti ve başka gruba ve 6.455 şirkete 1 Ocak 2024'teki adlarını verir.\n\nOyunun dokuz dilinin hepsinde çalışır. Elindeki kayıtlarda da adlar değişir, düzenleyicide senin verdiklerin hariç. Modu sonradan kaldırırsan o kayıtlardaki kişiler gerçek adlarını korur. Eklenen partiler yalnızca yeni bir oyunla gelir.\n\n- Devlet ve hükümet başkanları, bakanlar, parti liderleri ve şirket yöneticileri\n- Oyunda olmayan ve seçimlere giren 1.365 parti\n- Kendi adlarıyla parlamentolar ve makamlar, örneğin Bundestag ya da ABD Hazine Bakanı\n- Yalnızca en tanınmış milletvekilleri gerçek. Yargıçların ve generallerin çoğu ile bir seçimden sonra gelen kişilerin adları hâlâ uydurma\n\nAdların çoğu Vikiveri ve Vikipedi'den geliyor. Bu kişilerin oyununda yaptıkları tamamen kurgudur.",
         "fact": {
           "value": "13.800 kişi",
           "label": "220 ülkede gerçek adıyla"
         },
         "changelog": {
-          "1.0": "Herkese açık ilk sürüm."
+          "1.0": "Herkese açık ilk sürüm.",
+          "1.1": "1.0'daki yaklaşık 77 kişi otomatik seçilmiş ve hiç doğru dürüst kontrol edilmemişti. Bazılarının bir oyunda yeri yoktu. Elindeki kayıtlardan da kaldırıldılar.\nMetinler anlattıkları ülkenin sözcüklerini kullanıyor: ABD'de Congress ve Secretary, Kanada'da Parliament ve Minister, Almanya'da Bundestag.",
+          "1.3": "Yeni oyunda şirket seçtiğin pencere gerçek adları her dilde gösteriyor. Önceden yalnızca Fransızcada gösteriyordu.\nUydurma adlı 2.360 küçük şirket artık aynı ülkeden ve aynı iş kolundan gerçek bir şirketin adını taşıyor. 261 tanesi için bulamadık.\n1 Ocak 2024'te güncelliğini yitirmiş 130 şirket adı düzeltildi.\nAvrupa Parlamentosu'ndaki gruplar gerçek adlarını taşıyor.\nRusçada yaklaşık 45 adda, vurgu işaretli bir harfin yerinde yanlış bir harf vardı."
         }
       }
     },

@@ -226,7 +226,7 @@
     },
     "gps5": {
       "alt": "Jorden sedd från rymden i skymningen, med linjer mellan huvudstäder",
-      "lede": "Sparfiler som laddas på några sekunder, ett nytt gränssnitt, den verkliga världen i januari 2024 med riktiga namn och massor av fixar. Vår egen loader får in allt utan att ändra en enda av spelets filer.",
+      "lede": "Sparfiler som laddas på några sekunder, andra länder som styr på riktigt, ett nytt gränssnitt, den verkliga världen i januari 2024 med riktiga namn och massor av fixar. Vår egen loader får in allt utan att ändra en enda av spelets filer.",
       "points": {
         "title": "En loader gjord för det här spelet",
         "1": {
@@ -263,13 +263,17 @@
       "known": {
         "1": "Du behöver ett eget exemplar av spelet, version {version}. Efter en speluppdatering kan delar sluta fungera tills vi hunnit ikapp.",
         "2": "Det fungerar inte med 2026- eller 2027-utgåvan än. De är egna spel, och vi har börjat med båda.",
-        "3": "Spara en kopia av dina sparfiler. De fungerar med och utan moddarna, men det här är en första version.",
+        "3": "Spara en kopia av dina sparfiler. De fungerar med och utan moddarna, men det här är tidiga versioner.",
         "4": "World Data ändrar bara nya spel som börjar den 1 januari 2024.",
         "5": "Vulkan har hittills bara spelats på ett enda NVIDIA-kort, aldrig på AMD eller Intel. Om bilden ser fel ut, skriv {setting} i {file} så går spelet tillbaka till OpenGL.",
         "6": "Vissa dagar tar fortfarande flera sekunder.",
         "8": "Game Fixes fungerar också i sparfiler du redan har, så deras budgetar och siffror kan ändras.",
         "9": "Loggen och kraschrapporterna kan innehålla mappnamn från din dator och delar av spelets minne. Dela dem bara med folk du litar på.",
-        "10": "Det nya gränssnittet är gjort för att spela som statschef. För att gå tillbaka till spelets eget stänger du spelet och sätter {off} i {cfg}."
+        "10": "Det nya gränssnittet gäller när du leder ett land, dess opposition eller ett företag. För att gå tillbaka till spelets eget stänger du spelet och sätter {off} i {cfg}.",
+        "11": "Country AI har en fil som slutar på {record} bredvid varje sparfil. Kopiera båda tillsammans, annars glömmer länderna vad som har hänt. Med den tar en dag ungefär 0,12 sekunder längre på vår dator.",
+        "12": "Uppdaterar du utan Manager? Stäng spelet och ta bort mapparna för våra moddar i {folder}, men inte {config} och {loader}. Packa sedan upp den nya ZIP-filen över resten. Dina inställningar finns kvar.",
+        "13": "I README-filen i ZIP-filen står det som inte fungerar som det ska än.",
+        "14": "Om du vill ta bort Real Places senare, spara en sparfil från före den. Sparfiler gjorda med den går att öppna utan den, men dess baser får då konstiga namn. Med den tar dagarna 10–15 % längre, och ändå är hela paketet inte långsammare än det förra."
       },
       "wrong": "Numret står längst ner till vänster på titelskärmen. I utgåvan 2026 och 2027 laddar loadern inga mods. Om du har packat upp den där, ta bort {dll} och mappen {folder}."
     },
@@ -282,6 +286,7 @@
       "known": "Bra att veta",
       "help": "Är något trasigt, eller vill du berätta hur det gick? Vi finns på {discord}.",
       "ledger": "Loader och moddar, första publika versionen",
+      "ledgerUpdate": "Nya versioner av moddarna",
       "ai": "Ja",
       "install": "Den ligger i en enda ZIP med loadern och våra andra moddar. Nedladdningen och stegen finns på sidan för {page}.",
       "manager": "Vill du slippa packa upp något själv? {manager} installerar loadern och de här moddarna åt dig.",
@@ -906,6 +911,7 @@
     "page": {
       "breadcrumb": "Sökväg",
       "gallery": "Skärmbilder och video",
+      "picturesFrom": "Bilderna visar version {version}.",
       "watchTrailer": "Se trailern på YouTube",
       "openFullSize": "Öppna i full storlek",
       "trailerCaption": "Trailer, spelas på YouTube",
@@ -942,6 +948,9 @@
     "loaderOnly": "Paket för spelets rotmapp med Loader och dess medföljande SDK. Mods som Client har egna nedladdningar.",
     "managerPackage": "Windows-skrivbordspaket för Modstoke Manager.",
     "download": "Ladda ner {file}",
+    "offline": {
+      "defender": "Nedladdningen av Loader {version} är offline tills vidare. Microsoft Defender flaggar ZIP-filen som skadlig kod. Vi tror att det är ett falsklarm och tittar på det. Om du redan har {version} kan du fortsätta använda den. Under tiden kan Manager varken installera eller reparera den."
+    },
     "size": "Storlek",
     "bytes": "{size} byte",
     "published": "Publicerad",
@@ -1501,7 +1510,7 @@
         "measured": {
           "without": "Utan",
           "with": "Med",
-          "note": "Uppmätt på en dator (Ryzen 7 9850X3D) i ett nytt spel som USA, båda gångerna med våra andra mods.",
+          "note": "Uppmätt på en dator (Ryzen 7 9850X3D) i ett nytt spel som USA, båda gångerna med våra andra mods men utan Country AI och Real Places. Country AI gör en dag ungefär 0,12 sekunder längre, Real Places 10–15 %.",
           "rows": {
             "0": "Start till huvudmenyn",
             "1": "Ladda en sparfil",
@@ -1512,12 +1521,26 @@
           }
         },
         "changelog": {
-          "1.10": "Första publika versionen."
+          "1.10": "Första publika versionen.",
+          "1.11": "Överhoppade dagar går ännu snabbare: en vanlig dag tar 0,5 sekunder på vår testdator. I den första versionen var det 0,6.",
+          "1.12": "Överhoppade dagar går lite snabbare igen, mest på processorer med fyra kärnor."
+        }
+      },
+      "country-ai": {
+        "summary": "Nu styr de andra länderna. Ungefär 170 regeringar bestämmer om budget, skatter, lagar och byggen, var och en av ett skäl. De minns vad andra har gjort mot dem och svarar på det.",
+        "description": "I själva spelet förändras bara ditt eget land. De andra får frågan en gång i veckan och gör nästan ingenting. Med Country AI bestämmer ungefär 170 regeringar om budget, skatter, lagar, bidrag, personal, armé och byggen.\n\nDen fungerar i sparfiler du redan har. Efter ungefär sex veckor i spelet är alla regeringar i arbete, och varje dag tar ungefär 0,12 sekunder längre på vår dator.\n\n- Varje åtgärd har ett skäl: budgeten, något som landet är dåligt på, regeringspartiets program eller dess popularitet\n- Länder minns. Ett embargo, ett krig eller ett brutet avtal räknas fortfarande flera år senare, och det gör hjälp också\n- Offrets allierade och vänner märker det också\n- EU och NATO varnar en medlem som går för långt med friheter eller politik, och röstar efter tre månader\n- Inför sanktioner mot ett land, stoppa handeln med det, stäng gränserna för dess medborgare eller kalla hem din ambassadör, så bestämmer det inom två veckor vad det ska göra. Oftast gör det likadant mot dig, och dess närmaste vänner kan haka på. Ett land som lever på handeln med dig vågar inte\n- Om du tar tillbaka dina åtgärder gör de andra likadant en till tre veckor senare\n- Andra länder tar än så länge sällan till sådana åtgärder mot varandra\n- Skriv ”measures FR” i konsolen för att se vad Frankrike har gjort på sistone och varför, eller ”opinions GR TR” för att se vad Grekland minns om Turkiet\n- Det blir fler strejker än utan modden\n- En fil som slutar på .country_ai ligger bredvid varje sparfil. Håll ihop dem, annars börjar länderna utan minnen\n- Stäng av den genom att sätta enabled = false i gps5_mods/_config/country_ai.cfg",
+        "fact": {
+          "value": "Ungefär 170",
+          "label": "regeringar som fattar egna beslut"
+        },
+        "changelog": {
+          "0.2": "Första versionen.",
+          "0.3.2": "Länder svarar på sanktioner, embargon, inreseförbud och hemkallade ambassadörer. Din utrikesminister skriver till dig om varje svar och anger skälet.\nEfter ett krig minns två länder inte längre brutna förbindelser för alltid.\nEtt land som anföll ett annat lägger inte längre det brutna avtalet sitt offer till last, och ett som invaderades och genast slog tillbaka räknas inte längre som angripare."
         }
       },
       "interface": {
         "summary": "Nytt utseende för spelet: fält över kartan, nya sidor för lagar, budget, personer och utrikespolitik och en ny titelskärm.",
-        "description": "Interface byter ut fälten runt kartan och sidorna du tillbringar din tid på. Ditt land, datumet och fyra viktiga siffror ligger högst upp. Den som vill träffa dig väntar till vänster, med ett ansikte och tiden som är kvar.\n\nText och ikoner ritas som former, så de är skarpa från 1024x768 till 4K.\n\n- Nya sidor för lagar, budgeten, departementen, utrikespolitik, partier, personer och nyheterna\n- Två länder jämförda sida vid sida\n- En titelskärm med en enda lista och ”Fortsätt” högst upp\n- Gjort för att spela som statschef. I oppositionen eller som företag behåller du spelets eget gränssnitt\n- Telefonen, sparfältet och några sällsynta fönster ser fortfarande ut som i originalet\n- Inget för dig? Stäng av den i dess inställningar så ser spelet ut som förut",
+        "description": "Interface byter ut fälten runt kartan och sidorna du tillbringar din tid på. Ditt land, datumet och fyra viktiga siffror ligger högst upp. Den som vill träffa dig väntar till vänster, med ett ansikte och tiden som är kvar.\n\nText och ikoner ritas som former, så de är skarpa från 1024x768 till 4K.\n\n- Nya sidor för länder, lagar, budgeten, departementen, koalitioner, krig, internationella organisationer, nyheterna, TweeX och mer\n- Ett rymdprogram med en karta över det verkliga solsystemet och alla länders uppdrag på den. Rymdfarkosterna är än så länge enkla ersättningsmodeller\n- Två länder jämförda sida vid sida\n- En titelskärm med en enda lista och ”Fortsätt” högst upp\n- Det gäller när du leder ett land, dess opposition eller ett företag\n- Vissa fönster ser fortfarande ut som i originalet, till exempel att grunda en organisation eller välja företag före starten\n- Inget för dig? Stäng av den i dess inställningar så ser spelet ut som förut",
         "media": {
           "compare-countries": {
             "alt": "Mexiko och USA jämförda sida vid sida i det nya gränssnittet",
@@ -1541,7 +1564,20 @@
           }
         },
         "changelog": {
-          "0.14.1": "Första publika versionen."
+          "0.14.1": "Första publika versionen.",
+          "0.16.4": "När du bygger en bas eller ett kraftverk, eller väljer en bas på kartan för att montera ner den, flyttar sidan sig så att du kan klicka på kartan.\nEtt klick på en nivå i ett departement eller en budgetlista ställer in just den nivån. Om musen kom från sidan kunde det bli en annan.\nNya sidor för att bilda regering och för TweeX.\nNya fält och sidor när du leder oppositionen.\nDu kan utse generalsekreteraren i din egen organisation.\nNamn skrivna med versaler går att välja i en lista.\nSparsidan visar hur långt den har kommit, och order du inte kan ge än är grå.\nFör lagar med liknande val visas rätt val som gällande, och ”Pågående lagar” listar förslagen som parlamentet arbetar med.\nBNP i den övre raden glider inte längre ifrån spelets egen siffra.",
+          "0.26": "Erbjudanden från andra länder öppnas som avtalet, med knappar för att tacka ja eller nej. Förut öppnades de som ett tomt brev.\nOrder som sanktioner, ambassader och inreseförbud listar rätt länder. Några saknades, bland dem USA och Ukraina.\nRymdprogrammet har en karta över det verkliga solsystemet med alla länders uppdrag och sidor för program och upptäcktsträdet. Rymdfarkosterna är än så länge enkla ersättningsmodeller.\nFöretagen får också de nya fälten och sidorna, med ekonomi, handel, personal, viktiga siffror och en rankning av alla företag i världen.\nEtt klick på en stad, en bas, en fabrik eller en annan företagsbyggnad öppnar ett litet kort bredvid.\nKrig har en sida med båda sidorna och vem som håller på att vinna.\nJämförelsekartan har en enda panel istället för fyra menyer, och ungefär hundra mått har nu rätt färger och förklaring.\nNya sidor för internationella organisationer, globala hot, Europeiska unionen, tv-debatten, byggande, oppositionens order och slutet på ett spel.\nEn order du håller på med förblir öppen när nyheter kommer in.\nDen årliga kostnaden för planerade ändringar i ett departement stämmer. För Tyskland var den en tredjedel för låg."
+        }
+      },
+      "real-places": {
+        "summary": "Lägger till 2 878 städer, 3 849 verkliga regioner, de verkliga motorvägarna i ungefär 95 länder och 1 776 militärbaser och flygplatser.",
+        "description": "Spelet har 3 174 städer för hela världen. Real Places lägger till 2 878, de verkliga motorvägarna i ungefär 95 länder och 1 776 militärbaser och flygplatser. Upplopp, uppror och strider kan ske i de nya städerna precis som i de andra.\n\nDen känner också till 3 849 verkliga regioner per den 1 januari 2024, med befolkning, yta, huvudort och städer. Med vårt gränssnitt hittar du dem på sidan för varje land, och kartan namnger regionen under muspekaren.\n\n- Den fungerar i nya spel och i sparfiler du redan har\n- Med den tar dagarna 10–15 % längre\n- 261 regioner är för små för spelets karta, så de finns bara i listorna\n- Om du vill ta bort modden senare, spara en sparfil från före den. Sparfiler gjorda med den går att öppna utan den, men dess baser får då namn som AIRF-268439327, och att färdigställa en motorväg till en stor australisk stad kan krascha spelet\n\nPlatserna kommer från GeoNames (https://www.geonames.org), som används under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) och har ändrats för spelet, och från Wikidata (CC0), OurAirports och Natural Earth.",
+        "fact": {
+          "value": "2 878 städer",
+          "label": "utöver de 3 174 som spelet har"
+        },
+        "changelog": {
+          "0.2": "Första versionen."
         }
       },
       "world-data": {
@@ -1574,18 +1610,21 @@
           }
         },
         "changelog": {
-          "0.10": "Första publika versionen."
+          "0.10": "Första publika versionen.",
+          "0.11": "Med inställningen ”globe” på hamnar jordgloben på titelskärmen inte längre vid nederkanten när du har lämnat ett spel."
         }
       },
       "game-fixes": {
         "summary": "Lagar fel i spelets kod: en världsmarknad som funkar, BNP som slutar hoppa, fabriker som tillverkar något och krig som inte bromsar dagen.",
-        "description": "Game Fixes lagar det som går fel i spelets egen kod. En del av det den fixar:\n\n- BNP hoppar inte längre varannan vecka, och sparfiler repareras när de laddas\n- Om spelet inte kan sparas säger ett meddelande varför, och en krasch under sparandet förstör inte längre din gamla sparfil\n- Världsmarknaden stabiliseras, så att de minsta länderna inte längre får ta varje brist ensamma\n- Nya fabriker, borrhål och gruvor producerar något\n- Företag slutar anställa samma arbetslösa flera gånger om\n- Gränserna är lika långa som i verkligheten, och det är murarna längs dem också\n- Krig mellan andra länder bromsar inte längre ditt spel\n- Texter som ingen har översatt än visas på engelska istället för inte alls",
+        "description": "Game Fixes lagar det som går fel i spelets egen kod. En del av det den fixar:\n\n- BNP hoppar inte längre varannan vecka, och sparfiler repareras när de laddas\n- Skatter på koldioxid, cannabis och plastförpackningar når budgeten\n- Arbetslöshet, illegal invandring och dödsfall följer trovärdiga siffror\n- En opinionsmätning om en lag inför inte längre lagen\n- Om spelet inte kan sparas säger ett meddelande varför, och en krasch under sparandet förstör inte längre din gamla sparfil\n- Att lämna ett spel och ladda ett annat kraschar inte längre spelet\n- Världsmarknaden stabiliseras, så att de minsta länderna inte längre får ta varje brist ensamma\n- Nya fabriker, borrhål och gruvor producerar något\n- Företag slutar anställa samma arbetslösa flera gånger om\n- Gränserna är lika långa som i verkligheten, och det är murarna längs dem också\n- Krig mellan andra länder bromsar inte längre ditt spel\n- En stad du tar från den gemensamma fienden startar inte längre ett krig med din allierade\n- Spelar du med engelska mil kostar vägar och järnvägar inte längre 61 % för mycket\n- Texter som ingen har översatt än visas på engelska istället för inte alls",
         "fact": {
           "value": "35 fixar",
           "label": "för ekonomin, gränserna, krigen och mer"
         },
         "changelog": {
-          "1.18": "Första publika versionen."
+          "1.18": "Första publika versionen.",
+          "1.19.1": "Att lämna ett spel och ladda ett annat kraschar eller fryser inte längre spelet, inte ens när tiden går.\nEn dag håller inte längre på för evigt för att spelet kastade ut fel lagförslag. Sparfiler med det felet rättas till när du laddar dem.\nSpelet fryser inte längre när en sekt förbjuds eller tar till vapen.\nEn sparning som avbryts halvvägs ersätter inte längre din gamla, och spelet kollar först att det finns plats på disken.\nTexter som bara visade ett datum på ryska, japanska, kinesiska och andra språk är nu på engelska.",
+          "1.24": "En stad du tar från den gemensamma fienden startar inte längre ett krig med din allierade som hade den. Om du förklarar krig mot en allierad eller beordrar ett anfall mot dem börjar det fortfarande.\nI Europeiska unionens budget hamnar ett nytt belopp på raden du ändrade. Om du hade rullat ner i listan ändrade spelet en annan rad och lade den till omröstning.\nArbetslösheten sjunker inte längre under de första veckorna i januari, i Tyskland till exempel från 5,8 till 4,4 %. Det berodde på vår egen fix för pensioneringen.\nBudgetunderskottet hoppar inte längre upp i två veckor i april 2024 och vart fjärde år därefter. Spelet räknade en dag för mycket och visade för lite moms.\nSpelar du med engelska mil kostar vägar och järnvägar inte längre 61 % för mycket. Fönstren där du beställer dem visar nu kilometer, resten av spelet visar fortfarande engelska mil.\nEn ny nationalsång tar inte längre tillbaka ditt lands gamla flagga när du laddar spelet. Om det redan har hänt i en sparfil, välj flaggan en gång till."
         }
       },
       "text-fixes": {
@@ -1596,7 +1635,8 @@
           "label": "med rättade namn och etiketter"
         },
         "changelog": {
-          "1.3": "Första publika versionen."
+          "1.3": "Första publika versionen.",
+          "1.5": "När du spelar som företag är ungefär 70 felaktiga ord rättade. Fliken för dina handlingar hette ”Shares” (aktier), och i årsbokslutet hade flera rader fel namn."
         }
       },
       "skip-intro": {
@@ -1612,13 +1652,15 @@
       },
       "real-names": {
         "summary": "Ger spelets personer, partier, företag och ämbeten deras riktiga namn, per den 1 januari 2024.",
-        "description": "Ledare, ministrar, partier och företag har påhittade namn i spelet. Real Names ger 13 800 personer i 220 länder, 1 660 partier och andra grupper och 2 195 företag de namn de hade den 1 januari 2024.\n\nDet fungerar på spelets alla nio språk. Namnen ändras också i sparfiler du redan har, utom dem du själv har gett i redigeraren. Om du tar bort modden senare behåller personerna i de sparfilerna sina riktiga namn. De tillagda partierna kommer bara med ett nytt spel.\n\n- Stats- och regeringschefer, ministrar, partiledare och företagschefer\n- 1 365 partier som spelet saknar och som ställer upp i val\n- Parlament och ämbeten under sina egna namn, till exempel Bundestag eller USA:s finansminister\n- Bara de mest kända parlamentsledamöterna är verkliga. De flesta domare och generaler, och personer som dyker upp efter ett val, har fortfarande påhittade namn\n\nNamnen kommer mest från Wikidata och Wikipedia. Det personerna gör i ditt spel är påhittat.",
+        "description": "Ledare, ministrar, partier och företag har påhittade namn i spelet. Real Names ger 13 800 personer i 220 länder, 1 660 partier och andra grupper och 6 455 företag de namn de hade den 1 januari 2024.\n\nDet fungerar på spelets alla nio språk. Namnen ändras också i sparfiler du redan har, utom dem du själv har gett i redigeraren. Om du tar bort modden senare behåller personerna i de sparfilerna sina riktiga namn. De tillagda partierna kommer bara med ett nytt spel.\n\n- Stats- och regeringschefer, ministrar, partiledare och företagschefer\n- 1 365 partier som spelet saknar och som ställer upp i val\n- Parlament och ämbeten under sina egna namn, till exempel Bundestag eller USA:s finansminister\n- Bara de mest kända parlamentsledamöterna är verkliga. De flesta domare och generaler, och personer som dyker upp efter ett val, har fortfarande påhittade namn\n\nNamnen kommer mest från Wikidata och Wikipedia. Det personerna gör i ditt spel är påhittat.",
         "fact": {
           "value": "13 800 personer",
           "label": "i 220 länder med sina riktiga namn"
         },
         "changelog": {
-          "1.0": "Första publika versionen."
+          "1.0": "Första publika versionen.",
+          "1.1": "Ungefär 77 personer i 1.0 hade valts automatiskt och aldrig kontrollerats ordentligt. Några av dem hade inget i ett spel att göra. De är borta, även ur sparfiler du redan har.\nTexterna använder orden från landet de handlar om: Congress och Secretary i USA, Parliament och Minister i Kanada, Bundestag i Tyskland.",
+          "1.3": "Fönstret där du väljer företag för ett nytt spel visar de riktiga namnen på alla språk. Förut gjorde det bara det på franska.\n2 360 mindre företag med påhittat namn heter nu som ett verkligt företag från samma land och bransch. För 261 hittade vi inget.\n130 företagsnamn som var inaktuella den 1 januari 2024 är rättade.\nEuropaparlamentets grupper har sina riktiga namn.\nPå ryska hade ungefär 45 namn fel bokstav i stället för en med accent."
         }
       }
     },

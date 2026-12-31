@@ -22,6 +22,7 @@ test('descriptions are escaped plain text with paragraphs and dash lists only', 
   assert.match(html, /<p>First &lt;b&gt;line&lt;\/b&gt;<br>second line<\/p>/);
   assert.match(html, /<ul><li>one &amp; two<\/li><li>three<\/li><\/ul>/);
   assert.match(html, /<p>- mixed<br>not a list<\/p>/);
+  assert.equal(renderDescription('From GeoNames (https://www.geonames.org/), and https://modstoke.com/a.'), '<p>From GeoNames (<a href="https://www.geonames.org/">www.geonames.org</a>), and <a href="https://modstoke.com/a">modstoke.com/a</a>.</p>');
 });
 
 test('the Manager gets a list per game, by the ids its store installs', () => {

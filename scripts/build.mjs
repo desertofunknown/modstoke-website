@@ -14,7 +14,9 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const data = validate(JSON.parse(await readFile(resolve(root, 'data/site.json'), 'utf8')));
 const releaseIndex = validateReleaseIndex(JSON.parse(await readFile(resolve(root, 'data/releases.json'), 'utf8')));
 const projectKnowledge = projectKnowledgeSnapshot(JSON.parse(await readFile(resolve(root, 'data/project-knowledge.json'), 'utf8')), releaseIndex);
-const hostedArtifacts = await verifiedArtifacts(root, releaseIndex);
+// PAGES_ONLY leaves the Manager and Loader files out: they stay on the server when only the pages change.
+const pagesOnly = process.env.PAGES_ONLY === '1';
+const hostedArtifacts = pagesOnly ? [] : await verifiedArtifacts(root, releaseIndex);
 const reviewed = validateStoreCatalog(JSON.parse(await readFile(resolve(root, 'data/store/catalog.json'), 'utf8')));
 const bundles = validateBundles(JSON.parse(await readFile(resolve(root, 'data/bundles.json'), 'utf8')), data.games, reviewed);
 const catalog = withBundles(reviewed, bundles);
@@ -80,13 +82,15 @@ for (const {metadata,source} of [...hostedArtifacts, ...bundled]) {
 for (const record of releaseIndex.releases.filter(x=>x.product==='loader')) {
  const manifest=await loaderManifest(root,record,process.env.PUBLIC_ORIGIN);
  const bundle=hostedArtifacts.find(x=>x.record.releaseId===record.releaseId);
- const inventory=await packageInventoryPath(root,record.releaseId);
- execFileSync(process.env.PYTHON || (process.platform==='win32'?'python':'python3'),[
-  resolve(root,'scripts/verify-loader-zip.py'), bundle.source,
-  resolve(root,'data/loader-manifests',`${record.releaseId}.json`),
-  inventory,
-  record.bundled.sdk.assemblyPath,record.bundled.client?.installPath ?? '',record.releaseId
- ],{stdio:'inherit'});
+ if (bundle) {
+  const inventory=await packageInventoryPath(root,record.releaseId);
+  execFileSync(process.env.PYTHON || (process.platform==='win32'?'python':'python3'),[
+   resolve(root,'scripts/verify-loader-zip.py'), bundle.source,
+   resolve(root,'data/loader-manifests',`${record.releaseId}.json`),
+   inventory,
+   record.bundled.sdk.assemblyPath,record.bundled.client?.installPath ?? '',record.releaseId
+  ],{stdio:'inherit'});
+ }
  const output=resolve(staging,'releases/loader',record.version,'OpenACAILoader.manifest.json');
  await mkdir(dirname(output),{recursive:true});
  await writeFile(output,JSON.stringify(manifest,null,2)+'\n');

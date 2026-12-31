@@ -226,7 +226,7 @@
     },
     "gps5": {
       "alt": "The Earth from space at dusk, with lines running between capitals",
-      "lede": "Saves that load in seconds, a new interface, the real world of January 2024 with its real names, and dozens of fixes. Our own loader brings it in without changing a single file of the game.",
+      "lede": "Saves that load in seconds, other countries that really govern, a new interface, the real world of January 2024 with its real names, and dozens of fixes. Our own loader brings it in without changing a single file of the game.",
       "points": {
         "title": "A loader made for this game",
         "1": {
@@ -263,13 +263,17 @@
       "known": {
         "1": "You need your own copy of the game, version {version}. After a game update, parts of this may stop working until we've caught up.",
         "2": "It doesn't work with the 2026 or 2027 Edition yet. Those are games of their own, and we've started on both.",
-        "3": "Keep a copy of your saves. They work with and without the mods, but this is a first release.",
+        "3": "Keep a copy of your saves. They work with and without the mods, but these are early versions.",
         "4": "World Data only changes new games that start on 1 January 2024.",
         "5": "Vulkan has only been played on one NVIDIA card so far, never on AMD or Intel. If the picture looks wrong, put {setting} in {file} and the game is back on OpenGL.",
         "6": "Some days still take several seconds.",
         "8": "Game Fixes also works in saves you already have, so their budgets and figures can change.",
         "9": "The log and crash reports can contain folder names from your PC and parts of the game's memory. Only share them with people you trust.",
-        "10": "The new interface covers playing as head of state. To go back to the game's own, close the game and put {off} in {cfg}."
+        "10": "The new interface covers leading a country, its opposition or a company. To go back to the game's own, close the game and put {off} in {cfg}.",
+        "11": "Country AI keeps a file that ends in {record} next to each save. Copy the two together, or the countries forget what happened. With it a day takes about 0.12 seconds longer on our PC.",
+        "12": "Updating without the Manager? Close the game and delete the folders of our mods in {folder}, but not {config} and {loader}. Then unpack the new ZIP over the rest. Your settings stay.",
+        "13": "The README in the ZIP lists what doesn't work right yet.",
+        "14": "If you want to take Real Places out later, keep a save from before it. Saves made with it open without it, but its bases then have odd names. It makes days 10 to 15 % longer, and still the whole set is no slower than the last one."
       },
       "wrong": "The number is at the bottom left of the title screen. In the 2026 or 2027 Edition the loader doesn't load any mods. If you unpacked it there, delete {dll} and the {folder} folder."
     },
@@ -282,6 +286,7 @@
       "known": "Good to know",
       "help": "Something broken, or just want to tell us how it went? We're on {discord}.",
       "ledger": "Loader and mods, first public release",
+      "ledgerUpdate": "New versions of the mods",
       "ai": "Yes",
       "install": "It comes in one ZIP with the loader and our other mods. The download and the steps are on the {page} page.",
       "manager": "Rather not unpack anything yourself? The {manager} installs the loader and these mods for you.",
@@ -906,6 +911,7 @@
     "page": {
       "breadcrumb": "Breadcrumb",
       "gallery": "Screenshots and video",
+      "picturesFrom": "The pictures show version {version}.",
       "watchTrailer": "Watch the trailer on YouTube",
       "openFullSize": "Open full size",
       "trailerCaption": "Trailer, plays on YouTube",
@@ -942,6 +948,9 @@
     "loaderOnly": "Game-root bundle with Loader and its bundled SDK. Mods such as Client have their own downloads.",
     "managerPackage": "Windows desktop package for Modstoke Manager.",
     "download": "Download {file}",
+    "offline": {
+      "defender": "The download of Loader {version} is offline for now. Microsoft Defender flags the ZIP as malware. We believe that's a false alarm and are looking into it. If you already have {version}, you can keep using it. In the meantime, the Manager can't install or repair it."
+    },
     "size": "Size",
     "bytes": "{size} bytes",
     "published": "Published",

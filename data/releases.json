@@ -130,6 +130,7 @@
     },
     {
       "releaseId": "loader-0-4-2-net11-preview",
+      "offline": "defender",
       "product": "loader",
       "version": "0.4.2-net11-preview",
       "channel": "preview",
