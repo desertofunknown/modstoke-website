@@ -5,7 +5,7 @@ import { renderReleasePage } from './release-view.mjs';
 import { createLayout } from './layout.mjs';
 import { renderHome } from './home-view.mjs';
 import { gamePath } from './game-art.mjs';
-import { renderGame } from './games-view.mjs';
+import { managerShot, renderGame } from './games-view.mjs';
 import { renderModList, renderModPage, modPath, shown } from './mods-view.mjs';
 import { renderTools } from './tools-view.mjs';
 import { renderDocs } from './docs-view.mjs';
@@ -14,6 +14,7 @@ import { renderSupport } from './support-view.mjs';
 import { renderLegal } from './legal-view.mjs';
 import { renderBans } from './bans-view.mjs';
 import { renderAssembly } from './assembly-view.mjs';
+import { renderWorld } from './world-view.mjs';
 import { LANGUAGES, translator } from './i18n.mjs';
 import { escapeHtml as e } from '../scripts/model.mjs';
 
@@ -43,14 +44,14 @@ function renderLanguage(data, assets, options, i) {
   const present = options.media || new Set();
   const releaseIndex = options.releaseIndex || { latest: { manager: null, loader: null }, releases: [] };
   const bundles = options.bundles || [];
-  const { games } = data;
-  const layout = createLayout({ assets, releaseIndex, games });
+  const { games, assembly } = data;
+  const layout = createLayout({ assets, releaseIndex, games, bundles, assembly });
   const page = (path, title, body, description, game) => [i.href(path), layout(path, title, body, description, i, game)];
   // Views written for the old layout bring no page width of their own.
   const wrapped = body => `<div class="wrap">${body}</div>`;
 
-  const releasePage = renderReleasePage(releaseIndex, data.games[0].name, i);
-  const gamePages = games.map(game => page(gamePath(game), e(game.name), renderGame(game, { catalog, bundles, present, releaseIndex, files }, i), '', game));
+  const releasePage = renderReleasePage(releaseIndex, data.games[0].name, i, { bundles, games, shot: managerShot(files, i) });
+  const gamePages = games.map(game => page(gamePath(game), e(game.name), renderGame(game, { catalog, bundles, present, releaseIndex, files, assembly }, i), '', game));
   const modPages = shown(catalog).map(mod => {
     const game = games.find(entry => entry.id === mod.game);
     return page(modPath(mod), e(mod.name.replace(/^Modstoke /, '')), renderModPage(mod, game, present, files, i), i.own(`catalog.${mod.id}.summary`) || e(mod.summary), game);
@@ -59,7 +60,7 @@ function renderLanguage(data, assets, options, i) {
   return [
     page('/', i.t('pages.overview'), renderHome({ games, catalog, bundles, present, releaseIndex, files }, i)),
     ...gamePages,
-    ...renderAssembly(i).map(([path, title, description, body]) => page(path, title, body, description, games.find(game => game.id === 'gps5'))),
+    ...[renderWorld(files, i, catalog.mods.find(mod => mod.id === 'gps5.real-places')), ...(assembly ? renderAssembly(i) : [])].map(([path, title, description, body]) => page(path, title, body, description, games.find(game => game.id === 'gps5'))),
     page('/mods/', i.t('pages.mods'), renderModList({ catalog, games }, present, i)),
     ...modPages,
     page('/tools/', i.t('pages.tools'), renderTools({ releaseIndex, files, loaderShot: options.toolShots?.includes('loader-mods-menu') }, i)),
@@ -68,7 +69,7 @@ function renderLanguage(data, assets, options, i) {
     page('/servers/', i.t('pages.servers'), wrapped(renderServers(i))),
     page('/hosting/', i.t('pages.hosting'), renderHosting(i)),
     page('/support/', i.t('pages.support'), renderSupport(i)),
-    ...[...renderGuides(options.releaseIndex, i), ...renderAppPolicies(i), ...renderLegal(i), ...renderBans(i)].map(([path, title, description, body]) => page(path, title, wrapped(body), description)),
+    ...[...renderGuides(options.releaseIndex, i, bundles), ...renderAppPolicies(i), ...renderLegal(i, assembly), ...renderBans(i)].map(([path, title, description, body, game]) => page(path, title, wrapped(body), description, games.find(entry => entry.id === game))),
     page('/404/', i.t('pages.notFound'), notFound(i)),
   ];
 }

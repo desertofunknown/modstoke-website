@@ -199,7 +199,38 @@ code { font-family: var(--mono); font-size: 0.9em; background: var(--deep); bord
 .bundle .button { white-space: normal; text-align: center; text-wrap: balance; word-break: auto-phrase; padding-block: 8px; }
 .bundle-hash { overflow-wrap: anywhere; }
 .setup .bundle-manager { margin-top: 20px; }
-.bundle .measured, .prose.bundle-known { margin-top: 0; }
+.bundle .measured { margin-top: 0; }
+.bundle-known .block-head { flex-wrap: wrap; gap: 8px 32px; }
+.bundle-known .block-head a, .news p a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.notes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.notes > div { padding: 24px; background: var(--panel); border: 1px solid var(--line); }
+.notes h3 { margin-bottom: 14px; }
+.notes ul { display: grid; gap: 12px; padding: 0; list-style: none; color: #c3c9d3; font-size: 15px; line-height: 1.5; }
+.notes li + li { padding-top: 12px; border-top: 1px solid var(--line); }
+
+/* A game's trailer, and what changed in each of its updates */
+.film { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 32px 56px; align-items: center; }
+.film h2 { margin-bottom: 12px; font-size: clamp(26px, 3.2vw, 38px); }
+.film .play { left: 20px; bottom: 20px; width: 64px; height: 64px; }
+.film .play::after { left: 24px; top: 19px; border-width: 12px 0 12px 18px; }
+.film-parts { margin: 18px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.film-parts a { display: flex; gap: 18px; align-items: center; min-height: 44px; border-bottom: 1px solid var(--line); }
+.film-parts a:hover { color: var(--accent); }
+.film-parts .mono { min-width: 42px; color: var(--accent); }
+.film-note { margin-top: 14px; font-size: 13px; }
+.news-day { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 16px 32px; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); }
+.news-day h3 span { display: block; width: max-content; margin-top: 8px; padding: 1px 8px; border: 1px solid var(--accent); color: var(--accent); font-size: 12px; font-weight: 500; }
+.news-mods { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; }
+.news-mod { padding: 16px 18px; background: var(--panel); border: 1px solid var(--line); font-size: 15px; line-height: 1.5; }
+.news-mod[open] { border-color: var(--line-strong); }
+.news-mod summary { list-style: none; cursor: pointer; }
+.news-mod summary::-webkit-details-marker { display: none; }
+.news-mod strong { font-size: 17px; color: var(--text); }
+.news-mod .mono { margin-left: 6px; color: var(--muted); }
+.news-line { display: block; margin-top: 6px; color: #c3c9d3; }
+.news-more { display: inline-block; margin-top: 8px; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.news-mod[open] .news-more { display: none; }
+.news-mod ul { display: grid; gap: 8px; margin-top: 10px; padding-left: 18px; color: #c3c9d3; }
 .shot figcaption { margin-top: 8px; font-size: 13px; color: var(--muted); }
 .gallery-note { margin: 12px 0 0; font-size: 13px; color: var(--muted); }
 
@@ -329,29 +360,40 @@ select { width: auto; }
 .page-hero .eyebrow { margin-bottom: 0; }
 .page-lede { font-size: 18px; color: #c3c9d3; max-width: 62ch; }
 .compact { padding-bottom: 24px; }
-.releases-body { display: grid; gap: 28px; padding-bottom: 16px; }
-.release-download-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 16px; }
-.release-download-card { min-width: 0; padding: 24px; background: var(--panel); border: 1px solid var(--line); }
-.release-download-card .eyebrow { margin-bottom: 10px; }
-.release-download-card h2 { margin-bottom: 10px; }
-.release-download-card > p { margin: 10px 0 16px; }
-.release-download-card .button { max-width: 100%; margin: 4px 0 18px; padding-block: 10px; white-space: normal; overflow-wrap: anywhere; text-align: center; }
-.release-file-details { display: grid; gap: 8px; font-size: 14px; }
-.release-file-details div { display: grid; grid-template-columns: 80px minmax(0, 1fr); gap: 12px; }
-.release-file-details dt { color: var(--muted); }
-.release-file-details dd { overflow-wrap: anywhere; }
-.release-download-card code, .release-record code { font-size: 13px; }
 .release-warning { padding: 14px 16px; background: var(--panel-alt); border: 1px solid #5c4a2e; color: #e6d3b4; font-size: 15px; }
 .release-warning + .actions { margin-top: 18px; }
-.release-history > h2 { margin-bottom: 8px; }
+.download-main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 32px 48px; align-items: center; padding: clamp(20px, 3vw, 36px); background: var(--panel); border: 1px solid var(--line); scroll-margin-top: 16px; }
+.download-main h2 { margin-bottom: 12px; font-size: clamp(26px, 3vw, 36px); }
+.download-main h2 .mono { color: var(--accent); font-size: .7em; font-weight: 400; }
+.download-main .actions { margin: 24px 0 12px; }
+.download-main .file-line, .download-game .file-line { color: var(--muted); font-size: 14px; }
+.download-main .setup-shot { margin: 0; }
+.download-games, .release-history { margin-top: 64px; }
+.download-games > h2, .release-history > h2 { margin-bottom: 8px; }
+.download-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 16px; margin-top: 20px; }
+.download-game { display: flex; flex-direction: column; gap: 12px; padding: 24px; background: var(--panel); border: 1px solid var(--line); border-top: 2px solid var(--accent); scroll-margin-top: 16px; }
+.download-game h3 { display: flex; align-items: center; gap: 12px; font-size: 20px; }
+.download-game h3 .emblem { font-size: 28px; }
+.download-game h3 a:hover { color: var(--accent); }
+.download-game .actions { margin-top: auto; padding-top: 6px; }
+.download-game .bundle-only { padding: 10px 14px; border-left: 3px solid #eeb66b; background: var(--panel-alt); }
+.download-none { margin-top: 20px; }
+.download-none .inline-link { margin-right: 8px; }
 .release-history > p { margin-bottom: 16px; }
-.release-record { border-top: 1px solid var(--line); padding: 20px 0; }
-.release-record h3 { margin: 6px 0 8px; font-family: var(--mono); font-weight: 400; }
-.release-record p { margin: 8px 0; overflow-wrap: anywhere; }
+.release-record { border-top: 1px solid var(--line); }
+.release-record:last-child { border-bottom: 1px solid var(--line); }
+.release-record summary { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; min-height: 52px; padding: 8px 0; cursor: pointer; }
+.release-record summary::before { content: ""; width: 7px; height: 7px; margin: 0 4px 0 6px; border: solid var(--muted); border-width: 0 1.5px 1.5px 0; transform: rotate(-45deg); }
+.release-record[open] summary::before { transform: rotate(45deg); }
+.release-record summary:hover strong { color: var(--accent); }
+.release-record summary strong { min-width: 260px; }
+.release-record summary time { color: var(--muted); font-size: 14px; }
+.release-now { padding: 1px 8px; border: 1px solid var(--accent); color: var(--accent); font-size: 12px; font-weight: 500; }
+.release-record > div { padding-bottom: 12px; scroll-margin-top: 80px; }
+.release-record > div > p { max-width: 90ch; margin: 8px 0 12px 27px; overflow-wrap: anywhere; font-size: 15px; }
 .release-record p a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.release-record code { font-size: 13px; }
 .release-changelog { white-space: pre-line; color: #c3c9d3; }
-.release-signing, .release-validation { font-size: 14px; }
-.release-note { display: grid; gap: 8px; }
 .light-section { color: var(--text); }
 
 /* Hosting */
@@ -422,6 +464,8 @@ select { width: auto; }
 
 @media (max-width: 900px) {
   .setup, .tool, .support { grid-template-columns: 1fr; gap: 28px; }
+  .film, .notes, .news-day, .news-mods, .download-main { grid-template-columns: minmax(0, 1fr); }
+  .news-day h3 span { display: inline-block; margin: 0 0 0 10px; }
   .front { grid-template-columns: 1fr; }
   .tiles, .other-loaders .tiles { grid-template-columns: 1fr; }
   .plans { grid-template-columns: 1fr; }

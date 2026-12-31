@@ -38,7 +38,7 @@ test('a bundle needs a reviewed file and mods the catalog knows', () => {
   assert.throws(broken(bundle => { bundle.mods[1].package = 'performance'; }), /upcoming mod/);
 });
 
-test('a bundle opens the download on its game page and its mods, and nowhere else', () => {
+test('a bundle is on its game page and the downloads page, always next to the version it is for', () => {
   const pages = render(bundles);
   const file = `href="${bundlePath(bundles[0])}"`;
   for (const { slug } of LANGUAGES) {
@@ -47,13 +47,17 @@ test('a bundle opens the download on its game page and its mods, and nowhere els
     assert.equal(html.split(file).length - 1, 1, slug);
     const beside = html.slice(html.indexOf('class="bundle-only"'), html.indexOf(file));
     assert.ok(beside.length < 900 && ['1.18', '2026', '2027', '<code>avicap32.dll</code>', '<code>gps5_mods</code>'].every(text => beside.includes(text)), slug);
+    const downloads = pages[`${base}/releases/`];
+    assert.equal(downloads.split(file).length - 1, 1, slug);
+    const near = downloads.slice(downloads.indexOf('class="bundle-only"'), downloads.indexOf(file));
+    assert.ok(near.length < 900 && ['1.18', '2026', '2027', '<code>avicap32.dll</code>'].every(text => near.includes(text)), slug);
     assert.ok(html.includes('a'.repeat(64)) && html.includes('<code>avicap32.dll</code>'), slug);
     assert.doesNotMatch(html.slice(html.indexOf('<main')), /\{(?:version|size|dll|exe|folder|file|setting|on|off|cfg|config|loader|record|discord|page)\}/, slug);
     assert.ok(pages[`${base}/mods/gps5.performance/`].includes(`href="${base}/gps5/#download"`), slug);
   }
   assert.match(pages['/mods/gps5.performance/'], /id="v1\.10"/);
   assert.match(pages['/mods/gps5.interface/'], /In development, by OpenACAI/);
-  assert.ok(!pages['/mods/gps5.interface/'].includes('#download'));
+  assert.doesNotMatch(pages['/mods/gps5.interface/'].split('<main')[1], /#download/);
   assert.ok(!pages['/rounds/'].includes('/downloads/gps5/'));
   assert.match(pages['/'], /2 mods, ready to play/);
 });

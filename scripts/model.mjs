@@ -12,6 +12,7 @@ export function validate(data) {
       ids.add(item.id);
     }
   }
+  if (typeof data.assembly !== 'boolean') throw Error('assembly must be true or false');
   const filled = value => typeof value === 'string' && value.trim();
   if(!data.games.length || data.games.some(game => !['name','maker','loader'].every(key => filled(game[key])) || !Number.isInteger(game.steamAppId) || !['released','in-development'].includes(game.status))) throw Error('Invalid game');
   // Product downloads use the separate, reviewed data/releases.json adapter.

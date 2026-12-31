@@ -32,8 +32,8 @@
       "description": "How Modstoke Manager, the Loader and mods fit together, game compatibility, and what to know before you build a Sons of the Forest mod."
     },
     "releases": {
-      "title": "Download Modstoke Manager and Loader | Releases",
-      "description": "Download Modstoke Manager for Windows and the Modstoke Loader. Each release lists its version, changes, size, signing status and SHA-256."
+      "title": "Downloads: Modstoke Manager, Loader and Mods",
+      "description": "Download Modstoke Manager for Windows, or the loader and mods for one game. With every version, what changed in it, its signature and its SHA-256."
     },
     "hosting": {
       "title": "Sons of the Forest Server Hosting | Modstoke",
@@ -57,6 +57,10 @@
     "assembly": {
       "title": "The Assembly: Geo-Political Simulator 5 Records | Modstoke",
       "description": "A seat for every country in Geo-Political Simulator 5. Compare what players made of the country they led, by what matters to you. Only for players who choose to take part."
+    },
+    "world": {
+      "title": "World map of the new cities, bases and motorways in Geo-Political Simulator 5 | Modstoke",
+      "description": "Every city, military base, airport and motorway that Real Places adds to Geo-Political Simulator 5, on one map you can zoom into, country by country."
     }
   },
   "nav": {
@@ -279,7 +283,13 @@
         "13": "The README in the ZIP lists what doesn't work right yet.",
         "14": "If you want to take Real Places out later, keep a save from before it. Saves made with it open without it, but its bases then have odd names. It makes days 10 to 15 % longer, and still the whole set is no slower than the last one."
       },
-      "wrong": "The number is at the bottom left of the title screen. In the 2026 or 2027 Edition the loader doesn't load any mods. If you unpacked it there, delete {dll} and the {folder} folder."
+      "wrong": "The number is at the bottom left of the title screen. In the 2026 or 2027 Edition the loader doesn't load any mods. If you unpacked it there, delete {dll} and the {folder} folder.",
+      "trailer": {
+        "title": "See it in two minutes",
+        "body": "How the Manager sets it up, how the game starts, and the first eight mods. Or go straight to a part:",
+        "manager": "The Manager",
+        "start": "Starting the game"
+      }
     },
     "bundle": {
       "download": "Download the loader and mods",
@@ -298,7 +308,93 @@
       "smaller": "A first version with fewer mods. Not in it yet: {mods}. The loading times at the top are from Geo-Political Simulator 5. Nobody has measured them here. You install and remove it the same way.",
       "parts": "{count} of {total} parts",
       "only": "Only for {game}, version {version}.",
-      "downloadFor": "Download for {game}"
+      "downloadFor": "Download for {game}",
+      "notes": {
+        "start": "Before you start",
+        "saves": "Your saves",
+        "settings": "Updates and settings"
+      }
+    },
+    "news": {
+      "title": "What's new",
+      "latest": "Latest",
+      "more": {
+        "one": "and {count} more change",
+        "other": "and {count} more changes"
+      },
+      "first": "First public release, with {mods}."
+    }
+  },
+  "world": {
+    "title": "The world, filled in",
+    "lede": "Geo-Political Simulator 5 has 3,174 cities for the whole planet. Every light on this map is one it was missing. Real Places puts them in your game, with the bases, airports and motorways around them.",
+    "alt": "A world map at night. Small lights mark the cities Real Places adds, close together in Europe, West Africa, India and China, with motorways as thin blue lines.",
+    "keys": "The arrow keys move the map, plus and minus zoom, and 0 shows the whole world. The list below has the same in words.",
+    "zoom": {
+      "in": "Zoom in",
+      "out": "Zoom out",
+      "all": "Show the whole world"
+    },
+    "layers": {
+      "title": "What the map shows",
+      "cities": "Cities",
+      "bases": "Military bases",
+      "airports": "Airports",
+      "roads": "Motorways"
+    },
+    "find": "Go to a country",
+    "all": "The whole world",
+    "noscript": "The map needs JavaScript. The list of countries below works without it.",
+    "mod": {
+      "title": "All of it is in one mod",
+      "body": "Real Places comes with our other mods for the game, and it works in saves you already have. Riots, uprisings and battles can happen in the new cities like in the old ones.",
+      "fewer": "In the game you get 2,878 of these cities and 1,776 of the bases and airports. The game's own map has no land where the last few would go, or already has the base.",
+      "link": "About Real Places"
+    },
+    "sources": {
+      "title": "Where the places come from",
+      "cities": "The cities and regions are from {geonames} ({licence}), changed for the game: a selection, with some names and figures corrected.",
+      "rest": "The military bases are from {wikidata}, the airports from {ourairports}, and the motorways and the land from {naturalearth}.",
+      "borders": "There are no borders on this map. A place is listed under the country it belongs to in the game."
+    },
+    "list": {
+      "title": {
+        "one": "{count} country as a list",
+        "other": "All {count} countries as a list"
+      },
+      "country": "Country",
+      "regions": "Regions",
+      "real": "Real ones",
+      "game": "The game's own"
+    },
+    "teaser": {
+      "title": "See what the game was missing",
+      "body": "2,878 cities, 1,776 bases and airports, and the motorways of about 95 countries, on one map. Find your country and see what's new there.",
+      "link": "Open the map"
+    },
+    "app": {
+      "cities": "New cities",
+      "allCities": "Cities on this map",
+      "sites": "Bases and airports",
+      "countries": "Countries with something new",
+      "bases": "New military bases",
+      "airports": "New airports",
+      "regions": "Real regions",
+      "most": "Most new cities",
+      "largest": "Largest new cities",
+      "real": "Its motorways are the real ones.",
+      "game": "Its motorways are still the game's own.",
+      "abroad": "Its bases in other countries",
+      "foreign": "Bases of other countries here",
+      "owner": "Belongs to: {country}",
+      "people": "{count} people",
+      "back": "Back to the whole world",
+      "kinds": {
+        "air": "Air base",
+        "land": "Army base",
+        "naval": "Naval base",
+        "airport": "Airport"
+      }
     }
   },
   "store": {
@@ -597,24 +693,10 @@
       "releases": "Releases"
     },
     "index": {
-      "title": "Sons Of The Forest modding guides",
-      "description": "Install Modstoke Manager on Windows, back up your saves, and work through Sons Of The Forest mod problems.",
-      "statusTitle": "Start with what is available",
-      "statusManager": "{manager} is available for Windows.",
-      "statusManagerPreview": "{manager} is available for Windows as a preview.",
-      "statusNoManager": "Check Releases for current Manager availability.",
-      "statusLoader": "Loader {version} with the SDK is on Releases too, and Manager can install it for you. Mods such as Client have their own downloads, and Modstoke has no hosted mod catalog for Sons Of The Forest yet.",
-      "statusNoLoader": "The complete Modstoke Loader, SDK and client bundle is not published. Automatic installation of that bundle is unavailable, and Modstoke has no hosted mod catalog yet.",
-      "reviewReleases": "Review current releases",
-      "cardsLabel": "Available guides",
-      "installEyebrow": "WINDOWS SETUP",
       "installTitle": "Install Modstoke Manager",
       "installText": "Back up saves, find the official installer, check its checksum and select your game installation.",
-      "installLink": "Read the installation guide",
-      "troubleEyebrow": "TROUBLESHOOTING",
       "troubleTitle": "Troubleshoot game mods",
       "troubleText": "Separate Manager setup from Loader and mod issues, check requirements, and prepare a useful problem report.",
-      "troubleLink": "Read the troubleshooting guide",
       "footer": "For project information and author preparation, see the {docs}.",
       "docs": "docs"
     },
@@ -744,6 +826,96 @@
         "last": "The last working setup, recent changes, and the steps you have already tried.",
         "outro": "For Manager installation help, return to the {guide}. Keep the original backup until the problem is resolved.",
         "guideLink": "Windows installation guide"
+      }
+    },
+    "list": {
+      "title": "Guides",
+      "description": "How to install our mods, keep your saves safe, and get going again when something breaks."
+    },
+    "gps5": {
+      "title": "How to mod Geo-Political Simulator 5",
+      "crumb": "Geo-Political Simulator 5 mods",
+      "description": "Install our mods, keep your saves safe, choose what you want from them, use the console, and get the plain game back.",
+      "install": {
+        "short": "Install the mods",
+        "title": "1. Install the mods",
+        "zip": "the ZIP",
+        "managerTitle": "With the Manager",
+        "manager": {
+          "1": "Install {manager} and open it. It finds the game through Steam.",
+          "2": "Go to the store of Geo-Political Simulator 5 in it. Install the loader and the mods you want.",
+          "3": "Start the game, from the Manager or from Steam."
+        },
+        "handTitle": "By hand",
+        "hand": {
+          "1": "Close the game.",
+          "2": "In Steam, right-click the game, then Manage and Browse local files. That's the game folder.",
+          "3": "Download {zip} and unpack everything in it into the game folder. {dll} has to lie next to {exe}.",
+          "4": "Start the game from Steam. You should see the Modstoke startup screen."
+        },
+        "version": "All of this is for version {version} of Geo-Political Simulator 5. In the 2026 and 2027 Editions the loader doesn't load any mods yet."
+      },
+      "saves": {
+        "short": "Your saves",
+        "title": "2. Keep a copy of your saves",
+        "where": "Your saves are in {path}. Copy that folder somewhere else before you play with the mods. They work with and without the mods, but these are early versions.",
+        "record": "Country AI keeps a file that ends in {record} next to each save. If you move a save, take that file along, or the countries forget what happened.",
+        "places": "Real Places puts new cities and bases into a save. If you might take that mod out later, keep a save from before it."
+      },
+      "choose": {
+        "short": "Mods and settings",
+        "title": "3. Choose your mods and settings",
+        "mods": "In the Manager every mod has a switch. Without the Manager, delete the folder of a mod you don't want from {folder}. Leave {config} and {loader} alone, they aren't mods.",
+        "settings": "The settings are in small files in {config}, which is there after the first start. Close the game, open the file with Notepad, change the line and save.",
+        "want": "If you want",
+        "file": "Open",
+        "line": "And write",
+        "interface": "The game's own interface",
+        "vulkan": "OpenGL instead of Vulkan",
+        "countries": "Countries that govern as they did before"
+      },
+      "console": {
+        "short": "The console",
+        "title": "4. Use the console",
+        "open": "The key left of 1 opens it over the game, from the title screen on.",
+        "type": "Type",
+        "get": "And you see",
+        "help": "All the commands",
+        "measures": "What France's government has done lately, and why",
+        "opinions": "What Greece remembers of Türkiye",
+        "answers": "Which countries are answering which",
+        "regions": "The regions of Norway",
+        "codes": "Countries go by their two letters, so swap in the ones you like.",
+        "careful": "The console can also change countries. Those commands can't be undone, so save first."
+      },
+      "update": {
+        "short": "Update or remove",
+        "title": "5. Update or remove the mods",
+        "manager": "The Manager tells you when there are updates and gets them with one click.",
+        "hand": "By hand, close the game and delete the folders of our mods in {folder}, but not {config} and {loader}. Then unpack the new ZIP over the rest. Your settings stay.",
+        "remove": "To get the plain game back, delete {dll} and the {folder} folder. The game's own files were never changed, and your saves keep working."
+      },
+      "help": {
+        "short": "When something breaks",
+        "title": "6. When something breaks",
+        "start": {
+          "title": "There's no startup screen",
+          "text": "Check that {dll} lies next to {exe}. Then look at the bottom left of the title screen: the version there has to be {version}."
+        },
+        "picture": {
+          "title": "The picture is wrong, or the game doesn't start",
+          "text": "That can be Vulkan, which has only been played on one NVIDIA card so far. Write {line} in {file} and try again."
+        },
+        "crash": {
+          "title": "The game crashed",
+          "text": "There is a report in {crashes}, and {log} says what was loaded and what failed."
+        },
+        "slow": {
+          "title": "A day takes long",
+          "text": "Some days still take several seconds, 2 January the longest. The game is still working then."
+        },
+        "report": "If that didn't help, tell us on {discord} what you did and what happened, with the version of the mod.",
+        "private": "The log and the reports can contain folder names from your PC and parts of the game's memory. Only share them with people you trust."
       }
     }
   },
@@ -939,36 +1111,15 @@
     }
   },
   "release": {
-    "eyebrow": "RELEASES",
-    "headingPreview": "Downloads, including preview builds.",
-    "headingVerified": "Verified downloads.",
-    "lede": "Select a current release or inspect a retained version before installing.",
-    "previewDownloads": "Preview downloads are test builds. Check signature and validation details before installing.",
-    "managerOnly": "Manager is available, but the complete Loader, SDK and client bundle is not yet published. Automatic Loader, SDK and client bundle installation is unavailable.",
-    "historyTitle": "Release details and rollback",
-    "historyNote": "Versioned file URLs stay fixed. An earlier release record can remain available when the current selection changes.",
-    "playerBundle": "Player bundle",
-    "loaderWithClient": "Game-root bundle with Loader, its bundled SDK, and a separately built client companion.",
-    "loaderOnly": "Game-root bundle with Loader and its bundled SDK. Mods such as Client have their own downloads.",
-    "managerPackage": "Windows desktop package for Modstoke Manager.",
-    "download": "Download {file}",
     "offline": {
       "defender": "The download of Loader {version} is offline for now. Microsoft Defender flags the ZIP as malware. We believe that's a false alarm and are looking into it. If you already have {version}, you can keep using it. In the meantime, the Manager can't install or repair it."
     },
-    "size": "Size",
-    "bytes": "{size} bytes",
-    "published": "Published",
-    "details": "Release details",
-    "current": "CURRENT",
-    "previous": "PREVIOUS",
     "noNotes": "No release notes have been supplied for this version. The file and validation metadata below are not a changelog.",
     "publishedCommit": "Published {date}. Source commit {commit}.",
     "packageLine": "Package: {file} ({size} bytes). SHA-256: {hash}.",
     "testedBuilds": "Tested {game} builds: {builds}.",
     "noTestedBuilds": "No game builds have been tested yet. Game compatibility is unknown.",
     "requiresManager": "Requires Manager {version} or newer.",
-    "guidedLoader": "Guided Loader bundle: {id}.",
-    "noGuidedLoader": "A matching guided Loader bundle is not selected for this Manager release.",
     "listSeparator": ", ",
     "previewBuild": "Preview test build.",
     "packageUnsigned": "This package is unsigned: {reason}.",
@@ -1000,6 +1151,28 @@
       "pending": "pending",
       "notApplicable": "not applicable",
       "notRecorded": "not recorded"
+    },
+    "page": {
+      "title": "Downloads",
+      "lede": "Get the Manager and let it do the rest. Or take the files for one game and unpack them yourself.",
+      "manager": "One program for all the games we mod. It finds them through Steam, installs the loader each one needs, switches mods on and off, and tells you about updates.",
+      "get": "Download {name} {version}",
+      "signed": "signed",
+      "signedBy": "signed by {publisher}",
+      "unsigned": "not signed",
+      "guide": "How to install it",
+      "games": "For one game, without the Manager",
+      "gamesNote": "Each ZIP goes into the folder of its game.",
+      "zip": {
+        "one": "Loader {version} and {count} mod in one ZIP.",
+        "other": "Loader {version} and {count} mods in one ZIP."
+      },
+      "steps": "The steps",
+      "loader": "Loader {version} with its SDK. The mods have their own downloads.",
+      "none": "Its mods run on {loader}. Our mod is still in the works, so there is nothing to download yet.",
+      "all": "Every version",
+      "allNote": "With what changed, what we checked, and the SHA-256 of each file.",
+      "current": "Current"
     }
   },
   "docs": {
@@ -1067,7 +1240,8 @@
       "releasesLink": "Releases",
       "checksum": "A checksum tells you the bytes match; it doesn't prove who published them. The Modstoke store adds signatures for that, so the Manager can refuse anything that wasn't published by us or a reviewed author."
     },
-    "scope": "It's all about Sons of the Forest for now. Notes for ROUNDS and Geo-Political Simulator 5 come with their mods."
+    "scopes": "What's here is about Sons of the Forest. For Geo-Political Simulator 5 there's {guide}.",
+    "gps5Guide": "a guide of its own"
   },
   "knowledge": {
     "sdkEyebrow": "SDK DEVELOPMENT",

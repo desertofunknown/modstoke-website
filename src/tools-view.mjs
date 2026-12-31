@@ -38,7 +38,7 @@ export function renderTools({ releaseIndex, files, loaderShot }, i = translator(
     <p>${i.t(allGames ? 'tools.manager.nextAll' : 'tools.manager.next')}</p>
     <p>${i.t(allGames ? 'tools.manager.storeAll' : 'tools.manager.store')}</p>
     ${fileLine(manager, i)}
-    <div class="actions">${manager ? `<a class="button" href="${i.href(`/releases/#${manager.releaseId}`)}">${i.t('tools.manager.download')}</a>` : ''}<a class="text-link" href="${i.href('/guides/install-modstoke-manager/')}">${i.t('tools.installGuide')} ${arrow}</a></div>
+    <div class="actions">${manager ? `<a class="button" href="${i.href('/releases/')}">${i.t('tools.manager.download')}</a>` : ''}<a class="text-link" href="${i.href('/guides/install-modstoke-manager/')}">${i.t('tools.installGuide')} ${arrow}</a></div>
   </div>
   <div class="tool-media">${trailer('manager', 'Manager', files, i)}</div>
 </section>
@@ -50,7 +50,7 @@ export function renderTools({ releaseIndex, files, loaderShot }, i = translator(
     <p>${i.t('tools.loader.legacy')}</p>
     ${fileLine(loader, i)}
     ${loader?.offline ? `<p class="release-warning">${offlineNotice(loader, i)}</p>` : ''}
-    <div class="actions">${loader ? `<a class="button button-quiet" href="${i.href(`/releases/#${loader.releaseId}`)}">${i.t('tools.loader.onReleases')}</a>` : ''}<a class="text-link" href="https://www.nexusmods.com/sonsoftheforest/mods/438">${i.t('tools.loader.nexus')} ${arrow}</a></div>
+    <div class="actions">${loader ? `<a class="button button-quiet" href="${i.href('/releases/#games')}">${i.t('tools.loader.onReleases')}</a>` : ''}<a class="text-link" href="https://www.nexusmods.com/sonsoftheforest/mods/438">${i.t('tools.loader.nexus')} ${arrow}</a></div>
   </div>
   <div class="tool-media">${trailer('loader', 'Loader', files, i)}${loaderShot ? `<figure class="shot wide">${shot}<figcaption>${i.t('tools.loader.shotCaption')}</figcaption></figure>` : ''}</div>
 </section>

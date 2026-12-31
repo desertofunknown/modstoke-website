@@ -3,7 +3,7 @@ import { gamePath, sceneImage } from './game-art.mjs';
 import { LANGUAGES, translator } from './i18n.mjs';
 
 export const origin = 'https://modstoke.com';
-const PAGES = { '/': 'front', '/mods/': 'store', '/tools/': 'tools', '/docs/': 'docs', '/releases/': 'releases', '/hosting/': 'hosting', '/support/': 'support', '/servers/': 'servers', '/404/': 'notFound', '/gps5/assembly/': 'assembly' };
+const PAGES = { '/': 'front', '/mods/': 'store', '/tools/': 'tools', '/docs/': 'docs', '/releases/': 'releases', '/hosting/': 'hosting', '/support/': 'support', '/servers/': 'servers', '/404/': 'notFound', '/gps5/assembly/': 'assembly', '/gps5/world/': 'world' };
 const LOCALES = { en: 'en_US', de: 'de_DE', fr: 'fr_FR', es: 'es_ES', it: 'it_IT', pt: 'pt_BR', pl: 'pl_PL', cs: 'cs_CZ', ru: 'ru_RU', tr: 'tr_TR', sv: 'sv_SE', fi: 'fi_FI', ja: 'ja_JP', ko: 'ko_KR', 'zh-Hans': 'zh_CN', 'zh-Hant': 'zh_TW' };
 
 // Pages kept out of search results and the sitemap: the account pages, the page of one term, and terms that newer ones replace.

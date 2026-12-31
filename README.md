@@ -36,7 +36,9 @@ The build writes `dist/`. Serve that directory through a web server rather than 
 - `src/game-art.mjs`: each game's emblem and scene picture; `scripts/art/`: how the drawn scenes and the share picture are made
 - `src/style.css`: site styles; `src/fonts/`: Roboto subsets (Apache 2.0, licence alongside)
 - `src/app.js`: the mod list filter
-- `src/guides-view.mjs`, `src/guides.css`: install and troubleshooting guides
+- `src/guides-view.mjs`, `src/guides.css`: the guides, sorted by game
+- `src/release-view.mjs`: the downloads page: the Manager, each game's files, and every version with its checks
+- `src/world-view.mjs`, `src/world.js`, `src/world.css`: `/gps5/world/`, a map of what Real Places adds to Geo-Political Simulator 5. `scripts/art/world.py` makes its data and picture in `src/assets/world/` from the released mod and Natural Earth
 - `src/servers-view.mjs`, `src/servers.js`: the community server directory, read from `/api/community/v1`
 - `src/app-policies-view.mjs`: the `/apps/` privacy and terms pages
 - `src/bans-view.mjs`, `src/bans.js`, `src/bans.css`: network bans for players. `/bans/` explains them; `/bans/mine/` and `/bans/appeal/#b_…` show a player their own from `/api/bans/v1` after Steam sign-in
@@ -46,7 +48,7 @@ The build writes `dist/`. Serve that directory through a web server rather than 
 - `src/legal/`: the terms, the privacy policy and the bans privacy notice. Terms that a newer version replaces stay in `terms-<their date>.md`
 - `src/legal/<code>/`: translations of the terms, the privacy policy and the bans privacy notice, shown under a note that the English applies
 - `data/store/catalog.json`: the mods of every game, in the store catalog format shared with the Manager
-- `data/site.json`: brand, and the games in the order they're shown
+- `data/site.json`: brand, the games in the order they're shown, and `assembly`: `false` leaves the Assembly's pages, scripts and links out of the build
 - `data/releases.json`: reviewed product download selection
 - `data/bundles.json`: games whose loader and mods come in one ZIP, with the version of each mod in it
 - `deploy/caddy/modstoke.caddy`: the site's Caddy block
@@ -77,7 +79,7 @@ Screenshot binaries are excluded from the public source bundle. The site builds 
 For an authorized visual preview, optional captures can be supplied at:
 
 - `src/assets/manager-overview.webp`, with an `-800` size
-- `src/assets/games/`, the scene of each game that has no capture of its own
+- `src/assets/games/`, the scene of each game that has no capture of its own, and a frame of its trailer
 - `src/assets/admin-world-preview.webp`, with `-1200` and `-800` sizes (or `.png`)
 
 Review the complete image for account names, player identifiers, credentials and private desktop content before adding it. The existing captions distinguish a development capture from a released product; do not remove those qualifications without checking the facts. Merely adding an image locally does not authorize publishing it.

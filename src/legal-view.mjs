@@ -85,7 +85,7 @@ function legalPage(path, file, i, { dated = '', version = '' } = {}) {
   return [path, title, description, body];
 }
 
-export function renderLegal(i = translator('en')) {
+export function renderLegal(i = translator('en'), assembly = false) {
   const date = longDate(terms.from, i);
   const earlier = `/terms/${terms.earlier}/`;
   return [
@@ -93,6 +93,6 @@ export function renderLegal(i = translator('en')) {
     legalPage(earlier, `terms-${terms.earlier}.md`, i, { dated: terms.earlier, version: i.t('legal.replaced', { date, terms: `<a href="${i.href('/terms/')}">${i.t('legal.newLink')}</a>` }) }),
     legalPage('/privacy/', 'privacy.md', i),
     legalPage('/privacy/bans/', 'privacy-bans.md', i),
-    legalPage('/privacy/assembly/', 'privacy-assembly.md', i),
+    ...(assembly ? [legalPage('/privacy/assembly/', 'privacy-assembly.md', i)] : []),
   ];
 }

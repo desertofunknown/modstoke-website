@@ -25,9 +25,10 @@ const media = await availableMedia(root, catalog);
 import { renderPages } from '../src/templates.mjs';
 import { languageScript } from '../src/layout.mjs';
 import { sceneFiles } from '../src/game-art.mjs';
+import { worldFiles } from '../src/world-view.mjs';
 const assetBytes = {};
 const assets = {};
-for(const name of ['style.css','app.js','servers.css','servers.js','guides.css','support.js','bans.css','bans.js','assembly.css','assembly.js']) {
+for(const name of ['style.css','app.js','servers.css','servers.js','guides.css','support.js','bans.css','bans.js',...(data.assembly?['assembly.css','assembly.js']:[]),'world.css','world.js']) {
  assetBytes[name]=await readFile(resolve(root,'src',name));
  // The pages and the script draw a term's seal with the same code.
  if(name==='assembly.js') assetBytes[name]=Buffer.concat([Buffer.from((await readFile(resolve(root,'src/seal.mjs'),'utf8')).replace('export function','function')),assetBytes[name]]);
@@ -37,7 +38,7 @@ for(const name of ['style.css','app.js','servers.css','servers.js','guides.css',
 assetBytes['lang.js']=Buffer.from(languageScript());
 assets['lang.js']=assetName('lang.js',assetBytes['lang.js']);
 const screenshots = {};
-for(const file of ['manager-overview.webp','manager-overview-800.webp','manager-trailer.jpg','manager-trailer.webp','manager-trailer-800.webp','loader-trailer.jpg','loader-trailer.webp','loader-trailer-800.webp','modstoke-social.jpg','modstoke-logo.png',...sceneFiles,...mediaVariants('/assets/tools/loader-mods-menu-1600.webp').map(path=>path.slice('/assets/'.length))]) {
+for(const file of [...worldFiles,...['1600.webp','1600.jpg','800.webp'].map(end=>`games/gps5-trailer-${end}`),'manager-overview.webp','manager-overview-800.webp','manager-trailer.jpg','manager-trailer.webp','manager-trailer-800.webp','loader-trailer.jpg','loader-trailer.webp','loader-trailer-800.webp','modstoke-social.jpg','modstoke-logo.png',...sceneFiles,...mediaVariants('/assets/tools/loader-mods-menu-1600.webp').map(path=>path.slice('/assets/'.length))]) {
  try { screenshots[file]=await readFile(resolve(root,'src/assets',file)); }
  catch(error) { if(error.code!=='ENOENT') throw error; }
 }
@@ -61,7 +62,7 @@ const staging = await mkdtemp(resolve(root, '.build-stage-'));
 for (const [path,html] of pages) {
  const out=resolve(staging,path.slice(1)); await mkdir(out,{recursive:true}); await writeFile(resolve(out,'index.html'),html);
 }
-for(const name of ['style.css','app.js','servers.css','servers.js','guides.css','support.js','bans.css','bans.js','assembly.css','assembly.js','lang.js']) await writeFile(resolve(staging,assets[name]),assetBytes[name]);
+for(const name of Object.keys(assets)) await writeFile(resolve(staging,assets[name]),assetBytes[name]);
 await writeFile(resolve(staging,'asset-manifest.json'),JSON.stringify(assets,null,2)+'\n');
 await writeFile(resolve(staging,'release-index.json'),JSON.stringify(releaseIndex,null,2)+'\n');
 for(const [game,list] of Object.entries({...managerCatalogs(catalog,media),...managerCatalogs(editionCatalog(reviewed,bundles),media)})) { await mkdir(resolve(staging,'store',game),{recursive:true}); await writeFile(resolve(staging,'store',game,'catalog.json'),JSON.stringify(list,null,2)+'\n'); }

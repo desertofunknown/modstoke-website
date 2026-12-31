@@ -32,8 +32,8 @@
       "description": "Modstoke Manager、Loader 与模组如何配合、游戏兼容性，以及开发 Sons of the Forest 模组前要知道的事。"
     },
     "releases": {
-      "title": "下载 Modstoke Manager 与 Loader | 发布",
-      "description": "下载 Windows 版 Modstoke Manager 和 Modstoke Loader。每个发布版本都列出版本号、更新内容、大小、签名状态和 SHA-256。"
+      "title": "下载：Modstoke Manager、加载器和模组",
+      "description": "下载 Windows 版 Modstoke Manager，或单个游戏的加载器和模组。每个版本都列有改动内容、签名和 SHA-256。"
     },
     "hosting": {
       "title": "Sons of the Forest 服务器托管 | Modstoke",
@@ -53,7 +53,11 @@
     },
     "pageTitle": "{page} | Modstoke",
     "familyImageAlt": "Modstoke：Sons of the Forest、ROUNDS 和 Geo-Political Simulator 5 的免费模组",
-    "family": "Sons of the Forest、ROUNDS 和 Geo-Political Simulator 5 的免费模组和模组工具，OpenACAI 出品。"
+    "family": "Sons of the Forest、ROUNDS 和 Geo-Political Simulator 5 的免费模组和模组工具，OpenACAI 出品。",
+    "world": {
+      "title": "Geo-Political Simulator 5 新增城市、基地和高速公路世界地图 | Modstoke",
+      "description": "Real Places 为 Geo-Political Simulator 5 添加的所有城市、军事基地、机场和高速公路，都在一张可缩放的地图上，可按国家查看。"
+    }
   },
   "nav": {
     "games": "游戏",
@@ -274,7 +278,13 @@
         "13": "ZIP 里的 README 列出了目前还不能正常使用的内容。",
         "14": "如果以后可能想移除 Real Places，请保留一个装它之前的存档。用它保存的存档不装它也能打开，但里面的基地名称会变得很奇怪。它让每天多花 10～15% 的时间，即便如此，整套模组仍然不比上一版慢。"
       },
-      "wrong": "版本号在标题画面的左下角。在 2026 版和 2027 版里，加载器不会加载任何模组。如果解压到了那里，请删除 {dll} 和 {folder} 文件夹。"
+      "wrong": "版本号在标题画面的左下角。在 2026 版和 2027 版里，加载器不会加载任何模组。如果解压到了那里，请删除 {dll} 和 {folder} 文件夹。",
+      "trailer": {
+        "title": "两分钟看懂",
+        "body": "Manager 怎么安装设置，游戏怎么启动，以及首批 8 个模组。也可以直接跳到某一段：",
+        "manager": "Manager",
+        "start": "启动游戏"
+      }
     },
     "bundle": {
       "download": "下载加载器和模组",
@@ -293,7 +303,91 @@
       "smaller": "这是模组较少的首个版本。暂未包含：{mods}。上方的加载时间是在 Geo-Political Simulator 5 中测得的，这里还没有人测过。安装和移除的方法相同。",
       "parts": "{total} 个部分中的 {count} 个",
       "only": "仅适用于 {game} {version} 版。",
-      "downloadFor": "下载 {game} 版"
+      "downloadFor": "下载 {game} 版",
+      "notes": {
+        "start": "开始之前",
+        "saves": "你的存档",
+        "settings": "更新与设置"
+      }
+    },
+    "news": {
+      "title": "最新动态",
+      "latest": "最新",
+      "more": {
+        "other": "另有 {count} 项改动"
+      },
+      "first": "首个公开版本，包含 {mods}。"
+    }
+  },
+  "world": {
+    "title": "填满的世界",
+    "lede": "整个地球，Geo-Political Simulator 5 只有 3,174 座城市。这张地图上的每个光点，都是游戏里原本缺少的城市。Real Places 把它们连同周边的基地、机场和高速公路一起加进游戏。",
+    "alt": "一张夜间世界地图。小光点是 Real Places 添加的城市，在欧洲、西非、印度和中国十分密集，高速公路是细细的蓝线。",
+    "keys": "方向键移动地图，加号和减号缩放，0 显示整个世界。下方的列表用文字给出同样的内容。",
+    "zoom": {
+      "in": "放大",
+      "out": "缩小",
+      "all": "显示整个世界"
+    },
+    "layers": {
+      "title": "地图显示内容",
+      "cities": "城市",
+      "bases": "军事基地",
+      "airports": "机场",
+      "roads": "高速公路"
+    },
+    "find": "前往国家",
+    "all": "整个世界",
+    "noscript": "地图需要 JavaScript。下面的国家列表不需要它也能用。",
+    "mod": {
+      "title": "全在一个模组里",
+      "body": "Real Places 和我们为这款游戏做的其他模组一起提供，已有的存档也能用。新城市里会像老城市一样发生骚乱、起义和战斗。",
+      "fewer": "在游戏里，你会得到其中 2,878 座城市，以及 1,776 个基地和机场。剩下的那些，要么游戏自带地图的对应位置没有陆地，要么已经有了这个基地。",
+      "link": "了解 Real Places"
+    },
+    "sources": {
+      "title": "地点数据来源",
+      "cities": "城市和地区数据来自 {geonames}（{licence}），并为游戏做过改动：经过挑选，部分名称和数字有所更正。",
+      "rest": "军事基地数据来自 {wikidata}，机场来自 {ourairports}，高速公路和陆地来自 {naturalearth}。",
+      "borders": "这张地图不画国界。每个地点列在它在游戏中所属的国家之下。"
+    },
+    "list": {
+      "title": {
+        "other": "全部 {count} 个国家列表"
+      },
+      "country": "国家",
+      "regions": "地区",
+      "real": "真实的",
+      "game": "游戏自带"
+    },
+    "teaser": {
+      "title": "看看游戏原本缺了什么",
+      "body": "2,878 座城市、1,776 个基地和机场，以及大约 95 个国家的高速公路，都在一张地图上。找到你的国家，看看那里多了什么。",
+      "link": "打开地图"
+    },
+    "app": {
+      "cities": "新城市",
+      "allCities": "本图城市",
+      "sites": "基地和机场",
+      "countries": "有新增内容的国家",
+      "bases": "新军事基地",
+      "airports": "新机场",
+      "regions": "真实地区",
+      "most": "新城市最多",
+      "largest": "最大的新城市",
+      "real": "这里的高速公路是真实的。",
+      "game": "这里的高速公路仍是游戏自带的。",
+      "abroad": "该国的海外基地",
+      "foreign": "外国在此的基地",
+      "owner": "所属：{country}",
+      "people": "{count} 人",
+      "back": "返回整个世界",
+      "kinds": {
+        "air": "空军基地",
+        "land": "陆军基地",
+        "naval": "海军基地",
+        "airport": "机场"
+      }
     }
   },
   "store": {
@@ -591,24 +685,10 @@
       "releases": "发布"
     },
     "index": {
-      "title": "Sons Of The Forest 模组指南",
-      "description": "在 Windows 上安装 Modstoke Manager，备份你的存档，并解决 Sons Of The Forest 的模组问题。",
-      "statusTitle": "先看现在有什么",
-      "statusManager": "{manager}已提供 Windows 版。",
-      "statusManagerPreview": "{manager}已提供 Windows 预览版。",
-      "statusNoManager": "请到发布页查看 Manager 当前是否可用。",
-      "statusLoader": "带 SDK 的 Loader {version} 也在发布页上，Manager 可以替你安装。Client 等模组有各自的下载，Modstoke 目前还没有托管的 Sons Of The Forest 模组目录。",
-      "statusNoLoader": "完整的 Modstoke Loader、SDK 和 Client 整合包尚未发布，因此无法自动安装该整合包。Modstoke 目前也还没有托管的模组目录。",
-      "reviewReleases": "查看当前发布",
-      "cardsLabel": "可用的指南",
-      "installEyebrow": "WINDOWS 安装",
       "installTitle": "安装 Modstoke Manager",
       "installText": "备份存档，找到官方安装程序，检查它的校验和，并选择你的游戏安装位置。",
-      "installLink": "阅读安装指南",
-      "troubleEyebrow": "故障排除",
       "troubleTitle": "排查游戏模组问题",
       "troubleText": "区分 Manager 安装问题与 Loader、模组问题，核对要求，并准备一份有用的问题报告。",
-      "troubleLink": "阅读故障排除指南",
       "footer": "项目信息和作者准备工作，请见{docs}。",
       "docs": "文档"
     },
@@ -738,6 +818,96 @@
         "last": "上一次正常运行的配置、最近的改动，以及你已经试过的步骤。",
         "outro": "如需 Manager 安装方面的帮助，请回到{guide}。在问题解决之前，请保留原始备份。",
         "guideLink": "Windows 安装指南"
+      }
+    },
+    "list": {
+      "title": "指南",
+      "description": "如何安装我们的模组、保护好存档，以及出问题后如何恢复。"
+    },
+    "gps5": {
+      "title": "如何给 Geo-Political Simulator 5 装模组",
+      "crumb": "Geo-Political Simulator 5 模组",
+      "description": "安装我们的模组、保护存档、挑选想要的内容、使用控制台，以及恢复原版游戏。",
+      "install": {
+        "short": "安装模组",
+        "title": "1. 安装模组",
+        "zip": "ZIP",
+        "managerTitle": "用 Manager 安装",
+        "manager": {
+          "1": "安装并打开 {manager}。它会通过 Steam 找到游戏。",
+          "2": "在里面进入 Geo-Political Simulator 5 的商店，安装加载器和你想要的模组。",
+          "3": "从 Manager 或 Steam 启动游戏。"
+        },
+        "handTitle": "手动安装",
+        "hand": {
+          "1": "关闭游戏。",
+          "2": "在 Steam 中右键点击游戏，选择“管理”，再选“浏览本地文件”。打开的就是游戏文件夹。",
+          "3": "下载 {zip}，把里面的所有内容解压到游戏文件夹。{dll} 必须和 {exe} 放在一起。",
+          "4": "从 Steam 启动游戏。你应该能看到 Modstoke 启动画面。"
+        },
+        "version": "以上内容适用于 Geo-Political Simulator 5 的 {version} 版。在 2026 版和 2027 版中，加载器暂时不会加载任何模组。"
+      },
+      "saves": {
+        "short": "你的存档",
+        "title": "2. 备份存档",
+        "where": "你的存档在 {path}。用模组游玩之前，请把这个文件夹复制到别处。存档在有没有模组时都能用，但这些模组还是早期版本。",
+        "record": "Country AI 会在每个存档旁边放一个以 {record} 结尾的文件。移动存档时请把它一起带走，否则各国会忘记发生过的事。",
+        "places": "Real Places 会把新城市和基地写进存档。如果以后可能移除这个模组，请保留一个装它之前的存档。"
+      },
+      "choose": {
+        "short": "模组与设置",
+        "title": "3. 选择模组和设置",
+        "mods": "在 Manager 里，每个模组都有开关。不用 Manager 的话，把不想要的模组的文件夹从 {folder} 里删掉。{config} 和 {loader} 不是模组，别动它们。",
+        "settings": "设置保存在 {config} 里的几个小文件中，这个文件夹在首次启动后出现。关闭游戏，用记事本打开文件，改好那一行后保存。",
+        "want": "如果你想要",
+        "file": "打开",
+        "line": "写入",
+        "interface": "游戏自带的界面",
+        "vulkan": "用 OpenGL 代替 Vulkan",
+        "countries": "各国照原来的方式治理"
+      },
+      "console": {
+        "short": "控制台",
+        "title": "4. 使用控制台",
+        "open": "按 1 左边的键，控制台会在游戏画面上方打开，从标题画面起就能用。",
+        "type": "输入",
+        "get": "你会看到",
+        "help": "所有命令",
+        "measures": "法国政府最近采取了哪些措施，原因是什么",
+        "opinions": "希腊还记得土耳其的哪些事",
+        "answers": "哪些国家正在回应哪些国家",
+        "regions": "挪威的各个地区",
+        "codes": "国家用两个字母表示，换成你想看的国家即可。",
+        "careful": "控制台还能改动国家。这类命令无法撤销，所以请先存档。"
+      },
+      "update": {
+        "short": "更新或移除",
+        "title": "5. 更新或移除模组",
+        "manager": "有更新时 Manager 会提示，点一下就能获取。",
+        "hand": "手动更新时，关闭游戏，删除 {folder} 里我们各个模组的文件夹，但保留 {config} 和 {loader}。然后把新的 ZIP 解压覆盖到其余文件上。你的设置会保留。",
+        "remove": "想恢复原版游戏，删除 {dll} 和 {folder} 文件夹即可。游戏自带的文件从未被改动，存档照常能用。"
+      },
+      "help": {
+        "short": "出问题时",
+        "title": "6. 出问题时",
+        "start": {
+          "title": "没有出现启动画面",
+          "text": "检查 {dll} 是否和 {exe} 放在一起。然后看标题画面左下角：那里的版本号必须是 {version}。"
+        },
+        "picture": {
+          "title": "画面不对，或游戏无法启动",
+          "text": "可能是 Vulkan 的问题，它目前只在一块 NVIDIA 显卡上玩过。在 {file} 里写上 {line}，然后再试一次。"
+        },
+        "crash": {
+          "title": "游戏崩溃了",
+          "text": "{crashes} 里有崩溃报告，{log} 里记录了加载了什么、什么失败了。"
+        },
+        "slow": {
+          "title": "一天要算很久",
+          "text": "有些日子仍然需要好几秒，1 月 2 日最久。这时游戏还在运算。"
+        },
+        "report": "如果还是解决不了，请到 {discord} 告诉我们你做了什么、发生了什么，并附上模组版本。",
+        "private": "日志和报告可能包含你电脑上的文件夹名称和游戏内存的一部分。只分享给你信任的人。"
       }
     }
   },
@@ -932,36 +1102,15 @@
     }
   },
   "release": {
-    "eyebrow": "发布",
-    "headingPreview": "下载，包括预览版。",
-    "headingVerified": "经过验证的下载。",
-    "lede": "安装之前，请选择当前的发布版本，或查看保留的旧版本。",
-    "previewDownloads": "预览版下载是测试构建。安装之前，请先查看签名和验证详情。",
-    "managerOnly": "Manager 已提供，但完整的 Loader、SDK 和 Client 整合包尚未发布。无法自动安装 Loader、SDK 和 Client 整合包。",
-    "historyTitle": "发布详情与回滚",
-    "historyNote": "带版本号的文件 URL 保持不变。当前选择改变后，较早的发布记录仍可能保留。",
-    "playerBundle": "玩家整合包",
-    "loaderWithClient": "放入游戏根目录的整合包，含 Loader、其内置的 SDK，以及单独构建的 Client 配套组件。",
-    "loaderOnly": "放入游戏根目录的整合包，含 Loader 及其内置的 SDK。Client 等模组有各自的下载。",
-    "managerPackage": "Modstoke Manager 的 Windows 桌面安装包。",
-    "download": "下载 {file}",
     "offline": {
       "defender": "Loader {version} 的下载暂时关闭。Microsoft Defender 把这个 ZIP 标记为恶意软件。我们认为这是误报，正在查找原因。如果你已经装了 {version}，可以继续使用。在此期间，Manager 无法安装或修复它。"
     },
-    "size": "大小",
-    "bytes": "{size} 字节",
-    "published": "发布于",
-    "details": "发布详情",
-    "current": "当前",
-    "previous": "以前",
     "noNotes": "此版本未提供发布说明。下面的文件和验证元数据不是更新日志。",
     "publishedCommit": "发布于 {date}。源码提交 {commit}。",
     "packageLine": "包：{file}（{size} 字节）。SHA-256：{hash}。",
     "testedBuilds": "已测试的 {game} 构建：{builds}。",
     "noTestedBuilds": "尚未测试任何游戏构建。游戏兼容性未知。",
     "requiresManager": "需要 Manager {version} 或更新版本。",
-    "guidedLoader": "引导式 Loader 整合包：{id}。",
-    "noGuidedLoader": "此 Manager 发布版本没有选定与之匹配的引导式 Loader 整合包。",
     "listSeparator": "、",
     "previewBuild": "预览版测试构建。",
     "packageUnsigned": "此包未签名：{reason}。",
@@ -993,6 +1142,27 @@
       "pending": "待定",
       "notApplicable": "不适用",
       "notRecorded": "未记录"
+    },
+    "page": {
+      "title": "下载",
+      "lede": "装上 Manager，剩下的交给它。也可以下载单个游戏的文件，自己解压。",
+      "manager": "一个程序管理我们支持的所有游戏。它会通过 Steam 找到游戏，安装各游戏需要的加载器，开关模组，并提示更新。",
+      "get": "下载 {name} {version}",
+      "signed": "已签名",
+      "signedBy": "由 {publisher} 签名",
+      "unsigned": "未签名",
+      "guide": "安装方法",
+      "games": "单个游戏，不用 Manager",
+      "gamesNote": "每个 ZIP 放进对应游戏的文件夹。",
+      "zip": {
+        "other": "一个 ZIP 内含加载器 {version} 和 {count} 个模组。"
+      },
+      "steps": "安装步骤",
+      "loader": "加载器 {version} 及其 SDK。模组需另行下载。",
+      "none": "这款游戏的模组在 {loader} 上运行。我们的模组还在制作中，暂时没有可下载的内容。",
+      "all": "所有版本",
+      "allNote": "包含改动内容、我们做过的检查，以及每个文件的 SHA-256。",
+      "current": "当前版本"
     }
   },
   "docs": {
@@ -1060,7 +1230,8 @@
       "releasesLink": "发布",
       "checksum": "校验和只能告诉你字节一致，不能证明是谁发布的。Modstoke 商店为此加入了签名，这样 Manager 就可以拒绝任何不是由我们或经过审核的作者发布的内容。"
     },
-    "scope": "目前这里讲的都是 Sons of the Forest。ROUNDS 和 Geo-Political Simulator 5 的说明会随它们的模组一起推出。"
+    "scopes": "这里的内容针对 Sons of the Forest。Geo-Political Simulator 5 另有{guide}。",
+    "gps5Guide": "专门的指南"
   },
   "knowledge": {
     "sdkEyebrow": "SDK 开发",
@@ -1195,6 +1366,11 @@
       "signOut": "退出登录",
       "allBans": "查看你的全部封禁",
       "about": "封禁与申诉如何运作"
+    }
+  },
+  "assembly": {
+    "names": {
+      "XJ": "海峡群岛"
     }
   },
   "legal": {
@@ -1515,6 +1691,11 @@
           "1.10": "首个公开版本。",
           "1.11": "跳过的日子更快了：在我们的测试 PC 上，普通的一天只需 0.5 秒。首个版本是 0.6 秒。",
           "1.12": "跳过的日子又快了一点，在四核处理器上最明显。"
+        },
+        "media": {
+          "times": {
+            "alt": "比较耗时的条形图：读取存档原来要 36 秒，现在 2.6 秒；保存原来要 32 秒，现在 3 秒"
+          }
         }
       },
       "country-ai": {
@@ -1527,6 +1708,11 @@
         "changelog": {
           "0.2": "首个版本。",
           "0.3.2": "其他国家会回应制裁、禁运、入境禁令和召回大使。每次有回应，你的外交部长都会写信告诉你，并说明理由。\n战争结束后，两个国家不会再永远记着断交的事。\n攻击别国的国家不再因为条约被撕毁而记恨受害国；遭到入侵后立即反击的国家，也不再被算作进攻方。"
+        },
+        "media": {
+          "countries": {
+            "alt": "世界地图上各国之间纵横交错的连线"
+          }
         }
       },
       "interface": {
@@ -1569,6 +1755,11 @@
         },
         "changelog": {
           "0.2": "首个版本。"
+        },
+        "media": {
+          "world": {
+            "alt": "一张世界地图，每座新城市有一个光点，新高速公路是细线"
+          }
         }
       },
       "world-data": {
@@ -1580,6 +1771,11 @@
         },
         "changelog": {
           "1.1": "首个公开版本。"
+        },
+        "media": {
+          "population": {
+            "alt": "新界面中按年龄划分的美国人口"
+          }
         }
       },
       "vulkan": {
@@ -1603,6 +1799,11 @@
         "changelog": {
           "0.10": "首个公开版本。",
           "0.11": "打开“globe”设置时，退出一局游戏后，标题画面上的地球仪不会再跑到下边缘。"
+        },
+        "media": {
+          "map": {
+            "alt": "地图上一座带有道路和河流的城镇，帧率为每秒 194 帧"
+          }
         }
       },
       "game-fixes": {
@@ -1616,6 +1817,11 @@
           "1.18": "首个公开版本。",
           "1.19.1": "退出一局游戏再读取另一局，不会再崩溃或卡死，时间流动时也一样。\n不会再因为游戏丢掉了错误的法案而让一天永远过不完。有这个问题的存档会在读取时修复。\n教派被取缔或拿起武器时，游戏不会再卡死。\n中途中断的存档不会再覆盖旧存档，游戏也会先检查磁盘空间是否足够。\n在俄语、日语、中文等语言里只显示日期的文本，现在显示为英文。",
           "1.24": "从共同的敌人手中夺取城市，不再会引发和原本拥有它的盟友的战争。如果你向盟友宣战或下令攻击它，战争仍然会爆发。\n在欧盟预算里，新金额会记到你改动的那一项。以前如果你把列表往下滚动过，游戏会改到另一项上，并把它交付表决。\n1 月的头几周失业率不再下降，例如德国以前会从 5.8% 降到 4.4%。这是我们自己对退休问题的修复造成的。\n2024 年 4 月以及此后每隔四年的 4 月，预算赤字不再连续两周猛增。游戏多算了一天，显示的增值税偏少。\n用英里玩时，公路和铁路不再贵出 61%。下令修建它们的窗口现在显示公里，游戏其余部分仍显示英里。\n换了新国歌后，读档时不会再把国家的旧国旗带回来。如果某个存档里已经出现这种情况，请再选一次国旗。"
+        },
+        "media": {
+          "fixes": {
+            "alt": "地图旁的一份列表：税款能收上来了，GDP 不再无故跳变，世界市场已修复，战争不再拖慢每天的运算，存档不再丢失"
+          }
         }
       },
       "text-fixes": {
@@ -1628,6 +1834,11 @@
         "changelog": {
           "1.3": "首个公开版本。",
           "1.5": "扮演公司时，约 70 处用错的词已改正。你的行动所在的标签页原来叫“Shares”（股票），年度账目里也有几行用错了名称。"
+        },
+        "media": {
+          "labels": {
+            "alt": "原本缺失的四个标签：账面价值、净损益、股价和现金"
+          }
         }
       },
       "skip-intro": {
@@ -1639,6 +1850,11 @@
         },
         "changelog": {
           "1.1": "首个公开版本。"
+        },
+        "media": {
+          "skip": {
+            "alt": "开场视频的跳过按钮"
+          }
         }
       },
       "real-names": {
@@ -1652,6 +1868,11 @@
           "1.0": "首个公开版本。",
           "1.1": "1.0 中约有 77 人是自动选出的，从未认真核对过，其中一些人不该出现在游戏里。他们已被移除，已有的存档里也一样。\n文本使用所涉及国家自己的说法：美国用 Congress 和 Secretary，加拿大用 Parliament 和 Minister，德国用 Bundestag。",
           "1.3": "新游戏中选择公司的窗口在所有语言里都显示真实名称。以前只有法语是这样。\n2,360 家原本用虚构名字的较小公司，改用同一国家、同一行业的真实公司名称。另有 261 家没有找到对应的。\n130 个到 2024 年 1 月 1 日时已经过时的公司名称现已改正。\n欧洲议会的党团使用了真实名称。\n俄语版中约 45 个名称里，带重音符号的字母原来被错写成别的字母，现已改正。"
+        },
+        "media": {
+          "names": {
+            "alt": "装上模组后游戏中的名字，如焦尔吉娅·梅洛尼、Microsoft 和习近平"
+          }
         }
       }
     },

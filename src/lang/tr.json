@@ -32,8 +32,8 @@
       "description": "Modstoke Manager, Loader ve modların nasıl bir arada çalıştığı, oyun uyumluluğu ve Sons of the Forest modu yapmadan önce bilmen gerekenler."
     },
     "releases": {
-      "title": "Modstoke Manager ve Loader'ı İndir | Sürümler",
-      "description": "Windows için Modstoke Manager'ı ve Modstoke Loader'ı indir. Her sürümde sürüm numarası, değişiklikler, boyut, imza durumu ve SHA-256 yer alır."
+      "title": "İndirmeler: Modstoke Manager, Yükleyici ve Modlar",
+      "description": "Windows için Modstoke Manager'ı ya da tek bir oyunun yükleyicisini ve modlarını indir. Her sürümde nelerin değiştiği, imzası ve SHA-256 değeri."
     },
     "hosting": {
       "title": "Sons of the Forest Sunucu Hosting'i | Modstoke",
@@ -53,7 +53,11 @@
     },
     "pageTitle": "{page} | Modstoke",
     "familyImageAlt": "Modstoke: Sons of the Forest, ROUNDS ve Geo-Political Simulator 5 için ücretsiz modlar",
-    "family": "OpenACAI'den Sons of the Forest, ROUNDS ve Geo-Political Simulator 5 için ücretsiz modlar ve modlama araçları."
+    "family": "OpenACAI'den Sons of the Forest, ROUNDS ve Geo-Political Simulator 5 için ücretsiz modlar ve modlama araçları.",
+    "world": {
+      "title": "Geo-Political Simulator 5'teki yeni şehirlerin, üslerin ve otoyolların dünya haritası | Modstoke",
+      "description": "Real Places'in Geo-Political Simulator 5'e eklediği her şehir, askerî üs, havalimanı ve otoyol, ülke ülke yakınlaştırabileceğin tek bir haritada."
+    }
   },
   "nav": {
     "games": "Oyunlar",
@@ -275,7 +279,13 @@
         "13": "ZIP'teki README dosyasında henüz düzgün çalışmayanlar yazıyor.",
         "14": "Real Places'i sonradan çıkarmak isteyebilirsen, ondan önceki bir kaydı sakla. Onunla yapılan kayıtlar onsuz da açılır, ama o zaman üslerinin adları tuhaf olur. Günleri %10 ila 15 uzatıyor, yine de tüm mod seti bir öncekinden yavaş değil."
       },
-      "wrong": "Numara, başlık ekranının sol altında yazar. 2026 ve 2027 sürümlerinde yükleyici hiçbir modu yüklemez. Oraya çıkardıysan {dll} dosyasını ve {folder} klasörünü sil."
+      "wrong": "Numara, başlık ekranının sol altında yazar. 2026 ve 2027 sürümlerinde yükleyici hiçbir modu yüklemez. Oraya çıkardıysan {dll} dosyasını ve {folder} klasörünü sil.",
+      "trailer": {
+        "title": "İki dakikada gör",
+        "body": "Manager nasıl kuruyor, oyun nasıl açılıyor ve ilk sekiz mod. Ya da doğrudan bir bölüme geç:",
+        "manager": "Manager",
+        "start": "Oyunu başlatma"
+      }
     },
     "bundle": {
       "download": "Yükleyiciyi ve modları indir",
@@ -294,7 +304,93 @@
       "smaller": "Daha az modlu bir ilk sürüm. Henüz içinde olmayanlar: {mods}. Yukarıdaki yükleme süreleri Geo-Political Simulator 5'e ait, burada kimse ölçmedi. Kurulumu ve kaldırması aynı.",
       "parts": "{total} parçadan {count} tanesi",
       "only": "Yalnızca {game}, sürüm {version} için.",
-      "downloadFor": "{game} için indir"
+      "downloadFor": "{game} için indir",
+      "notes": {
+        "start": "Başlamadan önce",
+        "saves": "Kayıtların",
+        "settings": "Güncellemeler ve ayarlar"
+      }
+    },
+    "news": {
+      "title": "Yenilikler",
+      "latest": "En son",
+      "more": {
+        "one": "ve {count} değişiklik daha",
+        "other": "ve {count} değişiklik daha"
+      },
+      "first": "Herkese açık ilk sürüm. İçindekiler: {mods}."
+    }
+  },
+  "world": {
+    "title": "Boşlukları dolan dünya",
+    "lede": "Geo-Political Simulator 5'te tüm gezegen için 3.174 şehir var. Bu haritadaki her ışık, eksik olan bir şehir. Real Places onları çevrelerindeki üsler, havalimanları ve otoyollarla birlikte oyununa ekler.",
+    "alt": "Gece görünümünde bir dünya haritası. Küçük ışıklar Real Places'in eklediği şehirleri gösteriyor; Avrupa, Batı Afrika, Hindistan ve Çin'de sık, otoyollar ince mavi çizgiler halinde.",
+    "keys": "Ok tuşları haritayı kaydırır, artı ve eksi yakınlaştırır, 0 tüm dünyayı gösterir. Aşağıdaki listede aynı bilgiler yazıyla var.",
+    "zoom": {
+      "in": "Yakınlaştır",
+      "out": "Uzaklaştır",
+      "all": "Tüm dünyayı göster"
+    },
+    "layers": {
+      "title": "Haritada gösterilenler",
+      "cities": "Şehirler",
+      "bases": "Askerî üsler",
+      "airports": "Havalimanları",
+      "roads": "Otoyollar"
+    },
+    "find": "Bir ülkeye git",
+    "all": "Tüm dünya",
+    "noscript": "Harita için JavaScript gerekir. Aşağıdaki ülke listesi onsuz da çalışır.",
+    "mod": {
+      "title": "Hepsi tek bir modda",
+      "body": "Real Places, oyun için diğer modlarımızla birlikte gelir ve elindeki kayıtlarda da çalışır. Yeni şehirlerde de eskilerde olduğu gibi isyanlar, ayaklanmalar ve savaşlar çıkabilir.",
+      "fewer": "Oyunda bu şehirlerin 2.878 tanesi, üs ve havalimanlarının da 1.776 tanesi yer alır. Oyunun kendi haritasında kalanların geleceği yerde kara yok ya da o üs zaten var.",
+      "link": "Real Places hakkında"
+    },
+    "sources": {
+      "title": "Yerler nereden geliyor",
+      "cities": "Şehir ve bölgelerin kaynağı: {geonames} ({licence}). Oyun için değiştirildi: bir seçki yapıldı, bazı adlar ve rakamlar düzeltildi.",
+      "rest": "Askerî üslerin kaynağı {wikidata}, havalimanlarınınki {ourairports}, otoyolların ve karaların kaynağı ise {naturalearth}.",
+      "borders": "Bu haritada sınır yok. Her yer, oyunda ait olduğu ülkenin altında listelenir."
+    },
+    "list": {
+      "title": {
+        "one": "Liste halinde {count} ülke",
+        "other": "Liste halinde {count} ülkenin tümü"
+      },
+      "country": "Ülke",
+      "regions": "Bölgeler",
+      "real": "Gerçek",
+      "game": "Oyununki"
+    },
+    "teaser": {
+      "title": "Oyunda neyin eksik olduğunu gör",
+      "body": "2.878 şehir, 1.776 üs ve havalimanı ve yaklaşık 95 ülkenin otoyolları tek haritada. Ülkeni bul, orada neler yeni bak.",
+      "link": "Haritayı aç"
+    },
+    "app": {
+      "cities": "Yeni şehirler",
+      "allCities": "Haritadaki şehirler",
+      "sites": "Üsler ve havalimanları",
+      "countries": "Yenilik gelen ülkeler",
+      "bases": "Yeni askerî üsler",
+      "airports": "Yeni havalimanları",
+      "regions": "Gerçek bölgeler",
+      "most": "En çok yeni şehir",
+      "largest": "En büyük yeni şehirler",
+      "real": "Otoyolları gerçek otoyollar.",
+      "game": "Otoyolları hâlâ oyununkiler.",
+      "abroad": "Başka ülkelerdeki üsleri",
+      "foreign": "Buradaki yabancı üsler",
+      "owner": "Sahibi: {country}",
+      "people": "{count} kişi",
+      "back": "Tüm dünyaya dön",
+      "kinds": {
+        "air": "Hava üssü",
+        "land": "Kara üssü",
+        "naval": "Deniz üssü",
+        "airport": "Havalimanı"
+      }
     }
   },
   "store": {
@@ -593,24 +689,10 @@
       "releases": "Sürümler"
     },
     "index": {
-      "title": "Sons Of The Forest mod rehberleri",
-      "description": "Windows'ta Modstoke Manager'ı kur, kayıtlarını yedekle ve Sons Of The Forest mod sorunlarını çöz.",
-      "statusTitle": "Elde olandan başla",
-      "statusManager": "{manager} Windows için mevcut.",
-      "statusManagerPreview": "{manager} Windows için önizleme olarak mevcut.",
-      "statusNoManager": "Manager'ın güncel durumu için Sürümler sayfasına bak.",
-      "statusLoader": "SDK'lı Loader {version} da Sürümler sayfasında ve Manager onu senin için kurabilir. Client gibi modların kendi indirmeleri var; Modstoke'un Sons Of The Forest için henüz barındırılan bir mod kataloğu yok.",
-      "statusNoLoader": "Modstoke Loader, SDK ve client paketinin tamamı yayımlanmadı. Bu paketin otomatik kurulumu kullanılamıyor ve Modstoke'un henüz barındırılan bir mod kataloğu yok.",
-      "reviewReleases": "Güncel sürümlere bak",
-      "cardsLabel": "Mevcut rehberler",
-      "installEyebrow": "WINDOWS KURULUMU",
       "installTitle": "Modstoke Manager'ı kur",
       "installText": "Kayıtlarını yedekle, resmi yükleyiciyi bul, sağlama toplamını kontrol et ve oyun kurulumunu seç.",
-      "installLink": "Kurulum rehberini oku",
-      "troubleEyebrow": "SORUN GİDERME",
       "troubleTitle": "Oyun modlarındaki sorunları gider",
       "troubleText": "Manager kurulumunu Loader ve mod sorunlarından ayır, gereksinimleri kontrol et ve işe yarar bir sorun raporu hazırla.",
-      "troubleLink": "Sorun giderme rehberini oku",
       "footer": "Proje bilgisi ve yazarlar için hazırlık adına {docs} sayfasına bak.",
       "docs": "dokümanlar"
     },
@@ -740,6 +822,96 @@
         "last": "Son çalışan kurulum, yakın zamandaki değişiklikler ve zaten denediğin adımlar.",
         "outro": "Manager kurulum yardımı için {guide} dön. Sorun çözülene kadar asıl yedeği sakla.",
         "guideLink": "Windows kurulum rehberine"
+      }
+    },
+    "list": {
+      "title": "Rehberler",
+      "description": "Modlarımız nasıl kurulur, kayıtların nasıl korunur ve bir şey bozulunca nasıl devam edilir."
+    },
+    "gps5": {
+      "title": "Geo-Political Simulator 5 nasıl modlanır",
+      "crumb": "Geo-Political Simulator 5 modları",
+      "description": "Modlarımızı kur, kayıtlarını koru, modlardan istediklerini seç, konsolu kullan ve oyunun sade haline dön.",
+      "install": {
+        "short": "Modları kur",
+        "title": "1. Modları kur",
+        "zip": "ZIP",
+        "managerTitle": "Manager ile",
+        "manager": {
+          "1": "{manager} uygulamasını kur ve aç. Oyunu Steam üzerinden bulur.",
+          "2": "İçinde Geo-Political Simulator 5 mağazasına gir. Yükleyiciyi ve istediğin modları kur.",
+          "3": "Oyunu Manager'dan ya da Steam'den başlat."
+        },
+        "handTitle": "Elle",
+        "hand": {
+          "1": "Oyunu kapat.",
+          "2": "Steam'de oyuna sağ tıkla, sonra Yönet ve Yerel dosyalara göz at. Açılan yer oyun klasörü.",
+          "3": "{zip} dosyasını indir ve içindeki her şeyi oyun klasörüne çıkar. {dll}, {exe} dosyasının yanında durmalı.",
+          "4": "Oyunu Steam'den başlat. Modstoke başlangıç ekranını görmelisin."
+        },
+        "version": "Bunların hepsi Geo-Political Simulator 5'in {version} sürümü için. 2026 ve 2027 sürümlerinde yükleyici henüz hiçbir modu yüklemiyor."
+      },
+      "saves": {
+        "short": "Kayıtların",
+        "title": "2. Kayıtlarının bir kopyasını sakla",
+        "where": "Kayıtların şurada: {path}. Modlarla oynamadan önce bu klasörü başka bir yere kopyala. Kayıtlar modlarla da modsuz da çalışır, ama bunlar henüz erken sürümler.",
+        "record": "Country AI her kaydın yanında {record} ile biten bir dosya tutar. Bir kaydı taşırsan o dosyayı da götür, yoksa ülkeler olanları unutur.",
+        "places": "Real Places kayda yeni şehirler ve üsler ekler. Bu modu ileride çıkarma ihtimalin varsa, ondan önceki bir kaydı sakla."
+      },
+      "choose": {
+        "short": "Modlar ve ayarlar",
+        "title": "3. Modlarını ve ayarlarını seç",
+        "mods": "Manager'da her modun bir aç-kapa düğmesi var. Manager yoksa, istemediğin modun klasörünü {folder} içinden sil. {config} ve {loader} klasörlerine dokunma, onlar mod değil.",
+        "settings": "Ayarlar, {config} içindeki küçük dosyalarda durur; bu klasör ilk açılıştan sonra oluşur. Oyunu kapat, dosyayı Not Defteri ile aç, satırı değiştir ve kaydet.",
+        "want": "İstediğin",
+        "file": "Aç",
+        "line": "Ve yaz",
+        "interface": "Oyunun kendi arayüzü",
+        "vulkan": "Vulkan yerine OpenGL",
+        "countries": "Ülkeler eskisi gibi yönetsin"
+      },
+      "console": {
+        "short": "Konsol",
+        "title": "4. Konsolu kullan",
+        "open": "1'in solundaki tuş, başlık ekranından itibaren konsolu oyunun üstünde açar.",
+        "type": "Yazdığın",
+        "get": "Gördüğün",
+        "help": "Tüm komutlar",
+        "measures": "Fransa hükümetinin son zamanlarda yaptıkları ve nedenleri",
+        "opinions": "Yunanistan'ın Türkiye hakkında hatırladıkları",
+        "answers": "Hangi ülkeler hangilerine karşılık veriyor",
+        "regions": "Norveç'in bölgeleri",
+        "codes": "Ülkeler iki harfle yazılır, istediklerinle değiştir.",
+        "careful": "Konsol ülkeleri değiştirebilir de. Bu komutlar geri alınamaz, o yüzden önce kaydet."
+      },
+      "update": {
+        "short": "Güncelle veya kaldır",
+        "title": "5. Modları güncelle veya kaldır",
+        "manager": "Manager güncelleme olunca haber verir ve tek tıkla indirir.",
+        "hand": "Elle güncellemek için oyunu kapat ve {folder} içinde modlarımızın klasörlerini sil, ama {config} ve {loader} kalsın. Sonra yeni ZIP'i kalanların üstüne aç. Ayarların kalır.",
+        "remove": "Oyunun sade haline dönmek için {dll} dosyasını ve {folder} klasörünü sil. Oyunun kendi dosyaları hiç değiştirilmedi, kayıtların da çalışmaya devam eder."
+      },
+      "help": {
+        "short": "Bir şey bozulunca",
+        "title": "6. Bir şey bozulunca",
+        "start": {
+          "title": "Başlangıç ekranı çıkmıyor",
+          "text": "{dll} dosyasının {exe} dosyasının yanında olduğunu kontrol et. Sonra başlık ekranının sol altına bak: oradaki sürüm {version} olmalı."
+        },
+        "picture": {
+          "title": "Görüntü bozuk ya da oyun açılmıyor",
+          "text": "Sebebi Vulkan olabilir; şimdiye kadar yalnızca tek bir NVIDIA kartında oynandı. {file} dosyasına {line} yaz ve tekrar dene."
+        },
+        "crash": {
+          "title": "Oyun çöktü",
+          "text": "{crashes} klasöründe bir rapor var; neyin yüklendiği ve neyin başarısız olduğu da {log} dosyasında yazıyor."
+        },
+        "slow": {
+          "title": "Bir gün uzun sürüyor",
+          "text": "Bazı günler hâlâ birkaç saniye sürüyor, en uzunu 2 Ocak. Oyun o sırada çalışmaya devam ediyor."
+        },
+        "report": "Bunlar işe yaramadıysa ne yaptığını ve ne olduğunu mod sürümüyle birlikte {discord} üzerinden bize yaz.",
+        "private": "Günlük ve raporlar bilgisayarındaki klasör adlarını ve oyun belleğinin parçalarını içerebilir. Onları yalnızca güvendiğin kişilerle paylaş."
       }
     }
   },
@@ -935,36 +1107,15 @@
     }
   },
   "release": {
-    "eyebrow": "SÜRÜMLER",
-    "headingPreview": "Önizleme derlemeleri dahil indirmeler.",
-    "headingVerified": "Doğrulanmış indirmeler.",
-    "lede": "Kurmadan önce güncel bir sürümü seç ya da saklanan bir sürümü incele.",
-    "previewDownloads": "Önizleme indirmeleri test derlemeleridir. Kurmadan önce imza ve doğrulama ayrıntılarını kontrol et.",
-    "managerOnly": "Manager mevcut ama Loader, SDK ve client paketinin tamamı henüz yayımlanmadı. Loader, SDK ve client paketinin otomatik kurulumu kullanılamıyor.",
-    "historyTitle": "Sürüm ayrıntıları ve geri alma",
-    "historyNote": "Sürümlü dosya URL'leri sabit kalır. Güncel seçim değiştiğinde önceki bir sürüm kaydı erişilebilir kalabilir.",
-    "playerBundle": "Oyuncu paketi",
-    "loaderWithClient": "Loader, birlikte gelen SDK'sı ve ayrıca derlenmiş bir client eşlikçisi içeren oyun kök dizini paketi.",
-    "loaderOnly": "Loader ve birlikte gelen SDK'sı içeren oyun kök dizini paketi. Client gibi modların kendi indirmeleri var.",
-    "managerPackage": "Modstoke Manager için Windows masaüstü paketi.",
-    "download": "{file} indir",
     "offline": {
       "defender": "Loader {version} indirmesi şimdilik kapalı. Microsoft Defender ZIP dosyasını kötü amaçlı yazılım olarak işaretliyor. Bunun yanlış alarm olduğunu düşünüyoruz ve nedenini araştırıyoruz. {version} sende zaten varsa kullanmaya devam edebilirsin. Bu sırada Manager bu sürümü kuramaz ve onaramaz."
     },
-    "size": "Boyut",
-    "bytes": "{size} bayt",
-    "published": "Yayım tarihi",
-    "details": "Sürüm ayrıntıları",
-    "current": "GÜNCEL",
-    "previous": "ÖNCEKİ",
     "noNotes": "Bu sürüm için sürüm notu verilmemiş. Aşağıdaki dosya ve doğrulama üst verileri bir değişiklik listesi değildir.",
     "publishedCommit": "Yayım tarihi {date}. Kaynak commit'i {commit}.",
     "packageLine": "Paket: {file} ({size} bayt). SHA-256: {hash}.",
     "testedBuilds": "Test edilen {game} derlemeleri: {builds}.",
     "noTestedBuilds": "Henüz hiçbir oyun derlemesi test edilmedi. Oyun uyumluluğu bilinmiyor.",
     "requiresManager": "Manager {version} veya daha yenisi gerekir.",
-    "guidedLoader": "Rehberli Loader paketi: {id}.",
-    "noGuidedLoader": "Bu Manager sürümü için eşleşen bir rehberli Loader paketi seçilmemiş.",
     "listSeparator": ", ",
     "previewBuild": "Önizleme test derlemesi.",
     "packageUnsigned": "Bu paket imzasız: {reason}.",
@@ -996,6 +1147,28 @@
       "pending": "bekliyor",
       "notApplicable": "uygulanamaz",
       "notRecorded": "kaydedilmedi"
+    },
+    "page": {
+      "title": "İndirmeler",
+      "lede": "Manager'ı indir, gerisini o halletsin. Ya da tek bir oyunun dosyalarını al ve kendin çıkar.",
+      "manager": "Mod yaptığımız tüm oyunlar için tek program. Oyunları Steam üzerinden bulur, her birine gereken yükleyiciyi kurar, modları açıp kapatır ve güncellemeleri haber verir.",
+      "get": "{name} {version} indir",
+      "signed": "imzalı",
+      "signedBy": "{publisher} imzalı",
+      "unsigned": "imzasız",
+      "guide": "Nasıl kurulur",
+      "games": "Tek oyun için, Manager olmadan",
+      "gamesNote": "Her ZIP kendi oyununun klasörüne gider.",
+      "zip": {
+        "one": "Yükleyici {version} ve {count} mod tek ZIP'te.",
+        "other": "Yükleyici {version} ve {count} mod tek ZIP'te."
+      },
+      "steps": "Adımlar",
+      "loader": "SDK'sıyla birlikte Yükleyici {version}. Modlar ayrı indirilir.",
+      "none": "Bu oyunun modları {loader} ile çalışır. Bizim modumuz hâlâ hazırlanıyor, o yüzden henüz indirilecek bir şey yok.",
+      "all": "Tüm sürümler",
+      "allNote": "Nelerin değiştiği, neleri kontrol ettiğimiz ve her dosyanın SHA-256 değeriyle.",
+      "current": "Güncel"
     }
   },
   "docs": {
@@ -1063,7 +1236,8 @@
       "releasesLink": "Sürümler",
       "checksum": "Sağlama toplamı baytların eşleştiğini söyler; kimin yayımladığını kanıtlamaz. Modstoke mağazası bunun için imza ekler; böylece Manager, bizim ya da incelenmiş bir yazarın yayımlamadığı her şeyi reddedebilecek."
     },
-    "scope": "Şimdilik her şey Sons of the Forest üzerine. ROUNDS ve Geo-Political Simulator 5 notları, modlarıyla birlikte gelecek."
+    "scopes": "Buradakiler Sons of the Forest hakkında. Geo-Political Simulator 5 için {guide} var.",
+    "gps5Guide": "ayrı bir rehber"
   },
   "knowledge": {
     "sdkEyebrow": "SDK GELİŞTİRME",
@@ -1198,6 +1372,11 @@
       "signOut": "Çıkış yap",
       "allBans": "Tüm banlarını gör",
       "about": "Banlar ve itirazlar nasıl işler"
+    }
+  },
+  "assembly": {
+    "names": {
+      "XJ": "Manş Adaları"
     }
   },
   "legal": {
@@ -1524,6 +1703,11 @@
           "1.10": "Herkese açık ilk sürüm.",
           "1.11": "Atlanan günler daha da hızlı: sıradan bir gün test bilgisayarımızda 0,5 saniye sürüyor. İlk sürümde 0,6 idi.",
           "1.12": "Atlanan günler yine biraz daha hızlı, en çok da dört çekirdekli işlemcilerde."
+        },
+        "media": {
+          "times": {
+            "alt": "Süreleri karşılaştıran çubuklar: bir kaydı yüklemek 36 saniyeden 2,6 saniyeye, kaydetmek 32 saniyeden 3 saniyeye indi"
+          }
         }
       },
       "country-ai": {
@@ -1536,6 +1720,11 @@
         "changelog": {
           "0.2": "İlk sürüm.",
           "0.3.2": "Ülkeler yaptırımlara, ambargolara, giriş yasaklarına ve geri çağrılan büyükelçilere karşılık veriyor. Dışişleri bakanın her cevabı nedeniyle birlikte sana yazıyor.\nBir savaştan sonra iki ülke kesilen ilişkileri artık sonsuza dek hatırlamıyor.\nBaşka bir ülkeye saldıran ülke, bozulan antlaşma yüzünden artık kurbanına kin tutmuyor; işgal edilip hemen karşılık veren ülke de artık saldırgan sayılmıyor."
+        },
+        "media": {
+          "countries": {
+            "alt": "Dünya haritasının her yanında ülkeler arasında uzanan çizgiler"
+          }
         }
       },
       "interface": {
@@ -1578,6 +1767,11 @@
         },
         "changelog": {
           "0.2": "İlk sürüm."
+        },
+        "media": {
+          "world": {
+            "alt": "Her yeni şehir için bir ışık ve ince çizgiler halinde yeni otoyollar bulunan bir dünya haritası"
+          }
         }
       },
       "world-data": {
@@ -1589,6 +1783,11 @@
         },
         "changelog": {
           "1.1": "Herkese açık ilk sürüm."
+        },
+        "media": {
+          "population": {
+            "alt": "Yeni arayüzde Amerika Birleşik Devletleri nüfusunun yaşlara göre dağılımı"
+          }
         }
       },
       "vulkan": {
@@ -1612,6 +1811,11 @@
         "changelog": {
           "0.10": "Herkese açık ilk sürüm.",
           "0.11": "\"globe\" ayarı açıkken, bir oyundan çıktıktan sonra başlık ekranındaki küre artık alt kenara kaymıyor."
+        },
+        "media": {
+          "map": {
+            "alt": "Haritada yolları ve nehirleriyle bir kasaba, saniyede 194 karede"
+          }
         }
       },
       "game-fixes": {
@@ -1625,6 +1829,11 @@
           "1.18": "Herkese açık ilk sürüm.",
           "1.19.1": "Bir oyundan çıkıp başka birini yüklemek artık oyunu çökertmiyor ya da dondurmuyor, zaman akarken bile.\nOyun yanlış tasarıları attığı için bir günün hiç bitmemesi sorunu giderildi. Bu hatayı taşıyan kayıtlar yüklenirken düzeltiliyor.\nBir tarikat yasaklandığında ya da silaha sarıldığında oyun artık donmuyor.\nYarıda kesilen bir kayıt artık eskisinin yerine geçmiyor ve oyun önce diskte yer olup olmadığına bakıyor.\nRusça, Japonca, Çince ve başka dillerde yalnızca tarih gösteren metinler artık İngilizce.",
           "1.24": "Ortak düşmandan aldığın bir şehir, onu elinde tutmuş olan müttefikinle artık savaş başlatmıyor. Bir müttefike savaş ilan edersen ya da ona saldırı emri verirsen savaş yine başlar.\nAvrupa Birliği bütçesinde yeni tutar, değiştirdiğin kaleme gidiyor. Listeyi aşağı kaydırmışsan oyun başka bir kalemi değiştirip onu oylamaya sunuyordu.\nOcak ayının ilk haftalarında işsizlik artık düşmüyor; örneğin Almanya'da %5,8'den %4,4'e iniyordu. Bunun nedeni emeklilik için yaptığımız kendi düzeltmemizdi.\nBütçe açığı, Nisan 2024'te ve sonrasındaki her dördüncü yılda artık iki hafta boyunca sıçramıyor. Oyun bir gün fazla sayıyor ve KDV'yi az gösteriyordu.\nMil ile oynuyorsan yollar ve demiryolları artık %61 fazla pahalı değil. Bunları sipariş ettiğin pencereler artık kilometre gösteriyor, oyunun geri kalanı yine mil gösteriyor.\nYeni bir milli marş, oyunu yüklediğinde artık ülkenin eski bayrağını geri getirmiyor. Bu bir kayıtta zaten olduysa bayrağı bir kez daha seç."
+        },
+        "media": {
+          "fixes": {
+            "alt": "Haritanın yanında bir liste: vergiler toplanıyor, GSYH sebepsiz yere sıçramıyor, dünya pazarı onarıldı, savaşlar artık günü bekletmiyor, kayıtlar artık kaybolmuyor"
+          }
         }
       },
       "text-fixes": {
@@ -1637,6 +1846,11 @@
         "changelog": {
           "1.3": "Herkese açık ilk sürüm.",
           "1.5": "Şirket olarak oynarken yaklaşık 70 yanlış kelime düzeltildi. Eylemlerinin bulunduğu sekmenin adı \"Shares\" (hisseler) idi ve yıllık hesaplarda birkaç satır yanlış adla yazıyordu."
+        },
+        "media": {
+          "labels": {
+            "alt": "Eksik olan dört etiket: defter değeri, net sonuç, hisse fiyatı ve nakit"
+          }
         }
       },
       "skip-intro": {
@@ -1648,6 +1862,11 @@
         },
         "changelog": {
           "1.1": "Herkese açık ilk sürüm."
+        },
+        "media": {
+          "skip": {
+            "alt": "Bir açılış videosunun atlama düğmesi"
+          }
         }
       },
       "real-names": {
@@ -1661,6 +1880,11 @@
           "1.0": "Herkese açık ilk sürüm.",
           "1.1": "1.0'daki yaklaşık 77 kişi otomatik seçilmiş ve hiç doğru dürüst kontrol edilmemişti. Bazılarının bir oyunda yeri yoktu. Elindeki kayıtlardan da kaldırıldılar.\nMetinler anlattıkları ülkenin sözcüklerini kullanıyor: ABD'de Congress ve Secretary, Kanada'da Parliament ve Minister, Almanya'da Bundestag.",
           "1.3": "Yeni oyunda şirket seçtiğin pencere gerçek adları her dilde gösteriyor. Önceden yalnızca Fransızcada gösteriyordu.\nUydurma adlı 2.360 küçük şirket artık aynı ülkeden ve aynı iş kolundan gerçek bir şirketin adını taşıyor. 261 tanesi için bulamadık.\n1 Ocak 2024'te güncelliğini yitirmiş 130 şirket adı düzeltildi.\nAvrupa Parlamentosu'ndaki gruplar gerçek adlarını taşıyor.\nRusçada yaklaşık 45 adda, vurgu işaretli bir harfin yerinde yanlış bir harf vardı."
+        },
+        "media": {
+          "names": {
+            "alt": "Modla birlikte oyundaki adlar, örneğin Giorgia Meloni, Microsoft ve Şi Cinping"
+          }
         }
       }
     },

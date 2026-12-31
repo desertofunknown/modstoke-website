@@ -32,8 +32,8 @@
       "description": "Jak do sebe zapadají Modstoke Manager, Loader a mody, kompatibilita s hrou a co vědět, než začneš dělat mod pro Sons of the Forest."
     },
     "releases": {
-      "title": "Stáhni Modstoke Manager a Loader | Vydání",
-      "description": "Stáhni si Modstoke Manager pro Windows a Modstoke Loader. U každého vydání najdeš verzi, změny, velikost, stav podpisu a SHA-256."
+      "title": "Ke stažení: Modstoke Manager, loader a mody",
+      "description": "Stáhni si Modstoke Manager pro Windows, nebo loader a mody pro jednu hru. Každá verze se seznamem změn, podpisem a SHA-256."
     },
     "hosting": {
       "title": "Hosting serverů Sons of the Forest | Modstoke",
@@ -53,7 +53,11 @@
     },
     "pageTitle": "{page} | Modstoke",
     "familyImageAlt": "Modstoke: mody zdarma pro Sons of the Forest, ROUNDS a Geo-Political Simulator 5",
-    "family": "Mody a moddingové nástroje zdarma pro Sons of the Forest, ROUNDS a Geo-Political Simulator 5 od OpenACAI."
+    "family": "Mody a moddingové nástroje zdarma pro Sons of the Forest, ROUNDS a Geo-Political Simulator 5 od OpenACAI.",
+    "world": {
+      "title": "Mapa nových měst, základen a dálnic v Geo-Political Simulator 5 | Modstoke",
+      "description": "Všechna města, vojenské základny, letiště a dálnice, které Real Places přidává do Geo-Political Simulator 5, na jedné mapě s přibližováním, zemi po zemi."
+    }
   },
   "nav": {
     "games": "Hry",
@@ -277,7 +281,13 @@
         "13": "Soubor README v ZIPu vypisuje, co ještě nefunguje správně.",
         "14": "Jestli budeš chtít Real Places později odebrat, nech si uloženou hru z doby před ním. Hry uložené s ním se otevřou i bez něj, ale jeho základny pak mají divné názvy. Dny s ním trvají o 10 až 15 % déle, a celá sada přesto není pomalejší než ta minulá."
       },
-      "wrong": "Číslo najdeš vlevo dole na titulní obrazovce. V edici 2026 a 2027 loader nenačte žádné mody. Pokud ho máš rozbalený tam, smaž {dll} a složku {folder}."
+      "wrong": "Číslo najdeš vlevo dole na titulní obrazovce. V edici 2026 a 2027 loader nenačte žádné mody. Pokud ho máš rozbalený tam, smaž {dll} a složku {folder}.",
+      "trailer": {
+        "title": "Podívej se za dvě minuty",
+        "body": "Jak to Manager nainstaluje, jak se hra spustí a prvních osm modů. Nebo skoč rovnou na některou část:",
+        "manager": "Manager",
+        "start": "Spuštění hry"
+      }
     },
     "bundle": {
       "download": "Stáhnout loader a mody",
@@ -296,7 +306,97 @@
       "smaller": "První verze s méně mody. Zatím chybí: {mods}. Časy načítání nahoře jsou z Geo-Political Simulator 5, tady je nikdo neměřil. Instaluje se a odstraňuje stejně.",
       "parts": "{count} z {total} částí",
       "only": "Jen pro {game}, verze {version}.",
-      "downloadFor": "Stáhnout pro {game}"
+      "downloadFor": "Stáhnout pro {game}",
+      "notes": {
+        "start": "Než začneš",
+        "saves": "Tvoje uložené hry",
+        "settings": "Aktualizace a nastavení"
+      }
+    },
+    "news": {
+      "title": "Co je nového",
+      "latest": "Nejnovější",
+      "more": {
+        "one": "a ještě {count} změna",
+        "few": "a ještě {count} změny",
+        "many": "a ještě {count} změny",
+        "other": "a ještě {count} změn"
+      },
+      "first": "První veřejná verze a v ní: {mods}."
+    }
+  },
+  "world": {
+    "title": "Svět plný měst",
+    "lede": "Geo-Political Simulator 5 má pro celou planetu 3 174 měst. Každé světýlko na této mapě je město, které mu chybělo. Real Places je přidá do tvé hry i se základnami, letišti a dálnicemi kolem nich.",
+    "alt": "Mapa světa v noci. Malá světýlka označují města, která přidává Real Places, hustě v Evropě, západní Africe, Indii a Číně, a dálnice jsou tenké modré čáry.",
+    "keys": "Šipky posouvají mapu, plus a minus ji přibližují a oddalují a 0 ukáže celý svět. Seznam níže říká totéž slovy.",
+    "zoom": {
+      "in": "Přiblížit",
+      "out": "Oddálit",
+      "all": "Ukázat celý svět"
+    },
+    "layers": {
+      "title": "Co mapa ukazuje",
+      "cities": "Města",
+      "bases": "Vojenské základny",
+      "airports": "Letiště",
+      "roads": "Dálnice"
+    },
+    "find": "Přejít na zemi",
+    "all": "Celý svět",
+    "noscript": "Mapa potřebuje JavaScript. Seznam zemí níže funguje i bez něj.",
+    "mod": {
+      "title": "To všechno je v jednom modu",
+      "body": "Real Places je v balíčku s našimi dalšími mody pro tuhle hru a funguje i v uložených hrách, které už máš. V nových městech můžou vypuknout nepokoje, povstání a bitvy stejně jako ve starých.",
+      "fewer": "Ve hře dostaneš 2 878 z těchto měst a 1 776 základen a letišť. Tam, kde by byl zbytek, nemá mapa hry žádnou pevninu, nebo už tam základna je.",
+      "link": "O Real Places"
+    },
+    "sources": {
+      "title": "Odkud ta místa jsou",
+      "cities": "Města a regiony pocházejí z databáze {geonames} ({licence}) a jsou upravené pro hru: jde o výběr a některé názvy a čísla jsou opravené.",
+      "rest": "Vojenské základny pocházejí z databáze {wikidata}, letiště z {ourairports} a dálnice a pevnina z {naturalearth}.",
+      "borders": "Na této mapě nejsou hranice. Každé místo je uvedené pod zemí, ke které patří ve hře."
+    },
+    "list": {
+      "title": {
+        "one": "{count} země jako seznam",
+        "few": "Všechny {count} země jako seznam",
+        "many": "Všech {count} země jako seznam",
+        "other": "Všech {count} zemí jako seznam"
+      },
+      "country": "Země",
+      "regions": "Regiony",
+      "real": "Skutečné",
+      "game": "Ze hry"
+    },
+    "teaser": {
+      "title": "Podívej se, co hře chybělo",
+      "body": "2 878 měst, 1 776 základen a letišť a dálnice asi 95 zemí na jedné mapě. Najdi svou zemi a podívej se, co je v ní nového.",
+      "link": "Otevřít mapu"
+    },
+    "app": {
+      "cities": "Nová města",
+      "allCities": "Města na této mapě",
+      "sites": "Základny a letiště",
+      "countries": "Země s něčím novým",
+      "bases": "Nové vojenské základny",
+      "airports": "Nová letiště",
+      "regions": "Skutečné regiony",
+      "most": "Nejvíc nových měst",
+      "largest": "Největší nová města",
+      "real": "Dálnice jsou tu skutečné.",
+      "game": "Dálnice jsou tu pořád ze hry.",
+      "abroad": "Základny v jiných zemích",
+      "foreign": "Cizí základny v této zemi",
+      "owner": "Patří: {country}",
+      "people": "Obyvatel: {count}",
+      "back": "Zpět na celý svět",
+      "kinds": {
+        "air": "Letecká základna",
+        "land": "Pozemní základna",
+        "naval": "Námořní základna",
+        "airport": "Letiště"
+      }
     }
   },
   "store": {
@@ -597,24 +697,10 @@
       "releases": "Vydání"
     },
     "index": {
-      "title": "Návody k modování Sons Of The Forest",
-      "description": "Nainstaluj Modstoke Manager ve Windows, zálohuj uložené hry a řeš problémy s mody pro Sons Of The Forest.",
-      "statusTitle": "Začni tím, co je k dispozici",
-      "statusManager": "{manager} je k dispozici pro Windows.",
-      "statusManagerPreview": "{manager} je k dispozici pro Windows jako náhled.",
-      "statusNoManager": "Dostupnost Manageru zkontroluj ve Vydáních.",
-      "statusLoader": "Loader {version} se SDK je také ve Vydáních a Manager ti ho může nainstalovat. Mody jako Client mají vlastní stažení a Modstoke zatím nemá hostovaný katalog modů pro Sons Of The Forest.",
-      "statusNoLoader": "Kompletní balíček Modstoke Loader, SDK a client není zveřejněný. Automatická instalace tohoto balíčku není dostupná a Modstoke zatím nemá hostovaný katalog modů.",
-      "reviewReleases": "Zobrazit aktuální vydání",
-      "cardsLabel": "Dostupné návody",
-      "installEyebrow": "NASTAVENÍ VE WINDOWS",
       "installTitle": "Nainstaluj Modstoke Manager",
       "installText": "Zálohuj uložené hry, najdi oficiální instalátor, zkontroluj jeho kontrolní součet a vyber instalaci hry.",
-      "installLink": "Přečti si návod k instalaci",
-      "troubleEyebrow": "ŘEŠENÍ PROBLÉMŮ",
       "troubleTitle": "Řeš problémy s mody ke hře",
       "troubleText": "Odděl nastavení Manageru od problémů s Loaderem a mody, zkontroluj požadavky a připrav užitečné hlášení problému.",
-      "troubleLink": "Přečti si návod k řešení problémů",
       "footer": "Informace o projektu a přípravě pro autory najdeš v {docs}.",
       "docs": "dokumentaci"
     },
@@ -744,6 +830,96 @@
         "last": "Poslední fungující nastavení, nedávné změny a kroky, které už byly vyzkoušené.",
         "outro": "S instalací Manageru ti pomůže návrat k {guide}. Původní zálohu uchovej, dokud se problém nevyřeší.",
         "guideLink": "návodu k instalaci pro Windows"
+      }
+    },
+    "list": {
+      "title": "Návody",
+      "description": "Jak nainstalovat naše mody, nepřijít o uložené hry a zase se rozjet, když se něco pokazí."
+    },
+    "gps5": {
+      "title": "Jak modovat Geo-Political Simulator 5",
+      "crumb": "Mody pro Geo-Political Simulator 5",
+      "description": "Nainstaluj naše mody, ochraň uložené hry, vyber si z modů, co chceš, používej konzoli a vrať se k čisté hře.",
+      "install": {
+        "short": "Instalace modů",
+        "title": "1. Nainstaluj mody",
+        "zip": "ZIP",
+        "managerTitle": "S Managerem",
+        "manager": {
+          "1": "Nainstaluj {manager} a otevři ho. Hru si najde přes Steam.",
+          "2": "Otevři v něm obchod Geo-Political Simulator 5. Nainstaluj loader a mody, které chceš.",
+          "3": "Spusť hru z Manageru nebo ze Steamu."
+        },
+        "handTitle": "Ručně",
+        "hand": {
+          "1": "Zavři hru.",
+          "2": "Ve Steamu klikni na hru pravým tlačítkem, pak na Spravovat a Procházet místní soubory. To je složka hry.",
+          "3": "Stáhni si {zip} a rozbal celý obsah do složky hry. {dll} musí ležet vedle {exe}.",
+          "4": "Spusť hru ze Steamu. Měla by se objevit úvodní obrazovka Modstoke."
+        },
+        "version": "Tohle všechno platí pro verzi {version} hry Geo-Political Simulator 5. V edicích 2026 a 2027 loader zatím nenačte žádné mody."
+      },
+      "saves": {
+        "short": "Tvoje uložené hry",
+        "title": "2. Zálohuj si uložené hry",
+        "where": "Tvoje uložené hry jsou v {path}. Než budeš hrát s mody, zkopíruj tu složku jinam. Uložené hry fungují s mody i bez nich, ale tohle jsou rané verze.",
+        "record": "Country AI má vedle každé uložené hry soubor s koncovkou {record}. Když uloženou hru přesouváš, vezmi i ten soubor, jinak země zapomenou, co se stalo.",
+        "places": "Real Places přidá do uložené hry nová města a základny. Jestli budeš ten mod možná chtít později odebrat, nech si uloženou hru z doby před ním."
+      },
+      "choose": {
+        "short": "Mody a nastavení",
+        "title": "3. Vyber si mody a nastavení",
+        "mods": "V Manageru má každý mod přepínač. Bez Manageru smaž složku nechtěného modu z {folder}. {config} a {loader} nech být, to nejsou mody.",
+        "settings": "Nastavení je v malých souborech v {config}. Ta složka se objeví po prvním spuštění. Zavři hru, otevři soubor v Poznámkovém bloku, změň řádek a ulož.",
+        "want": "Když chceš",
+        "file": "Otevři",
+        "line": "A napiš",
+        "interface": "Původní rozhraní hry",
+        "vulkan": "OpenGL místo Vulkan",
+        "countries": "Země, které vládnou jako dřív"
+      },
+      "console": {
+        "short": "Konzole",
+        "title": "4. Používej konzoli",
+        "open": "Klávesa vlevo od 1 ji otevře přímo ve hře, už od titulní obrazovky.",
+        "type": "Napiš",
+        "get": "A uvidíš",
+        "help": "Všechny příkazy",
+        "measures": "Co francouzská vláda v poslední době udělala a proč",
+        "opinions": "Co si Řecko pamatuje o Turecku",
+        "answers": "Které země odpovídají kterým",
+        "regions": "Regiony Norska",
+        "codes": "Země se zadávají dvěma písmeny, takže si dosaď ty, které chceš.",
+        "careful": "Konzolí se dají země i měnit. Tyhle příkazy nejdou vrátit, takže si nejdřív ulož hru."
+      },
+      "update": {
+        "short": "Aktualizace a odebrání",
+        "title": "5. Aktualizuj nebo odeber mody",
+        "manager": "Manager tě upozorní na aktualizace a stáhne je jedním kliknutím.",
+        "hand": "Ručně: zavři hru a smaž složky našich modů v {folder}, ale ne {config} a {loader}. Potom rozbal nový ZIP přes zbytek. Tvoje nastavení zůstane.",
+        "remove": "Chceš zpátky čistou hru? Smaž {dll} a složku {folder}. Soubory samotné hry se nikdy neměnily a uložené hry fungují dál."
+      },
+      "help": {
+        "short": "Když se něco pokazí",
+        "title": "6. Když se něco pokazí",
+        "start": {
+          "title": "Neobjeví se úvodní obrazovka",
+          "text": "Zkontroluj, že {dll} leží vedle {exe}. Pak se podívej vlevo dole na titulní obrazovku: musí tam být verze {version}."
+        },
+        "picture": {
+          "title": "Obraz je špatně, nebo se hra nespustí",
+          "text": "Může za to Vulkan, který se zatím hrál jen na jedné kartě NVIDIA. Napiš {line} do {file} a zkus to znovu."
+        },
+        "crash": {
+          "title": "Hra spadla",
+          "text": "Hlášení najdeš v {crashes} a {log} říká, co se načetlo a co selhalo."
+        },
+        "slow": {
+          "title": "Den trvá dlouho",
+          "text": "Některé dny pořád trvají několik sekund, nejdéle 2. leden. Hra v tu chvíli stále pracuje."
+        },
+        "report": "Jestli to nepomohlo, popiš nám na {discord} svoje kroky a co se stalo, a přidej verzi modu.",
+        "private": "Log a hlášení můžou obsahovat názvy složek z tvého počítače a části paměti hry. Sdílej je jen s lidmi, kterým věříš."
       }
     }
   },
@@ -941,36 +1117,15 @@
     }
   },
   "release": {
-    "eyebrow": "VYDÁNÍ",
-    "headingPreview": "Stažení, včetně náhledových sestavení.",
-    "headingVerified": "Ověřená stažení.",
-    "lede": "Vyber aktuální vydání nebo si před instalací prohlédni uchovanou verzi.",
-    "previewDownloads": "Náhledová stažení jsou testovací sestavení. Před instalací zkontroluj podpis a podrobnosti ověření.",
-    "managerOnly": "Manager je k dispozici, ale kompletní balíček Loaderu, SDK a clientu zatím není zveřejněný. Automatická instalace Loaderu, SDK a balíčku clientu není dostupná.",
-    "historyTitle": "Podrobnosti vydání a návrat k dřívější verzi",
-    "historyNote": "Adresy URL souborů s verzí se nemění. Záznam dřívějšího vydání může zůstat dostupný, když se změní aktuální výběr.",
-    "playerBundle": "Balíček pro hráče",
-    "loaderWithClient": "Balíček pro kořen hry s Loaderem, jeho přibaleným SDK a samostatně sestaveným doprovodným clientem.",
-    "loaderOnly": "Balíček pro kořen hry s Loaderem a jeho přibaleným SDK. Mody jako Client mají vlastní stažení.",
-    "managerPackage": "Desktopový balíček Modstoke Manageru pro Windows.",
-    "download": "Stáhnout {file}",
     "offline": {
       "defender": "Stažení Loaderu {version} je zatím nedostupné. Microsoft Defender označuje ZIP za malware. Myslíme si, že jde o falešný poplach, a zjišťujeme proč. Pokud už verzi {version} máš, můžeš ji dál používat. Manager ji mezitím nemůže nainstalovat ani opravit."
     },
-    "size": "Velikost",
-    "bytes": "{size} bajtů",
-    "published": "Zveřejněno",
-    "details": "Podrobnosti vydání",
-    "current": "AKTUÁLNÍ",
-    "previous": "PŘEDCHOZÍ",
     "noNotes": "K této verzi nebyly dodány poznámky k vydání. Soubor a metadata ověření níže nejsou seznam změn.",
     "publishedCommit": "Zveřejněno {date}. Zdrojový commit {commit}.",
     "packageLine": "Balíček: {file} ({size} bajtů). SHA-256: {hash}.",
     "testedBuilds": "Otestované buildy {game}: {builds}.",
     "noTestedBuilds": "Zatím nebyl otestován žádný build hry. Kompatibilita s hrou není známá.",
     "requiresManager": "Vyžaduje Manager {version} nebo novější.",
-    "guidedLoader": "Řízený balíček Loaderu: {id}.",
-    "noGuidedLoader": "Pro toto vydání Manageru není vybrán odpovídající řízený balíček Loaderu.",
     "listSeparator": ", ",
     "previewBuild": "Náhledové testovací sestavení.",
     "packageUnsigned": "Tento balíček je nepodepsaný: {reason}.",
@@ -1002,6 +1157,30 @@
       "pending": "čeká",
       "notApplicable": "nepoužitelné",
       "notRecorded": "nezaznamenáno"
+    },
+    "page": {
+      "title": "Ke stažení",
+      "lede": "Stáhni si Manager a zbytek nech na něm. Nebo si vezmi soubory pro jednu hru a rozbal je sám.",
+      "manager": "Jeden program pro všechny hry, které modujeme. Najde je přes Steam, nainstaluje loader, který každá potřebuje, zapíná a vypíná mody a upozorní tě na aktualizace.",
+      "get": "Stáhnout {name} {version}",
+      "signed": "s podpisem",
+      "signedBy": "podpis: {publisher}",
+      "unsigned": "bez podpisu",
+      "guide": "Jak to nainstalovat",
+      "games": "Pro jednu hru, bez Manageru",
+      "gamesNote": "Každý ZIP patří do složky své hry.",
+      "zip": {
+        "one": "Loader {version} a {count} mod v jednom ZIPu.",
+        "few": "Loader {version} a {count} mody v jednom ZIPu.",
+        "many": "Loader {version} a {count} modu v jednom ZIPu.",
+        "other": "Loader {version} a {count} modů v jednom ZIPu."
+      },
+      "steps": "Postup",
+      "loader": "Loader {version} s jeho SDK. Mody se stahují zvlášť.",
+      "none": "Mody pro tuhle hru běží na loaderu {loader}. Náš mod se teprve chystá, takže zatím není co stáhnout.",
+      "all": "Všechny verze",
+      "allNote": "Se seznamem změn, s tím, co jsme ověřili, a s SHA-256 každého souboru.",
+      "current": "Aktuální"
     }
   },
   "docs": {
@@ -1069,7 +1248,8 @@
       "releasesLink": "Vydání",
       "checksum": "Kontrolní součet říká, že bajty souhlasí; nedokazuje, kdo je zveřejnil. K tomu obchod Modstoke přidává podpisy, aby Manager mohl odmítnout všechno, co nezveřejnili my nebo prověřený autor."
     },
-    "scope": "Zatím se tu všechno točí kolem Sons of the Forest. Informace o ROUNDS a Geo-Political Simulator 5 přijdou spolu s jejich mody."
+    "scopes": "To, co je tady, se týká Sons of the Forest. Pro Geo-Political Simulator 5 je tu {guide}.",
+    "gps5Guide": "samostatný návod"
   },
   "knowledge": {
     "sdkEyebrow": "VÝVOJ SE SDK",
@@ -1204,6 +1384,11 @@
       "signOut": "Odhlásit se",
       "allBans": "Zobrazit všechny tvoje bany",
       "about": "Jak fungují bany a odvolání"
+    }
+  },
+  "assembly": {
+    "names": {
+      "XJ": "Normanské ostrovy"
     }
   },
   "legal": {
@@ -1542,6 +1727,11 @@
           "1.10": "První veřejná verze.",
           "1.11": "Přeskočené dny utíkají ještě rychleji: běžný den trvá na našem testovacím PC 0,5 sekundy. V první verzi to bylo 0,6.",
           "1.12": "Přeskočené dny jsou zase o něco rychlejší, nejvíc na procesorech se čtyřmi jádry."
+        },
+        "media": {
+          "times": {
+            "alt": "Sloupce porovnávající časy: načtení uložené hry trvá 2,6 sekundy a trvalo 36, ukládání trvá 3 a trvalo 32"
+          }
         }
       },
       "country-ai": {
@@ -1554,6 +1744,11 @@
         "changelog": {
           "0.2": "První verze.",
           "0.3.2": "Země reagují na sankce, embarga, zákazy vstupu a odvolané velvyslance. O každé reakci ti napíše tvůj ministr zahraničí i s důvodem.\nPo válce už si dvě země nepamatují přerušené vztahy navždy.\nZemě, která napadla jinou, už své oběti nevyčítá porušenou smlouvu a ta, která byla napadena a hned udeřila zpátky, se už nepočítá za útočníka."
+        },
+        "media": {
+          "countries": {
+            "alt": "Čáry mezi zeměmi po celé mapě světa"
+          }
         }
       },
       "interface": {
@@ -1596,6 +1791,11 @@
         },
         "changelog": {
           "0.2": "První verze."
+        },
+        "media": {
+          "world": {
+            "alt": "Mapa světa se světýlkem u každého nového města a s novými dálnicemi jako tenkými čarami"
+          }
         }
       },
       "world-data": {
@@ -1607,6 +1807,11 @@
         },
         "changelog": {
           "1.1": "První veřejná verze."
+        },
+        "media": {
+          "population": {
+            "alt": "Obyvatelstvo Spojených států podle věku v novém rozhraní"
+          }
         }
       },
       "vulkan": {
@@ -1630,6 +1835,11 @@
         "changelog": {
           "0.10": "První veřejná verze.",
           "0.11": "Se zapnutým nastavením „globe“ už glóbus na úvodní obrazovce po odchodu ze hry neskončí u spodního okraje."
+        },
+        "media": {
+          "map": {
+            "alt": "Město se silnicemi a řekami na mapě při 194 snímcích za sekundu"
+          }
         }
       },
       "game-fixes": {
@@ -1643,6 +1853,11 @@
           "1.18": "První veřejná verze.",
           "1.19.1": "Odchod ze hry a načtení jiné už hru neshodí ani nezasekne, a to ani při běžícím čase.\nDen už netrvá věčně kvůli tomu, že hra zahodila špatné návrhy zákonů. Uložené hry s touto chybou se při načtení opraví.\nHra se už nezasekne, když je sekta zakázána nebo se chopí zbraní.\nUkládání přerušené v půlce už nenahradí starou uloženou hru a hra nejdřív zkontroluje, že je na disku místo.\nTexty, které v ruštině, japonštině, čínštině a dalších jazycích ukazovaly jen datum, jsou teď anglicky.",
           "1.24": "Město, které dobudeš na společném nepříteli, už nespustí válku se spojencem, kterému patřilo. Když spojenci vyhlásíš válku nebo na něj nařídíš útok, válka pořád začne.\nV rozpočtu Evropské unie jde nová částka na položku, kterou měníš. Když byl seznam posunutý dolů, hra změnila jinou položku a o té nechala hlasovat.\nNezaměstnanost už v prvních lednových týdnech neklesne, například v Německu z 5,8 na 4,4 %. Způsobovala to naše vlastní oprava důchodů.\nSchodek rozpočtu už v dubnu 2024 a každý čtvrtý rok potom na dva týdny nevyskočí. Hra počítala o den víc a ukazovala příliš nízké DPH.\nPokud hraješ v mílích, silnice a železnice už nestojí o 61 % víc, než mají. Okna, ve kterých je zadáváš, teď ukazují kilometry, zbytek hry dál ukazuje míle.\nNová státní hymna už po načtení hry nevrátí starou vlajku tvé země. Pokud se to v uložené hře už stalo, vyber vlajku ještě jednou."
+        },
+        "media": {
+          "fixes": {
+            "alt": "Seznam vedle mapy: daně se vybírají, HDP přestane bezdůvodně skákat, světový trh je opravený, války už nezdržují den, uložené hry se už neztrácejí"
+          }
         }
       },
       "text-fixes": {
@@ -1655,6 +1870,11 @@
         "changelog": {
           "1.3": "První veřejná verze.",
           "1.5": "Když hraješ za firmu, je opraveno asi 70 špatných slov. Záložka s tvými kroky se jmenovala „Shares“ (akcie) a v roční účetní závěrce mělo několik řádků špatný název."
+        },
+        "media": {
+          "labels": {
+            "alt": "Čtyři popisky, které chyběly: účetní hodnota, čisté výsledky, cena akcie a hotovost"
+          }
         }
       },
       "skip-intro": {
@@ -1666,6 +1886,11 @@
         },
         "changelog": {
           "1.1": "První veřejná verze."
+        },
+        "media": {
+          "skip": {
+            "alt": "Tlačítko pro přeskočení na úvodním videu"
+          }
         }
       },
       "real-names": {
@@ -1679,6 +1904,11 @@
           "1.0": "První veřejná verze.",
           "1.1": "Asi 77 lidí ve verzi 1.0 bylo vybráno automaticky a nikdy pořádně zkontrolováno. Někteří z nich neměli ve hře co dělat. Jsou pryč, i z uložených her, které už máš.\nTexty používají slova země, o které jsou: Congress a Secretary ve Spojených státech, Parliament a Minister v Kanadě, Bundestag v Německu.",
           "1.3": "Okno, kde si pro novou hru vybíráš firmu, ukazuje skutečná jména ve všech jazycích. Dřív to dělalo jen ve francouzštině.\n2 360 menších firem s vymyšleným jménem se jmenuje po skutečné firmě ze stejné země a oboru. Pro 261 jsme žádnou nenašli.\n130 názvů firem, které k 1. lednu 2024 už neplatily, je opraveno.\nSkupiny v Evropském parlamentu mají skutečné názvy.\nV ruštině mělo asi 45 jmen špatné písmeno místo písmene s přízvukem."
+        },
+        "media": {
+          "names": {
+            "alt": "Jména ze hry s tímto modem, třeba Giorgia Meloni, Microsoft a Xi Jinping"
+          }
         }
       }
     },

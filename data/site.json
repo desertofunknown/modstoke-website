@@ -2,6 +2,7 @@
   "name": "Modstoke",
   "organization": "OpenACAI",
   "stage": "In development",
+  "assembly": false,
   "games": [
     {
       "id": "sons-of-the-forest",

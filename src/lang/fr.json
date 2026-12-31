@@ -32,8 +32,8 @@
       "description": "Comment Modstoke Manager, le Loader et les mods s'articulent, la compatibilité avec le jeu, et ce qu'il faut savoir avant de créer un mod Sons of the Forest."
     },
     "releases": {
-      "title": "Télécharger Modstoke Manager et Loader | Versions",
-      "description": "Téléchargez Modstoke Manager pour Windows et le Modstoke Loader. Chaque version indique son numéro, ses changements, sa taille, sa signature et son SHA-256."
+      "title": "Téléchargements : Modstoke Manager, Loader et mods",
+      "description": "Téléchargez Modstoke Manager pour Windows, ou le chargeur et les mods d'un jeu. Avec chaque version, ses changements, sa signature et son SHA-256."
     },
     "hosting": {
       "title": "Hébergement de serveur Sons of the Forest | Modstoke",
@@ -53,7 +53,11 @@
     },
     "pageTitle": "{page} | Modstoke",
     "familyImageAlt": "Modstoke : des mods gratuits pour Sons of the Forest, ROUNDS et Geo-Political Simulator 5",
-    "family": "Des mods et des outils de modding gratuits pour Sons of the Forest, ROUNDS et Geo-Political Simulator 5, par OpenACAI."
+    "family": "Des mods et des outils de modding gratuits pour Sons of the Forest, ROUNDS et Geo-Political Simulator 5, par OpenACAI.",
+    "world": {
+      "title": "Carte du monde des nouvelles villes, bases et autoroutes de Geo-Political Simulator 5 | Modstoke",
+      "description": "Toutes les villes, bases militaires, aéroports et autoroutes que Real Places ajoute à Geo-Political Simulator 5, sur une carte où zoomer, pays par pays."
+    }
   },
   "nav": {
     "games": "Jeux",
@@ -275,7 +279,13 @@
         "13": "Le fichier README du ZIP liste ce qui ne marche pas encore bien.",
         "14": "Si vous pensez retirer Real Places plus tard, gardez une sauvegarde faite avant. Les sauvegardes faites avec lui s'ouvrent sans lui, mais leurs bases ont alors des noms bizarres. Les journées durent de 10 à 15 % de plus avec lui, et l'ensemble n'est pourtant pas plus lent que le précédent."
       },
-      "wrong": "Le numéro se trouve en bas à gauche de l'écran titre. Dans l'édition 2026 ou 2027, le chargeur ne charge aucun mod. Si vous l'y avez décompressé, supprimez {dll} et le dossier {folder}."
+      "wrong": "Le numéro se trouve en bas à gauche de l'écran titre. Dans l'édition 2026 ou 2027, le chargeur ne charge aucun mod. Si vous l'y avez décompressé, supprimez {dll} et le dossier {folder}.",
+      "trailer": {
+        "title": "À voir en deux minutes",
+        "body": "Comment le Manager installe tout, comment le jeu démarre, et les huit premiers mods. Ou allez directement à une partie :",
+        "manager": "Le Manager",
+        "start": "Lancer le jeu"
+      }
     },
     "bundle": {
       "download": "Télécharger le chargeur et les mods",
@@ -294,7 +304,95 @@
       "smaller": "Une première version avec moins de mods. Pas encore inclus : {mods}. Les temps de chargement en haut viennent de Geo-Political Simulator 5, personne ne les a mesurés ici. L'installation et la suppression se font de la même façon.",
       "parts": "{count} parties sur {total}",
       "only": "Uniquement pour {game}, version {version}.",
-      "downloadFor": "Télécharger pour {game}"
+      "downloadFor": "Télécharger pour {game}",
+      "notes": {
+        "start": "Avant de commencer",
+        "saves": "Vos sauvegardes",
+        "settings": "Mises à jour et réglages"
+      }
+    },
+    "news": {
+      "title": "Quoi de neuf",
+      "latest": "Dernière version",
+      "more": {
+        "one": "et {count} autre changement",
+        "many": "et {count} autres changements",
+        "other": "et {count} autres changements"
+      },
+      "first": "Première version publique, avec {mods}."
+    }
+  },
+  "world": {
+    "title": "Le monde, au complet",
+    "lede": "Geo-Political Simulator 5 a 3 174 villes pour toute la planète. Chaque lumière sur cette carte est une ville qui lui manquait. Real Places les ajoute à votre jeu, avec les bases, les aéroports et les autoroutes autour.",
+    "alt": "Une carte du monde de nuit. De petites lumières marquent les villes ajoutées par Real Places, très serrées en Europe, en Afrique de l'Ouest, en Inde et en Chine, avec les autoroutes en fines lignes bleues.",
+    "keys": "Les flèches déplacent la carte, plus et moins zooment, et 0 montre le monde entier. La liste plus bas dit la même chose en mots.",
+    "zoom": {
+      "in": "Zoomer",
+      "out": "Dézoomer",
+      "all": "Voir le monde entier"
+    },
+    "layers": {
+      "title": "Ce que montre la carte",
+      "cities": "Villes",
+      "bases": "Bases militaires",
+      "airports": "Aéroports",
+      "roads": "Autoroutes"
+    },
+    "find": "Aller à un pays",
+    "all": "Le monde entier",
+    "noscript": "La carte a besoin de JavaScript. La liste des pays plus bas marche sans.",
+    "mod": {
+      "title": "Tout tient dans un seul mod",
+      "body": "Real Places est fourni avec nos autres mods pour ce jeu, et il marche avec les sauvegardes que vous avez déjà. Émeutes, soulèvements et batailles peuvent avoir lieu dans les nouvelles villes comme dans les anciennes.",
+      "fewer": "Dans le jeu, vous avez 2 878 de ces villes et 1 776 des bases et aéroports. Pour les derniers, la carte du jeu n'a pas de terre à leur emplacement, ou a déjà la base.",
+      "link": "À propos de Real Places"
+    },
+    "sources": {
+      "title": "D'où viennent les lieux",
+      "cities": "Les villes et les régions viennent de {geonames} ({licence}), adaptées pour le jeu : une sélection, avec certains noms et chiffres corrigés.",
+      "rest": "Les bases militaires viennent de {wikidata}, les aéroports de {ourairports}, et les autoroutes et les terres de {naturalearth}.",
+      "borders": "Cette carte n'a pas de frontières. Un lieu est classé dans le pays auquel il appartient dans le jeu."
+    },
+    "list": {
+      "title": {
+        "one": "{count} pays en liste",
+        "many": "Les {count} pays en liste",
+        "other": "Les {count} pays en liste"
+      },
+      "country": "Pays",
+      "regions": "Régions",
+      "real": "Réelles",
+      "game": "Celles du jeu"
+    },
+    "teaser": {
+      "title": "Voyez ce qui manquait au jeu",
+      "body": "2 878 villes, 1 776 bases et aéroports, et les autoroutes d'environ 95 pays, sur une seule carte. Trouvez votre pays et voyez ce qu'il y a de nouveau.",
+      "link": "Ouvrir la carte"
+    },
+    "app": {
+      "cities": "Nouvelles villes",
+      "allCities": "Villes sur cette carte",
+      "sites": "Bases et aéroports",
+      "countries": "Pays avec des nouveautés",
+      "bases": "Nouvelles bases militaires",
+      "airports": "Nouveaux aéroports",
+      "regions": "Régions réelles",
+      "most": "Le plus de nouvelles villes",
+      "largest": "Plus grandes nouvelles villes",
+      "real": "Ses autoroutes sont les vraies.",
+      "game": "Ses autoroutes sont encore celles du jeu.",
+      "abroad": "Ses bases à l'étranger",
+      "foreign": "Bases étrangères ici",
+      "owner": "Appartient à : {country}",
+      "people": "{count} habitants",
+      "back": "Revenir au monde entier",
+      "kinds": {
+        "air": "Base aérienne",
+        "land": "Base terrestre",
+        "naval": "Base navale",
+        "airport": "Aéroport"
+      }
     }
   },
   "store": {
@@ -593,24 +691,10 @@
       "releases": "Versions"
     },
     "index": {
-      "title": "Guides de mods Sons Of The Forest",
-      "description": "Installez Modstoke Manager sur Windows, sauvegardez vos parties et résolvez les problèmes de mods Sons Of The Forest.",
-      "statusTitle": "Commencez par ce qui est disponible",
-      "statusManager": "{manager} est disponible pour Windows.",
-      "statusManagerPreview": "{manager} est disponible pour Windows en préversion.",
-      "statusNoManager": "Consultez Versions pour savoir si le Manager est disponible.",
-      "statusLoader": "Le Loader {version} avec le SDK est aussi dans Versions, et le Manager peut l'installer pour vous. Des mods comme Client ont leurs propres téléchargements, et Modstoke n'a pas encore de catalogue de mods hébergé pour Sons Of The Forest.",
-      "statusNoLoader": "L'ensemble complet Modstoke Loader, SDK et client n'est pas publié. L'installation automatique de cet ensemble n'est pas disponible, et Modstoke n'a pas encore de catalogue de mods hébergé.",
-      "reviewReleases": "Voir les versions actuelles",
-      "cardsLabel": "Guides disponibles",
-      "installEyebrow": "INSTALLATION SOUS WINDOWS",
       "installTitle": "Installer Modstoke Manager",
       "installText": "Sauvegardez vos parties, trouvez l'installeur officiel, vérifiez sa somme de contrôle et choisissez votre installation du jeu.",
-      "installLink": "Lire le guide d'installation",
-      "troubleEyebrow": "DÉPANNAGE",
       "troubleTitle": "Dépanner les mods du jeu",
       "troubleText": "Distinguez la configuration du Manager des problèmes de Loader et de mods, vérifiez les prérequis et préparez un rapport de problème utile.",
-      "troubleLink": "Lire le guide de dépannage",
       "footer": "Pour des informations sur le projet et la préparation des auteurs, voir les {docs}.",
       "docs": "docs"
     },
@@ -740,6 +824,96 @@
         "last": "La dernière configuration qui fonctionnait, les changements récents et ce que vous avez déjà essayé.",
         "outro": "Pour de l'aide à l'installation du Manager, revenez au {guide}. Gardez la sauvegarde d'origine jusqu'à la résolution du problème.",
         "guideLink": "guide d'installation sous Windows"
+      }
+    },
+    "list": {
+      "title": "Guides",
+      "description": "Comment installer nos mods, protéger vos sauvegardes et repartir quand quelque chose casse."
+    },
+    "gps5": {
+      "title": "Comment modder Geo-Political Simulator 5",
+      "crumb": "Mods de Geo-Political Simulator 5",
+      "description": "Installez nos mods, protégez vos sauvegardes, choisissez ce que vous en gardez, utilisez la console et retrouvez le jeu d'origine.",
+      "install": {
+        "short": "Installer les mods",
+        "title": "1. Installez les mods",
+        "zip": "le ZIP",
+        "managerTitle": "Avec le Manager",
+        "manager": {
+          "1": "Installez {manager} et ouvrez-le. Il trouve le jeu grâce à Steam.",
+          "2": "Ouvrez-y la boutique de Geo-Political Simulator 5. Installez le chargeur et les mods que vous voulez.",
+          "3": "Lancez le jeu, depuis le Manager ou depuis Steam."
+        },
+        "handTitle": "À la main",
+        "hand": {
+          "1": "Fermez le jeu.",
+          "2": "Dans Steam, faites un clic droit sur le jeu, puis Gérer et Parcourir les fichiers locaux. C'est le dossier du jeu.",
+          "3": "Téléchargez {zip} et décompressez tout son contenu dans le dossier du jeu. {dll} doit se trouver à côté de {exe}.",
+          "4": "Lancez le jeu depuis Steam. Vous devriez voir l'écran de démarrage de Modstoke."
+        },
+        "version": "Tout ceci vaut pour la version {version} de Geo-Political Simulator 5. Dans les éditions 2026 et 2027, le chargeur ne charge encore aucun mod."
+      },
+      "saves": {
+        "short": "Vos sauvegardes",
+        "title": "2. Gardez une copie de vos sauvegardes",
+        "where": "Vos sauvegardes sont dans {path}. Copiez ce dossier ailleurs avant de jouer avec les mods. Elles marchent avec et sans les mods, mais ce sont encore des versions précoces.",
+        "record": "Country AI garde à côté de chaque sauvegarde un fichier qui se termine par {record}. Si vous déplacez une sauvegarde, emportez ce fichier avec elle, sinon les pays oublient ce qui s'est passé.",
+        "places": "Real Places ajoute de nouvelles villes et bases dans la sauvegarde. Si vous pensez retirer ce mod plus tard, gardez une sauvegarde faite avant."
+      },
+      "choose": {
+        "short": "Mods et réglages",
+        "title": "3. Choisissez vos mods et vos réglages",
+        "mods": "Dans le Manager, chaque mod a un interrupteur. Sans le Manager, supprimez de {folder} le dossier d'un mod dont vous ne voulez pas. Ne touchez pas à {config} ni à {loader}, ce ne sont pas des mods.",
+        "settings": "Les réglages sont dans de petits fichiers dans {config}, qui apparaît après le premier lancement. Fermez le jeu, ouvrez le fichier avec le Bloc-notes, changez la ligne et enregistrez.",
+        "want": "Si vous voulez",
+        "file": "Ouvrez",
+        "line": "Et écrivez",
+        "interface": "L'interface d'origine du jeu",
+        "vulkan": "OpenGL au lieu de Vulkan",
+        "countries": "Des pays qui gouvernent comme avant"
+      },
+      "console": {
+        "short": "La console",
+        "title": "4. Utilisez la console",
+        "open": "La touche à gauche du 1 l'ouvre par-dessus le jeu, à partir de l'écran titre.",
+        "type": "Tapez",
+        "get": "Et vous voyez",
+        "help": "Toutes les commandes",
+        "measures": "Les dernières mesures du gouvernement français, et pourquoi",
+        "opinions": "Ce que la Grèce retient de la Turquie",
+        "answers": "Quels pays répondent auxquels",
+        "regions": "Les régions de la Norvège",
+        "codes": "Les pays sont désignés par leurs deux lettres : mettez celles que vous voulez.",
+        "careful": "La console peut aussi modifier les pays. Ces commandes sont irréversibles, alors sauvegardez d'abord."
+      },
+      "update": {
+        "short": "Mettre à jour ou retirer",
+        "title": "5. Mettez à jour ou retirez les mods",
+        "manager": "Le Manager vous prévient quand il y a des mises à jour et les installe en un clic.",
+        "hand": "À la main, fermez le jeu et supprimez les dossiers de nos mods dans {folder}, mais pas {config} ni {loader}. Décompressez ensuite le nouveau ZIP par-dessus le reste. Vos réglages restent.",
+        "remove": "Pour retrouver le jeu d'origine, supprimez {dll} et le dossier {folder}. Les fichiers du jeu n'ont jamais été modifiés, et vos sauvegardes marchent toujours."
+      },
+      "help": {
+        "short": "Quand ça casse",
+        "title": "6. Quand quelque chose casse",
+        "start": {
+          "title": "Il n'y a pas d'écran de démarrage",
+          "text": "Vérifiez que {dll} se trouve à côté de {exe}. Regardez ensuite en bas à gauche de l'écran titre : la version affichée doit être la {version}."
+        },
+        "picture": {
+          "title": "L'image est mauvaise, ou le jeu ne démarre pas",
+          "text": "Ça peut venir de Vulkan, qui n'a été essayé que sur une seule carte NVIDIA pour l'instant. Écrivez {line} dans {file} et réessayez."
+        },
+        "crash": {
+          "title": "Le jeu a planté",
+          "text": "Un rapport se trouve dans {crashes}, et {log} indique ce qui a été chargé et ce qui a échoué."
+        },
+        "slow": {
+          "title": "Une journée prend du temps",
+          "text": "Certains jours prennent encore plusieurs secondes, surtout le 2 janvier. Le jeu travaille toujours à ce moment-là."
+        },
+        "report": "Si ça n'a pas aidé, dites-nous sur {discord} ce que vous avez fait et ce qui s'est passé, avec la version du mod.",
+        "private": "Le journal et les rapports peuvent contenir des noms de dossiers de votre PC et des parties de la mémoire du jeu. Ne les partagez qu'avec des personnes de confiance."
       }
     }
   },
@@ -935,36 +1109,15 @@
     }
   },
   "release": {
-    "eyebrow": "VERSIONS",
-    "headingPreview": "Téléchargements, préversions comprises.",
-    "headingVerified": "Téléchargements vérifiés.",
-    "lede": "Sélectionnez une version actuelle ou examinez une version conservée avant d'installer.",
-    "previewDownloads": "Les téléchargements en préversion sont des versions de test. Vérifiez les détails de signature et de validation avant d'installer.",
-    "managerOnly": "Le Manager est disponible, mais l'ensemble complet Loader, SDK et client n'est pas encore publié. L'installation automatique du Loader, du SDK et de l'ensemble client n'est pas disponible.",
-    "historyTitle": "Détails des versions et retour en arrière",
-    "historyNote": "Les URL de fichiers versionnés restent fixes. Une fiche de version plus ancienne peut rester disponible quand la sélection actuelle change.",
-    "playerBundle": "Ensemble pour joueurs",
-    "loaderWithClient": "Ensemble à la racine du jeu avec le Loader, son SDK inclus et un compagnon client compilé séparément.",
-    "loaderOnly": "Ensemble à la racine du jeu avec le Loader et son SDK inclus. Des mods comme Client ont leurs propres téléchargements.",
-    "managerPackage": "Paquet de bureau Windows pour Modstoke Manager.",
-    "download": "Télécharger {file}",
     "offline": {
       "defender": "Le téléchargement du Loader {version} est hors ligne pour le moment. Microsoft Defender signale le ZIP comme un logiciel malveillant. Nous pensons qu'il s'agit d'une fausse alerte et nous cherchons à comprendre pourquoi. Si vous avez déjà la version {version}, vous pouvez continuer à l'utiliser. En attendant, le Manager ne peut ni l'installer ni la réparer."
     },
-    "size": "Taille",
-    "bytes": "{size} octets",
-    "published": "Publié",
-    "details": "Détails de la version",
-    "current": "ACTUELLE",
-    "previous": "PRÉCÉDENTE",
     "noNotes": "Aucune note de version n'a été fournie pour cette version. Le fichier et les métadonnées de validation ci-dessous ne sont pas un journal des changements.",
     "publishedCommit": "Publiée le {date}. Commit source {commit}.",
     "packageLine": "Paquet : {file} ({size} octets). SHA-256 : {hash}.",
     "testedBuilds": "Builds de {game} testés : {builds}.",
     "noTestedBuilds": "Aucun build du jeu n'a encore été testé. La compatibilité avec le jeu est inconnue.",
     "requiresManager": "Requiert le Manager {version} ou plus récent.",
-    "guidedLoader": "Ensemble Loader guidé : {id}.",
-    "noGuidedLoader": "Aucun ensemble Loader guidé correspondant n'est sélectionné pour cette version du Manager.",
     "listSeparator": ", ",
     "previewBuild": "Build de test en préversion.",
     "packageUnsigned": "Ce paquet n'est pas signé : {reason}.",
@@ -996,6 +1149,29 @@
       "pending": "en attente",
       "notApplicable": "sans objet",
       "notRecorded": "non enregistré"
+    },
+    "page": {
+      "title": "Téléchargements",
+      "lede": "Prenez le Manager et laissez-le faire le reste. Ou prenez les fichiers d'un jeu et décompressez-les vous-même.",
+      "manager": "Un seul programme pour tous les jeux qu'on modde. Il les trouve grâce à Steam, installe le chargeur qu'il faut à chacun, active et désactive les mods et vous signale les mises à jour.",
+      "get": "Télécharger {name} {version}",
+      "signed": "signé",
+      "signedBy": "signé par {publisher}",
+      "unsigned": "non signé",
+      "guide": "Comment l'installer",
+      "games": "Pour un seul jeu, sans le Manager",
+      "gamesNote": "Chaque ZIP va dans le dossier de son jeu.",
+      "zip": {
+        "one": "Chargeur {version} et {count} mod dans un seul ZIP.",
+        "many": "Chargeur {version} et {count} mods dans un seul ZIP.",
+        "other": "Chargeur {version} et {count} mods dans un seul ZIP."
+      },
+      "steps": "Les étapes",
+      "loader": "Chargeur {version} avec son SDK. Les mods se téléchargent à part.",
+      "none": "Ses mods tournent avec {loader}. Notre mod est encore en chantier, il n'y a donc rien à télécharger pour l'instant.",
+      "all": "Toutes les versions",
+      "allNote": "Avec ce qui a changé, ce qu'on a vérifié et le SHA-256 de chaque fichier.",
+      "current": "Actuelle"
     }
   },
   "docs": {
@@ -1063,7 +1239,8 @@
       "releasesLink": "Versions",
       "checksum": "Une somme de contrôle vous dit que les octets correspondent ; elle ne prouve pas qui les a publiés. La boutique Modstoke ajoute des signatures pour cela, afin que le Manager puisse refuser tout ce qui n'a pas été publié par nous ou par un auteur examiné."
     },
-    "scope": "Pour l'instant, tout ici concerne Sons of the Forest. Les notes pour ROUNDS et Geo-Political Simulator 5 arriveront avec leurs mods."
+    "scopes": "Ce qui est ici concerne Sons of the Forest. Pour Geo-Political Simulator 5, il y a {guide}.",
+    "gps5Guide": "un guide à part"
   },
   "knowledge": {
     "sdkEyebrow": "DÉVELOPPEMENT AVEC LE SDK",
@@ -1198,6 +1375,11 @@
       "signOut": "Se déconnecter",
       "allBans": "Voir tous vos bannissements",
       "about": "Comment fonctionnent les bannissements et les recours"
+    }
+  },
+  "assembly": {
+    "names": {
+      "XJ": "Îles Anglo-Normandes"
     }
   },
   "legal": {
@@ -1524,6 +1706,11 @@
           "1.10": "Première version publique.",
           "1.11": "Les journées passées sont encore plus rapides : une journée ordinaire prend 0,5 seconde sur notre PC de test, contre 0,6 avec la première version.",
           "1.12": "Les journées passées sont de nouveau un peu plus rapides, surtout sur les processeurs à quatre cœurs."
+        },
+        "media": {
+          "times": {
+            "alt": "Des barres qui comparent des temps : charger une sauvegarde prend 2,6 secondes au lieu de 36, sauvegarder en prend 3 au lieu de 32"
+          }
         }
       },
       "country-ai": {
@@ -1536,6 +1723,11 @@
         "changelog": {
           "0.2": "Première version.",
           "0.3.2": "Les pays répondent aux sanctions, aux embargos, aux interdictions d'entrée et aux rappels d'ambassadeurs. Votre ministre des Affaires étrangères vous écrit à chaque réponse, avec la raison.\nAprès une guerre, deux pays ne gardent plus pour toujours le souvenir de relations rompues.\nUn pays qui en a attaqué un autre ne reproche plus à sa victime le traité rompu, et un pays envahi qui a riposté aussitôt ne compte plus comme l'agresseur."
+        },
+        "media": {
+          "countries": {
+            "alt": "Des lignes entre des pays partout sur une carte du monde"
+          }
         }
       },
       "interface": {
@@ -1578,6 +1770,11 @@
         },
         "changelog": {
           "0.2": "Première version."
+        },
+        "media": {
+          "world": {
+            "alt": "Une carte du monde avec une lumière pour chaque nouvelle ville, et les nouvelles autoroutes en lignes fines"
+          }
         }
       },
       "world-data": {
@@ -1589,6 +1786,11 @@
         },
         "changelog": {
           "1.1": "Première version publique."
+        },
+        "media": {
+          "population": {
+            "alt": "La population des États-Unis par âge dans la nouvelle interface"
+          }
         }
       },
       "vulkan": {
@@ -1612,6 +1814,11 @@
         "changelog": {
           "0.10": "Première version publique.",
           "0.11": "Avec le réglage « globe » activé, le globe de l'écran titre ne se retrouve plus au bord inférieur après avoir quitté une partie."
+        },
+        "media": {
+          "map": {
+            "alt": "Une ville avec ses routes et ses rivières sur la carte, à 194 images par seconde"
+          }
         }
       },
       "game-fixes": {
@@ -1625,6 +1832,11 @@
           "1.18": "Première version publique.",
           "1.19.1": "Quitter une partie et en charger une autre ne fait plus planter ni bloquer le jeu, même quand le temps s'écoule.\nUne journée ne dure plus indéfiniment parce que le jeu a jeté les mauvais projets de loi. Les sauvegardes touchées sont réparées au chargement.\nLe jeu ne se bloque plus quand une secte est interdite ou prend les armes.\nUne sauvegarde interrompue en route ne remplace plus l'ancienne, et le jeu vérifie d'abord qu'il y a de la place sur le disque.\nLes textes qui n'affichaient qu'une date en russe, en japonais, en chinois et dans d'autres langues sont maintenant en anglais.",
           "1.24": "Une ville reprise à l'ennemi commun ne déclenche plus de guerre avec votre allié qui la tenait. Si vous déclarez la guerre à un allié ou ordonnez une attaque contre lui, elle commence toujours.\nDans le budget de l'Union européenne, un nouveau montant va à la ligne que vous avez modifiée. Si vous aviez fait défiler la liste, le jeu modifiait une autre ligne et la mettait au vote.\nLe chômage ne chute plus pendant les premières semaines de janvier, par exemple de 5,8 à 4,4 % en Allemagne. Cela venait de notre propre correctif pour les retraites.\nLe déficit budgétaire ne fait plus un bond de deux semaines en avril 2024 puis tous les quatre ans. Le jeu comptait un jour de trop et affichait trop peu de TVA.\nSi vous jouez en miles, les routes et les voies ferrées ne coûtent plus 61 % trop cher. Les fenêtres où vous les commandez affichent maintenant des kilomètres, le reste du jeu affiche toujours des miles.\nUn nouvel hymne national ne fait plus revenir l'ancien drapeau de votre pays au chargement de la partie. Si c'est déjà arrivé dans une sauvegarde, choisissez à nouveau le drapeau."
+        },
+        "media": {
+          "fixes": {
+            "alt": "Une liste à côté de la carte : les impôts sont perçus, le PIB ne fait plus de bonds sans raison, le marché mondial est réparé, les guerres ne bloquent plus la journée, les sauvegardes ne se perdent plus"
+          }
         }
       },
       "text-fixes": {
@@ -1637,6 +1849,11 @@
         "changelog": {
           "1.3": "Première version publique.",
           "1.5": "Quand vous jouez une entreprise, environ 70 mots faux sont corrigés. L'onglet de vos actions s'appelait « Shares » (les actions au sens boursier), et les comptes annuels avaient plusieurs lignes sous le mauvais nom."
+        },
+        "media": {
+          "labels": {
+            "alt": "Quatre libellés qui manquaient : valeur comptable, résultats nets, cours de l'action et trésorerie"
+          }
         }
       },
       "skip-intro": {
@@ -1648,6 +1865,11 @@
         },
         "changelog": {
           "1.1": "Première version publique."
+        },
+        "media": {
+          "skip": {
+            "alt": "Le bouton Passer d'une vidéo d'introduction"
+          }
         }
       },
       "real-names": {
@@ -1661,6 +1883,11 @@
           "1.0": "Première version publique.",
           "1.1": "Environ 77 personnes de la version 1.0 avaient été choisies automatiquement et jamais vraiment vérifiées. Certaines n'avaient rien à faire dans un jeu. Elles ont disparu, y compris des sauvegardes que vous avez déjà.\nLes textes emploient les mots du pays dont ils parlent : Congress et Secretary aux États-Unis, Parliament et Minister au Canada, Bundestag en Allemagne.",
           "1.3": "La fenêtre où vous choisissez une entreprise pour une nouvelle partie affiche les vrais noms dans toutes les langues. Avant, elle ne le faisait qu'en français.\n2 360 petites entreprises au nom inventé portent le nom d'une vraie entreprise du même pays et du même secteur. Pour 261, nous n'en avons trouvé aucune.\n130 noms d'entreprises qui n'étaient plus à jour au 1er janvier 2024 sont corrigés.\nLes groupes du Parlement européen ont leurs vrais noms.\nEn russe, environ 45 noms avaient une mauvaise lettre à la place d'une lettre accentuée."
+        },
+        "media": {
+          "names": {
+            "alt": "Des noms du jeu avec le mod, comme Giorgia Meloni, Microsoft et Xi Jinping"
+          }
         }
       }
     },

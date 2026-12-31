@@ -4,6 +4,7 @@ import { selectedRelease } from './release-view.mjs';
 import { emblem, gamePath } from './game-art.mjs';
 import { LANGUAGES, translator } from './i18n.mjs';
 import { ASSEMBLY, clientText } from './assembly-view.mjs';
+import { WORLD, worldText } from './world-view.mjs';
 
 export const discordUrl = 'https://discord.gg/T2Tjh5ECS';
 // Where a rented server is run from, and where a beta code is used.
@@ -64,19 +65,22 @@ fetch("/cdn-cgi/trace").then(function(r){return r.text()}).then(function(t){var 
 `;
 }
 
-export function createLayout({ assets, releaseIndex, games = [] }) {
+export function createLayout({ assets, releaseIndex, games = [], bundles = [], assembly = false }) {
   const manager = releaseIndex && selectedRelease(releaseIndex, 'manager');
   const loader = releaseIndex && selectedRelease(releaseIndex, 'loader');
 
   // path is the page's address in English; i is the language it is drawn in; game is the one the
   // page is about, whose colour it takes.
   return function layout(path, title, body, description, i = translator('en'), game = null) {
+    // A game whose loader comes in a ZIP with its mods shows that one, and a game without a loader of ours none.
+    const bundle = game && bundles.find(entry => entry.game === game.id && !entry.edition);
     const strip = [
       manager && `<a href="${i.href('/releases/')}#${e(manager.releaseId)}">Manager <span class="mono">${e(manager.version)}</span></a>`,
-      loader && `<a href="${i.href('/releases/')}#${e(loader.releaseId)}">Loader <span class="mono">${e(loader.version)}</span></a>`,
+      bundle ? `<a href="${i.href(gamePath(game))}#download">Loader <span class="mono">${e(bundle.version)}</span></a>`
+        : loader && (!game || game.status === 'released') && `<a href="${i.href('/releases/')}#${e(loader.releaseId)}">Loader <span class="mono">${e(loader.version)}</span></a>`,
     ].filter(Boolean).join('<span class="strip-sep" aria-hidden="true">/</span>');
     const download = manager
-      ? `<a class="button header-download" href="${i.href('/releases/')}#${e(manager.releaseId)}">${i.t('layout.download')}</a>`
+      ? `<a class="button header-download" href="${i.href('/releases/')}">${i.t('layout.download')}</a>`
       : '';
     const section = ['/guides/', '/mods/'].find(prefix => path.startsWith(prefix)) || path;
     const links = nav.map(([url, key]) => `<a href="${i.href(url)}"${section === url ? ' aria-current="page"' : ''}>${i.t(`nav.${key}`)}</a>`).join('');
@@ -86,7 +90,7 @@ export function createLayout({ assets, releaseIndex, games = [] }) {
     const extra = path === '/servers/'
       ? `<link rel="stylesheet" href="/${e(assets['servers.css'])}"><script src="/${e(assets['servers.js'])}" defer></script>`
       : (path.startsWith('/guides/') || path.startsWith('/apps/') || path.startsWith('/terms/') || path.startsWith('/privacy/') || path.startsWith('/bans/')) ? `<link rel="stylesheet" href="/${e(assets['guides.css'])}">${account ? `<link rel="stylesheet" href="/${e(assets['bans.css'])}"><script src="/${e(assets['bans.js'])}" defer></script>` : ''}`
-      : path.startsWith('/gps5/') ? `<link rel="stylesheet" href="/${e(assets['guides.css'])}"><link rel="stylesheet" href="/${e(assets['assembly.css'])}">${path.startsWith(ASSEMBLY) ? `<script src="/${e(assets['assembly.js'])}" defer></script>` : ''}`
+      : path.startsWith('/gps5/') ? `<link rel="stylesheet" href="/${e(assets['guides.css'])}">${assembly ? `<link rel="stylesheet" href="/${e(assets['assembly.css'])}">` : ''}<link rel="stylesheet" href="/${e(assets['world.css'])}">${path.startsWith(ASSEMBLY) ? `<script src="/${e(assets['assembly.js'])}" defer></script>` : path === WORLD ? `<script src="/${e(assets['world.js'])}" defer></script>` : ''}`
       : path === '/support/' ? `<script src="/${e(assets['support.js'])}" defer></script>` : '';
     return `<!doctype html>
 <html lang="${i.code}">
@@ -102,7 +106,7 @@ ${path === '/404/' ? '' : `<script src="/${e(assets['lang.js'])}"></script>\n`}<
 <link rel="stylesheet" href="/${e(assets['style.css'])}">
 <script src="/${e(assets['app.js'])}" defer></script>
 ${extra}
-<script type="application/json" id="site-text">${i.client(['client.', ...clientText(path)])}</script>
+<script type="application/json" id="site-text">${i.client(['client.', ...clientText(path), ...worldText(path)])}</script>
 </head>
 <body${game ? ` class="game-${e(game.id)}"` : ''}>
 <a class="skip" href="#main">${i.t('layout.skip')}</a>

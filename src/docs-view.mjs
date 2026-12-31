@@ -1,4 +1,5 @@
 import { renderProjectKnowledge } from './project-knowledge-view.mjs';
+import { gps5GuidePath } from './guides-view.mjs';
 import { translator } from './i18n.mjs';
 
 export function renderDocs({ projectKnowledge, releaseIndex }, i = translator('en')) {
@@ -11,7 +12,7 @@ export function renderDocs({ projectKnowledge, releaseIndex }, i = translator('e
   return `<section class="page-head wrap">
   <p class="eyebrow">${i.t('docs.eyebrow')}</p>
   <h1>${i.t('docs.title')}</h1>
-  <p class="lede">${i.t('docs.lede', { guides: link('/guides/', 'docs.guidesLink') })} ${i.t('docs.scope')}</p>
+  <p class="lede">${i.t('docs.lede', { guides: link('/guides/', 'docs.guidesLink') })} ${i.t('docs.scopes', { guide: link(gps5GuidePath, 'docs.gps5Guide') })}</p>
 </section>
 <div class="wrap docs">
   <nav class="docs-nav" aria-label="${i.t('docs.onThisPage')}">

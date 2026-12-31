@@ -6,6 +6,8 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { LANGUAGES, translator } from '../src/i18n.mjs';
 import { sealShapes } from '../src/seal.mjs';
+import { renderPages } from '../src/templates.mjs';
+import { sitemap as buildSitemap } from '../src/seo.mjs';
 const root = new URL('../',import.meta.url);
 const build = spawnSync(process.execPath,['scripts/build.mjs'],{cwd:root,encoding:'utf8'});
 assert.equal(build.status,0,build.stderr);
@@ -13,7 +15,7 @@ const catalog=JSON.parse(await readFile(new URL('../data/store/catalog.json',imp
 const site=JSON.parse(await readFile(new URL('../data/site.json',import.meta.url),'utf8'));
 // A pages-only build has no Manager or Loader files, so links to those that are on the server count.
 const onServer=new Set(process.env.PAGES_ONLY==='1'?JSON.parse(await readFile(new URL('../data/releases.json',import.meta.url),'utf8')).releases.filter(record=>!record.offline).flatMap(record=>(record.artifacts||[record]).map(file=>file.sitePath)):[]);
-const english=['index.html',...site.games.map(game=>`${game.id}/index.html`),'mods/index.html',...catalog.mods.map(mod=>`mods/${mod.slug}/index.html`),'tools/index.html','docs/index.html','releases/index.html','servers/index.html','hosting/index.html','support/index.html',...['','how/','mine/','term/'].map(page=>`gps5/assembly/${page}index.html`),'privacy/assembly/index.html','404/index.html'];
+const english=['index.html',...site.games.map(game=>`${game.id}/index.html`),'mods/index.html',...catalog.mods.map(mod=>`mods/${mod.slug}/index.html`),'tools/index.html','docs/index.html','releases/index.html','guides/index.html','guides/geo-political-simulator-5-mods/index.html','gps5/world/index.html','servers/index.html','hosting/index.html','support/index.html',...(site.assembly?['gps5/assembly/','gps5/assembly/how/','gps5/assembly/mine/','gps5/assembly/term/','privacy/assembly/'].map(page=>`${page}index.html`):[]),'404/index.html'];
 // Every page is built once per language, English at the root and the others in a folder each.
 const languages=[['','en'],...LANGUAGES.filter(l=>l.slug).map(l=>[l.slug+'/',l.code])];
 const pages=languages.flatMap(([folder])=>english.map(page=>folder+page));
@@ -44,7 +46,9 @@ test('all local links and fragments resolve',async()=>{
    const target=url.pathname.endsWith('/')?url.pathname+'index.html':url.pathname;
    if(onServer.has(target)) continue;
    const contents=await read(target);
-   if(url.hash) assert.ok(contents.includes(`id="${url.hash.slice(1)}"`),`${page}: ${href}`);
+   // On the world map the part after # is a country, which world.js picks from its list.
+   const mark=url.pathname.endsWith('/gps5/world/')&&/^#[A-Z]{2}$/.test(url.hash)?`<option value="${url.hash.slice(1)}">`:`id="${url.hash.slice(1)}"`;
+   if(url.hash) assert.ok(contents.includes(mark),`${page}: ${href}`);
   }
  }
 });
@@ -72,22 +76,41 @@ test('ban pages are built in every language, in its own words, and only the pers
  }
 });
 test('the Assembly has one seat for each country, and only its personal pages are unlisted',async()=>{
- const sitemap=await readFile(new URL('../dist/sitemap.xml',import.meta.url),'utf8');
+ const built=renderPages({...site,assembly:true},{'assembly.js':'assembly.test.js'},{catalog,releaseIndex:{latest:{manager:null,loader:null},releases:[]}});
+ const pagesOf=new Map(built);
+ const sitemap=buildSitemap(built.map(([path])=>path));
  assert.doesNotMatch(sitemap,/\/assembly\/(mine|term)\//);
  for(const [folder] of languages){
   assert.ok(sitemap.includes(`<loc>https://modstoke.com/${folder}gps5/assembly/</loc>`)&&sitemap.includes(`<loc>https://modstoke.com/${folder}gps5/assembly/how/</loc>`),folder);
-  const read=page=>readFile(new URL('../dist/'+folder+page+'index.html',import.meta.url),'utf8');
-  const chamber=await read('gps5/assembly/');
+  const read=page=>pagesOf.get('/'+folder+page);
+  const chamber=read('gps5/assembly/');
   const seats=[...chamber.matchAll(/data-seat="(\w\w)" cx="(\d+)" cy="(\d+)"/g)];
   assert.equal(new Set(seats.map(seat=>seat[1])).size,221,folder);
   assert.equal(new Set(seats.map(seat=>seat[2]+','+seat[3])).size,221,folder);
   for(const [,code] of seats) assert.match(chamber,new RegExp(`<option value="${code}">(?!${code}<)[^<]+</option>`),folder+code);
   for(const page of ['','how/','mine/','term/']){
-   const html=await read('gps5/assembly/'+page);
+   const html=read('gps5/assembly/'+page);
    assert.equal(html.includes('<meta name="robots" content="noindex,follow">'),page==='mine/'||page==='term/',folder+page);
-   assert.match(html,/<script src="\/assembly\.[a-f0-9]{16}\.js" defer>/,folder+page);
+   assert.match(html,/<script src="\/assembly\.test\.js" defer>/,folder+page);
   }
-  assert.ok(!(await read('gps5/')).includes('src="/assembly.'),folder);
+  assert.ok(read('gps5/').includes(`href="/${folder}gps5/assembly/"`)&&!read('gps5/').includes('src="/assembly.'),folder);
+  assert.ok(read('privacy/assembly/'),folder);
+ }
+});
+test('without the Assembly nothing on the site mentions it',{skip:site.assembly},async()=>{
+ for(const file of ['sitemap.xml','asset-manifest.json',...pages]) assert.doesNotMatch(await readFile(new URL('../dist/'+file,import.meta.url),'utf8'),/(?:gps5|privacy)\/assembly|assembly\.(?:css|js|[a-f0-9]{16})|the Assembly/,file);
+ await assert.rejects(readFile(new URL('../dist/gps5/assembly/index.html',import.meta.url)),{code:'ENOENT'});
+});
+test('the world map has every country of the mod in its list and its table, and gets its data from this site',async()=>{
+ const {countries}=JSON.parse(await readFile(new URL('../src/assets/world/gps5.json',import.meta.url),'utf8'));
+ const sitemap=await readFile(new URL('../dist/sitemap.xml',import.meta.url),'utf8');
+ for(const [folder] of languages){
+  assert.ok(sitemap.includes(`<loc>https://modstoke.com/${folder}gps5/world/</loc>`),folder);
+  const html=await readFile(new URL('../dist/'+folder+'gps5/world/index.html',import.meta.url),'utf8');
+  for(const code of Object.keys(countries)) assert.match(html,new RegExp(`<option value="${code}">(?!${code}<)[^<]+</option>`),folder+code);
+  assert.equal((html.match(/<th scope="row">/g)||[]).length,Object.keys(countries).length,folder);
+  assert.match(html,/<script src="\/world\.[a-f0-9]{16}\.js" defer>/,folder);
+  assert.match(html,/data-places="\/assets\/world\/gps5\.json"/,folder);
  }
 });
 test('a seal is a circle for a country left as it was found, and takes nothing but numbers',()=>{

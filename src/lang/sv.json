@@ -32,8 +32,8 @@
       "description": "Hur Modstoke Manager, Loader och mods hänger ihop, spelkompatibilitet och vad du bör veta innan du bygger en mod till Sons of the Forest."
     },
     "releases": {
-      "title": "Ladda ner Modstoke Manager och Loader | Utgåvor",
-      "description": "Ladda ner Modstoke Manager för Windows och Modstoke Loader. Varje utgåva anger version, ändringar, storlek, signeringsstatus och SHA-256."
+      "title": "Nedladdningar: Modstoke Manager, Loader och mods",
+      "description": "Ladda ner Modstoke Manager för Windows, eller loadern och moddarna till ett spel. För varje version: vad som ändrats, signaturen och SHA-256."
     },
     "hosting": {
       "title": "Serverhosting för Sons of the Forest | Modstoke",
@@ -53,7 +53,11 @@
     },
     "pageTitle": "{page} | Modstoke",
     "familyImageAlt": "Modstoke: gratis mods till Sons of the Forest, ROUNDS och Geo-Political Simulator 5",
-    "family": "Gratis mods och moddningsverktyg till Sons of the Forest, ROUNDS och Geo-Political Simulator 5 från OpenACAI."
+    "family": "Gratis mods och moddningsverktyg till Sons of the Forest, ROUNDS och Geo-Political Simulator 5 från OpenACAI.",
+    "world": {
+      "title": "Världskarta över nya städer, baser och motorvägar i Geo-Political Simulator 5 | Modstoke",
+      "description": "Alla städer, militärbaser, flygplatser och motorvägar som Real Places lägger till i Geo-Political Simulator 5, på en zoombar karta, land för land."
+    }
   },
   "nav": {
     "games": "Spel",
@@ -275,7 +279,13 @@
         "13": "I README-filen i ZIP-filen står det som inte fungerar som det ska än.",
         "14": "Om du vill ta bort Real Places senare, spara en sparfil från före den. Sparfiler gjorda med den går att öppna utan den, men dess baser får då konstiga namn. Med den tar dagarna 10–15 % längre, och ändå är hela paketet inte långsammare än det förra."
       },
-      "wrong": "Numret står längst ner till vänster på titelskärmen. I utgåvan 2026 och 2027 laddar loadern inga mods. Om du har packat upp den där, ta bort {dll} och mappen {folder}."
+      "wrong": "Numret står längst ner till vänster på titelskärmen. I utgåvan 2026 och 2027 laddar loadern inga mods. Om du har packat upp den där, ta bort {dll} och mappen {folder}.",
+      "trailer": {
+        "title": "Se det på två minuter",
+        "body": "Hur Manager ställer in allt, hur spelet startar och de första åtta moddarna. Eller gå direkt till en del:",
+        "manager": "Manager",
+        "start": "Starta spelet"
+      }
     },
     "bundle": {
       "download": "Ladda ner loadern och moddarna",
@@ -294,7 +304,93 @@
       "smaller": "En första version med färre mods. Inte med än: {mods}. Laddningstiderna högst upp gäller Geo-Political Simulator 5, ingen har mätt dem här. Du installerar och tar bort den på samma sätt.",
       "parts": "{count} av {total} delar",
       "only": "Bara för {game}, version {version}.",
-      "downloadFor": "Ladda ner för {game}"
+      "downloadFor": "Ladda ner för {game}",
+      "notes": {
+        "start": "Innan du börjar",
+        "saves": "Dina sparfiler",
+        "settings": "Uppdateringar och inställningar"
+      }
+    },
+    "news": {
+      "title": "Nyheter",
+      "latest": "Senaste",
+      "more": {
+        "one": "och {count} ändring till",
+        "other": "och {count} ändringar till"
+      },
+      "first": "Första publika versionen, med {mods}."
+    }
+  },
+  "world": {
+    "title": "En värld full av städer",
+    "lede": "Geo-Political Simulator 5 har 3 174 städer för hela planeten. Varje ljus på den här kartan är en stad som saknades. Real Places lägger in dem i ditt spel, med baserna, flygplatserna och motorvägarna runt dem.",
+    "alt": "En världskarta på natten. Små ljus visar städerna som Real Places lägger till, tätt i Europa, Västafrika, Indien och Kina, med motorvägar som tunna blå linjer.",
+    "keys": "Piltangenterna flyttar kartan, plus och minus zoomar och 0 visar hela världen. Listan nedanför har samma sak i ord.",
+    "zoom": {
+      "in": "Zooma in",
+      "out": "Zooma ut",
+      "all": "Visa hela världen"
+    },
+    "layers": {
+      "title": "Vad kartan visar",
+      "cities": "Städer",
+      "bases": "Militärbaser",
+      "airports": "Flygplatser",
+      "roads": "Motorvägar"
+    },
+    "find": "Gå till ett land",
+    "all": "Hela världen",
+    "noscript": "Kartan kräver JavaScript. Listan över länder nedanför fungerar utan.",
+    "mod": {
+      "title": "Allt ligger i en enda mod",
+      "body": "Real Places följer med våra andra mods till spelet, och den fungerar i sparfiler du redan har. Upplopp, uppror och slag kan hända i de nya städerna precis som i de gamla.",
+      "fewer": "I spelet får du 2 878 av de här städerna och 1 776 av baserna och flygplatserna. För de sista har spelets egen karta ingen mark där de skulle ligga, eller så finns basen redan.",
+      "link": "Om Real Places"
+    },
+    "sources": {
+      "title": "Var platserna kommer ifrån",
+      "cities": "Städerna och regionerna kommer från {geonames} ({licence}) och är ändrade för spelet: ett urval, med vissa namn och siffror rättade.",
+      "rest": "Militärbaserna kommer från {wikidata}, flygplatserna från {ourairports} och motorvägarna och landmassorna från {naturalearth}.",
+      "borders": "Det finns inga gränser på den här kartan. En plats listas under det land den tillhör i spelet."
+    },
+    "list": {
+      "title": {
+        "one": "{count} land som lista",
+        "other": "Alla {count} länder som lista"
+      },
+      "country": "Land",
+      "regions": "Regioner",
+      "real": "Riktiga",
+      "game": "Spelets egna"
+    },
+    "teaser": {
+      "title": "Se vad spelet saknade",
+      "body": "2 878 städer, 1 776 baser och flygplatser och motorvägarna i ungefär 95 länder, på en karta. Leta upp ditt land och se vad som är nytt där.",
+      "link": "Öppna kartan"
+    },
+    "app": {
+      "cities": "Nya städer",
+      "allCities": "Städer på kartan",
+      "sites": "Baser och flygplatser",
+      "countries": "Länder med något nytt",
+      "bases": "Nya militärbaser",
+      "airports": "Nya flygplatser",
+      "regions": "Riktiga regioner",
+      "most": "Flest nya städer",
+      "largest": "Största nya städer",
+      "real": "Motorvägarna är de riktiga.",
+      "game": "Motorvägarna är fortfarande spelets egna.",
+      "abroad": "Baser i andra länder",
+      "foreign": "Andra länders baser här",
+      "owner": "Tillhör: {country}",
+      "people": "{count} invånare",
+      "back": "Tillbaka till hela världen",
+      "kinds": {
+        "air": "Flygbas",
+        "land": "Armébas",
+        "naval": "Flottbas",
+        "airport": "Flygplats"
+      }
     }
   },
   "store": {
@@ -593,24 +689,10 @@
       "releases": "Utgåvor"
     },
     "index": {
-      "title": "Moddningsguider för Sons Of The Forest",
-      "description": "Installera Modstoke Manager på Windows, säkerhetskopiera dina sparfiler och lös problem med mods till Sons Of The Forest.",
-      "statusTitle": "Börja med det som finns",
-      "statusManager": "{manager} finns för Windows.",
-      "statusManagerPreview": "{manager} finns för Windows som förhandsversion.",
-      "statusNoManager": "Kolla Utgåvor för aktuell tillgänglighet av Manager.",
-      "statusLoader": "Loader {version} med SDK finns också bland utgåvorna, och Manager kan installera den åt dig. Mods som Client har egna nedladdningar, och Modstoke har ingen hostad modkatalog för Sons Of The Forest än.",
-      "statusNoLoader": "Det kompletta paketet med Modstoke Loader, SDK och Client är inte publicerat. Automatisk installation av det paketet är inte tillgänglig, och Modstoke har ingen hostad modkatalog än.",
-      "reviewReleases": "Se aktuella utgåvor",
-      "cardsLabel": "Tillgängliga guider",
-      "installEyebrow": "WINDOWS-INSTALLATION",
       "installTitle": "Installera Modstoke Manager",
       "installText": "Säkerhetskopiera sparfiler, hitta det officiella installationsprogrammet, kontrollera dess kontrollsumma och välj din spelinstallation.",
-      "installLink": "Läs installationsguiden",
-      "troubleEyebrow": "FELSÖKNING",
       "troubleTitle": "Felsök spelmods",
       "troubleText": "Skilj Manager-installation från problem med Loader och mods, kontrollera krav och förbered en användbar felrapport.",
-      "troubleLink": "Läs felsökningsguiden",
       "footer": "För projektinformation och förberedelser för författare, se {docs}.",
       "docs": "dokumentationen"
     },
@@ -740,6 +822,96 @@
         "last": "Den senaste fungerande uppsättningen, nyligen gjorda ändringar och de steg du redan har prövat.",
         "outro": "För hjälp med installationen av Manager, gå tillbaka till {guide}. Behåll den ursprungliga backupen tills problemet är löst.",
         "guideLink": "installationsguiden för Windows"
+      }
+    },
+    "list": {
+      "title": "Guider",
+      "description": "Hur du installerar våra mods, skyddar dina sparfiler och kommer igång igen när något går sönder."
+    },
+    "gps5": {
+      "title": "Så moddar du Geo-Political Simulator 5",
+      "crumb": "Mods till Geo-Political Simulator 5",
+      "description": "Installera våra mods, skydda dina sparfiler, välj vad du vill ha av dem, använd konsolen och få tillbaka det vanliga spelet.",
+      "install": {
+        "short": "Installera moddarna",
+        "title": "1. Installera moddarna",
+        "zip": "ZIP-filen",
+        "managerTitle": "Med Manager",
+        "manager": {
+          "1": "Installera {manager} och öppna den. Den hittar spelet via Steam.",
+          "2": "Gå till butiken för Geo-Political Simulator 5 i den. Installera loadern och de mods du vill ha.",
+          "3": "Starta spelet, från Manager eller från Steam."
+        },
+        "handTitle": "För hand",
+        "hand": {
+          "1": "Stäng spelet.",
+          "2": "Högerklicka på spelet i Steam, välj Hantera och sedan Bläddra bland lokala filer. Det är spelmappen.",
+          "3": "Ladda ner {zip} och packa upp allt i den till spelmappen. {dll} måste ligga bredvid {exe}.",
+          "4": "Starta spelet från Steam. Du ska se Modstokes startskärm."
+        },
+        "version": "Allt detta gäller version {version} av Geo-Political Simulator 5. I utgåvorna 2026 och 2027 laddar loadern inga mods än."
+      },
+      "saves": {
+        "short": "Dina sparfiler",
+        "title": "2. Spara en kopia av dina sparfiler",
+        "where": "Dina sparfiler ligger i {path}. Kopiera mappen någon annanstans innan du spelar med moddarna. De fungerar med och utan moddarna, men det här är tidiga versioner.",
+        "record": "Country AI har en fil som slutar på {record} bredvid varje sparfil. Om du flyttar en sparfil, ta med den filen, annars glömmer länderna vad som har hänt.",
+        "places": "Real Places lägger in nya städer och baser i sparfilen. Om du kanske tar bort den moden senare, behåll en sparfil från före den."
+      },
+      "choose": {
+        "short": "Mods och inställningar",
+        "title": "3. Välj mods och inställningar",
+        "mods": "I Manager har varje mod ett reglage. Utan Manager tar du bort mappen för en mod du inte vill ha ur {folder}. Låt {config} och {loader} vara, de är inga mods.",
+        "settings": "Inställningarna finns i små filer i {config}, som dyker upp efter första starten. Stäng spelet, öppna filen med Anteckningar, ändra raden och spara.",
+        "want": "Om du vill ha",
+        "file": "Öppna",
+        "line": "Och skriv",
+        "interface": "Spelets eget gränssnitt",
+        "vulkan": "OpenGL i stället för Vulkan",
+        "countries": "Länder som styr som förut"
+      },
+      "console": {
+        "short": "Konsolen",
+        "title": "4. Använd konsolen",
+        "open": "Tangenten till vänster om 1 öppnar den ovanpå spelet, från titelskärmen och framåt.",
+        "type": "Skriv",
+        "get": "Och du ser",
+        "help": "Alla kommandon",
+        "measures": "Vad Frankrikes regering har gjort på sistone, och varför",
+        "opinions": "Vad Grekland minns om Turkiet",
+        "answers": "Vilka länder som svarar vilka",
+        "regions": "Norges regioner",
+        "codes": "Länder anges med sina två bokstäver, så byt till dem du vill.",
+        "careful": "Konsolen kan också ändra länder. De kommandona går inte att ångra, så spara först."
+      },
+      "update": {
+        "short": "Uppdatera eller ta bort",
+        "title": "5. Uppdatera eller ta bort moddarna",
+        "manager": "Manager säger till när det finns uppdateringar och hämtar dem med ett klick.",
+        "hand": "För hand: stäng spelet och ta bort mapparna för våra mods i {folder}, men inte {config} och {loader}. Packa sedan upp den nya ZIP-filen över resten. Dina inställningar finns kvar.",
+        "remove": "För att få tillbaka det vanliga spelet tar du bort {dll} och mappen {folder}. Spelets egna filer har aldrig ändrats, och dina sparfiler fungerar fortfarande."
+      },
+      "help": {
+        "short": "När något går sönder",
+        "title": "6. När något går sönder",
+        "start": {
+          "title": "Det kommer ingen startskärm",
+          "text": "Kontrollera att {dll} ligger bredvid {exe}. Titta sedan längst ner till vänster på titelskärmen: versionen där måste vara {version}."
+        },
+        "picture": {
+          "title": "Bilden är fel, eller spelet startar inte",
+          "text": "Det kan vara Vulkan, som hittills bara har spelats på ett enda NVIDIA-kort. Skriv {line} i {file} och försök igen."
+        },
+        "crash": {
+          "title": "Spelet kraschade",
+          "text": "Det finns en rapport i {crashes}, och {log} visar vad som laddades och vad som misslyckades."
+        },
+        "slow": {
+          "title": "En dag tar lång tid",
+          "text": "Vissa dagar tar fortfarande flera sekunder, 2 januari längst. Spelet arbetar fortfarande då."
+        },
+        "report": "Om det inte hjälpte, berätta för oss på {discord} vad du gjorde och vad som hände, och vilken version av moden du har.",
+        "private": "Loggen och rapporterna kan innehålla mappnamn från din dator och delar av spelets minne. Dela dem bara med folk du litar på."
       }
     }
   },
@@ -935,36 +1107,15 @@
     }
   },
   "release": {
-    "eyebrow": "UTGÅVOR",
-    "headingPreview": "Nedladdningar, inklusive förhandsbyggen.",
-    "headingVerified": "Verifierade nedladdningar.",
-    "lede": "Välj en aktuell utgåva eller granska en sparad version innan du installerar.",
-    "previewDownloads": "Förhandsnedladdningar är testbyggen. Kontrollera signatur och valideringsdetaljer innan du installerar.",
-    "managerOnly": "Manager finns, men det kompletta paketet med Loader, SDK och Client är ännu inte publicerat. Automatisk installation av Loader, SDK och Client-paketet är inte tillgänglig.",
-    "historyTitle": "Utgåvedetaljer och återställning",
-    "historyNote": "Versionerade fil-URL:er ligger fast. En tidigare utgåvepost kan finnas kvar när det aktuella valet ändras.",
-    "playerBundle": "Spelarpaket",
-    "loaderWithClient": "Paket för spelets rotmapp med Loader, dess medföljande SDK och en separat byggd klientkompanjon.",
-    "loaderOnly": "Paket för spelets rotmapp med Loader och dess medföljande SDK. Mods som Client har egna nedladdningar.",
-    "managerPackage": "Windows-skrivbordspaket för Modstoke Manager.",
-    "download": "Ladda ner {file}",
     "offline": {
       "defender": "Nedladdningen av Loader {version} är offline tills vidare. Microsoft Defender flaggar ZIP-filen som skadlig kod. Vi tror att det är ett falsklarm och tittar på det. Om du redan har {version} kan du fortsätta använda den. Under tiden kan Manager varken installera eller reparera den."
     },
-    "size": "Storlek",
-    "bytes": "{size} byte",
-    "published": "Publicerad",
-    "details": "Utgåvedetaljer",
-    "current": "AKTUELL",
-    "previous": "TIDIGARE",
     "noNotes": "Inga utgåveanteckningar har lämnats för den här versionen. Fil- och valideringsmetadata nedan är inte en ändringslogg.",
     "publishedCommit": "Publicerad {date}. Källkodscommit {commit}.",
     "packageLine": "Paket: {file} ({size} byte). SHA-256: {hash}.",
     "testedBuilds": "Testade {game}-bygge: {builds}.",
     "noTestedBuilds": "Inga spelbyggen har testats än. Spelkompatibiliteten är okänd.",
     "requiresManager": "Kräver Manager {version} eller nyare.",
-    "guidedLoader": "Guidat Loader-paket: {id}.",
-    "noGuidedLoader": "Inget matchande guidat Loader-paket är valt för den här utgåvan av Manager.",
     "listSeparator": ", ",
     "previewBuild": "Testbygge i förhandsversion.",
     "packageUnsigned": "Det här paketet är osignerat: {reason}.",
@@ -996,6 +1147,28 @@
       "pending": "väntar",
       "notApplicable": "ej tillämplig",
       "notRecorded": "ej registrerad"
+    },
+    "page": {
+      "title": "Nedladdningar",
+      "lede": "Skaffa Manager och låt den sköta resten. Eller ta filerna till ett spel och packa upp dem själv.",
+      "manager": "Ett program för alla spel vi moddar. Det hittar dem via Steam, installerar den loader som varje spel behöver, slår mods av och på och säger till om uppdateringar.",
+      "get": "Ladda ner {name} {version}",
+      "signed": "signerad",
+      "signedBy": "signerad av {publisher}",
+      "unsigned": "inte signerad",
+      "guide": "Så installerar du",
+      "games": "För ett spel, utan Manager",
+      "gamesNote": "Varje ZIP-fil läggs i sitt spels mapp.",
+      "zip": {
+        "one": "Loader {version} och {count} mod i en ZIP-fil.",
+        "other": "Loader {version} och {count} mods i en ZIP-fil."
+      },
+      "steps": "Stegen",
+      "loader": "Loader {version} med sitt SDK. Moddarna har egna nedladdningar.",
+      "none": "Dess mods körs på {loader}. Vår mod är fortfarande på gång, så det finns inget att ladda ner än.",
+      "all": "Alla versioner",
+      "allNote": "Med vad som ändrats, vad vi har kontrollerat och SHA-256 för varje fil.",
+      "current": "Aktuell"
     }
   },
   "docs": {
@@ -1063,7 +1236,8 @@
       "releasesLink": "Utgåvor",
       "checksum": "En kontrollsumma visar att byten stämmer; den bevisar inte vem som publicerade dem. Modstoke-butiken lägger till signaturer för det, så att Manager kan vägra allt som inte publicerats av oss eller en granskad författare."
     },
-    "scope": "Än så länge handlar allt om Sons of the Forest. Info om ROUNDS och Geo-Political Simulator 5 kommer tillsammans med deras mods."
+    "scopes": "Det som finns här handlar om Sons of the Forest. För Geo-Political Simulator 5 finns det {guide}.",
+    "gps5Guide": "en egen guide"
   },
   "knowledge": {
     "sdkEyebrow": "SDK-UTVECKLING",
@@ -1198,6 +1372,11 @@
       "signOut": "Logga ut",
       "allBans": "Se alla dina avstängningar",
       "about": "Så fungerar avstängningar och överklaganden"
+    }
+  },
+  "assembly": {
+    "names": {
+      "XJ": "Kanalöarna"
     }
   },
   "legal": {
@@ -1524,6 +1703,11 @@
           "1.10": "Första publika versionen.",
           "1.11": "Överhoppade dagar går ännu snabbare: en vanlig dag tar 0,5 sekunder på vår testdator. I den första versionen var det 0,6.",
           "1.12": "Överhoppade dagar går lite snabbare igen, mest på processorer med fyra kärnor."
+        },
+        "media": {
+          "times": {
+            "alt": "Staplar som jämför tider: att ladda en sparfil tar 2,6 sekunder mot tidigare 36, att spara tar 3 mot tidigare 32"
+          }
         }
       },
       "country-ai": {
@@ -1536,6 +1720,11 @@
         "changelog": {
           "0.2": "Första versionen.",
           "0.3.2": "Länder svarar på sanktioner, embargon, inreseförbud och hemkallade ambassadörer. Din utrikesminister skriver till dig om varje svar och anger skälet.\nEfter ett krig minns två länder inte längre brutna förbindelser för alltid.\nEtt land som anföll ett annat lägger inte längre det brutna avtalet sitt offer till last, och ett som invaderades och genast slog tillbaka räknas inte längre som angripare."
+        },
+        "media": {
+          "countries": {
+            "alt": "Linjer mellan länder över hela världskartan"
+          }
         }
       },
       "interface": {
@@ -1578,6 +1767,11 @@
         },
         "changelog": {
           "0.2": "Första versionen."
+        },
+        "media": {
+          "world": {
+            "alt": "En världskarta med ett ljus för varje ny stad och de nya motorvägarna som tunna linjer"
+          }
         }
       },
       "world-data": {
@@ -1589,6 +1783,11 @@
         },
         "changelog": {
           "1.1": "Första publika versionen."
+        },
+        "media": {
+          "population": {
+            "alt": "USA:s befolkning efter ålder i det nya gränssnittet"
+          }
         }
       },
       "vulkan": {
@@ -1612,6 +1811,11 @@
         "changelog": {
           "0.10": "Första publika versionen.",
           "0.11": "Med inställningen ”globe” på hamnar jordgloben på titelskärmen inte längre vid nederkanten när du har lämnat ett spel."
+        },
+        "media": {
+          "map": {
+            "alt": "En stad med sina vägar och floder på kartan, i 194 bilder per sekund"
+          }
         }
       },
       "game-fixes": {
@@ -1625,6 +1829,11 @@
           "1.18": "Första publika versionen.",
           "1.19.1": "Att lämna ett spel och ladda ett annat kraschar eller fryser inte längre spelet, inte ens när tiden går.\nEn dag håller inte längre på för evigt för att spelet kastade ut fel lagförslag. Sparfiler med det felet rättas till när du laddar dem.\nSpelet fryser inte längre när en sekt förbjuds eller tar till vapen.\nEn sparning som avbryts halvvägs ersätter inte längre din gamla, och spelet kollar först att det finns plats på disken.\nTexter som bara visade ett datum på ryska, japanska, kinesiska och andra språk är nu på engelska.",
           "1.24": "En stad du tar från den gemensamma fienden startar inte längre ett krig med din allierade som hade den. Om du förklarar krig mot en allierad eller beordrar ett anfall mot dem börjar det fortfarande.\nI Europeiska unionens budget hamnar ett nytt belopp på raden du ändrade. Om du hade rullat ner i listan ändrade spelet en annan rad och lade den till omröstning.\nArbetslösheten sjunker inte längre under de första veckorna i januari, i Tyskland till exempel från 5,8 till 4,4 %. Det berodde på vår egen fix för pensioneringen.\nBudgetunderskottet hoppar inte längre upp i två veckor i april 2024 och vart fjärde år därefter. Spelet räknade en dag för mycket och visade för lite moms.\nSpelar du med engelska mil kostar vägar och järnvägar inte längre 61 % för mycket. Fönstren där du beställer dem visar nu kilometer, resten av spelet visar fortfarande engelska mil.\nEn ny nationalsång tar inte längre tillbaka ditt lands gamla flagga när du laddar spelet. Om det redan har hänt i en sparfil, välj flaggan en gång till."
+        },
+        "media": {
+          "fixes": {
+            "alt": "En lista bredvid kartan: skatter drivs in, BNP slutar hoppa utan anledning, världsmarknaden är lagad, krig håller inte längre upp dagen, sparfiler försvinner inte längre"
+          }
         }
       },
       "text-fixes": {
@@ -1637,6 +1846,11 @@
         "changelog": {
           "1.3": "Första publika versionen.",
           "1.5": "När du spelar som företag är ungefär 70 felaktiga ord rättade. Fliken för dina handlingar hette ”Shares” (aktier), och i årsbokslutet hade flera rader fel namn."
+        },
+        "media": {
+          "labels": {
+            "alt": "Fyra etiketter som saknades: bokfört värde, nettoresultat, aktiekurs och kontanter"
+          }
         }
       },
       "skip-intro": {
@@ -1648,6 +1862,11 @@
         },
         "changelog": {
           "1.1": "Första publika versionen."
+        },
+        "media": {
+          "skip": {
+            "alt": "Knappen för att hoppa över en inledningsvideo"
+          }
         }
       },
       "real-names": {
@@ -1661,6 +1880,11 @@
           "1.0": "Första publika versionen.",
           "1.1": "Ungefär 77 personer i 1.0 hade valts automatiskt och aldrig kontrollerats ordentligt. Några av dem hade inget i ett spel att göra. De är borta, även ur sparfiler du redan har.\nTexterna använder orden från landet de handlar om: Congress och Secretary i USA, Parliament och Minister i Kanada, Bundestag i Tyskland.",
           "1.3": "Fönstret där du väljer företag för ett nytt spel visar de riktiga namnen på alla språk. Förut gjorde det bara det på franska.\n2 360 mindre företag med påhittat namn heter nu som ett verkligt företag från samma land och bransch. För 261 hittade vi inget.\n130 företagsnamn som var inaktuella den 1 januari 2024 är rättade.\nEuropaparlamentets grupper har sina riktiga namn.\nPå ryska hade ungefär 45 namn fel bokstav i stället för en med accent."
+        },
+        "media": {
+          "names": {
+            "alt": "Namn ur spelet med moden, till exempel Giorgia Meloni, Microsoft och Xi Jinping"
+          }
         }
       }
     },

@@ -486,7 +486,16 @@
           }
         ]
       },
-      "media": [],
+      "media": [
+        {
+          "kind": "image",
+          "path": "/assets/mods/gps5.performance/times-1600.webp",
+          "sha256": "5a184e0a21688acebb2ac0263753dd9d5bca2f66cf374ef921e54db15582d72d",
+          "width": 1600,
+          "height": 900,
+          "alt": "Bars that compare times: loading a save takes 2.6 seconds and took 36, saving takes 3 and took 32"
+        }
+      ],
       "releases": []
     },
     {
@@ -511,7 +520,16 @@
         "value": "About 170",
         "label": "governments that make decisions of their own"
       },
-      "media": [],
+      "media": [
+        {
+          "kind": "image",
+          "path": "/assets/mods/gps5.country-ai/countries-1600.webp",
+          "sha256": "833049dd0031920b6a629dfc631c5445041b1ced3c0a7f59cfd3658ab873fbbe",
+          "width": 1600,
+          "height": 900,
+          "alt": "Lines between countries all over a map of the world"
+        }
+      ],
       "releases": []
     },
     {
@@ -604,7 +622,16 @@
         "value": "2,878 cities",
         "label": "on top of the 3,174 the game has"
       },
-      "media": [],
+      "media": [
+        {
+          "kind": "image",
+          "path": "/assets/mods/gps5.real-places/world-1600.webp",
+          "sha256": "3b810d15d7fbb0a466a0e1de953d86a16c367b4230586e403875713feba63194",
+          "width": 1600,
+          "height": 900,
+          "alt": "A map of the world with a light for every new city, and the new motorways as thin lines"
+        }
+      ],
       "releases": []
     },
     {
@@ -629,7 +656,16 @@
         "value": "50 countries",
         "label": "had a population more than 10 % off"
       },
-      "media": [],
+      "media": [
+        {
+          "kind": "image",
+          "path": "/assets/mods/gps5.world-data/population-1600.webp",
+          "sha256": "a3683f6a9f27e1d9d48205c327d9439b965a003212f54a6d5dd8dbddbbffa99e",
+          "width": 1600,
+          "height": 900,
+          "alt": "The population of the United States by age in the new interface"
+        }
+      ],
       "releases": []
     },
     {
@@ -654,7 +690,16 @@
         "value": "13,800 people",
         "label": "in 220 countries under their real names"
       },
-      "media": [],
+      "media": [
+        {
+          "kind": "image",
+          "path": "/assets/mods/gps5.real-names/names-1600.webp",
+          "sha256": "758c728fa14cf80e62eeaa617546d8479864eef11caa218f94c8fb8f8a95a34b",
+          "width": 1600,
+          "height": 900,
+          "alt": "Names from the game with the mod, such as Giorgia Meloni, Microsoft and Xi Jinping"
+        }
+      ],
       "releases": []
     },
     {
@@ -706,7 +751,16 @@
           }
         ]
       },
-      "media": [],
+      "media": [
+        {
+          "kind": "image",
+          "path": "/assets/mods/gps5.vulkan/map-1600.webp",
+          "sha256": "2accb68024bb5bcd1af939d87b62e8db90a80e5200af533f29d6e59c4cd800fa",
+          "width": 1600,
+          "height": 900,
+          "alt": "A town with its roads and rivers on the map, at 194 frames per second"
+        }
+      ],
       "releases": []
     },
     {
@@ -731,7 +785,16 @@
         "value": "35 fixes",
         "label": "to the economy, borders, wars and more"
       },
-      "media": [],
+      "media": [
+        {
+          "kind": "image",
+          "path": "/assets/mods/gps5.game-fixes/fixes-1600.webp",
+          "sha256": "1065b49a63e1e2835d1a54bcfa9ef23bb4c73e522c562e000f02680c3a32d3b3",
+          "width": 1600,
+          "height": 900,
+          "alt": "A list next to the map: taxes get collected, GDP stops jumping for no reason, the world market is repaired, wars no longer hold up the day, saves no longer get lost"
+        }
+      ],
       "releases": []
     },
     {
@@ -755,7 +818,16 @@
         "value": "9 languages",
         "label": "with names and labels put right"
       },
-      "media": [],
+      "media": [
+        {
+          "kind": "image",
+          "path": "/assets/mods/gps5.text-fixes/labels-1600.webp",
+          "sha256": "e1120817f5c1dc03a146ab1356c088a5bb75c3c63fcd59473af5e035edd762a7",
+          "width": 1600,
+          "height": 900,
+          "alt": "Four labels that were missing: Book value, Net results, Share price and Cash"
+        }
+      ],
       "releases": []
     },
     {
@@ -779,7 +851,16 @@
         "value": "0 videos",
         "label": "before the main menu"
       },
-      "media": [],
+      "media": [
+        {
+          "kind": "image",
+          "path": "/assets/mods/gps5.skip-intro/skip-1600.webp",
+          "sha256": "24923b7b954d4128ecbc719a4b821156ca5430084fde4ffb4efd2235ec7514eb",
+          "width": 1600,
+          "height": 900,
+          "alt": "The Skip button of an opening video"
+        }
+      ],
       "releases": []
     },
     {

@@ -32,8 +32,8 @@
       "description": "Miten Modstoke Manager, Loader ja modit toimivat yhdessä, pelin yhteensopivuus ja mitä kannattaa tietää ennen Sons of the Forest -modin tekemistä."
     },
     "releases": {
-      "title": "Lataa Modstoke Manager ja Loader | Julkaisut",
-      "description": "Lataa Modstoke Manager Windowsille ja Modstoke Loader. Jokaisesta julkaisusta näkyy versio, muutokset, koko, allekirjoituksen tila ja SHA-256."
+      "title": "Lataukset: Modstoke Manager, lataaja ja modit",
+      "description": "Lataa Modstoke Manager Windowsille tai yhden pelin lataaja ja modit. Jokaisesta versiosta: mitä muuttui, allekirjoitus ja SHA-256."
     },
     "hosting": {
       "title": "Sons of the Forest -palvelinhosting | Modstoke",
@@ -53,7 +53,11 @@
     },
     "pageTitle": "{page} | Modstoke",
     "familyImageAlt": "Modstoke: ilmaisia modeja peleihin Sons of the Forest, ROUNDS ja Geo-Political Simulator 5",
-    "family": "Ilmaisia modeja ja modaustyökaluja peleihin Sons of the Forest, ROUNDS ja Geo-Political Simulator 5, tekijänä OpenACAI."
+    "family": "Ilmaisia modeja ja modaustyökaluja peleihin Sons of the Forest, ROUNDS ja Geo-Political Simulator 5, tekijänä OpenACAI.",
+    "world": {
+      "title": "Maailmankartta: Geo-Political Simulator 5:n uudet kaupungit, tukikohdat ja moottoritiet | Modstoke",
+      "description": "Kaikki kaupungit, sotilastukikohdat, lentoasemat ja moottoritiet, jotka Real Places lisää Geo-Political Simulator 5:een, yhdellä zoomattavalla kartalla, maa kerrallaan."
+    }
   },
   "nav": {
     "games": "Pelit",
@@ -275,7 +279,13 @@
         "13": "ZIPin README kertoo, mikä ei vielä toimi oikein.",
         "14": "Jos haluat myöhemmin poistaa Real Placesin, säilytä tallennus ajalta ennen sitä. Sen kanssa tehdyt tallennukset avautuvat ilman sitä, mutta sen tukikohdilla on silloin outoja nimiä. Sen kanssa päivät kestävät 10–15 % kauemmin, ja silti koko paketti ei ole edellistä hitaampi."
       },
-      "wrong": "Numero näkyy aloitusruudun vasemmassa alakulmassa. 2026- ja 2027-versiossa lataaja ei lataa yhtään modia. Jos purit sen sinne, poista {dll} ja kansio {folder}."
+      "wrong": "Numero näkyy aloitusruudun vasemmassa alakulmassa. 2026- ja 2027-versiossa lataaja ei lataa yhtään modia. Jos purit sen sinne, poista {dll} ja kansio {folder}.",
+      "trailer": {
+        "title": "Katso kahdessa minuutissa",
+        "body": "Miten Manager laittaa kaiken valmiiksi, miten peli käynnistyy ja kahdeksan ensimmäistä modia. Tai siirry suoraan haluamaasi kohtaan:",
+        "manager": "Manager",
+        "start": "Pelin käynnistys"
+      }
     },
     "bundle": {
       "download": "Lataa lataaja ja modit",
@@ -294,7 +304,93 @@
       "smaller": "Ensimmäinen versio, jossa on vähemmän modeja. Vielä puuttuvat: {mods}. Yllä olevat latausajat ovat Geo-Political Simulator 5:stä, tässä niitä ei ole mitannut kukaan. Asennus ja poisto toimivat samalla tavalla.",
       "parts": "{count}/{total} osaa",
       "only": "Vain peliin {game}, versio {version}.",
-      "downloadFor": "Lataa peliin {game}"
+      "downloadFor": "Lataa peliin {game}",
+      "notes": {
+        "start": "Ennen kuin aloitat",
+        "saves": "Tallennuksesi",
+        "settings": "Päivitykset ja asetukset"
+      }
+    },
+    "news": {
+      "title": "Uutta",
+      "latest": "Uusin",
+      "more": {
+        "one": "ja {count} muu muutos",
+        "other": "ja {count} muuta muutosta"
+      },
+      "first": "Ensimmäinen julkinen versio, mukana {mods}."
+    }
+  },
+  "world": {
+    "title": "Maailma täynnä kaupunkeja",
+    "lede": "Geo-Political Simulator 5:ssä on koko planeetalle 3 174 kaupunkia. Jokainen valo tällä kartalla on kaupunki, joka siitä puuttui. Real Places tuo ne peliisi tukikohtineen, lentoasemineen ja moottoriteineen.",
+    "alt": "Maailmankartta yöllä. Pienet valot merkitsevät Real Placesin lisäämät kaupungit, tiheässä Euroopassa, Länsi-Afrikassa, Intiassa ja Kiinassa, ja moottoritiet näkyvät ohuina sinisinä viivoina.",
+    "keys": "Nuolinäppäimet liikuttavat karttaa, plus ja miinus zoomaavat ja 0 näyttää koko maailman. Alla olevassa luettelossa on sama sanoina.",
+    "zoom": {
+      "in": "Lähennä",
+      "out": "Loitonna",
+      "all": "Näytä koko maailma"
+    },
+    "layers": {
+      "title": "Mitä kartta näyttää",
+      "cities": "Kaupungit",
+      "bases": "Sotilastukikohdat",
+      "airports": "Lentoasemat",
+      "roads": "Moottoritiet"
+    },
+    "find": "Siirry maahan",
+    "all": "Koko maailma",
+    "noscript": "Kartta vaatii JavaScriptin. Alla oleva maaluettelo toimii ilmankin.",
+    "mod": {
+      "title": "Kaikki on yhdessä modissa",
+      "body": "Real Places tulee pelin muiden modiemme mukana, ja se toimii tallennuksissa, jotka sinulla jo on. Mellakoita, kansannousuja ja taisteluita voi syttyä uusissa kaupungeissa kuten vanhoissakin.",
+      "fewer": "Pelissä saat näistä kaupungeista 2 878 ja tukikohdista ja lentoasemista 1 776. Lopuille pelin omassa kartassa ei ole maata oikeassa kohdassa, tai tukikohta on siellä jo.",
+      "link": "Tietoa Real Placesista"
+    },
+    "sources": {
+      "title": "Mistä paikat ovat peräisin",
+      "cities": "Kaupungit ja alueet ovat lähteestä {geonames} ({licence}), ja niitä on muokattu peliä varten: mukana on valikoima, ja joitakin nimiä ja lukuja on korjattu.",
+      "rest": "Sotilastukikohtien lähde on {wikidata}, lentoasemien {ourairports} sekä moottoriteiden ja maa-alueiden {naturalearth}.",
+      "borders": "Tällä kartalla ei ole rajoja. Paikka on luettelossa sen maan kohdalla, johon se pelissä kuuluu."
+    },
+    "list": {
+      "title": {
+        "one": "{count} maa luettelona",
+        "other": "Kaikki {count} maata luettelona"
+      },
+      "country": "Maa",
+      "regions": "Alueet",
+      "real": "Oikeat",
+      "game": "Pelin omat"
+    },
+    "teaser": {
+      "title": "Katso, mitä pelistä puuttui",
+      "body": "2 878 kaupunkia, 1 776 tukikohtaa ja lentoasemaa sekä noin 95 maan moottoritiet yhdellä kartalla. Etsi oma maasi ja katso, mitä siellä on uutta.",
+      "link": "Avaa kartta"
+    },
+    "app": {
+      "cities": "Uudet kaupungit",
+      "allCities": "Kartan kaupungit",
+      "sites": "Tukikohdat ja lentoasemat",
+      "countries": "Maat, joissa on uutta",
+      "bases": "Uudet sotilastukikohdat",
+      "airports": "Uudet lentoasemat",
+      "regions": "Oikeat alueet",
+      "most": "Eniten uusia kaupunkeja",
+      "largest": "Suurimmat uudet kaupungit",
+      "real": "Moottoritiet ovat oikeat.",
+      "game": "Moottoritiet ovat vielä pelin omat.",
+      "abroad": "Tukikohdat muissa maissa",
+      "foreign": "Muiden maiden tukikohdat täällä",
+      "owner": "Kuuluu maalle: {country}",
+      "people": "{count} asukasta",
+      "back": "Takaisin koko maailmaan",
+      "kinds": {
+        "air": "Lentotukikohta",
+        "land": "Maavoimien tukikohta",
+        "naval": "Laivastotukikohta",
+        "airport": "Lentoasema"
+      }
     }
   },
   "store": {
@@ -593,24 +689,10 @@
       "releases": "Julkaisut"
     },
     "index": {
-      "title": "Sons Of The Forest -modausoppaat",
-      "description": "Asenna Modstoke Manager Windowsiin, varmuuskopioi tallennuksesi ja ratkaise Sons Of The Forest -modien ongelmia.",
-      "statusTitle": "Aloita siitä, mikä on saatavilla",
-      "statusManager": "{manager} on saatavilla Windowsille.",
-      "statusManagerPreview": "{manager} on saatavilla Windowsille esiversiona.",
-      "statusNoManager": "Tarkista Julkaisut-sivulta, onko Manager tällä hetkellä saatavilla.",
-      "statusLoader": "Loader {version} SDK:n kanssa on myös Julkaisut-sivulla, ja Manager voi asentaa sen puolestasi. Modeilla, kuten Clientilla, on omat latauksensa, eikä Modstokella ole vielä isännöityä modiluetteloa Sons Of The Forestille.",
-      "statusNoLoader": "Täydellistä Modstoke Loader-, SDK- ja Client-pakettia ei ole julkaistu. Tämän paketin automaattinen asennus ei ole käytettävissä, eikä Modstokella ole vielä isännöityä modiluetteloa.",
-      "reviewReleases": "Katso nykyiset julkaisut",
-      "cardsLabel": "Saatavilla olevat oppaat",
-      "installEyebrow": "WINDOWS-ASENNUS",
       "installTitle": "Asenna Modstoke Manager",
       "installText": "Varmuuskopioi tallennukset, etsi virallinen asennusohjelma, tarkista sen tarkistussumma ja valitse pelisi asennus.",
-      "installLink": "Lue asennusopas",
-      "troubleEyebrow": "VIANMÄÄRITYS",
       "troubleTitle": "Pelimodien vianmääritys",
       "troubleText": "Erota Managerin asennus Loaderin ja modien ongelmista, tarkista vaatimukset ja valmistele hyödyllinen virheraportti.",
-      "troubleLink": "Lue vianmääritysopas",
       "footer": "Projektitietoja ja tekijän valmisteluohjeita löydät {docs}.",
       "docs": "dokumentaatiosta"
     },
@@ -740,6 +822,96 @@
         "last": "Viimeisin toimiva kokoonpano, viimeaikaiset muutokset ja vaiheet, jotka olet jo kokeillut.",
         "outro": "Managerin asennusapua varten palaa {guide}. Säilytä alkuperäinen varmuuskopio, kunnes ongelma on ratkaistu.",
         "guideLink": "Windows-asennusoppaaseen"
+      }
+    },
+    "list": {
+      "title": "Oppaat",
+      "description": "Näin asennat modimme, pidät tallennuksesi turvassa ja pääset taas vauhtiin, kun jokin menee rikki."
+    },
+    "gps5": {
+      "title": "Näin modaat Geo-Political Simulator 5:tä",
+      "crumb": "Geo-Political Simulator 5:n modit",
+      "description": "Asenna modimme, pidä tallennuksesi turvassa, valitse niistä haluamasi, käytä konsolia ja palauta alkuperäinen peli.",
+      "install": {
+        "short": "Asenna modit",
+        "title": "1. Asenna modit",
+        "zip": "ZIP-paketti",
+        "managerTitle": "Managerilla",
+        "manager": {
+          "1": "Asenna {manager} ja avaa se. Se löytää pelin Steamin kautta.",
+          "2": "Siirry siinä Geo-Political Simulator 5:n kauppaan. Asenna lataaja ja haluamasi modit.",
+          "3": "Käynnistä peli Managerista tai Steamista."
+        },
+        "handTitle": "Käsin",
+        "hand": {
+          "1": "Sulje peli.",
+          "2": "Napsauta peliä Steamissa hiiren oikealla painikkeella, valitse Hallinnoi ja sitten Selaa paikallisia tiedostoja. Se on pelin kansio.",
+          "3": "Lataa {zip} ja pura sen koko sisältö pelin kansioon. Tiedoston {dll} täytyy olla tiedoston {exe} vieressä.",
+          "4": "Käynnistä peli Steamista. Näet Modstoken aloitusnäytön."
+        },
+        "version": "Kaikki tämä koskee Geo-Political Simulator 5:n versiota {version}. 2026- ja 2027-versioissa lataaja ei vielä lataa yhtään modia."
+      },
+      "saves": {
+        "short": "Tallennuksesi",
+        "title": "2. Pidä kopio tallennuksistasi",
+        "where": "Tallennuksesi ovat kansiossa {path}. Kopioi kansio muualle ennen kuin pelaat modien kanssa. Ne toimivat modeilla ja ilman, mutta nämä ovat varhaisia versioita.",
+        "record": "Country AI pitää jokaisen tallennuksen vieressä tiedostoa, jonka loppu on {record}. Jos siirrät tallennuksen, ota tiedosto mukaan, tai maat unohtavat, mitä on tapahtunut.",
+        "places": "Real Places lisää tallennukseen uusia kaupunkeja ja tukikohtia. Jos saatat myöhemmin poistaa sen modin, säilytä tallennus ajalta ennen sitä."
+      },
+      "choose": {
+        "short": "Modit ja asetukset",
+        "title": "3. Valitse modit ja asetukset",
+        "mods": "Managerissa jokaisella modilla on kytkin. Ilman Manageria poista kansiosta {folder} sen modin kansio, jota et halua. Jätä {config} ja {loader} rauhaan, ne eivät ole modeja.",
+        "settings": "Asetukset ovat pienissä tiedostoissa kansiossa {config}, joka ilmestyy ensimmäisen käynnistyksen jälkeen. Sulje peli, avaa tiedosto Muistiolla, muuta rivi ja tallenna.",
+        "want": "Jos haluat",
+        "file": "Avaa",
+        "line": "Ja kirjoita",
+        "interface": "Pelin oman käyttöliittymän",
+        "vulkan": "OpenGL:n Vulkanin sijaan",
+        "countries": "Maat, jotka hallitsevat kuten ennen"
+      },
+      "console": {
+        "short": "Konsoli",
+        "title": "4. Käytä konsolia",
+        "open": "Näppäin ykkösen vasemmalla puolella avaa sen pelin päälle, aloitusruudusta lähtien.",
+        "type": "Kirjoita",
+        "get": "Näet tämän",
+        "help": "Kaikki komennot",
+        "measures": "Mitä Ranskan hallitus on viime aikoina tehnyt ja miksi",
+        "opinions": "Mitä Kreikka muistaa Turkista",
+        "answers": "Mitkä maat vastaavat millekin",
+        "regions": "Norjan alueet",
+        "codes": "Maat merkitään kahdella kirjaimella, joten vaihda tilalle haluamasi.",
+        "careful": "Konsolilla voi myös muuttaa maita. Niitä komentoja ei voi perua, joten tallenna ensin."
+      },
+      "update": {
+        "short": "Päivitys tai poisto",
+        "title": "5. Päivitä tai poista modit",
+        "manager": "Manager kertoo, kun päivityksiä on, ja hakee ne yhdellä napsautuksella.",
+        "hand": "Käsin: sulje peli ja poista kansiosta {folder} modiemme kansiot, mutta älä kohteita {config} ja {loader}. Pura sitten uusi ZIP lopun päälle. Asetuksesi säilyvät.",
+        "remove": "Saat alkuperäisen pelin takaisin poistamalla tiedoston {dll} ja kansion {folder}. Pelin omia tiedostoja ei ole koskaan muutettu, ja tallennuksesi toimivat edelleen."
+      },
+      "help": {
+        "short": "Kun jokin menee rikki",
+        "title": "6. Kun jokin menee rikki",
+        "start": {
+          "title": "Aloitusnäyttöä ei näy",
+          "text": "Tarkista, että {dll} on tiedoston {exe} vieressä. Katso sitten aloitusruudun vasenta alakulmaa: siellä olevan version täytyy olla {version}."
+        },
+        "picture": {
+          "title": "Kuva on väärä, tai peli ei käynnisty",
+          "text": "Syynä voi olla Vulkan, jota on toistaiseksi kokeiltu vain yhdellä NVIDIA-kortilla. Kirjoita {line} tiedostoon {file} ja yritä uudelleen."
+        },
+        "crash": {
+          "title": "Peli kaatui",
+          "text": "Raportti on kansiossa {crashes}, ja {log} kertoo, mitä ladattiin ja mikä epäonnistui."
+        },
+        "slow": {
+          "title": "Päivä kestää kauan",
+          "text": "Jotkin päivät kestävät yhä useita sekunteja, 2. tammikuuta pisimpään. Peli tekee silloin vielä töitä."
+        },
+        "report": "Jos tämä ei auttanut, kerro meille {discord}issa, mitä teit ja mitä tapahtui, sekä modin versio.",
+        "private": "Loki ja raportit voivat sisältää kansioiden nimiä tietokoneeltasi ja osia pelin muistista. Jaa ne vain ihmisille, joihin luotat."
       }
     }
   },
@@ -935,36 +1107,15 @@
     }
   },
   "release": {
-    "eyebrow": "JULKAISUT",
-    "headingPreview": "Lataukset, esiversiot mukaan lukien.",
-    "headingVerified": "Tarkistetut lataukset.",
-    "lede": "Valitse nykyinen julkaisu tai tutustu säilytettyyn versioon ennen asentamista.",
-    "previewDownloads": "Esiversiolataukset ovat testiversioita. Tarkista allekirjoitus- ja validointitiedot ennen asentamista.",
-    "managerOnly": "Manager on saatavilla, mutta täydellistä Loader-, SDK- ja Client-pakettia ei ole vielä julkaistu. Loaderin, SDK:n ja Client-paketin automaattinen asennus ei ole käytettävissä.",
-    "historyTitle": "Julkaisun tiedot ja palautus",
-    "historyNote": "Versioidut tiedosto-URL-osoitteet pysyvät samoina. Aiempi julkaisutieto voi pysyä saatavilla, kun nykyinen valinta muuttuu.",
-    "playerBundle": "Pelaajapaketti",
-    "loaderWithClient": "Pelin juurikansion paketti, jossa on Loader, sen mukana tuleva SDK ja erikseen rakennettu Client-lisäosa.",
-    "loaderOnly": "Pelin juurikansion paketti, jossa on Loader ja sen mukana tuleva SDK. Modeilla, kuten Clientilla, on omat latauksensa.",
-    "managerPackage": "Windows-työpöytäpaketti Modstoke Managerille.",
-    "download": "Lataa {file}",
     "offline": {
       "defender": "Loader {version} ei ole toistaiseksi ladattavissa. Microsoft Defender merkitsee ZIP-tiedoston haittaohjelmaksi. Uskomme sen olevan väärä hälytys ja selvitämme asiaa. Jos sinulla on jo {version}, voit jatkaa sen käyttöä. Sillä välin Manager ei voi asentaa eikä korjata sitä."
     },
-    "size": "Koko",
-    "bytes": "{size} tavua",
-    "published": "Julkaistu",
-    "details": "Julkaisun tiedot",
-    "current": "NYKYINEN",
-    "previous": "AIEMPI",
     "noNotes": "Tälle versiolle ei ole annettu julkaisutietoja. Alla olevat tiedosto- ja validointitiedot eivät ole muutosloki.",
     "publishedCommit": "Julkaistu {date}. Lähdekoodin commit {commit}.",
     "packageLine": "Paketti: {file} ({size} tavua). SHA-256: {hash}.",
     "testedBuilds": "Testatut {game}-versiot: {builds}.",
     "noTestedBuilds": "Pelin versioita ei ole vielä testattu. Pelin yhteensopivuus on tuntematon.",
     "requiresManager": "Vaatii Managerin version {version} tai uudemman.",
-    "guidedLoader": "Opastettu Loader-paketti: {id}.",
-    "noGuidedLoader": "Tälle Manager-julkaisulle ei ole valittu vastaavaa opastettua Loader-pakettia.",
     "listSeparator": ", ",
     "previewBuild": "Esiversion testiversio.",
     "packageUnsigned": "Tämä paketti on allekirjoittamaton: {reason}.",
@@ -996,6 +1147,28 @@
       "pending": "odottaa",
       "notApplicable": "ei sovellu",
       "notRecorded": "ei kirjattu"
+    },
+    "page": {
+      "title": "Lataukset",
+      "lede": "Hae Manager ja anna sen hoitaa loput. Tai ota yhden pelin tiedostot ja pura ne itse.",
+      "manager": "Yksi ohjelma kaikille peleille, joita modaamme. Se löytää ne Steamin kautta, asentaa kunkin tarvitseman lataajan, kytkee modeja päälle ja pois ja kertoo päivityksistä.",
+      "get": "Lataa {name} {version}",
+      "signed": "allekirjoitettu",
+      "signedBy": "allekirjoittaja: {publisher}",
+      "unsigned": "ei allekirjoitettu",
+      "guide": "Näin asennat sen",
+      "games": "Yhdelle pelille, ilman Manageria",
+      "gamesNote": "Jokainen ZIP puretaan oman pelinsä kansioon.",
+      "zip": {
+        "one": "Lataaja {version} ja {count} modi yhdessä ZIP-paketissa.",
+        "other": "Lataaja {version} ja {count} modia yhdessä ZIP-paketissa."
+      },
+      "steps": "Vaiheet",
+      "loader": "Lataaja {version} ja sen SDK. Modeilla on omat latauksensa.",
+      "none": "Sen modien pohjana on {loader}. Meidän modimme on vielä työn alla, joten ladattavaa ei vielä ole.",
+      "all": "Kaikki versiot",
+      "allNote": "Mukana muutokset, mitä tarkistimme ja jokaisen tiedoston SHA-256.",
+      "current": "Nykyinen"
     }
   },
   "docs": {
@@ -1063,7 +1236,8 @@
       "releasesLink": "Julkaisut",
       "checksum": "Tarkistussumma kertoo, että tavut täsmäävät; se ei todista, kuka ne julkaisi. Modstoke-kauppa lisää tähän allekirjoitukset, jotta Manager voi kieltäytyä kaikesta, mitä emme tai tarkistettu tekijä ole julkaisseet."
     },
-    "scope": "Toistaiseksi kaikki koskee vain Sons of the Forestia. ROUNDSin ja Geo-Political Simulator 5:n ohjeet tulevat niiden modien mukana."
+    "scopes": "Täällä oleva sisältö koskee Sons of the Forestia. Geo-Political Simulator 5:lle on {guide}.",
+    "gps5Guide": "oma oppaansa"
   },
   "knowledge": {
     "sdkEyebrow": "SDK-KEHITYS",
@@ -1198,6 +1372,11 @@
       "signOut": "Kirjaudu ulos",
       "allBans": "Näytä kaikki porttikieltosi",
       "about": "Näin porttikiellot ja valitukset toimivat"
+    }
+  },
+  "assembly": {
+    "names": {
+      "XJ": "Kanaalisaaret"
     }
   },
   "legal": {
@@ -1524,6 +1703,11 @@
           "1.10": "Ensimmäinen julkinen versio.",
           "1.11": "Ohitetut päivät kuluvat vielä nopeammin: tavallinen päivä kestää testi-PC:llämme 0,5 sekuntia. Ensimmäisessä versiossa se oli 0,6.",
           "1.12": "Ohitetut päivät ovat taas vähän nopeampia, eniten neliytimisillä suorittimilla."
+        },
+        "media": {
+          "times": {
+            "alt": "Palkit vertaavat aikoja: tallennuksen lataaminen kestää 2,6 sekuntia, ennen 36, ja tallentaminen 3, ennen 32"
+          }
         }
       },
       "country-ai": {
@@ -1536,6 +1720,11 @@
         "changelog": {
           "0.2": "Ensimmäinen versio.",
           "0.3.2": "Maat vastaavat pakotteisiin, kauppasaartoihin, maahantulokieltoihin ja kotiin kutsuttuihin suurlähettiläisiin. Ulkoministerisi kirjoittaa sinulle jokaisesta vastauksesta ja kertoo syyn.\nSodan jälkeen kaksi maata ei enää muista katkenneita suhteita ikuisesti.\nToisen kimppuun hyökännyt maa ei enää kanna uhrilleen kaunaa rikotusta sopimuksesta, eikä maata, johon hyökättiin ja joka iski heti takaisin, enää pidetä hyökkääjänä."
+        },
+        "media": {
+          "countries": {
+            "alt": "Viivoja maiden välillä kaikkialla maailmankartalla"
+          }
         }
       },
       "interface": {
@@ -1578,6 +1767,11 @@
         },
         "changelog": {
           "0.2": "Ensimmäinen versio."
+        },
+        "media": {
+          "world": {
+            "alt": "Maailmankartta, jossa jokaisella uudella kaupungilla on valo ja uudet moottoritiet näkyvät ohuina viivoina"
+          }
         }
       },
       "world-data": {
@@ -1589,6 +1783,11 @@
         },
         "changelog": {
           "1.1": "Ensimmäinen julkinen versio."
+        },
+        "media": {
+          "population": {
+            "alt": "Yhdysvaltain väestö iän mukaan uudessa käyttöliittymässä"
+          }
         }
       },
       "vulkan": {
@@ -1612,6 +1811,11 @@
         "changelog": {
           "0.10": "Ensimmäinen julkinen versio.",
           "0.11": "Kun asetus ”globe” on päällä, aloitusnäytön karttapallo ei enää päädy alareunaan, kun poistut pelistä."
+        },
+        "media": {
+          "map": {
+            "alt": "Kaupunki teineen ja jokineen kartalla, 194 kuvaa sekunnissa"
+          }
         }
       },
       "game-fixes": {
@@ -1625,6 +1829,11 @@
           "1.18": "Ensimmäinen julkinen versio.",
           "1.19.1": "Pelistä poistuminen ja toisen lataaminen ei enää kaada tai jumita peliä, ei edes ajan kuluessa.\nPäivä ei enää jatku loputtomiin siksi, että peli heitti pois väärät lakiesitykset. Tallennukset, joissa on tämä vika, korjataan ladattaessa.\nPeli ei enää jumitu, kun lahko kielletään tai se tarttuu aseisiin.\nKesken katkennut tallennus ei enää korvaa vanhaa, ja peli tarkistaa ensin, että levyllä on tilaa.\nTekstit, jotka näyttivät venäjäksi, japaniksi, kiinaksi ja muilla kielillä vain päivämäärän, ovat nyt englanniksi.",
           "1.24": "Yhteiseltä viholliselta valtaamasi kaupunki ei enää aloita sotaa liittolaisen kanssa, jolle se kuului. Jos julistat liittolaiselle sodan tai käsket hyökätä sen kimppuun, sota alkaa yhä.\nEuroopan unionin budjetissa uusi summa menee riville, jota muutit. Jos olit vierittänyt luetteloa alaspäin, peli muutti toista riviä ja vei sen äänestykseen.\nTyöttömyys ei enää laske tammikuun ensimmäisinä viikkoina, esimerkiksi Saksassa 5,8 prosentista 4,4 %:iin. Se johtui omasta eläköitymisen korjauksestamme.\nBudjetin alijäämä ei enää hyppää kahdeksi viikoksi huhtikuussa 2024 eikä joka neljäs vuosi sen jälkeen. Peli laski yhden päivän liikaa ja näytti liian vähän arvonlisäveroa.\nJos pelaat maileilla, tiet ja rautatiet eivät enää maksa 61 % liikaa. Ikkunat, joissa niitä tilataan, näyttävät nyt kilometrit, muu peli näyttää yhä mailit.\nUusi kansallislaulu ei enää tuo maasi vanhaa lippua takaisin, kun lataat pelin. Jos niin on jo käynyt jossakin tallennuksessa, valitse lippu vielä kerran."
+        },
+        "media": {
+          "fixes": {
+            "alt": "Luettelo kartan vieressä: verot kerätään, BKT ei enää hypi syyttä, maailmanmarkkinat on korjattu, sodat eivät enää hidasta päivää, tallennukset eivät enää katoa"
+          }
         }
       },
       "text-fixes": {
@@ -1637,6 +1846,11 @@
         "changelog": {
           "1.3": "Ensimmäinen julkinen versio.",
           "1.5": "Kun pelaat yrityksenä, noin 70 väärää sanaa on korjattu. Toimiesi välilehden nimi oli ”Shares” (osakkeet), ja tilinpäätöksessä usealla rivillä oli väärä nimi."
+        },
+        "media": {
+          "labels": {
+            "alt": "Neljä puuttunutta otsikkoa: kirjanpitoarvo, nettotulos, osakekurssi ja käteinen"
+          }
         }
       },
       "skip-intro": {
@@ -1648,6 +1862,11 @@
         },
         "changelog": {
           "1.1": "Ensimmäinen julkinen versio."
+        },
+        "media": {
+          "skip": {
+            "alt": "Alkuvideon ohituspainike"
+          }
         }
       },
       "real-names": {
@@ -1661,6 +1880,11 @@
           "1.0": "Ensimmäinen julkinen versio.",
           "1.1": "Noin 77 version 1.0 henkilöä oli valittu automaattisesti eikä koskaan tarkistettu kunnolla. Osalla heistä ei ollut mitään asiaa peliin. He ovat poissa, myös tallennuksista, jotka sinulla jo on.\nTekstit käyttävät sen maan sanoja, josta ne kertovat: Congress ja Secretary Yhdysvalloissa, Parliament ja Minister Kanadassa, Bundestag Saksassa.",
           "1.3": "Ikkuna, jossa valitset yrityksen uuteen peliin, näyttää oikeat nimet kaikilla kielillä. Ennen se näytti ne vain ranskaksi.\n2 360 pienempää keksityn nimen yritystä on nimetty saman maan ja alan oikean yrityksen mukaan. 261 yritykselle emme löytäneet sellaista.\n130 yritysten nimeä, jotka olivat vanhentuneita 1. tammikuuta 2024, on korjattu.\nEuroopan parlamentin ryhmillä on oikeat nimensä.\nVenäjäksi noin 45 nimessä oli väärä kirjain aksentillisen kirjaimen paikalla."
+        },
+        "media": {
+          "names": {
+            "alt": "Pelin nimiä modin kanssa, kuten Giorgia Meloni, Microsoft ja Xi Jinping"
+          }
         }
       }
     },
